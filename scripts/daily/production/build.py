@@ -67,6 +67,19 @@ def render(engine, out, path, raw):
     )
 
 
+def check_audit(row, decoded):
+    differences = [k for k, value in decoded.items() if row.get(k) != value]
+    if not differences:
+        return
+    if differences == ["pcmSha256"]:
+        pairs = json.loads(Path(__file__).with_name("decoder-hashes.json").read_bytes())
+        pair = pairs.get(decoded["mp3Sha256"])
+        if pair == [row.get("pcmSha256"), decoded["pcmSha256"]]:
+            print(row["day"], "verified alternate Linux decoder digest")
+            return
+    raise ValueError(f"{row['day']} verification mismatch: {differences}")
+
+
 def main(opt):
     out = opt.output
     out.mkdir(exist_ok=True, parents=True)
@@ -92,8 +105,9 @@ def main(opt):
             row = json.loads(meta.read_bytes())
             if opt.verify:
                 check = verify(json.loads(timed.read_bytes()), audio, source(raw))
-                if any(row[k] != v for k, v in check.items()):
-                    raise ValueError(f"{day} verification mismatch")
+                check_audit(row, check)
+                # Duplicate detection must compare PCM decoded on this host.
+                row["pcmSha256"] = check["pcmSha256"]
                 print(day, "verified", row["wpm"], "WPM")
             for key in ("pcmSha256", "mp3Sha256"):
                 if seen.setdefault(row[key], day) != day:

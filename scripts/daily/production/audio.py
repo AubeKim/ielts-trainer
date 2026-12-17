@@ -46,7 +46,16 @@ def spacing(segments, evidence, samples):
         extra = (words * 60 / target - duration) / len(unlocked)
         for i in unlocked:
             pauses[i] = max(0.14, pauses[i] + min(0.16, max(-0.07, extra)))
-    return [round(SR * gap) for gap in pauses]
+    gaps = [round(SR * gap) for gap in pauses]
+    # At 24 kHz MP3 uses 576 samples per frame. With 1105 samples of
+    # encoder+decoder delay, a final remainder of 1..46 can require more
+    # than one frame of discard padding. Some readers trim only one frame.
+    # Pad the final silence to the next half-frame in this narrow case.
+    # Do not move any speech or relax the decoded sample count assertion.
+    remainder = (round(LEAD * SR) + samples + sum(gaps)) % 576
+    if 0 < remainder < 47:
+        gaps[-1] += 288 - remainder
+    return gaps
 
 
 def commands():

@@ -13,6 +13,10 @@ const project=dirname(dirname(fileURLToPath(import.meta.url))),root=realpathSync
 const cli=process.argv.slice(2)
 const port=cli.includes('--port')?Number(cli[cli.indexOf('--port')+1]):4173
 if(!Number.isInteger(port)||port<1024||port>65535)throw Error('无效端口')
+// The authenticated Cloud preview serves exactly the public app file list.
+const preview=cli.includes('--cloud-preview')
+const previewHost=process.env.CODEX_PREVIEW_HOST
+if(preview&&(!previewHost||!/^[a-z0-9.-]+$/.test(previewHost)||!cli.includes('--no-private')))throw Error('Cloud preview requires an exact hostname and --no-private')
 const loop='http://localhost:'+port+'/'
 const index=join(root,'index.html'),privatePack=join(project,'..','题库','剑桥雅思18-21-个人题库.zip')
 const ip=Object.entries(networkInterfaces()).sort(([a],[b])=>a==='en0'?-1:b==='en0'?1:a.localeCompare(b))
@@ -32,7 +36,8 @@ function handle(local){
   res.setHeader('Content-Security-Policy',"default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; worker-src 'self' blob:; frame-ancestors 'none'; form-action 'none'")
   const reject=(code=404)=>{res.statusCode=code;res.end('Resource unavailable')}
   const host=req.headers.host
-  if(!(local?['localhost','127.0.0.1','[::1]']:[ip]).some(h=>host===h+':'+port))return reject(403)
+  const previewHosts=preview?[previewHost,previewHost+':443',previewHost+':'+port,'localhost:'+port,'127.0.0.1:'+port,...Object.values(networkInterfaces()).flatMap(items=>(items??[]).filter(n=>n.family==='IPv4').map(n=>n.address+':'+port))]:[]
+  if(preview?!previewHosts.includes(host):!(local?['localhost','127.0.0.1','[::1]']:[ip]).some(h=>host===h+':'+port))return reject(403)
   if(req.method!=='GET'&&req.method!=='HEAD')return reject(405)
   const target=req.url.split('?')[0]
   if(!target.startsWith('/')||target.includes('%')||target.includes('..')||target.includes('\\'))return reject()
@@ -83,6 +88,10 @@ async function listen(address,local){
  listeners.push(srv)
 }
 const open=()=>{if(cli.includes('--open')&&process.platform==='darwin')spawn('/usr/bin/open',[loop],{stdio:'ignore',detached:true}).unref()}
+if(preview){
+ await listen('0.0.0.0',false)
+ console.log('Authenticated preview · application files only · '+port)
+}else{
 try{
  await listen('127.0.0.1',true)
  await listen('::1',true).catch(()=>{})
@@ -111,5 +120,6 @@ if(ip&&!cli.includes('--local-only')){
 }else if(!cli.includes('--local-only'))console.warn('未找到私有局域网 IPv4 地址。可使用本机或 USB 安装方式。')
 console.log('按 Control + C 可结束服务。')
 open()
+}
 function close(){for(const s of listeners){s.close();s.closeAllConnections()}}
 process.on('SIGINT',close);process.on('SIGTERM',close)
