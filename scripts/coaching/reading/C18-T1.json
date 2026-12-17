@@ -10,7 +10,7 @@
     "id": "C18-T1-R-P1-Q02",
     "skill": "detail",
     "quote": "20 staff will harvest up to 1,000 kg of perhaps 35 different varieties of fruit and vegetables, every day",
-    "reason": "will 和 every day 对应未来日产量，up to 对应 as much as。题干要重量上限，数字必须连单位一起写成 1,000 kg。",
+    "reason": "题干问全部投产后每日能收获多重的蔬果。原文用 up to 给出预计上限，按重量作答要把数字和单位一起写成 1,000 kg。",
     "trap": "三千棵生菜是曾经单日采收的件数，三十五是品种数。"
   },
   {
@@ -31,7 +31,7 @@
     "id": "C18-T1-R-P1-Q05",
     "skill": "form",
     "quote": "the varieties are selected for their capacity to withstand such substantial journeys",
-    "reason": "挑选能耐长途运输的品种，survive 和 long 分别替换 withstand 与 substantial。空格接在形容词后，照抄复数 journeys。",
+    "reason": "题目把能耐受长途运输的特点改写成能经受长途行程。survive 对应 withstand，空格接在 long 后，取原文复数 journeys。",
     "trap": "两千公里说明路程远，不能用数字替代题干要求的名词。"
   },
   {
@@ -125,7 +125,7 @@
     "id": "C18-T1-R-P2-Q18",
     "skill": "paraphrase",
     "quote": "Some people even call these ‘junk trees’",
-    "reason": "these 回指前文提到的低利用价值树木。B 段借 call 和引号给出另一种俗称，正对上 alternative name。",
+    "reason": "B 段先谈过去砍伐留下许多低利用价值的树木，再借 call 和引号给出俗称 junk trees。题干要找另一名称，正合此处。",
     "trap": "同段 high-grading 是砍伐做法的名称，不能当作树木别名。"
   },
   {
@@ -133,7 +133,7 @@
     "skill": "paraphrase",
     "quote": "a high amount of low-use wood is a Salvage Cut",
     "second": "These types of cut reduce the number of sick trees",
-    "reason": "题干中的 diseased 对应 sick。E 段说这种砍伐减少病树、留下幸存的健康树，回看段首的 Salvage Cut，选 B。",
+    "reason": "原文说这种砍伐能减少病树、留下幸存的健康树。题干的 diseased 对应 sick，回看段首给出的方法名 Salvage Cut，即可选 B。",
     "trap": "A 处理一般低质植物及入侵植物，专门强调病树的是 B。"
   },
   {
@@ -147,14 +147,14 @@
     "id": "C18-T1-R-P2-Q21",
     "skill": "paraphrase",
     "quote": "It leaves a young forest where all trees are at a similar point in their growth",
-    "reason": "F 段说 Shelterwood Cut 能保留一片幼林，树木处于相近生长阶段。题干以年龄相近转述这一特征，仍选 C。",
+    "reason": "这种做法会保留一片幼林，树木处于相近生长阶段。题干以年龄相近转述这一特征，仍指 Shelterwood Cut，选 C。",
     "trap": "下一句双层林是另一种用途，不能因此排除同一方法已有的作用。"
   },
   {
     "id": "C18-T1-R-P2-Q22",
     "skill": "paraphrase",
     "quote": "dense and dead wood removal for fire prevention",
-    "reason": "题干把原文 for ... prevention 拆成 to avoid the possibility of，语义是清走部分枯木来预防某种风险。取 fire 填空。",
+    "reason": "原文把枯木清除的目的概括为预防火灾，摘要改成避免某事发生。沿 prevention 向前找预防的对象，填 fire。",
     "trap": "不用再带 prevention，题干已用 avoid 表达预防含义。"
   },
   {
@@ -169,14 +169,14 @@
     "id": "C18-T1-R-P2-Q24",
     "skill": "form",
     "quote": "trees with many cavities are extremely important habitats",
-    "reason": "原文写有很多树洞的树构成重要栖息地。题干把 with many 改成所有格 their，空格接复数谓语 provide，填 cavities。",
+    "reason": "树洞很多的树为小动物提供了重要栖息地。题干把带有多个树洞改写为它们的树洞，空后用复数谓语 provide，填 cavities。",
     "trap": "woodpeckers 等是栖息者，题干问能容纳它们的结构。"
   },
   {
     "id": "C18-T1-R-P2-Q25",
     "skill": "locate",
     "quote": "many species like hawthorn provide food for wildlife",
-    "reason": "小树也可能为野生动物提供食物，题干的 such as 对应 like。两个举例信号后所需的树种名是 hawthorn。",
+    "reason": "第七段提醒读者小树也可能为野生动物提供食物。题干的 such as 对应原文 like，两者后面都要接具体的树种名 hawthorn。",
     "trap": "看清 food 的提供者是植物，前句里的小型哺乳动物不符合位置。"
   },
   {
@@ -227,7 +227,7 @@
     "id": "C18-T1-R-P3-Q32",
     "skill": "form",
     "quote": "the Inter-Agency Space Debris Coordination Committee have developed guidelines on space sustainability",
-    "reason": "按委员会全名定位，guidelines 对应 advice。摘要把 space sustainability 的前置修饰改为 the ... of space，保留中心名词 sustainability。",
+    "reason": "按委员会全名定位到它制定的指南。原文用太空修饰可持续性，摘要把修饰语放到 of 后，空格保留核心名词 sustainability。",
     "trap": "检查答案的 ability 词尾，不能把名词写成形容词 sustainable。"
   },
   {
@@ -241,7 +241,7 @@
     "id": "C18-T1-R-P3-Q34",
     "skill": "logic",
     "quote": "leftover fuel that might lead to explosions",
-    "reason": "题干将 might lead to 换成 could cause，两者都把后面的事物标为潜在后果。原文这个位置的复数名词是 explosions。",
+    "reason": "题干用 could cause 改写原文的因果连接，询问剩余物质可能引发什么后果。沿 lead to 往后读，保留复数名词 explosions。",
     "trap": "上一空问原因中的一种物质，这一空问其可能引发的事件。"
   },
   {
@@ -263,7 +263,7 @@
     "id": "C18-T1-R-P3-Q37",
     "skill": "scope",
     "quote": "that is free and useful for generations to come",
-    "reason": "Jah 希望太空保持开放并能供后代使用。free 与 generations to come 分别对应人人可用和未来继续可用，选 D。",
+    "reason": "Jah 希望太空保持开放并能供后代使用。free 表达开放共享，提到未来世代又体现长远保护的目标，两个意思同时对应 D。",
     "trap": "这里的 free 放在共享资源语境中，核心是开放性。"
   },
   {
@@ -284,7 +284,7 @@
     "id": "C18-T1-R-P3-Q40",
     "skill": "paraphrase",
     "quote": "If we go on like this, we will reach a point of no return",
-    "reason": "Frueh 所说 point of no return 指过了某个节点便无法挽回。题干用不能消除已造成的损害改写这一风险，选 A。",
+    "reason": "Frueh 所说 point of no return 指过了某个节点便无法挽回。题干用不能消除已造成的损害改写这一未来风险，选 A。",
     "trap": "If 引出的警告是继续下去的危险，不能解读为现在已经不可逆。"
   }
 ]

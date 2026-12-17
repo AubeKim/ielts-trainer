@@ -1,3 +1,4 @@
+import {browserOptions} from './engine.mjs'
 import {chromium} from 'playwright'
 import {createServer} from 'node:http'
 import {once} from 'node:events'
@@ -115,7 +116,7 @@ async function cold(p,ctx){
  let persistent
  try{
   const open=async offline=>{
-   persistent=await chromium.launchPersistentContext(profile,{channel:process.env.TRAINER_CHROME||'chrome',headless:true,offline,locale:'zh-CN',viewport:{width:1280,height:800},args:['--mute-audio']})
+   persistent=await chromium.launchPersistentContext(profile,{...browserOptions(),headless:true,offline,locale:'zh-CN',viewport:{width:1280,height:800},args:['--mute-audio']})
    const page=watch(persistent.pages()[0]||await persistent.newPage())
    await boot(page,url)
    return page

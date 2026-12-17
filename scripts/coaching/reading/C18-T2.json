@@ -3,7 +3,7 @@
     "id": "C18-T2-R-P1-Q01",
     "skill": "paraphrase",
     "quote": "primitive tools, which may have been fashioned out of deer antlers",
-    "reason": "题干的 possibly 呼应 may，made from 对应 fashioned out of。空格问挖沟工具可能用的材料，可抄 deer antlers，也接受 antlers。",
+    "reason": "题干问当时的挖沟工具可能由什么材料制成。原文用 may 保留推测，再用 out of 引出材料，可抄 deer antlers，也接受 antlers。",
     "trap": "保留 antlers 的复数形式，单写鹿的名称没有指出具体材料。"
   },
   {
@@ -25,7 +25,7 @@
     "id": "C18-T2-R-P1-Q04",
     "skill": "form",
     "quote": "with supersized wicker baskets on a combination of ball bearings and long grooved planks, hauled by oxen",
-    "reason": "giant baskets 定位较新的运输假说，hauled by 引出施力者。摘要改为主动句，pulled 前要填原文的复数主语 oxen。",
+    "reason": "用巨型篮筐定位较新的运输假说，hauled by 引出施力者。摘要改为主动句，pulled 前要填原文表示牛的复数主语 oxen。",
     "trap": "ox 的复数是不规则形式，不能再给 oxen 加 s。"
   },
   {
@@ -39,21 +39,21 @@
     "id": "C18-T2-R-P1-Q06",
     "skill": "detail",
     "quote": "In the 17th century, archaeologist John Aubrey made the claim that Stonehenge was the work of druids",
-    "reason": "十七世纪与 Aubrey 的主张锁定提出的旧说。the work of 后直接给出他认为的建造群体，Celtic 后填复数 druids。",
+    "reason": "十七世纪与 Aubrey 的名字锁定当时提出的旧说。他认为巨石阵出自哪一群人之手，答案就在 the work of 后，填复数 druids。",
     "trap": "题干问当时提出何种理论，后来测年推翻它不改变这里的取词。"
   },
   {
     "id": "C18-T2-R-P1-Q07",
     "skill": "form",
     "quote": "consensus among the majority of modern scholars that Stonehenge once served the function of burial ground",
-    "reason": "many experts agree 对应多数现代学者的共识。原文的 ground 被题干改成 site，保留前面说明用途的名词 burial。",
+    "reason": "题干先说许多专家意见相同，对应原文多数现代学者的共识。地点名词 ground 已由 site 替换，保留说明用途的 burial。",
     "trap": "单写 ground 会与 site 重复，空格缺的是这片场地用来做什么。"
   },
   {
     "id": "C18-T2-R-P1-Q08",
     "skill": "paraphrase",
     "quote": "the cluster of megalithic stones operated as a form of calendar",
-    "reason": "六十年代 Hawkins 提出巨石可能发挥历法作用。operated as a form of 改写成 worked as a kind of，后接名词 calendar。",
+    "reason": "上世纪六十年代 Hawkins 提出巨石可能发挥历法作用。题干问充当哪一类东西，和原文 as a form of 的结构一致，填 calendar。",
     "trap": "至日和日食是这种用途对应的天象例子，题目问整体功能。"
   },
   {
@@ -167,7 +167,7 @@
     "skill": "paraphrase",
     "quote": "get them to act well for us",
     "second": "it will require a cooperative spirit, and a willingness to set aside self-interest",
-    "reason": "作者说若要让机器为人类利益行事，就需要合作并愿意放下私利。题干用 work together 转述 cooperative spirit，选 YES。",
+    "reason": "作者说若要让机器为人类利益行事，就需要合作并愿意放下私利。题干用 work together 转述其中团结协作的要求，选 YES。",
     "trap": "作者不确定的是最终能否实现，对需要合作这一条件却有明确判断。"
   },
   {
@@ -181,7 +181,7 @@
     "id": "C18-T2-R-P2-Q25",
     "skill": "locate",
     "quote": "we’d be depriving some humans (e.g. senior doctors) of the control they presently enjoy",
-    "reason": "先看 some humans 后括号中的具体例子，即资深医生。摘要用上位词表达一部分医务人员，certain 后应选 A。",
+    "reason": "先看 some humans 后括号中的具体例子，即资深医生。摘要用上位词表达一部分医务人员，certain 后应选 A 这一职业类别。",
     "trap": "这句谈谁会失去原有权力，不能把技术人员或病人当成受影响岗位。"
   },
   {
@@ -254,7 +254,7 @@
     "id": "C18-T2-R-P3-Q35",
     "skill": "form",
     "quote": "built on several levels, linked with vertical outdoor staircases",
-    "reason": "题干的 on the exterior 对应原文 outdoor。连接不同层的室外设施是楼梯，取 staircases 并保留原文复数。",
+    "reason": "题干所说建筑外部的设施，对应原文带 outdoor 修饰的部分。连接不同高度楼层的设施是楼梯，取 staircases 并保留复数。",
     "trap": "levels 是被连接的楼层，空格要写位于建筑外部的连接设施。"
   },
   {
@@ -283,7 +283,7 @@
     "id": "C18-T2-R-P3-Q39",
     "skill": "detail",
     "quote": "Georges-Eugène Haussmann’s renovation of Paris under Emperor Napoleon III between 1853 and 1870",
-    "reason": "年份落在十九世纪，renovation 与 redesigned 对应。题干问改造的是哪座城市，取 of 后的地名 Paris。",
+    "reason": "具体年份落在十九世纪，renovation 与 redesigned 对应。题干问当时按照这一理念改造的是哪座城市，取 of 后的地名 Paris。",
     "trap": "Haussmann 是改造者，拿破仑三世是当时的统治者。"
   },
   {

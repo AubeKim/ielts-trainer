@@ -18,7 +18,7 @@
     "id": "C20-T4-R-P1-Q03",
     "skill": "paraphrase",
     "quote": "widely known for the architectural pictures that dramatically depict the soaring skyscrapers of New York",
-    "reason": "became famous 对应 widely known。建筑画描绘的具体城市景物是纽约高耸的摩天大楼，空格接在 city's 后，填 skyscrapers。",
+    "reason": "题干以成名为线索定位到纽约时期的建筑画。画中描绘的具体城市景物是高耸的摩天大楼，空格接在 city's 后，填 skyscrapers。",
     "trap": "pictures 是作品本身，题目问作品中画的对象。"
   },
   {
@@ -33,7 +33,7 @@
     "id": "C20-T4-R-P1-Q05",
     "skill": "scope",
     "quote": "at first, it was the numerous sun-bleached bones she came across",
-    "reason": "题干的 initially 和 many 分别对应 at first 和 numerous。最先引发创作欲的是大量晒白的骨头，填复数 bones。",
+    "reason": "题干问最先引发画家创作欲的事物，对应 at first 后大量晒白的骨头。many 改写了原文中的数量修饰词，填复数 bones。",
     "trap": "cow skull 是随后具体作品的例子，范围比原句小。"
   },
   {
@@ -48,7 +48,7 @@
     "id": "C20-T4-R-P1-Q07",
     "skill": "locate",
     "quote": "aerial views of rivers and expansive paintings of the sky viewed from just above clouds",
-    "reason": "乘飞机带来两组创作，题干已经给出云层，另一组是从上空俯瞰河流。aerial views 与 seen from above 同义，填 rivers。",
+    "reason": "乘飞机带来两组创作，题干已经给出云层，另一组是从上空俯瞰河流。aerial views 与从高处看到的景象同义，填 rivers。",
     "trap": "原文列举次序和题干相反，别只往 clouds 后找词。"
   },
   {
@@ -62,7 +62,7 @@
     "id": "C20-T4-R-P1-Q09",
     "skill": "detail",
     "quote": "By the time she graduated from high school in 1905, she had determined to make her way as an artist",
-    "reason": "By the time 配合过去完成时，表示高中毕业时她已经决定当艺术家。题干的 had already made her mind up 正是这一时间关系，选 TRUE。",
+    "reason": "By the time 配合过去完成时，表示高中毕业时她已经决定当艺术家。题干用 already 突出那时已做出职业选择，选 TRUE。",
     "trap": "后面开始受专业训练的日期与作出职业决定的日期不同。"
   },
   {
@@ -136,7 +136,7 @@
     "id": "C20-T4-R-P2-Q19",
     "skill": "detail",
     "quote": "Wetlands International started out with a different approach, building semi-permeable dams",
-    "reason": "first stage 对应 started out。机构起初建造半透水坝，模仿红树林根部功能，construction of 后提取建筑物的中心词 dams。",
+    "reason": "项目第一步对应机构起初的做法，它们建造半透水坝，模仿红树林根部功能。construction of 后提取建筑物的中心词 dams。",
     "trap": "bamboo poles 和 brushwood 是材料，一词空格只需建筑名称。"
   },
   {
@@ -150,7 +150,7 @@
     "id": "C20-T4-R-P2-Q21",
     "skill": "scope",
     "quote": "start cultivating naturally salt-tolerant crops in the region",
-    "reason": "high salt content 和 salt-tolerant 呼应。题干的 various 要统摄后面举例的胡萝卜、马铃薯等多种植物，填复数 crops。",
+    "reason": "高盐分环境与原文中能耐盐的品种呼应。题干的 various 要统摄后面举例的胡萝卜、马铃薯等多种植物，填复数 crops。",
     "trap": "rice 和 wheat 是原先通常种植的作物，耐盐性相对较弱。"
   },
   {
@@ -165,14 +165,14 @@
     "skill": "paraphrase",
     "quote": "it's critical that we transition towards multifunctional approaches",
     "second": "that engage and benefit communities and local decision-makers",
-    "reason": "题干包含居民参与和从中获益两个要求。Tol 谈长期成功时用 engage 和 benefit 并列说明两点，选 B。",
+    "reason": "题干包含居民参与和从中获益两个要求。Tol 谈长期成功的条件时用 engage 和 benefit 并列说明两点，选 B。",
     "trap": "孟加拉国农民确实受益，但题干问谁明确提出制定策略的原则。"
   },
   {
     "id": "C20-T4-R-P2-Q24",
     "skill": "paraphrase",
     "quote": "Urban cooling is literally a matter of life and death for our future in LA",
-    "reason": "把 absolutely vital for survival 还原为事关生死，再结合 reduce heat 找到洛杉矶项目负责人 Spotts 对城市降温的评价，选 E。",
+    "reason": "洛杉矶项目负责人 Spotts 把城市降温说成事关生死的大事。题目用对生存至关重要转述这项干预的必要性，选 E。",
     "trap": "题干的 this location 由引语中的 LA 确认，不必在洪水段找生命危险。"
   },
   {
@@ -201,7 +201,7 @@
     "id": "C20-T4-R-P3-Q28",
     "skill": "gist",
     "quote": "there may be a bright future for guard dogs in promoting harmonious coexistence between humans and wildlife",
-    "reason": "optimistic 对应 bright future，possible 对应 may。G 段末尾展望护畜犬可能促进人与野生动物和谐共处，两处信号都吻合。",
+    "reason": "G 段末尾展望护畜犬可能促进人与野生动物和谐共处。bright future 表达乐观，may 保留可能性，两个信号同时吻合。",
     "trap": "A 段的职业复兴已经发生，题干要找对将来的乐观推想。"
   },
   {
@@ -255,7 +255,7 @@
     "skill": "scope",
     "quote": "If they are managed and used properly",
     "second": "livestock guard dogs are the most efficient control method that we have",
-    "reason": "van Bommel 先设定正确管理和使用的条件，才给出效率最高的评价。题干把 if 移到句尾作 as long as，选 C。",
+    "reason": "van Bommel 先设定正确管理和使用的条件，才给出效率最高的评价。题干把句首条件移到句尾作 as long as，选 C。",
     "trap": "只报告效果良好还不等于最好，须同时找到最高级和条件。"
   },
   {
@@ -270,7 +270,7 @@
     "id": "C20-T4-R-P3-Q37",
     "skill": "detail",
     "quote": "the number of jackals killed by dogs and people actually increased",
-    "reason": "题干问猎豹以外死亡数反而增加的捕食者。F 段研究用 actually increased 标出反常结果，number of 后的 jackals 就是目标。",
+    "reason": "题干问猎豹以外死亡数反而增加的捕食者。研究者用 actually increased 标出反常结果，number of 后的 jackals 就是所问动物。",
     "trap": "cheetahs 是前面的保护对象，注意 other 要求切换物种。"
   },
   {

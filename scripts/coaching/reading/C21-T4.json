@@ -17,7 +17,7 @@
     "id": "C21-T4-R-P1-Q03",
     "skill": "paraphrase",
     "quote": "the boats that once brought the fish to shore by the hundreds struggle to navigate through the mass of plants",
-    "reason": "struggle to navigate 表示船只艰难通行，the mass of plants 对应题干厚密的水葫芦。困难及其对象都相符，选 TRUE。",
+    "reason": "struggle to navigate 表示船只艰难通行，大片聚集的植物对应题干所说厚密的水葫芦。困难及其对象都相符，选 TRUE。",
     "trap": "difficult 只说难以通过，无须证明船只完全停止航行。"
   },
   {
@@ -53,7 +53,7 @@
     "id": "C21-T4-R-P1-Q08",
     "skill": "locate",
     "quote": "a mix of water hyacinth and cow dung",
-    "reason": "先按 Dunga 定位项目介绍，再找与 water hyacinth 并列的名词。and 后的 cow dung 是当地段落给出的完整两词答案。",
+    "reason": "先按 Dunga 定位项目介绍，再找与 water hyacinth 并列的名词。连词后面的 cow dung 是当地段落给出的完整两词答案。",
     "trap": "前文尼日利亚研究举例不同，别把较早研究的用词移过来。"
   },
   {
@@ -67,21 +67,21 @@
     "id": "C21-T4-R-P1-Q10",
     "skill": "paraphrase",
     "quote": "the clean-burning gas is passed through pipes to the point of use",
-    "reason": "题干把被动表达 passed through 转写成主动的 use 某物 to transport。介词 through 后面的复数名词 pipes 就是所问媒介。",
+    "reason": "题干把被动表达 passed through 转写成主动的使用某物来输送。沿原文的介词 through 找到所经过的设施，填复数名词 pipes。",
     "trap": "homes 对应使用地点，空格在 use 后问所用设施。"
   },
   {
     "id": "C21-T4-R-P1-Q11",
     "skill": "paraphrase",
     "quote": "they don’t have to devote a lot of time every day to gathering firewood",
-    "reason": "devote 和 spend 都可以接投入的时间。题干把 a lot of 改成 so much，把 gathering firewood 改成 collecting fuel，保留 time。",
+    "reason": "原文说妇女无须每天耗费大量时间捡柴。题干将捡柴概括成收集燃料，问省下的是什么，取 devote 后表示投入量的名词 time。",
     "trap": "这里衡量妇女投入多少，下一条才谈收入上的变化。"
   },
   {
     "id": "C21-T4-R-P1-Q12",
     "skill": "paraphrase",
     "quote": "they're able to make more money for their families from other enterprises",
-    "reason": "different tasks 对应 other enterprises，bring in 对应 make。节省时间后，妇女从其他工作中获得的收益是 money。",
+    "reason": "题干把从事其他营生写成处理不同工作，bring in 在这里表示赚取。妇女节省时间后，家庭可以增加的收益是 money。",
     "trap": "families 是收益的接受方，空格要填获得的东西。"
   },
   {
@@ -89,7 +89,7 @@
     "skill": "logic",
     "quote": "unless the price of the machines drops",
     "second": "most communities will never be able to afford any",
-    "reason": "题干 beyond the reach of 指大多数村庄负担不起。原文用 unless 引出需要下降的因素，取 the 和 of 之间的 price。",
+    "reason": "题干中超出能力范围的说法指大多数村庄负担不起。原文用 unless 引出需要下降的因素，取 the 和 of 之间的 price。",
     "trap": "后面的美元数额只是佐证，空格需要能接 of 的属性名词。"
   },
   {
@@ -105,21 +105,21 @@
     "skill": "distractor",
     "quote": "Many were born and raised here",
     "second": "many millions more have recently made India’s capital their home",
-    "reason": "while 引出与本地长大的人相对的另一群人。recently 和 made ... their home 表明是新近迁来定居的人，对应 J。",
+    "reason": "while 引出与本地长大的人相对的另一群人。recently 配合在首都安家的表达，说明他们是新近迁来定居的人，对应 J。",
     "trap": "C 的 visitors 只表示到访者，无法体现以此为家的含义。"
   },
   {
     "id": "C21-T4-R-P2-Q16",
     "skill": "paraphrase",
     "quote": "having moved from surrounding neighbourhoods, cities and states or across the country",
-    "reason": "Whether ... or 并列两种来源，后半已有印度另一端，前半应指附近。surrounding neighbourhoods 对应 H 的 nearby district。",
+    "reason": "摘要把两个迁出地点并列，后半已有印度另一端，前半应指附近。原文的周边街区与 H 的 nearby district 正好对应。",
     "trap": "D 的 distant country 越出印度国界，又与后半的远距离重复。"
   },
   {
     "id": "C21-T4-R-P2-Q17",
     "skill": "paraphrase",
     "quote": "often in the hope of gaining better jobs and a better life",
-    "reason": "移居者希望找到更好的工作和生活。摘要用 improved 代替 better，jobs 概括为 employment opportunities，选 B。",
+    "reason": "移居者希望找到更好的工作和生活。摘要用 improved 代替 better，把更好的工作概括为改善就业机会，所以选 B。",
     "trap": "空格找个人希望改善的条件，不能填描述城市经济整体的 G。"
   },
   {
@@ -165,7 +165,7 @@
     "skill": "logic",
     "quote": "They intend to look not only at test results",
     "second": "but also at variables such as the standard of schooling, the environment and the teaching practices themselves",
-    "reason": "研究者明确打算把教学做法纳入调查，not only ... but also 把它和成绩并列。题干的 decided against 却表示放弃调查，判 NO。",
+    "reason": "研究者明确打算把教学做法纳入调查，并用并列结构把它和考试成绩放在一起。题干的 decided against 却表示放弃调查，判 NO。",
     "trap": "not only 整体表示不止，别把 not 单独当成对后半句的否定。"
   },
   {
@@ -202,21 +202,21 @@
     "id": "C21-T4-R-P3-Q28",
     "skill": "paraphrase",
     "quote": "a series of obstacles that would have deterred anyone less determined",
-    "reason": "a series of obstacles 指接连出现的障碍。摘要改用动词 overcome 表示克服，后面适合填 J 的 numerous problems。",
+    "reason": "开头说制作地球仪的过程中障碍接连出现。题干改用 overcome 表示克服，后面应填须克服的重重困难，对应 J 的 numerous problems。",
     "trap": "上一空概括整个任务，本空则概括途中遇到的多项困难。"
   },
   {
     "id": "C21-T4-R-P3-Q29",
     "skill": "paraphrase",
     "quote": "obtaining such a globe was not simply a matter of a quick online order",
-    "reason": "原句否定迅速网上下单就能买到理想的地球仪。摘要用 straightforward 表示简单直接，online order 转成 I 的 internet purchase。",
+    "reason": "原句否定迅速网上下单就能买到理想的地球仪。摘要保留简单直接的意思，把原文 online order 改成网上购买，选 I。",
     "trap": "运费是原句旁带的细节，文中没有发生退换货，排除 D。"
   },
   {
     "id": "C21-T4-R-P3-Q30",
     "skill": "paraphrase",
     "quote": "Bellerby came across shoddy commercial versions designed for school classrooms",
-    "reason": "题干的 Some 指他能找到的产品。shoddy 表示做工低劣，commercial versions 指市售款式，两者合起来对应 C。",
+    "reason": "题干的 Some 指他能找到的产品。shoddy 表示做工低劣，后面接市售款式，两者合起来对应 C 中质量较差的产品。",
     "trap": "古董的问题是价格过高，质量差说的是另一批市售产品。"
   },
   {
@@ -259,7 +259,7 @@
     "id": "C21-T4-R-P3-Q36",
     "skill": "paraphrase",
     "quote": "Surely, Bellerby reasoned, a good-quality globe wouldn't be difficult to find",
-    "reason": "reasoned 引出 Bellerby 最初的预料，认为优质地球仪不难找。题干中的 few problems 与 wouldn't be difficult 同义，选 YES。",
+    "reason": "reasoned 引出 Bellerby 最初的预料，认为优质地球仪不难找。题干中的 few problems 同样表示寻找时不会有多少困难，选 YES。",
     "trap": "后来屡屡碰壁是实际结果，题目用 assumed 问原先的想法。"
   },
   {
@@ -275,7 +275,7 @@
     "skill": "logic",
     "quote": "Bellerby clearly found a kindred spirit in Martin Behaim",
     "second": "Something of Bellerby’s unflinching ambition is reflected in the even more heroic efforts",
-    "reason": "kindred spirit 点出他与 Behaim 气质相投，接着又用 Coronelli 的努力映照他的坚定抱负。书评借两人突出共同点，选 C。",
+    "reason": "kindred spirit 点出他与 Behaim 气质相投，接着又用 Coronelli 的努力映照他的坚定抱负。书评借两人突出各自的共同点，选 C。",
     "trap": "A 说前人直接启发了他，文中强调相似性，未建立创作因果。"
   },
   {

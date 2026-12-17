@@ -1,0 +1,412 @@
+{
+  "method": "Europe/Paris D1–D31, 22 regular 75-minute sessions, no optional units on rest or check days. PaceOnly and SoundOnly each start with one tagged first error and every subsequent response correct. Two load scenarios average 24 deterministic synthetic sequences. Mini and transfer first responses 75% by construction, old responses 85%, and optional checkpoint load of eight errors per input skill. This tests scheduling under fixed assumptions, never learner progress.",
+  "PaceOnly": {
+    "all": {
+      "scheduled": 21,
+      "exact": 0,
+      "unavailableGoal": 21,
+      "unavailableWithInexact": 20,
+      "reachable": 0,
+      "extra": 8,
+      "wastedExtra": 8,
+      "extraL": 0,
+      "extraR": 8,
+      "longestSameItem": 21
+    },
+    "lastWeek": {
+      "scheduled": 6,
+      "exact": 0,
+      "unavailableGoal": 6,
+      "unavailableWithInexact": 5,
+      "reachable": 0,
+      "extra": 2,
+      "wastedExtra": 2,
+      "extraL": 0,
+      "extraR": 2,
+      "longestSameItem": 21
+    },
+    "detail": [
+      [
+        2,
+        "R-pace",
+        2,
+        false,
+        false
+      ],
+      [
+        3,
+        "R-pace",
+        3,
+        false,
+        false
+      ],
+      [
+        4,
+        "R-pace",
+        4,
+        false,
+        false
+      ],
+      [
+        5,
+        "R-pace",
+        28,
+        false,
+        true
+      ],
+      [
+        6,
+        "R-pace",
+        6,
+        false,
+        false
+      ],
+      [
+        9,
+        "R-pace",
+        8,
+        false,
+        false
+      ],
+      [
+        10,
+        "R-pace",
+        30,
+        false,
+        true
+      ],
+      [
+        11,
+        "R-pace",
+        10,
+        false,
+        false
+      ],
+      [
+        12,
+        "R-pace",
+        33,
+        false,
+        true
+      ],
+      [
+        13,
+        "R-pace",
+        12,
+        false,
+        false
+      ],
+      [
+        16,
+        "R-pace",
+        34,
+        false,
+        true
+      ],
+      [
+        17,
+        "R-pace",
+        15,
+        false,
+        false
+      ],
+      [
+        18,
+        "R-pace",
+        35,
+        false,
+        true
+      ],
+      [
+        19,
+        "R-pace",
+        17,
+        false,
+        false
+      ],
+      [
+        20,
+        "R-pace",
+        36,
+        false,
+        true
+      ],
+      [
+        23,
+        "R-pace",
+        20,
+        false,
+        false
+      ],
+      [
+        24,
+        "R-pace",
+        39,
+        false,
+        true
+      ],
+      [
+        25,
+        "R-pace",
+        22,
+        false,
+        false
+      ],
+      [
+        26,
+        "R-pace",
+        41,
+        false,
+        true
+      ],
+      [
+        27,
+        "R-pace",
+        24,
+        false,
+        false
+      ],
+      [
+        30,
+        "R-pace",
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "SoundOnly": {
+    "all": {
+      "scheduled": 22,
+      "exact": 0,
+      "unavailableGoal": 22,
+      "unavailableWithInexact": 22,
+      "reachable": 0,
+      "extra": 7,
+      "wastedExtra": 7,
+      "extraL": 7,
+      "extraR": 0,
+      "longestSameItem": 22
+    },
+    "lastWeek": {
+      "scheduled": 7,
+      "exact": 0,
+      "unavailableGoal": 7,
+      "unavailableWithInexact": 7,
+      "reachable": 0,
+      "extra": 2,
+      "wastedExtra": 2,
+      "extraL": 2,
+      "extraR": 0,
+      "longestSameItem": 22
+    },
+    "detail": [
+      [
+        2,
+        "L-sound",
+        28,
+        false,
+        true
+      ],
+      [
+        3,
+        "L-sound",
+        3,
+        false,
+        false
+      ],
+      [
+        4,
+        "L-sound",
+        4,
+        false,
+        false
+      ],
+      [
+        5,
+        "L-sound",
+        5,
+        false,
+        false
+      ],
+      [
+        6,
+        "L-sound",
+        29,
+        false,
+        true
+      ],
+      [
+        9,
+        "L-sound",
+        8,
+        false,
+        false
+      ],
+      [
+        10,
+        "L-sound",
+        9,
+        false,
+        false
+      ],
+      [
+        11,
+        "L-sound",
+        10,
+        false,
+        false
+      ],
+      [
+        12,
+        "L-sound",
+        11,
+        false,
+        false
+      ],
+      [
+        13,
+        "L-sound",
+        12,
+        false,
+        false
+      ],
+      [
+        16,
+        "L-sound",
+        32,
+        false,
+        true
+      ],
+      [
+        17,
+        "L-sound",
+        33,
+        false,
+        true
+      ],
+      [
+        18,
+        "L-sound",
+        16,
+        false,
+        false
+      ],
+      [
+        19,
+        "L-sound",
+        17,
+        false,
+        false
+      ],
+      [
+        20,
+        "L-sound",
+        34,
+        false,
+        true
+      ],
+      [
+        23,
+        "L-sound",
+        20,
+        false,
+        false
+      ],
+      [
+        24,
+        "L-sound",
+        21,
+        false,
+        false
+      ],
+      [
+        25,
+        "L-sound",
+        36,
+        false,
+        true
+      ],
+      [
+        26,
+        "L-sound",
+        23,
+        false,
+        false
+      ],
+      [
+        27,
+        "L-sound",
+        24,
+        false,
+        false
+      ],
+      [
+        30,
+        "L-sound",
+        37,
+        false,
+        true
+      ],
+      [
+        31,
+        "L-sound",
+        27,
+        false,
+        false
+      ]
+    ]
+  },
+  "Regular": {
+    "all": {
+      "scheduled": 82.2,
+      "exact": 69.8,
+      "unavailableGoal": 0,
+      "unavailableWithInexact": 0,
+      "reachable": 82.2,
+      "extra": 26.5,
+      "wastedExtra": 0.4,
+      "extraL": 13.1,
+      "extraR": 13.4,
+      "longestSameItem": 8.8
+    },
+    "lastWeek": {
+      "scheduled": 28,
+      "exact": 22.4,
+      "unavailableGoal": 0,
+      "unavailableWithInexact": 0,
+      "reachable": 28,
+      "extra": 7.3,
+      "wastedExtra": 0.2,
+      "extraL": 3.9,
+      "extraR": 3.4,
+      "longestSameItem": 8.8
+    }
+  },
+  "RegularPlusChecks": {
+    "all": {
+      "scheduled": 88,
+      "exact": 72.1,
+      "unavailableGoal": 2.5,
+      "unavailableWithInexact": 2,
+      "reachable": 85.5,
+      "extra": 27.5,
+      "wastedExtra": 0.4,
+      "extraL": 13.1,
+      "extraR": 14.5,
+      "longestSameItem": 8.1
+    },
+    "lastWeek": {
+      "scheduled": 28,
+      "exact": 21.8,
+      "unavailableGoal": 0.2,
+      "unavailableWithInexact": 0.2,
+      "reachable": 27.8,
+      "extra": 6.3,
+      "wastedExtra": 0,
+      "extraL": 3.4,
+      "extraR": 2.8,
+      "longestSameItem": 8.1
+    }
+  }
+}

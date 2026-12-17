@@ -39,7 +39,7 @@
     "id": "C21-T2-R-P1-Q06",
     "skill": "paraphrase",
     "quote": "when events are replayed in dreams, this helps to integrate memories into longer-term storage",
-    "reason": "过去的事情在梦中重现，有助于记忆转入较长期储存。lasting memories 换写了 longer-term storage，这与题干一致，选 TRUE。",
+    "reason": "过去的事情在梦中重现，有助于记忆转入较长期储存。lasting memories 换写了原文的长期存储，强调记忆可以持久保留，选 TRUE。",
     "trap": "helps 只表示有帮助，不要求做梦一定能记住全部经历。"
   },
   {
@@ -127,7 +127,7 @@
     "id": "C21-T2-R-P2-Q18",
     "skill": "detail",
     "quote": "The total population of Mapungubwe at its peak in the mid-13th century was around 5,000 people",
-    "reason": "题干的 community size 问人口规模。B 段用 at its peak 指鼎盛时期，用 around 给出约五千人的估计值，选 B。",
+    "reason": "题干问这一社会发展到多大规模。B 段用 at its peak 指鼎盛时期，用 around 给出约五千人的估计值，人口与时期均吻合。",
     "trap": "同段还有住宅区公顷数和山丘尺寸，核对单位是 people。"
   },
   {
@@ -185,7 +185,7 @@
     "id": "C21-T2-R-P2-Q26",
     "skill": "form",
     "quote": "small jewellery items made from locally sourced copper",
-    "reason": "当地金属对应本地产的铜。原文的 jewellery items 被换成 pieces of 加不可数名词，照抄 jewellery 即可。",
+    "reason": "题干的当地金属对应本地产的铜。原文先说小件首饰，摘要把计量方式换成 pieces of，后接不可数名词 jewellery。",
     "trap": "copper 是制品所用材料，题库也接受美式拼法 jewelry。"
   },
   {
@@ -229,14 +229,14 @@
     "id": "C21-T2-R-P3-Q32",
     "skill": "paraphrase",
     "quote": "spread across different government departments that each require special permissions to be accessed",
-    "reason": "数据分散在多个政府部门，访问时各需特别许可。题干把 permissions 转写为需要获得的批准，选 I。",
+    "reason": "数据分散在多个政府部门，访问时各需特别许可。题干把 permissions 转写为个人需要获得的批准，选 I。",
     "trap": "H 的保密性是资料属性，不能替代个人访问之前要拿到的授权。"
   },
   {
     "id": "C21-T2-R-P3-Q33",
     "skill": "locate",
     "quote": "Above all, the public sector typically lacks the human talent with the right technological capabilities",
-    "reason": "Above all 对应 main problem。公共部门缺少具备适当技术能力的人才，摘要转为雇员缺少某种能力，选 C 的 skills。",
+    "reason": "Above all 对应主要问题。公共部门缺少具备适当技术能力的人才，摘要转为雇员缺少某种能力，选 C 的 skills。",
     "trap": "这一空的主语是雇员，B 的经费不属于雇员个人的本领。"
   },
   {
@@ -250,7 +250,7 @@
     "id": "C21-T2-R-P3-Q35",
     "skill": "paraphrase",
     "quote": "The system was found to amplify structural racial discrimination",
-    "reason": "amplify 对应 magnified，结构性种族歧视反映已有偏见。摘要用更概括的 prejudices 表达被算法放大的内容，选 D。",
+    "reason": "amplify 对应 magnified，结构性种族歧视反映社会已有的偏见。摘要用更概括的 prejudices 表达被算法放大的内容，选 D。",
     "trap": "这里问负面影响，F 的平等与实际结果相反。"
   },
   {

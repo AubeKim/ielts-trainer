@@ -1,0 +1,39 @@
+[
+  {
+    "id": "C20-T2-W-TASK1",
+    "target": "比较Beechwood农场1950年至今保留的农业用途与新增的旅游、能源和道路设施。",
+    "plan": [
+      "以河流和主路定位",
+      "概述种植区保留而原牧场用途多样化",
+      "沿左侧写商店、作物和入口停车区",
+      "在右侧追踪羊场、谷仓和农舍"
+    ],
+    "evidence": [
+      "沿河仍依次为果树、软果和蔬菜，果树区靠路新增农场商店",
+      "原养羊区现有露营地、太阳能板及停车设施，图中共两处停车区",
+      "旧小径现标为道路，农舍上方原谷仓处是度假屋，谷仓现位于鸡舍左侧",
+      "农舍与养鸡区仍在右下"
+    ],
+    "trap": "只说谷仓被拆会漏掉新位置。图上未说明旧建筑如何施工，写原址用途即可。",
+    "model": "Holiday cottages now occupy the site of the old barn above the farmhouse. A barn is still shown, but it stands at the end of a short road to the left of the chicken enclosure. The farmhouse itself remains in place.",
+    "revise": "遮住示范，沿道路找到新旧谷仓位置，用两个固定地标改写搬迁句。次日换一张土地利用图盲写原址、新址与保留项各一处。"
+  },
+  {
+    "id": "C20-T2-W-TASK2",
+    "target": "分别回答两个月以上暑假的价值和支持缩短假期的理由，覆盖中小学情境。",
+    "plan": [
+      "开篇点明连续时间与学习连续性的冲突",
+      "举需数周完成的假期活动",
+      "论证较短间隔如何减少回校复习",
+      "归纳两种安排各自解决的问题"
+    ],
+    "evidence": [
+      "中学生可在长假连续参与社区园艺，从播种到记录生长，短周末难以持续",
+      "小学生刚学会拼读，若家里缺少陪练，长时间中断可能增加返校重教量",
+      "较短假期也可缩短双职工家庭需要安排全天照护的时段"
+    ],
+    "trap": "只写长假的坏处会让第二问停留在抱怨，必须说明缩短后哪种困难会减轻。",
+    "model": "A long break lets a teenager follow a community gardening project through several stages. For a younger pupil still learning to decode words, the same interval without guided practice can be costly. Returning sooner would allow a teacher to correct mistakes before they become habits.",
+    "revise": "合上解析，分别以长假允许和缩短假期能开头盲改两句，各补一项学生结果。次日换双问题，限两分钟独立写出两条可逐问配对的回答和理由。"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C19-T3-W-TASK1",
+    "target": "沿物质转化和二氧化碳回流两条线，解释植物原料如何制成乙醇并用于运输。",
+    "plan": [
+      "引入生物燃料来源",
+      "总览从植物到燃料再回到生长的循环",
+      "顺序说明收获至制糖",
+      "补上微生物作用、使用和排放"
+    ],
+    "evidence": [
+      "植物生长利用阳光和二氧化碳，收获后先预处理",
+      "预处理得到的纤维素再加工成糖，加微生物后得到乙醇",
+      "汽车、卡车和飞机使用燃料释放二氧化碳，图中预处理处也标有二氧化碳"
+    ],
+    "trap": "箭头表示碳回到生长环节，图中没有收支数量，不能推断净排放为零。微生物加在糖这一步。",
+    "model": "After harvesting, the plant material undergoes preliminary treatment to obtain cellulose. This is processed into sugars, to which microbes are added to produce ethanol. When vehicles use the fuel, they release carbon dioxide that growing plants can absorb.",
+    "revise": "遮住示范，以每步产物作下句主语补回糖和微生物，再画回流箭头。次日盲写另一张循环图，核对中间产物顺序与回流物名称。"
+  },
+  {
+    "id": "C19-T3-W-TASK2",
+    "target": "回应储蓄是否对所有人都重要，特别解释年轻人的处境和同意范围。",
+    "plan": [
+      "开头区分储蓄习惯与固定额度",
+      "从年轻人的收入中断写缓冲价值",
+      "讨论基本生活费或高息债务优先的情况",
+      "明确何时开始储蓄"
+    ],
+    "evidence": [
+      "兼职学生遇到电脑损坏，有小额备用金就能及时恢复课程",
+      "若为达储蓄指标而借高息款交房租，利息可能抵消收益",
+      "有结余后先建立小额应急金比统一比例更可行"
+    ],
+    "trap": "只讲退休复利会忽视年轻人近期风险。把人人应规划未来偷换成人人每月必须存同样比例，也削弱了反驳。",
+    "model": "A student with a small reserve can replace a broken laptop without missing weeks of coursework. Yet saving for that repair makes little sense if it forces the student to borrow at high interest for rent. I would start setting money aside once essentials are covered.",
+    "revise": "盖住范例，保留年轻人这一主语，写出储蓄有用与暂缓的两种预算。次日换一道含人人的观点题，独立写出适用群体、例外和同意程度。"
+  }
+]

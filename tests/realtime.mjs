@@ -5,6 +5,7 @@
  * its loopback server and a single fresh browser profile. Chrome is muted.
  * No practice data, system settings, clock or media controls are patched.
  */
+import {browserOptions} from './engine.mjs'
 import assert from 'node:assert/strict'
 import { spawn } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -63,7 +64,7 @@ async function begin() {
       if (data.toString().includes('（独立应用）')) { clearTimeout(timeout); ok() }
     })
   })
-  browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--mute-audio'] })
+  browser = await chromium.launch({ ...browserOptions(), headless: true, args: ['--mute-audio'] })
   report.conditions.chrome = browser.version()
   context = await browser.newContext({ viewport: report.conditions.viewport, hasTouch: true })
   page = await context.newPage()

@@ -3,28 +3,28 @@
     "id": "C21-T1-R-P1-Q01",
     "skill": "distractor",
     "quote": "amassed a fortune in the shipping and mining industries",
-    "reason": "题干把 shipping 概括成 transportation，且把并列顺序倒过来。因此祖父另一个财富来源是采矿业，填 mining。",
+    "reason": "题干把航运概括为运输业，并调换了两项产业的顺序。原文里和 shipping 并列的另一项财富来源是采矿业，填 mining。",
     "trap": "先把已经给出的运输业划掉，别照原句顺序误填 shipping。"
   },
   {
     "id": "C21-T1-R-P1-Q02",
     "skill": "paraphrase",
     "quote": "the sisters’ education was rigorously geared toward such pursuits",
-    "reason": "such pursuits 承接前面的艺术收藏，was geared toward 意为专为这类活动设计。题干问什么受到这种安排，主语为 education。",
+    "reason": "such pursuits 承接前面的艺术收藏，geared toward 意为专门为这类活动设计。题干问成长中什么受到这种安排，主语为 education。",
     "trap": "学校只是实施教育的地方，留意空前已有 their。"
   },
   {
     "id": "C21-T1-R-P1-Q03",
     "skill": "form",
     "quote": "visiting art galleries and making extensive notes on the collections there",
-    "reason": "参观画廊时记下大量笔记，原文 make notes 改成题干 take notes，extensive 换成 lengthy。意思与搭配均吻合，保留原文的复数形式 notes。",
+    "reason": "参观画廊时记下大量笔记，原文 make notes 改成题干 take notes，修饰词也换成了篇幅很长的意思。保留复数 notes。",
     "trap": "collections 是记录的内容，空格要与 took 搭配成记笔记。"
   },
   {
     "id": "C21-T1-R-P1-Q04",
     "skill": "locate",
     "quote": "The sisters’ journals reveal their preference for Old Master",
-    "reason": "题目找姐妹俩偏爱古典大师画作的依据。将 showed they liked 换回 reveal their preference，便能定位揭示这种偏好的 journals。",
+    "reason": "题目找姐妹俩偏爱古典大师画作的依据。沿 reveal their preference 回到主语，揭示这种偏好的是她们的日记 journals。",
     "trap": "她们起初极少购买这类作品，购买记录不能代替私人日记。"
   },
   {
@@ -126,7 +126,7 @@
     "id": "C21-T1-R-P2-Q18",
     "skill": "form",
     "quote": "it is the ability to focus on the breath that helps people reach a relaxed or meditative state",
-    "reason": "题干的 concentrate on 换回 focus on，后面正是促进放松和冥想的专注对象。抄名词 breath，搭配 their own。",
+    "reason": "将题干表示专注的动词换回原文 focus on，后面正是促进放松和冥想的专注对象。抄表示呼吸的名词 breath，搭配 their own。",
     "trap": "breath 是呼吸这个名词，末尾加 e 的 breathe 是动词。"
   },
   {
@@ -134,7 +134,7 @@
     "skill": "locate",
     "quote": "recruited 50 people with a variety of conditions related to stress",
     "second": "answer a questionnaire prior to and following a flotation session",
-    "reason": "五十位参与者锁定第一项实验。prior to and following 对应使用前后，两次都要完成的是问卷，填 questionnaire。",
+    "reason": "五十位参与者锁定第一项实验。时间短语说明使用漂浮舱前后各填一次，题干问两次都要完成的材料，填表示问卷的 questionnaire。",
     "trap": "先核对参与人数，再检查问卷一词中间的双写 n。"
   },
   {
@@ -148,14 +148,14 @@
     "id": "C21-T1-R-P2-Q21",
     "skill": "locate",
     "quote": "a collection of brain regions commonly linked with depression",
-    "reason": "第二项实验的扫描发现特定脑区活动减少，题干问这些脑区与什么有关。linked with 和 associated with 同义，填 depression。",
+    "reason": "第二项实验的扫描发现特定脑区活动减少，题干问这些脑区与什么状况有关。linked with 和 associated with 同义，填 depression。",
     "trap": "DMN 是脑区网络的名称，不能替代与它相关的状况。"
   },
   {
     "id": "C21-T1-R-P2-Q22",
     "skill": "paraphrase",
     "quote": "When people do not want silence, it can be very distressing",
-    "reason": "Ben-Soussan 强调个人是否愿意参与。do not want 对应违背意愿，distressing 对应令人难受和不安，两点共同锁定 C。",
+    "reason": "Ben-Soussan 强调个人是否愿意参与。原文写人们若不愿意静下来，体验会很难受，同时吻合违背意愿与感到不安，选 C。",
     "trap": "Pfeifer 说的是压力过高时难以放松，辨清不愿安静和无法放松。"
   },
   {
@@ -179,7 +179,7 @@
     "skill": "scope",
     "quote": "we don’t need a lot of silence to gain benefits",
     "second": "more frequency of silence for a few minutes at a time",
-    "reason": "Pfeifer 认为无需长时间安静，每次几分钟、经常重复也能受益。题干用 even a short amount 概括短时长，选 D。",
+    "reason": "Pfeifer 认为无需长时间安静，每次几分钟、经常重复也能受益。题干把这种安排概括为即使短暂安静也有帮助，选 D。",
     "trap": "一小时和九十分钟是漂浮实验设置，不能据此推断推荐时长。"
   },
   {
@@ -225,7 +225,7 @@
     "skill": "paraphrase",
     "quote": "imported labour has been used for much large-scale production",
     "second": "German beet fields employed Polish workers",
-    "reason": "德国从波兰雇工，美国借助墨西哥等地工人。imported labour 概括从外地引入的劳动力，对应 H 的 migrant workers。",
+    "reason": "德国从波兰雇工，美国借助墨西哥等地工人。imported labour 概括了从外地引入的劳动力，正对应 H 所说的移民工人。",
     "trap": "来自他国没有说明培训情况，D 的 untrained 缺少依据。"
   },
   {
@@ -262,7 +262,7 @@
     "id": "C21-T1-R-P3-Q36",
     "skill": "paraphrase",
     "quote": "it was inevitably the poor countries which came off worse",
-    "reason": "came off worse 意为在竞争中吃亏，对应题干 were penalised。受损方 poor countries 换成较委婉的 less wealthy nations，选 C。",
+    "reason": "came off worse 意为在竞争中吃亏，对应题干中受到不利影响的意思。原文的贫穷国家被委婉地转述为较不富裕的国家，选 C。",
     "trap": "这里的 penalised 指处境不利，无须在文中寻找罚款记录。"
   },
   {

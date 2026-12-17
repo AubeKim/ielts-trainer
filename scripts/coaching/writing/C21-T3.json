@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C21-T3-W-TASK1",
+    "target": "按气流从海岸越过山脉到达内陆的顺序，解释雨影沙漠为何在背风侧形成。",
+    "plan": [
+      "点明山脉与气流的关系",
+      "总览迎风坡降雨、背风侧干燥",
+      "展开抬升、冷却、成云降雨",
+      "追踪干空气越岭下沉到内陆"
+    ],
+    "evidence": [
+      "海风接近海岸后被地形迫使上升，湿空气在迎风侧升高并冷却",
+      "云形成后降雨，越过山顶的空气已较干",
+      "干风沿背风坡进入内陆，图示海岸至内陆跨度以数千公里计"
+    ],
+    "trap": "说山脉把风完全挡住会与越岭箭头矛盾。图底的距离也不能当成山的高度或降雨量。",
+    "model": "As moist air from the sea rises along the windward slope, it cools and clouds form. Rain falls on this side of the mountain. By the time the air crosses the ridge and descends towards the interior, it carries little moisture.",
+    "revise": "遮住示范，把风和水分各画一条路径，再改写越岭前后的状态。次日盲写另一张自然过程图，核对两个状态变化各有原因和位置。"
+  },
+  {
+    "id": "C21-T3-W-TASK2",
+    "target": "权衡所有本科课程都纳入一段海外学习或工作实习的利弊，注意两种路径可择一。",
+    "plan": [
+      "先说明支持有保障的必修体验",
+      "用实习展示知识应用并说明海外学习的另一种价值",
+      "检验费用、照护和岗位质量",
+      "按能否提供可及的替代路径下判断"
+    ],
+    "evidence": [
+      "统计学生在实习中处理缺失记录，能发现课堂假设的局限，海外学习也可训练跨文化协作",
+      "照护者难以离家，且无薪实习可能挤掉谋生时间",
+      "若提供本地带薪岗位及导师反馈，更多人能获得同类实践收益"
+    ],
+    "trap": "用出国昂贵直接否决全案会漏掉实习选项。只举优秀学生自愿参加的好处，也不能说明必修对全体是否值得。",
+    "model": "A student caring for a relative may be unable to spend a term overseas. A paid local placement could still let her apply statistical methods to incomplete records under supervision. With that option available, I think the practical gain can outweigh the scheduling burden.",
+    "revise": "遮住示范，给同一位受限学生检验两条路径，补条件化的净判断。次日盲写另一道普遍要求题，检查例外能否被题干允许的备选方案覆盖。"
+  }
+]

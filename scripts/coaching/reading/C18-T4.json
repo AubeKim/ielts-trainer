@@ -40,14 +40,14 @@
     "id": "C18-T4-R-P1-Q06",
     "skill": "paraphrase",
     "quote": "saving on energy costs, mitigating the risk of floods",
-    "reason": "节约某项开支对应摘要 reducing how much money is spent on。costs 的意思已被整段改写，真正花钱购买的对象填 energy。",
+    "reason": "屋顶绿化的第一项优点是节约能源开支。摘要已经用少花钱表达了节省费用的意思，因此空格只需补上原来用于什么，即 energy。",
     "trap": "原文与摘要把洪水风险和节约费用的次序调换，按意思定位。"
   },
   {
     "id": "C18-T4-R-P1-Q07",
     "skill": "paraphrase",
     "quote": "making habitats for urban wildlife, tackling air pollution and even growing food",
-    "reason": "在提供野生动物栖息地等优点后，原文还提到能种出食物。摘要用 producing 替换 growing，保留其宾语 food。",
+    "reason": "在提供野生动物栖息地等优点后，原文还提到能种出食物。摘要用 producing 替换 growing，保留共同的宾语 food。",
     "trap": "空格要写产出物，屋顶的 grass 或 gardens 属于表面景观描述。"
   },
   {
@@ -76,14 +76,14 @@
     "id": "C18-T4-R-P1-Q11",
     "skill": "pairs",
     "quote": "Having a stronger roof also makes it easier to grow a greater variety of plants",
-    "reason": "更强的屋顶允许铺更深的土层，从而更易种植多种植物。greater variety 对应 more plant types，选 D。",
+    "reason": "更坚固的屋顶允许铺更深的土层，从而更易种植多种植物。D 说能栽培的种类更多，和原文 greater variety 表达相同。",
     "trap": "E 的可种植面积大与土层可以更深不同，别混淆面积和深度。"
   },
   {
     "id": "C18-T4-R-P1-Q12",
     "skill": "pairs",
     "quote": "‘brown roofs’ which are wilder in nature and maximise biodiversity",
-    "reason": "E 段写棕色屋顶更接近野生环境，目标是尽可能提高生物多样性。A 用为多种生物提供栖息地表达这一目标。",
+    "reason": "棕色屋顶更接近野生环境，目标是尽可能提高生物多样性。A 用为多种生物提供栖息地来具体表达这一目标。",
     "trap": "B 把蓝色屋顶在强降雨时蓄水扩大为保证最湿气候也能种植。"
   },
   {
@@ -128,7 +128,7 @@
     "id": "C18-T4-R-P2-Q18",
     "skill": "paraphrase",
     "quote": "she argues that her work has been misunderstood and misapplied in a range of ways",
-    "reason": "受批评后 Dweck 说自己的研究在多处遭到误解和误用。题干的 incorrectly interpreted 对应其中 misunderstood，选 B。",
+    "reason": "受批评后 Dweck 说自己的研究在多处遭到误解和误用。题干强调对理论的错误解读，对应她说的 misunderstood，选 B。",
     "trap": "she 回指前句 Dweck，别延续上一段两位批评者的身份。"
   },
   {
@@ -152,21 +152,21 @@
     "skill": "paraphrase",
     "quote": "For me the growth mindset is a tool for learning and improvement",
     "second": "It’s not just a vehicle for making children feel good",
-    "reason": "Dweck 区分促进学习进步与单纯让孩子感觉良好。not just 对应题干 not simply，boosting morale 概括后一层作用，选 B。",
+    "reason": "Dweck 区分促进学习进步与单纯让孩子感觉良好。题干强调不能只把这种理念用来鼓舞士气，与她的限定 not just 相符，选 B。",
     "trap": "保留 just 的限定，她没有否认进步可能让孩子更有信心。"
   },
   {
     "id": "C18-T4-R-P2-Q22",
     "skill": "locate",
     "quote": "Kids with the growth mindset aren’t getting better grades, either before or after our intervention study",
-    "reason": "Bates 在重复研究中说，干预前后成长型思维组都未获得更好分数。题干的 academic achievement 对应 grades，选 D。",
+    "reason": "Bates 在重复研究中说，干预前后成长型思维组都未获得更好分数。题干用较宽泛的学业成就概括所比较的 grades，选 D。",
     "trap": "前一句还谈应对失败，本题指向学业成绩，要读到引语后半。"
   },
   {
     "id": "C18-T4-R-P2-Q23",
     "skill": "paraphrase",
     "quote": "she deserves great credit for responding to it and adapting her work accordingly",
-    "reason": "作者认为 Dweck 对批评作出回应并据此调整研究，值得充分肯定。deserves great credit 直接体现赞赏，与 admirable 相符，选 YES。",
+    "reason": "作者认为 Dweck 对批评作出回应并据此调整研究，值得充分肯定。deserves great credit 直接体现作者的赞赏，与题干相符，选 YES。",
     "trap": "作者可以质疑干预效果，同时肯定研究者回应批评的态度。"
   },
   {
@@ -254,7 +254,7 @@
     "id": "C18-T4-R-P3-Q35",
     "skill": "paraphrase",
     "quote": "a highly publicized and extremely dangerous expedition to the coast of northeast Greenland",
-    "reason": "well-publicised 已对应广受报道，空格还需表达危险的探险。dangerous 与 expedition 分别换成 hazardous 与 exploration，选 H。",
+    "reason": "格陵兰沿岸的远征曾被广泛报道，这一点摘要里已经给出。空格需保留活动名称及其危险性，正好对应 H 的 hazardous exploration。",
     "trap": "格陵兰海岸是地点线索，另一项热气球纪录已在前空使用。"
   },
   {

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C19-T4-W-TASK1",
+    "target": "分别比较澳洲某镇舞蹈课的场地占比和两个年龄组各舞种的学生人数。",
+    "plan": [
+      "引入两种统计口径",
+      "总览私人舞室占比最高且两组首选不同",
+      "用倍数和余项说明场地",
+      "以芭蕾与现代舞的反差衬托踢踏舞差距小"
+    ],
+    "evidence": [
+      "私人舞室占48%，是课后学校礼堂24%的两倍，社区礼堂及其他占18%，学院舞室占10%",
+      "芭蕾的11岁以下学生约600人，11至16岁约300人",
+      "现代舞低龄约300人、高龄约520人，踢踏舞依次约450和420人"
+    ],
+    "trap": "饼图没有按舞种细分，不能断言多数芭蕾学生在私人舞室。48%也未过半。",
+    "model": "Ballet attracted about twice as many children under 11 as students aged 11 to 16, at roughly 600 and 300 respectively. Modern dance showed the opposite pattern, drawing just over 500 older students compared with about 300 younger ones.",
+    "revise": "遮住解析，将场地句全部标成百分比，舞种句标成人数，删去跨图猜测。次日盲写另一组饼图与条形图，各取一个对比并核查分母。"
+  },
+  {
+    "id": "C19-T4-W-TASK2",
+    "target": "评价超市供应世界各地食品的整体影响，用同一消费需求衡量便利与代价。",
+    "plan": [
+      "提出供应更可靠时总体积极",
+      "写本地产季中断时进口怎样补缺",
+      "评估冷链和运输成本",
+      "按运输方式及本地替代品作判断"
+    ],
+    "evidence": [
+      "暴雨毁掉当地蔬菜后，超市可改从另一产区采购，家庭仍能买到蔬菜",
+      "本地水果当季时空运同类易腐品只增少量选择，却需要运输和制冷",
+      "耐储运的豆类与急运鲜果不能按距离一概判断"
+    ],
+    "trap": "只写全球化促进交流，缺少超市采购如何影响餐桌的环节。也不能凭进口二字就断言碳排一定更高。",
+    "model": "If heavy rain ruins a local vegetable crop, a supermarket with suppliers abroad can keep fresh produce on its shelves. I value that safeguard more than the extra choice offered by flying in ripe fruit when a similar local crop is already in season.",
+    "revise": "遮住例段，把笼统的选择更多改成缺货与有替代品两个情境，并补净判断。次日换一道消费趋势题，盲写一个供应变化如何影响家庭的具体例子及限制。"
+  }
+]

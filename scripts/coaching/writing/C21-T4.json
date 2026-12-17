@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C21-T4-W-TASK1",
+    "target": "分开报告大学图书馆用户构成和五项服务满意度，比较非常满意与不满意两列。",
+    "plan": [
+      "说明调查两部分",
+      "总览全日制学生占大多数、员工帮助获评最高",
+      "按比例写五类用户",
+      "对照零差评项目与期刊、网络和图书"
+    ],
+    "evidence": [
+      "全日制本科44%、全日制研究生25%、非全日制研究生16%、远程学习者8%、教职人员7%",
+      "员工帮助和开放时间均无人不满意，但非常满意分别为95%和65%",
+      "图书、期刊、无线网络的不满意比例依次为10%、20%、19%，非常满意依次为50%、45%、48%"
+    ],
+    "trap": "不能把无人不满意写成人人非常满意。表格也未按用户类别细分，无法断言是哪组对网络不满。",
+    "model": "No respondents were dissatisfied with either staff helpfulness or opening hours. The intensity of approval differed, however. While 95% were very satisfied with the help they received, only 65% gave opening hours the same rating.",
+    "revise": "遮住示范，把两项零差评服务改写成一句共同点和一句程度差异。次日换一张分级调查表盲写最高档与总满意率，回表检查是否误合并类别。"
+  },
+  {
+    "id": "C21-T4-W-TASK2",
+    "target": "分别判断小学是否过度强调正式学习，以及课堂游戏与学习并存有多重要。",
+    "plan": [
+      "开头说明何种教学安排算过度并回应重要性",
+      "肯定短时明确示范",
+      "用课堂游戏展示运用和反馈",
+      "说明何时回到教师指导"
+    ],
+    "evidence": [
+      "教师先示范找零步骤，能避免初学者反复试错",
+      "若整节课都照抄算式，教师很难看到孩子能否自己选择运算",
+      "模拟商店让孩子轮换角色解释找零，教师可观察并纠正错误"
+    ],
+    "trap": "只写课间运动有益健康会离开小学课堂。赞成游戏也不自动回答正式学习是否过多。",
+    "model": "Explicit instruction helps pupils see how to calculate change. It takes up too much of the lesson, in my view, when children never get to choose the calculation themselves. A classroom shop gives them that choice and lets the teacher hear their reasoning.",
+    "revise": "遮住范例，保留同一个学习目标，补上正式教学过量的标志和游戏能观察到的行为。次日盲答另一道程度加重要性题，给两问各写一句判断及理由。"
+  }
+]

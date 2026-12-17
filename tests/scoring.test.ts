@@ -114,9 +114,16 @@ describe('All supplied papers',()=>{
   c.writing[0].prompt.push({type:'image',src:'https://example.invalid/track',alt:'remote'})
   expect(()=>audit(c)).toThrow(/图像/)
  })
+ it('rejects a guide left behind after removing its writing task',()=>{
+  const p=structuredClone(paper)
+  expect(p.guides?.writing).toHaveLength(p.writing.length)
+  p.writing.pop()
+  expect(()=>audit(p)).toThrow(/写作指导异常/)
+ })
  it('allows an incomplete bank only for exercises and flags unverified content',()=>{
   const p=structuredClone(paper)
   p.writing.pop()
+  p.guides?.writing?.pop()
   p.reading[0].groups[0].questions[0].unverified='check negative'
   const result=audit(p)
   expect(result.canMock).toBe(false);expect(result.warnings).toHaveLength(2)

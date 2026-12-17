@@ -25,7 +25,7 @@
     "id": "C19-T1-R-P1-Q04",
     "skill": "detail",
     "quote": "The rackets they use now weigh more than the average model",
-    "reason": "兄弟俩现在的球拍比一般型号更重。题干用 light 把重量比较的方向反过来，事实相抵，判 FALSE。",
+    "reason": "兄弟俩现在的球拍比一般型号更重。题干用 light 把重量比较的方向反过来，和明确的比较结果相抵，判 FALSE。",
     "trap": "后文说球线更密，判断重量已有直接比较，无须根据密度推测。"
   },
   {
@@ -53,28 +53,28 @@
     "id": "C19-T1-R-P1-Q08",
     "skill": "locate",
     "quote": "adjusted not only racket length, but even experimented with different kinds of paint",
-    "reason": "题干的 types of 对应 different kinds of，答案藏在 but even 后的第二种尝试。兄弟俩还试过不同油漆，填 paint。",
+    "reason": "题干问兄弟俩试过哪些不同类型的材料，types 对应 kinds。沿着并列句读到 but even 引出的第二种尝试，球拍框所用的油漆即 paint。",
     "trap": "length 是第一项调整，无法自然组成不同种类的长度。"
   },
   {
     "id": "C19-T1-R-P1-Q09",
     "skill": "logic",
     "quote": "generated so much topspin that it was quickly banned",
-    "reason": "so much ... that 串起数量与禁用的原因。题干的 amount of 对应 much，球拍产生了过强的上旋，填 topspin。",
+    "reason": "so much 后写产生上旋的量，that 后写很快禁用的结果。题干反过来由禁用追问原因，填原文表示上旋的名词 topspin。",
     "trap": "string bed 是产生这种效果的结构，题干要填效果本身。"
   },
   {
     "id": "C19-T1-R-P1-Q10",
     "skill": "paraphrase",
     "quote": "equal in significance to nutrition or training",
-    "reason": "题干把同等重要写成 as important as，把 nutrition 换成运动员的饮食。与之并列且可在 they do 前出现的是 training。",
+    "reason": "题干把同等重要写成 as important as，把营养换成运动员的饮食。与之并列且可在 they do 前出现的活动名词是 training。",
     "trap": "前一个并列项已改写为 diets，后项仍须使用原文名词。"
   },
   {
     "id": "C19-T1-R-P1-Q11",
     "skill": "form",
     "quote": "natural gut made from the outer layer of sheep or cow intestines",
-    "reason": "原文说天然肠线取自动物肠道外层，sheep or cow 被题干概括为 animals。紧扣来源可抄 intestines，答案也接受 gut。",
+    "reason": "原文说天然肠线取自动物肠道外层，绵羊或牛被题干概括为 animals。紧扣来源可取 intestines，答案也接受 gut。",
     "trap": "outer layer 超出一词限制，注意 intestines 的复数词尾。"
   },
   {
@@ -88,14 +88,14 @@
     "id": "C19-T1-R-P1-Q13",
     "skill": "detail",
     "quote": "replaced the original grips of his rackets with something thinner",
-    "reason": "Oliveira 因握持不适而更换原来的握把包覆物。题干 changed 对应 replaced，空格取其直接宾语的中心词 grips。",
+    "reason": "Oliveira 因握持不适而更换原来的握把包覆物。题干的 changed 对应原文 replaced，原文中所更换部件的中心名词为 grips。",
     "trap": "handles 已在题干说明位置，thinner 只是新材料的特征。"
   },
   {
     "id": "C19-T1-R-P2-Q14",
     "skill": "locate",
     "quote": "the king of Alashiya (modern Cyprus) rejected Akhenaten’s claims of a connection with the Lukka",
-    "reason": "题干的 denial 对应 rejected ... claims。D 段信件里，一位国王驳斥自己与 Lukka 海盗团有关的指控，这就是所找的否认。",
+    "reason": "题干的 denial 对应 rejected ... claims。D 段信件里，一位国王驳斥自己与 Lukka 海盗团有关的指控，这就是所找的否认行为。",
     "trap": "后句愿意惩罚涉事臣民，与前句否认自身牵连可以同时成立。"
   },
   {
@@ -109,7 +109,7 @@
     "id": "C19-T1-R-P2-Q16",
     "skill": "paraphrase",
     "quote": "for governments to resort to pirates’ services, especially during wartime",
-    "reason": "states 对应 governments，make use of 对应 resort to ... services。C 段还用 especially during wartime 点出在何种情况下会这样做。",
+    "reason": "C 段提到古代政府有时会借助海盗，还用 especially during wartime 点出尤其在战争期间。题干问的正是哪些情况下会这样做。",
     "trap": "F 段讲罗马间接受益，本题要找国家主动借助海盗的情形。"
   },
   {
@@ -154,7 +154,7 @@
     "skill": "pairs",
     "quote": "Even high-ranking members of the state were not beyond engaging in such activities",
     "second": "Athenian ambassadors made a detour from their official travel",
-    "reason": "古希腊段说连高级官员也会参与，随后以雅典使节为例。high-ranking members 对应 important officials，选 C。",
+    "reason": "古希腊段说连高级官员也会参与，随后以雅典使节为例。选项 C 把原文中的高层成员改写成重要官员，符合身份与行为两条线索。",
     "trap": "A 所谓参与者极少与该段末尾的 large number 相冲突。"
   },
   {
@@ -169,21 +169,21 @@
     "id": "C19-T1-R-P2-Q24",
     "skill": "paraphrase",
     "quote": "Pirate attacks on grain ships, which were essential to Roman citizens",
-    "reason": "摘要把原文的名词组合 grain ships 拆成运输某物的船。ships 已被改成 vessels，空格要填其运载的粮食 grain。",
+    "reason": "摘要把原文的名词组合 grain ships 拆成运输某物的船。船只已被改成 vessels，空格要填其运往罗马的货物，即粮食 grain。",
     "trap": "slaves 是上一句提到的获益来源，转折后要换到受袭船只。"
   },
   {
     "id": "C19-T1-R-P2-Q25",
     "skill": "form",
     "quote": "led to angry voices in the Senate, demanding punishment of the culprits",
-    "reason": "calls for 表达要求，与 demanding 同义。责任人由 culprits 换成 the pirates responsible，所要求施加的惩罚填名词 punishment。",
+    "reason": "参议院有人要求惩处袭击的责任人。题干用 calls for 替换 demanding，后面需填所要求采取的措施，直接取名词 punishment。",
     "trap": "参议院表达的是诉求，后文说罗马当时并未采取行动。"
   },
   {
     "id": "C19-T1-R-P2-Q26",
     "skill": "locate",
     "quote": "pirates kidnapped prominent Roman dignitaries, asking for a large ransom to be paid",
-    "reason": "Roman officials 对应被扣押的 dignitaries。换回人质所索取的钱在 asking for 后，去掉已有的冠词和程度修饰，填 ransom。",
+    "reason": "题干问让被扣押的罗马官员获释需支付什么。原文 asking for 后给出所索取的赎金，去掉已有的冠词和程度修饰，填 ransom。",
     "trap": "不要照抄 large ransom 两词，题干只需一个单数名词。"
   },
   {
@@ -220,28 +220,28 @@
     "id": "C19-T1-R-P3-Q31",
     "skill": "paraphrase",
     "quote": "it is fairly routine for individuals to come across information that is false",
-    "reason": "routine 表示常见，come across 表示接触。摘要把两者压缩为 have frequent exposure to，即经常遇到错误信息，选 G。",
+    "reason": "routine 表示常见，come across 表示遇到。前半句承认接触错误信息很平常，与后半句仍有争论构成让步，选 G 的经常接触。",
     "trap": "although 后的转折在于经常遇到却仍有理论争议，并非经常冲突。"
   },
   {
     "id": "C19-T1-R-P3-Q32",
     "skill": "paraphrase",
     "quote": "a contrast between how the 17th-century philosophers René Descartes and Baruch Spinoza described human information engagement",
-    "reason": "两位哲学家对先判断还是先接受有不同预测。原文的 contrast 提示观点相异，题干用 had different ideas about 表达，选 J。",
+    "reason": "两位哲学家对先判断还是先接受有不同预测。原文的 contrast 提示观点相异，题干用 had different ideas about 表达这种分歧，选 J。",
     "trap": "A 的 constant conflict 暗示不断发生冲突，比一次理论对照强得多。"
   },
   {
     "id": "C19-T1-R-P3-Q33",
     "skill": "paraphrase",
     "quote": "subsequently verify or reject it through a separate cognitive process",
-    "reason": "Spinoza 认为先默认接收，之后通过另一认知过程核实或排除。distinct 对应 separate，cognitive process 对应 H 的 mental operation。",
+    "reason": "Spinoza 认为人先默认接收，之后通过另一认知过程核实或排除。题干保留单独进行这一限定，空格对应 H 所说的心理活动。",
     "trap": "这里描述大脑执行的过程，位置差异要等到本段末尾才出现。"
   },
   {
     "id": "C19-T1-R-P3-Q34",
     "skill": "locate",
     "quote": "empirical evidence from the research teams of Erik Asp",
-    "second": "has supported Spinoza’s account",
+    "second": "among others, has supported Spinoza’s account",
     "reason": "研究团队以实证资料支持 Spinoza 的解释。摘要把证据作主语改成研究提供证据，provided 和 for 之间应选 B。",
     "trap": "D 的实验对象是研究参与者，题干问能支持理论的产出。"
   },
@@ -249,7 +249,7 @@
     "id": "C19-T1-R-P3-Q35",
     "skill": "paraphrase",
     "quote": "people appear to encode all new information as if it were true, even if only momentarily",
-    "reason": "momentarily 指极短时间内。题干把副词拆成 for an extremely 加表示时长的短语，选 E，说明最初接受可能十分短暂。",
+    "reason": "momentarily 指极短时间内。题干把副词拆成 for an extremely 加表示时长的短语，选 E，说明最初接受信息的过程可能十分短暂。",
     "trap": "later 标示之后才标记真伪，空格限定最初当真的持续时间。"
   },
   {

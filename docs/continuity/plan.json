@@ -1,0 +1,1556 @@
+{
+  "version": 1,
+  "target": 7,
+  "start": "2026-12-18",
+  "finish": "2027-01-17",
+  "summary": "2027-01-18",
+  "checks": {
+    "1": "C20-T1",
+    "8": "C19-T1",
+    "15": "C19-T3",
+    "22": "C21-T2",
+    "29": "C21-T4"
+  },
+  "reserve": [
+    "C21-T1",
+    "C21-T3"
+  ],
+  "pool": [
+    "C18-T1",
+    "C18-T2",
+    "C18-T3",
+    "C18-T4",
+    "C19-T2",
+    "C19-T4",
+    "C20-T2",
+    "C20-T3",
+    "C20-T4"
+  ],
+  "units": {
+    "routine": [
+      1,
+      27
+    ],
+    "transfer": [
+      28,
+      42
+    ],
+    "note": "测评日直接以四科测评替代微课，保留当天微课供测后选练。恢复或漏练不强制补卷。"
+  },
+  "timing": "minutes 是含订正的训练预算，非硬倒计时。L 按录音，R 正常单篇约 20 分钟，W1 约 20 分钟、W2 约 40 分钟。",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-18",
+      "active": 1,
+      "phase": "找准失分位置",
+      "type": "baseline",
+      "title": "四科首测",
+      "coreMin": 0,
+      "minutes": 200,
+      "unit": 1,
+      "topic": "旧空间的新用途",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 32,
+          "label": "听力 40 题",
+          "goal": "有配套原声时按原声单遍。否则使用原创卷 ORIG-T1，仅记录操作与节奏。",
+          "fallback": {
+            "paper": "ORIG-T1",
+            "mode": "mock",
+            "narrated": false,
+            "metric": "syntheticOriginal"
+          }
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "阅读 40 题",
+          "goal": "记录三篇耗时、空题和标记题，不超时。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "写作两篇",
+          "goal": "两项同计时。预留检查，保留原稿。"
+        },
+        {
+          "skill": "S",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "speak",
+          "minutes": 14,
+          "label": "口语三部分",
+          "goal": "连续完成三部分。保留回答或复盘片段，不预习。"
+        },
+        {
+          "skill": "X",
+          "paper": "C20-T1",
+          "part": null,
+          "mode": "review",
+          "minutes": 34,
+          "label": "提取四条可复验的事实",
+          "goal": "检查听力跟丢处、阅读末段空题、写作题目覆盖、口语能否持续展开。 每科只选一个明日优先验证的动作。"
+        }
+      ],
+      "carry": "不先看范例和昨日答案。记录第一份独立样本。",
+      "exit": "记录原始表现、是否首见和音源。每项留下一个样例，明天先不看答案重做。"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-19",
+      "active": 2,
+      "phase": "找准失分位置",
+      "type": "repair",
+      "title": "把首测拆成四个动作",
+      "coreMin": 60,
+      "minutes": 180,
+      "unit": 2,
+      "topic": "日常通勤",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "ORIG-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "旧题先听后看",
+          "goal": "取两道原错或不确定题。先原速复听，再查稿。指出改口、转述或词尾。优先跟随昨日真实作答卷。"
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 20,
+          "label": "找到判定依据",
+          "goal": "两道错题和一道猜对题。遮答案重答，圈证据，解释一个被排除的选项。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 30,
+          "label": "重写最影响得分的一段",
+          "goal": "从小作文总览或大作文主体段中选最弱处。先重写，再对照初稿指出一处有意义的修改。"
+        },
+        {
+          "skill": "S",
+          "paper": "C20-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "重说一段，换一个追问",
+          "goal": "取一处中断或表达不清处，遮稿重说，再答新问题。记录旧片段和改进片段。"
+        },
+        {
+          "skill": "L",
+          "paper": "C18-T1",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 1 部分首听与定位",
+          "goal": "朗读分段基线 1/4。先独立听完，留存首听结果。"
+        },
+        {
+          "skill": "L",
+          "paper": "C18-T1",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 2 部分首听与定位",
+          "goal": "朗读分段基线 2/4。记录某句因为什么推翻了原选项。"
+        }
+      ],
+      "carry": "只选昨日最值得修的一处。优先连续丢分、确信却错、两篇未完成等问题。",
+      "exit": "每科状态选“当场修正”“新题通过”“仍需练”或“缺证据”。只安排到期项目，原题做对不抵新题。"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-20",
+      "active": 3,
+      "phase": "找准失分位置",
+      "type": "focus",
+      "title": "判断有无证据，补齐分段基线",
+      "coreMin": 60,
+      "minutes": 190,
+      "unit": 3,
+      "topic": "终身学习",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T1",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 3 部分首听与定位",
+          "goal": "朗读分段基线 3/4。标出两人观点是否一致。"
+        },
+        {
+          "skill": "L",
+          "paper": "C18-T1",
+          "part": 4,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 4 部分首听与定位",
+          "goal": "朗读分段基线 4/4。记录首听、复听、读稿三次结果。"
+        },
+        {
+          "skill": "R",
+          "paper": "C18-T2",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 1 篇限时与取证",
+          "goal": "把题干拆为主体、动作、范围。否定要能找到反证，未提及要指出空缺的信息。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T1",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "圈出题目要求判断的程度，给每个主张补上为什么和一个具体例子。"
+        }
+      ],
+      "carry": "带入昨天最难的一处。复听能改对的题与看稿也错的题分开。",
+      "exit": "核对两道判断的依据。确认听力基线四段齐全，同一段重复不累加。"
+    },
+    {
+      "day": 4,
+      "date": "2026-12-21",
+      "active": 4,
+      "phase": "找准失分位置",
+      "type": "focus",
+      "title": "定位关系，写清整体趋势",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 4,
+      "topic": "餐桌上的浪费",
+      "actions": [
+        {
+          "skill": "R",
+          "paper": "C18-T1",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 2 篇限时与取证",
+          "goal": "用人名、事件或数字定位，只在核实动作与对象后作答。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T1",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "先写两个最突出的共同点或差异，再按组提供数据。注意预测和已发生的区分。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 2,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 2 独立回答与重说",
+          "goal": "准备 1 分钟，关键词串联经历、转折和结果。回听最空泛的一句，换成具体细节。"
+        },
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "transfer",
+          "minutes": 25,
+          "label": "验证当前最常丢分的一步",
+          "goal": "从昨日最弱项取新题。原题和新题各记一次。"
+        }
+      ],
+      "carry": "复做昨天一处有争议的判断，并把反证或缺失信息说完整。",
+      "exit": "写出两个带限定条件的比较句。口语保留一处自然展开的例子。"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-22",
+      "active": 5,
+      "phase": "找准失分位置",
+      "type": "focus",
+      "title": "区分说话人和作者的立场",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 5,
+      "topic": "在家办公",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T3",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 3 部分首听与定位",
+          "goal": "注明谁提出、谁保留、最后接受什么。双选逐项找独立理由。"
+        },
+        {
+          "skill": "R",
+          "paper": "C18-T2",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 2 篇限时与取证",
+          "goal": "区分作者主张和引用观点。排除一个出现原词却换了主语的选项。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T2",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "列出双方观点和个人判断，各有可追溯的解释，写完检查是否漏答。"
+        }
+      ],
+      "carry": "昨天的人名定位要迁移到观点归属。口语不要照搬刚写的句子。",
+      "exit": "能解释一组原词干扰。写作用三处原句对应题目要求。"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-23",
+      "active": 6,
+      "phase": "找准失分位置",
+      "type": "focus",
+      "title": "第一次换题检验",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 6,
+      "topic": "旅游与历史街区",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T2",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 2 部分首听与定位",
+          "goal": "先定朝向和固定参照，走过两个转弯后再核对目标。"
+        },
+        {
+          "skill": "R",
+          "paper": "C18-T3",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 2 篇限时与取证",
+          "goal": "先概括段落在做什么，再选标题，排除仅复述例子的标题。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T3",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "按区域或功能分组，概括最明显的用途变化。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 3,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 3 独立回答与重说",
+          "goal": "从一个亲身经历过渡到对一类人的影响，再加限制条件。"
+        }
+      ],
+      "carry": "先抽 D3 的证据判断和 D5 的观点归属。只对仍错的步骤加练。",
+      "exit": "同类新题不足 5 个机会时只报分子分母。休息前留一个下周验证问题。"
+    },
+    {
+      "day": 7,
+      "date": "2026-12-24",
+      "active": null,
+      "phase": "找准失分位置",
+      "type": "rest",
+      "title": "休息",
+      "coreMin": 0,
+      "minutes": 0,
+      "unit": null,
+      "topic": null,
+      "actions": [],
+      "carry": "不布置任务。保留到期项目，下一训练日按上限提取。",
+      "exit": "休息不消耗微课，不扣连续训练记录。"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-25",
+      "active": 7,
+      "phase": "用证据区分干扰",
+      "type": "checkpoint",
+      "title": "第一次新卷复测",
+      "coreMin": 0,
+      "minutes": 200,
+      "unit": 7,
+      "topic": "修理还是换新",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 32,
+          "label": "听力 40 题",
+          "goal": "有配套原声时按原声单遍。否则用本卷朗读，分段报告首遍表现。",
+          "fallback": {
+            "paper": "C19-T1",
+            "mode": "practice",
+            "narrated": true,
+            "metric": "syntheticCambridge"
+          }
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "阅读 40 题",
+          "goal": "记录三篇耗时、空题和标记题，不超时。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "写作两篇",
+          "goal": "两项同计时。预留检查，保留原稿。"
+        },
+        {
+          "skill": "S",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "speak",
+          "minutes": 14,
+          "label": "口语三部分",
+          "goal": "连续完成三部分。保留回答或复盘片段，不预习。"
+        },
+        {
+          "skill": "X",
+          "paper": "C19-T1",
+          "part": null,
+          "mode": "review",
+          "minutes": 34,
+          "label": "提取四条可复验的事实",
+          "goal": "比较相同条件下的首答。无原声时，建立第一条连续四段朗读记录。 每科只选一个明日优先验证的动作。"
+        }
+      ],
+      "carry": "不先看范例和昨日答案。昨天休息。先独立完成新卷，交卷后再看上周待验证项。",
+      "exit": "记录原始表现、是否首见和音源。每项留下一个样例，明天先不看答案重做。"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-26",
+      "active": 8,
+      "phase": "用证据区分干扰",
+      "type": "repair",
+      "title": "找出换卷后又犯的错误",
+      "coreMin": 60,
+      "minutes": 160,
+      "unit": 8,
+      "topic": "城市里的野生动物",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "旧题先听后看",
+          "goal": "取两道原错或不确定题。先原速复听，再查稿。指出改口、转述或词尾。优先跟随昨日真实作答卷。"
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 20,
+          "label": "找到判定依据",
+          "goal": "两道错题和一道猜对题。遮答案重答，圈证据，解释一个被排除的选项。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 30,
+          "label": "重写最影响得分的一段",
+          "goal": "从小作文总览或大作文主体段中选最弱处。先重写，再对照初稿指出一处有意义的修改。"
+        },
+        {
+          "skill": "S",
+          "paper": "C19-T1",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "重说一段，换一个追问",
+          "goal": "取一处中断或表达不清处，遮稿重说，再答新问题。记录旧片段和改进片段。"
+        },
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "transfer",
+          "minutes": 20,
+          "label": "验证当前最常丢分的一步",
+          "goal": "换题检查同一限定词或同一追问类型，先答再查。"
+        }
+      ],
+      "carry": "先看上次有证据、本次仍错的步骤。分数变化和错误类型变化分开判断。",
+      "exit": "每科状态选“当场修正”“新题通过”“仍需练”或“缺证据”。只安排到期项目，原题做对不抵新题。"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-27",
+      "active": 9,
+      "phase": "用证据区分干扰",
+      "type": "focus",
+      "title": "控制输入损失，补强论证",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 9,
+      "topic": "社区志愿服务",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T2",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 1 部分首听与定位",
+          "goal": "先判断填名字、日期、金额还是普通名词。末尾核对数量、拼写、单位。"
+        },
+        {
+          "skill": "R",
+          "paper": "C18-T1",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 3 篇限时与取证",
+          "goal": "给每个匹配项保留一句独立证据，防止互相借用。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T2",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "立场落在题目的比较对象上。每个主体段写清主张、作用路径和支持例。"
+        }
+      ],
+      "carry": "把昨日最常出现的拼写、对象或时间错误改成一句操作提醒。",
+      "exit": "记录本次本可避免的格式丢分数，逐句核查一条论证。"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-28",
+      "active": 10,
+      "phase": "用证据区分干扰",
+      "type": "focus",
+      "title": "从细节中选重点",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 10,
+      "topic": "课堂里的科技",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T4",
+          "part": 4,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 4 部分首听与定位",
+          "goal": "先依小标题划段，漏一空时跳到下一提示。回听后再检查单复数。"
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T2",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 1 篇限时与取证",
+          "goal": "计时做完。每道空按字数与原文核对，每个判断说明题干多加了什么。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T2",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "按类别比较分组，选择差异与变化，不按年份机械列数。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 2,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 2 独立回答与重说",
+          "goal": "不看全文，回听最难理解的 20 秒。按意群停顿并重说一次。"
+        }
+      ],
+      "carry": "遮住昨天的例子，换一个场景解释相同观点。",
+      "exit": "抽查三个数值和两处词尾。口语写下一个重音改变意义的词。"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-29",
+      "active": 11,
+      "phase": "用证据区分干扰",
+      "type": "focus",
+      "title": "处理转折和反例",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 11,
+      "topic": "公共艺术",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T2",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 3 部分首听与定位",
+          "goal": "追踪提议、反对、接受的顺序，选出最终一致的内容。"
+        },
+        {
+          "skill": "R",
+          "paper": "C18-T4",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 3 篇限时与取证",
+          "goal": "作者否定什么、承认什么、还没回答什么，各找一处。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T4",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "明确比较标准，在这个标准下解释哪一方更重要，避免只列优缺点。"
+        }
+      ],
+      "carry": "取昨天复听挽回的题，先原速听一遍，再换到多说话人的任务。",
+      "exit": "检查选项错在事实、程度还是归属。作文结论和正文使用相同标准。"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-30",
+      "active": 12,
+      "phase": "用证据区分干扰",
+      "type": "focus",
+      "title": "检验信息之间的关系",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 12,
+      "topic": "让运动融入日常",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T4",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 2 部分首听与定位",
+          "goal": "多选每点独立核查，辨别不同对象共用同一个词带来的干扰。"
+        },
+        {
+          "skill": "R",
+          "paper": "C18-T4",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 1 篇限时与取证",
+          "goal": "给出两个证据位置，再检查每个选项的主语和结论。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T4",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "先写起点、终点和关键转变，再把阶段按目的分组。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 3,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 3 独立回答与重说",
+          "goal": "解释一个变化的原因，再给出在什么条件下不会发生。"
+        }
+      ],
+      "carry": "改写昨天的比较结论，换一个条件看是否仍成立。",
+      "exit": "每个多选错误按组记录一次原因，按得分点记录结果。留一处待周测验证。"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-31",
+      "active": null,
+      "phase": "用证据区分干扰",
+      "type": "rest",
+      "title": "休息",
+      "coreMin": 0,
+      "minutes": 0,
+      "unit": null,
+      "topic": null,
+      "actions": [],
+      "carry": "不布置任务。保留到期项目，下一训练日按上限提取。",
+      "exit": "休息不消耗微课，不扣连续训练记录。"
+    },
+    {
+      "day": 15,
+      "date": "2027-01-01",
+      "active": 13,
+      "phase": "换题还能做对",
+      "type": "checkpoint",
+      "title": "中期新卷复测",
+      "coreMin": 0,
+      "minutes": 200,
+      "unit": 13,
+      "topic": "住房与邻里关系",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 32,
+          "label": "听力 40 题",
+          "goal": "有配套原声时按原声单遍。否则用本卷朗读，分段报告首遍表现。",
+          "fallback": {
+            "paper": "C19-T3",
+            "mode": "practice",
+            "narrated": true,
+            "metric": "syntheticCambridge"
+          }
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "阅读 40 题",
+          "goal": "记录三篇耗时、空题和标记题，不超时。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "写作两篇",
+          "goal": "两项同计时。预留检查，保留原稿。"
+        },
+        {
+          "skill": "S",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "speak",
+          "minutes": 14,
+          "label": "口语三部分",
+          "goal": "连续完成三部分。保留回答或复盘片段，不预习。"
+        },
+        {
+          "skill": "X",
+          "paper": "C19-T3",
+          "part": null,
+          "mode": "review",
+          "minutes": 34,
+          "label": "提取四条可复验的事实",
+          "goal": "比较三次可比的原始表现。薄弱点按本轮损失与前轮复发排序，避免只追最近一错。 每科只选一个明日优先验证的动作。"
+        }
+      ],
+      "carry": "不先看范例和昨日答案。昨天休息。先独立完成新卷，交卷后再看上周待验证项。",
+      "exit": "记录原始表现、是否首见和音源。每项留下一个样例，明天先不看答案重做。"
+    },
+    {
+      "day": 16,
+      "date": "2027-01-02",
+      "active": 14,
+      "phase": "换题还能做对",
+      "type": "repair",
+      "title": "修复最常复发的两种失分",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 14,
+      "topic": "把科学讲清楚",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "旧题先听后看",
+          "goal": "取两道原错或不确定题。先原速复听，再查稿。指出改口、转述或词尾。优先跟随昨日真实作答卷。"
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 20,
+          "label": "找到判定依据",
+          "goal": "两道错题和一道猜对题。遮答案重答，圈证据，解释一个被排除的选项。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 30,
+          "label": "重写最影响得分的一段",
+          "goal": "从小作文总览或大作文主体段中选最弱处。先重写，再对照初稿指出一处有意义的修改。"
+        },
+        {
+          "skill": "S",
+          "paper": "C19-T3",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "重说一段，换一个追问",
+          "goal": "取一处中断或表达不清处，遮稿重说，再答新问题。记录旧片段和改进片段。"
+        },
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "transfer",
+          "minutes": 25,
+          "label": "验证当前最常丢分的一步",
+          "goal": "把同一要求放进两个不同场景。若第二次仍失败，先看一个对照，再独立完成一小步。"
+        }
+      ],
+      "carry": "昨天首见仍错的项目优先。若旧题会而新题错，次日先换语境。",
+      "exit": "每科状态选“当场修正”“新题通过”“仍需练”或“缺证据”。只安排到期项目，原题做对不抵新题。"
+    },
+    {
+      "day": 17,
+      "date": "2027-01-03",
+      "active": 15,
+      "phase": "换题还能做对",
+      "type": "focus",
+      "title": "逐项检查题目的多重要求",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 15,
+      "topic": "公共交通的选择",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T4",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 3 部分首听与定位",
+          "goal": "追踪说话人对同一建议的不同态度，写出改变立场的证据。"
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T2",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 2 篇限时与取证",
+          "goal": "区分哪段提供事实、哪段解释原因，多选分别回到证据句。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T2",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "题干有两个问题。每个问题都能在正文找到直接回答和支持。"
+        }
+      ],
+      "carry": "昨天的目标保留，今天只换材料。",
+      "exit": "写出两个答案句及其支持句。听力错在听不清还是听懂后选错，分开记录。"
+    },
+    {
+      "day": 18,
+      "date": "2027-01-04",
+      "active": 16,
+      "phase": "换题还能做对",
+      "type": "focus",
+      "title": "把关系说清，把数据写准",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 16,
+      "topic": "从实践中学习",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T4",
+          "part": 4,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 4 部分首听与定位",
+          "goal": "听信号词重建三段结构。核对一处听漏究竟是连读、转述还是词不认识。"
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T4",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 3 篇限时与取证",
+          "goal": "先锁定作者在比较什么，再核对推论有没有超出原话。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T4",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "分别读图例和分母，概括两张图各自最有用的差异。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 3,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 3 独立回答与重说",
+          "goal": "连续答两个抽象追问。遇到生词就换一种说法，保持观点清楚。"
+        }
+      ],
+      "carry": "把昨天的第二问口头回答一遍，检查能否直接回应。",
+      "exit": "抽查三个数据点和单位。口语找到一次有效转述，必要时换题重录。"
+    },
+    {
+      "day": 19,
+      "date": "2027-01-05",
+      "active": 17,
+      "phase": "换题还能做对",
+      "type": "focus",
+      "title": "区别主旨和局部证据",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 17,
+      "topic": "如何节约用水",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C20-T3",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 2 部分首听与定位",
+          "goal": "先指起点和方向。路线不确定时用下一固定地标重新定位。"
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T3",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 2 篇限时与取证",
+          "goal": "每段先用短语概括功能。标题和信息题分别验证范围。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T3",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "比较好处和代价，覆盖题干提到的所有受影响对象。"
+        }
+      ],
+      "carry": "一周前复发的问题优先，若已过关则换一种近似干扰。",
+      "exit": "能指出一个过窄标题的局限，核实作文中不同对象都有具体论据。"
+    },
+    {
+      "day": 20,
+      "date": "2027-01-06",
+      "active": 18,
+      "phase": "换题还能做对",
+      "type": "focus",
+      "title": "限时切换，不牺牲准确率",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 18,
+      "topic": "图书馆的角色",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C20-T3",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 3 部分首听与定位",
+          "goal": "区分评论者、被评论对象和建议，标出转折后的最终意见。"
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T3",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 3 篇限时与取证",
+          "goal": "先完成能定位的题目，再回到最难的句尾匹配，核查逻辑。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T2",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "根据起止位置和区域功能组织比较，限定时间内检查时间表达。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 2,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 2 独立回答与重说",
+          "goal": "用新卡片独立讲述，换一个追问验证能否脱离准备内容。"
+        }
+      ],
+      "carry": "仅当同类新题至少两组稳定时轻微缩时。否则照常训练。",
+      "exit": "同时记新题准确率和完成时间。若缩时造成连续漏题，恢复正常时长。"
+    },
+    {
+      "day": 21,
+      "date": "2027-01-07",
+      "active": null,
+      "phase": "换题还能做对",
+      "type": "rest",
+      "title": "休息",
+      "coreMin": 0,
+      "minutes": 0,
+      "unit": null,
+      "topic": null,
+      "actions": [],
+      "carry": "不布置任务。保留到期项目，下一训练日按上限提取。",
+      "exit": "休息不消耗微课，不扣连续训练记录。"
+    },
+    {
+      "day": 22,
+      "date": "2027-01-08",
+      "active": 19,
+      "phase": "保持速度与准确",
+      "type": "checkpoint",
+      "title": "倒数第二次新卷复测",
+      "coreMin": 0,
+      "minutes": 200,
+      "unit": 19,
+      "topic": "街边的小店",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 32,
+          "label": "听力 40 题",
+          "goal": "有配套原声时按原声单遍。否则用本卷朗读，分段报告首遍表现。",
+          "fallback": {
+            "paper": "C21-T2",
+            "mode": "practice",
+            "narrated": true,
+            "metric": "syntheticCambridge"
+          }
+        },
+        {
+          "skill": "R",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "阅读 40 题",
+          "goal": "记录三篇耗时、空题和标记题，不超时。"
+        },
+        {
+          "skill": "W",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "写作两篇",
+          "goal": "两项同计时。预留检查，保留原稿。"
+        },
+        {
+          "skill": "S",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "speak",
+          "minutes": 14,
+          "label": "口语三部分",
+          "goal": "连续完成三部分。保留回答或复盘片段，不预习。"
+        },
+        {
+          "skill": "X",
+          "paper": "C21-T2",
+          "part": null,
+          "mode": "review",
+          "minutes": 34,
+          "label": "提取四条可复验的事实",
+          "goal": "核查做对的题中还有几道靠猜。观察两篇写作能否按时完成，口语能否应对追问。 每科只选一个明日优先验证的动作。"
+        }
+      ],
+      "carry": "不先看范例和昨日答案。昨天休息。先独立完成新卷，交卷后再看上周待验证项。",
+      "exit": "记录原始表现、是否首见和音源。每项留下一个样例，明天先不看答案重做。"
+    },
+    {
+      "day": 23,
+      "date": "2027-01-09",
+      "active": 20,
+      "phase": "保持速度与准确",
+      "type": "repair",
+      "title": "用证据决定最后一周的分配",
+      "coreMin": 60,
+      "minutes": 160,
+      "unit": 20,
+      "topic": "户外活动与保护",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "旧题先听后看",
+          "goal": "取两道原错或不确定题。先原速复听，再查稿。指出改口、转述或词尾。优先跟随昨日真实作答卷。"
+        },
+        {
+          "skill": "R",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 20,
+          "label": "找到判定依据",
+          "goal": "两道错题和一道猜对题。遮答案重答，圈证据，解释一个被排除的选项。"
+        },
+        {
+          "skill": "W",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 30,
+          "label": "重写最影响得分的一段",
+          "goal": "从小作文总览或大作文主体段中选最弱处。先重写，再对照初稿指出一处有意义的修改。"
+        },
+        {
+          "skill": "S",
+          "paper": "C21-T2",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "重说一段，换一个追问",
+          "goal": "取一处中断或表达不清处，遮稿重说，再答新问题。记录旧片段和改进片段。"
+        },
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "transfer",
+          "minutes": 20,
+          "label": "验证当前最常丢分的一步",
+          "goal": "取第 1 弱项的未见材料。重点动作独立完成后再回查。"
+        }
+      ],
+      "carry": "只修补复发或会造成连续丢分的步骤。转换音源后另开基线。",
+      "exit": "每科状态选“当场修正”“新题通过”“仍需练”或“缺证据”。只安排到期项目，原题做对不抵新题。"
+    },
+    {
+      "day": 24,
+      "date": "2027-01-10",
+      "active": 21,
+      "phase": "保持速度与准确",
+      "type": "focus",
+      "title": "补齐漏答，压低重复错误",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 21,
+      "topic": "噪声与注意力",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T2",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 3 部分首听与定位",
+          "goal": "用两栏追踪意见，听到否定或修正时保留最终版本。"
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T4",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 3 篇限时与取证",
+          "goal": "给每个匹配项标出动作和对象，摘要回看词形和上下文。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T4",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "分别写清原因和价值判断，结论不引入正文没有支持的标准。"
+        }
+      ],
+      "carry": "先独立回答昨天失败的写作要求或口语追问，再看参考。",
+      "exit": "从两道混淆题和作文两个回答句中，各提取一个可以二次核验的证据。"
+    },
+    {
+      "day": 25,
+      "date": "2027-01-11",
+      "active": 22,
+      "phase": "保持速度与准确",
+      "type": "focus",
+      "title": "检查最容易丢掉的分",
+      "coreMin": 60,
+      "minutes": 165,
+      "unit": 22,
+      "topic": "团队运动",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T3",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 1 部分首听与定位",
+          "goal": "输入后核对听到的是名称、地址还是数字。纠正词尾和格式。"
+        },
+        {
+          "skill": "R",
+          "paper": "C20-T4",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 2 篇限时与取证",
+          "goal": "限制定位时间，按题干字数回填，检查限定词。"
+        },
+        {
+          "skill": "W",
+          "paper": "C18-T4",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "区分数值本身和变化率，描述峰值与拐点时标清时间。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 1,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 1 独立回答与重说",
+          "goal": "回答四个不同日常问题，每个回答直接切题并补充具体原因或实例。"
+        }
+      ],
+      "carry": "从昨天的首次答案里找一个可以用简单检查避免的错误。",
+      "exit": "报告格式失分数。用一句话解释图表纵轴，口语换题保持自然。"
+    },
+    {
+      "day": 26,
+      "date": "2027-01-12",
+      "active": 23,
+      "phase": "保持速度与准确",
+      "type": "focus",
+      "title": "把证据迁移到完整论证",
+      "coreMin": 60,
+      "minutes": 170,
+      "unit": 23,
+      "topic": "儿童与自由游戏",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C19-T2",
+          "part": 4,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 4 部分首听与定位",
+          "goal": "按小标题跟踪内容顺序。掉线后先找下一处明示信号。"
+        },
+        {
+          "skill": "R",
+          "paper": "C19-T2",
+          "part": 3,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "第 3 篇限时与取证",
+          "goal": "排除越过作者原意的推断。对照两处表述找出范围不同的词。"
+        },
+        {
+          "skill": "W",
+          "paper": "C19-T4",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 55,
+          "label": "Task 2 初稿与修订",
+          "goal": "给出明确评价并解释为什么。用具体机制支撑观点，为结论补上适用条件。"
+        }
+      ],
+      "carry": "换场景核查一项昨天做到的动作。切勿先背参考句。",
+      "exit": "核对正文的主语、因果与例子是否一致。留下一个新场景下能复用的动作。"
+    },
+    {
+      "day": 27,
+      "date": "2027-01-13",
+      "active": 24,
+      "phase": "保持速度与准确",
+      "type": "taper",
+      "title": "减量巩固，保留新卷",
+      "coreMin": 45,
+      "minutes": 115,
+      "unit": 24,
+      "topic": "地方语言",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C18-T4",
+          "part": 2,
+          "mode": "practice",
+          "minutes": 20,
+          "label": "第 2 部分首听与定位",
+          "goal": "对两个极相似选项分别说出区分依据。"
+        },
+        {
+          "skill": "W",
+          "paper": "C20-T3",
+          "part": 1,
+          "mode": "practice",
+          "minutes": 35,
+          "label": "Task 1 初稿与修订",
+          "goal": "在多张图之间选两项关键对比，重读单位和分组。"
+        },
+        {
+          "skill": "S",
+          "paper": null,
+          "part": 3,
+          "mode": "speak",
+          "minutes": 15,
+          "label": "Part 3 独立回答与重说",
+          "goal": "回答一个陌生追问，用替代表达继续，不回到背熟的例子。"
+        }
+      ],
+      "carry": "复核三天内最常发生的一处，只做能够验证它的短练。",
+      "exit": "不再追加整卷。保留最后一次未见重测，明天休息。"
+    },
+    {
+      "day": 28,
+      "date": "2027-01-14",
+      "active": null,
+      "phase": "保持速度与准确",
+      "type": "rest",
+      "title": "休息",
+      "coreMin": 0,
+      "minutes": 0,
+      "unit": null,
+      "topic": null,
+      "actions": [],
+      "carry": "不布置任务。保留到期项目，下一训练日按上限提取。",
+      "exit": "休息不消耗微课，不扣连续训练记录。"
+    },
+    {
+      "day": 29,
+      "date": "2027-01-15",
+      "active": 25,
+      "phase": "核验与交接",
+      "type": "checkpoint",
+      "title": "末次未见卷复测",
+      "coreMin": 0,
+      "minutes": 200,
+      "unit": 25,
+      "topic": "给老房子节能改造",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 32,
+          "label": "听力 40 题",
+          "goal": "有配套原声时按原声单遍。否则用本卷朗读，分段报告首遍表现。",
+          "fallback": {
+            "paper": "C21-T4",
+            "mode": "practice",
+            "narrated": true,
+            "metric": "syntheticCambridge"
+          }
+        },
+        {
+          "skill": "R",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "阅读 40 题",
+          "goal": "记录三篇耗时、空题和标记题，不超时。"
+        },
+        {
+          "skill": "W",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "mock",
+          "minutes": 60,
+          "label": "写作两篇",
+          "goal": "两项同计时。预留检查，保留原稿。"
+        },
+        {
+          "skill": "S",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "speak",
+          "minutes": 14,
+          "label": "口语三部分",
+          "goal": "连续完成三部分。保留回答或复盘片段，不预习。"
+        },
+        {
+          "skill": "X",
+          "paper": "C21-T4",
+          "part": null,
+          "mode": "review",
+          "minutes": 34,
+          "label": "提取四条可复验的事实",
+          "goal": "对照首测和上一轮，分开报告首见、重做、合成朗读及自评的证据。 每科只选一个明日优先验证的动作。"
+        }
+      ],
+      "carry": "不先看范例和昨日答案。昨天休息。先独立完成新卷，交卷后再看上周待验证项。",
+      "exit": "记录原始表现、是否首见和音源。每项留下一个样例，明天先不看答案重做。"
+    },
+    {
+      "day": 30,
+      "date": "2027-01-16",
+      "active": 26,
+      "phase": "核验与交接",
+      "type": "repair",
+      "title": "最后一次逐科复查",
+      "coreMin": 60,
+      "minutes": 160,
+      "unit": 26,
+      "topic": "无障碍出行",
+      "actions": [
+        {
+          "skill": "L",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "旧题先听后看",
+          "goal": "取两道原错或不确定题。先原速复听，再查稿。指出改口、转述或词尾。优先跟随昨日真实作答卷。"
+        },
+        {
+          "skill": "R",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 20,
+          "label": "找到判定依据",
+          "goal": "两道错题和一道猜对题。遮答案重答，圈证据，解释一个被排除的选项。"
+        },
+        {
+          "skill": "W",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 30,
+          "label": "重写最影响得分的一段",
+          "goal": "从小作文总览或大作文主体段中选最弱处。先重写，再对照初稿指出一处有意义的修改。"
+        },
+        {
+          "skill": "S",
+          "paper": "C21-T4",
+          "part": 0,
+          "mode": "repair",
+          "minutes": 15,
+          "label": "重说一段，换一个追问",
+          "goal": "取一处中断或表达不清处，遮稿重说，再答新问题。记录旧片段和改进片段。"
+        },
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "transfer",
+          "minutes": 20,
+          "label": "验证当前最常丢分的一步",
+          "goal": "对昨天仍失败的动作找一组没见过的微题，先做后查。"
+        }
+      ],
+      "carry": "依据末次未见卷挑出旧错复发最多的一类，并挑一处已改善的例子。",
+      "exit": "每科状态选“当场修正”“新题通过”“仍需练”或“缺证据”。只安排到期项目，原题做对不抵新题。"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-17",
+      "active": 27,
+      "phase": "核验与交接",
+      "type": "validation",
+      "title": "换题验收，整理下一周",
+      "coreMin": 60,
+      "minutes": 125,
+      "unit": 27,
+      "topic": "自动化与人的判断",
+      "actions": [
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "transfer",
+          "minutes": 45,
+          "label": "验证当前最常丢分的一步",
+          "goal": "最多两个动作，分别使用未见题。默认备选 C20-T3 听力第 4 部分、C20-T2 阅读第 3 篇、C18-T3 写作大作文或独立口语追问。"
+        },
+        {
+          "skill": "X",
+          "paper": null,
+          "part": null,
+          "mode": "review",
+          "minutes": 20,
+          "label": "整理证据",
+          "goal": "每科保存一条已改善的例子和一个仍待验证的动作，区分看过提示和独立作答。"
+        }
+      ],
+      "carry": "先做昨日刚修订的动作，再到新主题验证。仅补做尚无证据的一到两项。",
+      "exit": "保留 1 月 18 日总结入口。检查下次回访日期及两份从未打开的备用卷。"
+    }
+  ],
+  "debrief": {
+    "date": "2027-01-18",
+    "minutes": 30,
+    "outputs": [
+      "最近两套首见同条件对比首测，标明每科样本数和听力音源。",
+      "哪两类错误仍反复出现，各保留一条题目证据。",
+      "写作与口语各保存两份独立新题样本，注明自评或外部评价。",
+      "列出后续三项行动和回访日期。"
+    ]
+  }
+}

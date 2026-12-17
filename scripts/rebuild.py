@@ -35,9 +35,9 @@ from extract_sources import (
 from PIL import Image, features
 from PIL import __version__ as pillow_version
 
-# Reviewed fingerprints cover the supplied PDFs, all three subject sections,
+# Reviewed fingerprints cover the supplied PDFs, all four subject sections and reviewed guides,
 # full image data and the two tables of Writing band descriptors.
-REVIEWED_BANK = "8c959457ff1cf2b2aeca68b0d78a18840550feb0bedf5159f1f7087d7905bcc9"
+REVIEWED_BANK = "c31e093a1050a809686d8976c7f73c0a7ce1f629e0dcfaab23fb92d79208e802"
 REVIEWED_RUBRICS = "b3c686060ae00498dd181003559f370ff320a14def150198da87ee24fe1f1690"
 ARCHIVE = "IELTS-Academic-18-21.zip"
 EXPECTED_IDS = {f"C{b}-T{t}" for b in BOOKS for t in range(1, 5)}

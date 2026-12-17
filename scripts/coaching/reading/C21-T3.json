@@ -3,21 +3,21 @@
     "id": "C21-T3-R-P1-Q01",
     "skill": "paraphrase",
     "quote": "they filter out dust and cool the blood during hot, dry summers",
-    "reason": "they 回指膨大的鼻孔。题干 keep 后留空再接 out，对应原文 filter out 的过滤作用，被挡在外面的是灰尘 dust。",
+    "reason": "先还原代词 they 指膨大的鼻孔。题干 keep 后留空再接 out，对应原文 filter out 的过滤作用，被挡在外面的是灰尘 dust。",
     "trap": "原文与笔记的 out 位置不同，抄被过滤的物质即可。"
   },
   {
     "id": "C21-T3-R-P1-Q02",
     "skill": "paraphrase",
     "quote": "cool the blood during hot, dry summers",
-    "reason": "题干将动词 cool 拆成 lower the temperature of，问夏季鼻孔让什么降温。保留该动词的宾语 blood。",
+    "reason": "题干把动词 cool 拆成降低某物的温度，问夏季鼻孔让什么降温。回到与过滤灰尘并列的第二个动作，取其直接宾语 blood。",
     "trap": "冬天被加热的是吸入的空气，按季节和升降温方向区分。"
   },
   {
     "id": "C21-T3-R-P1-Q03",
     "skill": "form",
     "quote": "a heavy winter coat that the saiga sheds when the weather warms up",
-    "reason": "heavy winter 表示冬季厚实的，sheds 对应转暖后脱去。空前 a thick 已提供限定与修饰，只取单数名词 coat。",
+    "reason": "原文说这种动物在天气转暖时脱去冬毛，正对应春季失去某物。空前 a thick 已提供限定与修饰，只取单数名词 coat。",
     "trap": "coat 在此指动物冬毛，别受日常义外套干扰。"
   },
   {
@@ -45,7 +45,7 @@
     "id": "C21-T3-R-P1-Q07",
     "skill": "paraphrase",
     "quote": "many of the smaller streams that the species normally depended on have dried up and vanished",
-    "reason": "relied on 对应 depended on，disappearance 对应干涸并消失。两条线索共同指向高鼻羚羊曾依靠的小溪，填 streams。",
+    "reason": "题干一处说羚羊依赖这种水源，另一处说水源正在消失。原文把这两点写成 depended on 和干涸消失的结果，共同锁定溪流 streams。",
     "trap": "that 从句修饰水源，暂时去掉从句即可看清 vanished 的主语。"
   },
   {
@@ -104,7 +104,7 @@
     "id": "C21-T3-R-P2-Q15",
     "skill": "detail",
     "quote": "four out of five of its people live in single-storey informal settlements on the spreading edges of the city",
-    "reason": "五分之四居民确实住在城市边缘，但 single-storey 指单层住房，和题干 high-rise 高层楼房直接相反，故为 FALSE。",
+    "reason": "五分之四居民确实住在城市边缘，但 single-storey 指单层住房，和题干 high-rise 所说的高层楼房直接相反，故为 FALSE。",
     "trap": "多数和地点都吻合时，继续核对住房类型这一剩余信息。"
   },
   {
@@ -118,7 +118,7 @@
     "id": "C21-T3-R-P2-Q17",
     "skill": "paraphrase",
     "quote": "nearly all takes place informally without any agreed strategy",
-    "reason": "城市扩建几乎都以非正式方式推进，缺少统一策略。nearly all 足以支持 majority，without any agreed strategy 对应未规划，选 TRUE。",
+    "reason": "城市扩建几乎都以非正式方式推进，缺少统一策略。nearly all 足以支持多数，缺少统一策略对应未按规划建设，选 TRUE。",
     "trap": "旧城曾有殖民时期的规划，本题限定当前新增建设。"
   },
   {
@@ -134,21 +134,21 @@
     "skill": "form",
     "quote": "runs on bus lanes separated from other traffic",
     "second": "mostly in the middle of the road to reduce stoppages",
-    "reason": "专用且与其他车流隔开的车道用来减少停滞，正合 designated 和 cut down on delays。原文 bus lanes 取一词中心名词 lanes。",
+    "reason": "新公交车使用与其他车流隔开的专用车道来减少停滞，正好对应题干的指定设施和减少延误。原文 bus lanes 只取中心词 lanes。",
     "trap": "middle 说明车道位置，题目问公交车使用哪种设施。"
   },
   {
     "id": "C21-T3-R-P2-Q20",
     "skill": "paraphrase",
     "quote": "Ticket purchase and control takes place at stations prior to boarding",
-    "reason": "题干的 pay fares 对应购票，before 替换 prior to。购票发生在上车之前，沿用介词后的动名词 boarding。",
+    "reason": "题干中的支付车费对应原文购票，before 替换 prior to。购票发生在上车之前，沿用介词后表示登车的动名词 boarding。",
     "trap": "stations 回答购票地点，before 后要补时间参照动作。"
   },
   {
     "id": "C21-T3-R-P2-Q21",
     "skill": "locate",
     "quote": "the entire route is accessible to people using wheelchairs",
-    "reason": "every part 对应 entire route。没有台阶使轮椅使用者可走完全程，题干把 using 换成 in，填原文复数 wheelchairs。",
+    "reason": "题干说系统各部分都能使用，对应原文整条线路无障碍。没有台阶让坐轮椅的乘客可以走完全程，填原文复数 wheelchairs。",
     "trap": "baby buggies 在原文由 with 引出，且是两个词。"
   },
   {
@@ -162,7 +162,7 @@
     "id": "C21-T3-R-P2-Q23",
     "skill": "detail",
     "quote": "A shortage of buses after a serious flood at the main depot",
-    "reason": "车辆不足对应 shortage of buses，severe 换写 serious。文中造成短缺的具体事件是总站发生的严重洪水，填 flood。",
+    "reason": "车辆不足对应 shortage of buses，题干用 severe 换写原文的严重程度。造成短缺的具体事件是总站发生的严重洪水，填 flood。",
     "trap": "rainy season 只是发生时段，不能替代灾害名称。"
   },
   {
@@ -183,7 +183,7 @@
     "id": "C21-T3-R-P2-Q26",
     "skill": "paraphrase",
     "quote": "As a result, queues are considerable at peak times",
-    "reason": "rush hours 对应 peak times。人工检票让高峰期很容易排起长队，摘要把队伍很长改为队伍不断积起，填 queues。",
+    "reason": "rush hours 对应 peak times。人工检票让高峰期很容易排起长队，摘要把队伍很长改为队伍不断积起，填复数 queues。",
     "trap": "空后谓语 build 没有第三人称单数词尾，复核主语复数和拼写。"
   },
   {
@@ -283,7 +283,7 @@
     "id": "C21-T3-R-P3-Q39",
     "skill": "logic",
     "quote": "The dispute has only been heightened by the way the results were released",
-    "reason": "dispute 和 controversy 都指争议。被动结构把公布方式放到 by 后，说明这种方式使争议加剧，对应 added to，选 YES。",
+    "reason": "dispute 和 controversy 都指争议。被动结构把公布方式放到 by 后，说明这种方式使原有争议进一步加剧，对应 added to，选 YES。",
     "trap": "留意 added to 只要求加剧，原文不必说公布方式是唯一原因。"
   },
   {

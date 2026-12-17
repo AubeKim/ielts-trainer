@@ -6,6 +6,7 @@
  * PAPERS_REPORT or PAPERS_CHANNEL when testing a different local installation.
  * The only source of expected answers is the corresponding local ZIP file.
  */
+import {browserOptions} from './engine.mjs'
 import {chromium} from 'playwright'
 import {unzipSync} from 'fflate'
 import {createHash} from 'node:crypto'
@@ -58,8 +59,8 @@ function problem(message,id=scope){
  report.issues.push(issue)
  console.error('ISSUE',id,issue.message)
 }
-const channel=process.env.PAPERS_CHANNEL??(existsSync(chromium.executablePath())?'chromium':'chrome')
-const browser=await chromium.launch({channel,headless:true,args:['--mute-audio']})
+const channel=process.env.PAPERS_CHANNEL??process.env.TRAINER_CHROME??(existsSync(chromium.executablePath())?'chromium':undefined)
+const browser=await chromium.launch({...browserOptions(channel),headless:true,args:['--mute-audio']})
 report.browser=browser.version()
 const context=await browser.newContext({viewport,locale:'zh-CN',hasTouch:true,deviceScaleFactor:1})
 const page=await context.newPage()

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "C18-T1-W-TASK1",
+    "target": "比较四国城市人口占各自总人口的比例，区分1970至2020年实绩与两期预测。",
+    "plan": [
+      "开篇交代分母与时段",
+      "总览四国长期上升，菲律宾中途回落",
+      "对照马来西亚与菲律宾的领先变化",
+      "沿印尼追赶泰国的轨迹写到预测终点"
+    ],
+    "evidence": [
+      "1990年菲律宾约49%，略高于马来西亚的45%，2000年后者已达60%",
+      "印尼从约14%起步，2000年与泰国同为约30%，2020年已超过一半",
+      "2040年预计马来西亚约83%、印尼64%、菲律宾56%、泰国50%"
+    ],
+    "trap": "若写四国持续攀升，就抹掉了菲律宾1990至2010年从近半回落到约43%的转折。",
+    "model": "In 2000, roughly three in ten people in both Indonesia and Thailand lived in cities. By 2020 the Indonesian figure had passed 50%, while Thailand's was still close to a third. The gap is projected to narrow by 2040.",
+    "revise": "遮住示范，把追平和拉开差距合成两句，再给预测加标记。次日盲写另一张含预测的折线图，圈出最后实测年，核查每个时态。"
+  },
+  {
+    "id": "C18-T1-W-TASK2",
+    "target": "判断改善生活在科学诸目标中应排什么位置，并明确同意程度。",
+    "plan": [
+      "开头支持以长期福祉为首要目标",
+      "用饮水研究说明公共收益如何影响选题",
+      "回应基础研究不一定立刻有用的质疑",
+      "结尾区分总体优先级与单项资助条件"
+    ],
+    "evidence": [
+      "若两项检测技术同样可靠，低成本方案能让偏远诊所更早发现污染，公共收益可决定优先顺序",
+      "研究微生物相互作用可能多年没有产品，硬性要求短期见效会排除潜在突破"
+    ],
+    "trap": "只列科技便利说明它有用，仍未解释为什么改善生活应比追求新奇更优先。",
+    "model": "When two water tests are equally accurate, I would fund the one a village clinic can afford. An earlier warning could protect an entire community. That consideration carries more weight for me than the technical novelty of the other test.",
+    "revise": "遮住示范，在原段加入资源只能给一个项目时的选择理由。次日遇到另一道最高级观点题，独立写出竞争目标和取舍标准，检查能否解释优先级。"
+  }
+]

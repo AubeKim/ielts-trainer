@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C20-T3-W-TASK1",
+    "target": "结合2016年会员年龄、借阅类别与2007至2016年借阅量，分清三种统计口径。",
+    "plan": [
+      "介绍图书馆和时段",
+      "总览成年会员过半、小说突出、总量波动上行",
+      "并列两个2016年分布",
+      "按上升、回落、恢复写年度变化"
+    ],
+    "evidence": [
+      "18至64岁占51%，儿童22%，13至17岁15%，65岁及以上12%",
+      "儿童与成人小说各占借阅量38%，成人非小说13%，儿童非小说6%，其余三类合计5%",
+      "借阅量从约1.6万升至2011年约2.1万，2013年不足2万，2016年超过2.1万"
+    ],
+    "trap": "儿童会员占22%而儿童小说占38%，两图无法配对到借阅人，不能据此计算儿童人均借书量。",
+    "model": "In 2016, adults aged 18 to 64 made up just over half of the library's membership. Fiction accounted for an even larger share of loans overall, with children's and adult fiction each representing 38% of all items borrowed.",
+    "revise": "遮住示范，在两个百分比后分别补全会员和借阅量分母，再重写趋势转折。次日盲写新组合图，核对每个比例的对象和适用年份。"
+  },
+  {
+    "id": "C20-T3-W-TASK2",
+    "target": "权衡少坐或不坐飞机的环境收益与个人、企业分别承担的代价。",
+    "plan": [
+      "开头给出总体判断",
+      "解释长期需求下降如何影响航班及排放",
+      "区分探亲与企业现场服务的损失",
+      "以可替代行程的多少完成权衡"
+    ],
+    "evidence": [
+      "若经常出差的团队改开视频例会，持续需求下降可能使航空公司减少班次",
+      "跨海探望家人难靠视频替代，企业现场验收也可能延误",
+      "先减少重复会议行程可保留必要出行并降低损失"
+    ],
+    "trap": "一名乘客退票不等于整架飞机停飞。漏写企业损失或只提个人省钱，无法完成题目指定的比较。",
+    "model": "A single cancelled booking may leave a plane flying with an empty seat. If many firms replace routine trips with video calls, however, carriers may eventually schedule fewer flights. For these meetings the potential emissions savings outweigh the inconvenience of working online.",
+    "revise": "遮住示范，把退票到减排之间缺少的运力变化补全，并给个人和企业各留一句代价。次日盲写另一道环保权衡题，核查长期效果和两类受影响者。"
+  }
+]

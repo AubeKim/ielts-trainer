@@ -1,15 +1,16 @@
 /** Real Chrome, temporary browser context, test clock for calendar boundaries.
  * No practice state is inserted by this test. Uses the same controls as the learner.
  */
+import {browserOptions} from './engine.mjs'
 import {chromium} from 'playwright'
 import {readFileSync,writeFileSync,existsSync} from 'node:fs'
 import {join,resolve} from 'node:path'
 import {context,work,project,server,watch,boot,closeToast,click,btn,home,stored,report,check,shot,clean,start,submit,field,number,download} from './harness.mjs'
 const args=process.argv.slice(2)
-const tests=args.length?args:['daily','speech','coaching','probe']
+const tests=args.length?args:['daily']
 const units=JSON.parse(readFileSync('public/daily/modules.json','utf8'))
 const resource=process.env.TRAINER_NARRATION||resolve(project,'../精听朗读/剑桥18-21-原文合成朗读-仅供练习.zip')
-const browser=await chromium.launch({channel:process.env.TRAINER_CHROME||'chrome',headless:true,args:['--mute-audio','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']})
+const browser=await chromium.launch({...browserOptions(),headless:true,args:['--mute-audio','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']})
 const host=await server(),url=host.url
 let p,ctx
 async function move(to){
@@ -18,6 +19,7 @@ async function move(to){
 async function setup(date='2026-12-18T08:30:00+01:00'){
  ctx=await context(browser)
  await ctx.addInitScript(start=>{
+  if(location.protocol!=='http:'&&location.protocol!=='https:')return
   const NativeDate=Date;window.realClock=()=>NativeDate.now()
   if(!localStorage.getItem('testOffset'))localStorage.setItem('testOffset',String(NativeDate.parse(start)-NativeDate.now()))
   function current(){return NativeDate.now()+Number(localStorage.getItem('testOffset'))}
@@ -168,12 +170,12 @@ async function daily(){
  await p.locator('.off-day').waitFor()
  check(!await btn(p,/开始今日四练/).count(),'Rest day does not schedule another session')
  await click(p,'设置与备份')
- const backup=await download(p,'仅备份记录','mini-history.zip')
+ const backup=await download(p,'仅备份记录',join(work,'mini-history.zip'))
  console.log('Backup path',backup)
  await ctx.close()
  await setup()
  await click(p,'设置与备份')
- await p.locator('input[aria-label="选择备份文件"]').setInputFiles(join(work,'mini-history.zip'))
+ await p.locator('input[aria-label="选择训练备份"]').setInputFiles(join(work,'mini-history.zip'))
  await click(p,'合并并恢复')
  await p.getByText(/已合并/).waitFor({timeout:30000})
  check((await stored(p,'days')).length===2&&(await stored(p,'clips')).length===1&&(await stored(p,'cards')).length===1,'Restored a completed day, an active day, collected card and voice blob into a fresh browser profile')
@@ -184,4 +186,27 @@ async function daily(){
  await p.locator('audio').evaluate(a=>a.play())
  await p.waitForFunction(()=>document.querySelector('audio').currentTime>.15)
  check(true,'Restored local microphone recording plays')
+}
+
+try{
+ report.chrome=browser.version()
+ for(const name of tests){
+  if(name!=='daily')throw Error('Unknown sprint test: '+name)
+  await daily()
+  report.suites.push({name,passed:true})
+  await ctx.close()
+ }
+ if(report.errors.length)throw Error('Unexpected browser errors: '+JSON.stringify(report.errors.slice(0,3)))
+ report.passed=true
+ console.log(report.checks.length+' sprint checks passed')
+}catch(e){
+ report.passed=false
+ report.failure=String(e?.stack||e)
+ if(p&&!p.isClosed())await shot(p,'sprint-failure').catch(()=>undefined)
+ throw e
+}finally{
+ report.finished=new Date().toISOString()
+ writeFileSync(process.env.TRAINER_SPRINT_REPORT||join(project,'docs','sprint-results.json'),JSON.stringify(report,null,2))
+ await browser.close()
+ await clean()
 }

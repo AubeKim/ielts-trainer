@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C19-T1-W-TASK1",
+    "target": "比较墨尔本一家活动中心五项活动的人数，区分长期领先者与增长最快者。",
+    "plan": [
+      "界定2000至2020年",
+      "概括电影社领先与乒乓球上升",
+      "合写电影与武术的窄幅起伏",
+      "以2010年为轴比较其余三项"
+    ],
+    "evidence": [
+      "电影社约64人起步，2010年约60人，最终约66人，武术在32至38人间波动",
+      "2010年乒乓球与业余戏剧均约20人，末年分别约54人和6人",
+      "音乐表演前两期为零，2015年约16人，已超过业余戏剧"
+    ],
+    "trap": "把增长最快说成人数最多，会把乒乓球与电影社混为一谈。零参与也不能证明活动尚未开办。",
+    "model": "Table tennis and amateur dramatics each attracted about 20 participants in 2010. Ten years later, the former drew more than 50 people, whereas the latter had fewer than ten. Even after this surge, table tennis still trailed the film club.",
+    "revise": "遮住示范，用相等值串起两条线，再补一句末年排名。次日盲写另一张多线图，分别标出增幅最大和终值最高的项目并用数字验证。"
+  },
+  {
+    "id": "C19-T1-W-TASK2",
+    "target": "比较竞争和合作在学习、工作及日常生活中的作用，说明何时更支持哪一方。",
+    "plan": [
+      "开头主张共同任务优先合作",
+      "解释公平竞赛怎样提供反馈",
+      "用工作交接说明竞争可能妨碍共享",
+      "用日常例子收束选择标准"
+    ],
+    "evidence": [
+      "校内限时算术赛可使学生发现速度短板，赛后针对练习",
+      "若客服只按个人结单量排名，员工可能不愿教新人",
+      "邻里轮流接送孩子需要互相信任，比争谁接得快更有价值"
+    ],
+    "trap": "只把竞争等同于压力，无法解释支持者为何觉得有益。要分清个人可独立完成的任务与共同结果。",
+    "model": "A timed contest can show a pupil exactly which calculations need practice. In a support team, however, rewarding the fastest individual may discourage experienced staff from coaching recruits. I favour cooperation when one person's success depends on what others are willing to share.",
+    "revise": "遮住例段，把两种场景各写成激励、行为、结果三步。次日换一道讨论两种做法的题，独立说明哪项任务条件会改变你的选择。"
+  }
+]

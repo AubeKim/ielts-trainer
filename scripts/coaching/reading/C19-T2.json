@@ -25,14 +25,14 @@
     "id": "C19-T2-R-P1-Q04",
     "skill": "paraphrase",
     "quote": "With these machines, relatively little labour was required to produce cloth",
-    "reason": "机器出现后生产布匹所需的劳动力减少。relatively little 对应题干 not as much，两者都修饰不可数名词 labour。",
+    "reason": "纺纱机和动力织机出现后，生产布匹所需的劳动力减少。原文的 little 和题干的 not as much 都修饰不可数名词 labour。",
     "trap": "抄原文英式拼法即可，答案也接受美式 labor。"
   },
   {
     "id": "C19-T2-R-P1-Q05",
     "skill": "form",
-    "quote": "This method was cheaper and produced metals that were of a higher quality",
-    "reason": "改用焦炭后金属质量更高，原文 higher 与题干 better 同为比较表达。空格需它们所修饰的名词 quality。",
+    "quote": "produced metals that were of a higher quality",
+    "reason": "改用焦炭后生产出的金属质量更高，原文 higher 与题干 better 同为比较表达。空格需它们所修饰的名词 quality。",
     "trap": "cheaper 评价工艺成本，题干这里限定产出材料的性质。"
   },
   {
@@ -47,7 +47,7 @@
     "id": "C19-T2-R-P1-Q07",
     "skill": "paraphrase",
     "quote": "overcrowded cities suffered from pollution and inadequate sanitation",
-    "reason": "笔记把拥挤和污染先概括成 crowded、dirty，再把 inadequate 换成 lacked sufficient。缺少的城市卫生设施对应 sanitation。",
+    "reason": "笔记用拥挤和肮脏概括前两项城市问题，最后把 inadequate 改写成缺乏足够的某物。原文写的是城市卫生设施不足，填 sanitation。",
     "trap": "pollution 是城市已有的问题，放在缺少某物的位置会反转意思。"
   },
   {
@@ -137,7 +137,7 @@
     "id": "C19-T2-R-P2-Q19",
     "skill": "paraphrase",
     "quote": "any potential dangers such as injury",
-    "reason": "B 段列举参赛带来的要求，potential dangers 对应 possible risk。such as 后给出运动员可能面临的具体危险，填 injury。",
+    "reason": "原文列举参赛带来的压力，提到运动员会顾虑潜在的危险。题干问风险的具体例子，沿 such as 往后找，答案是受伤 injury。",
     "trap": "对成功概率的担忧是另一个并列要求，和伤害风险分开。"
   },
   {
@@ -151,7 +151,7 @@
     "id": "C19-T2-R-P2-Q21",
     "skill": "distractor",
     "quote": "helping them see a higher heart rate as excitement, rather than nerves",
-    "reason": "心理学家帮助运动员把心率上升理解为兴奋。题干明确要正面感受，取 rather than 之前的 excitement。",
+    "reason": "心理学家帮助运动员把心率上升理解为兴奋。题干明确要正面感受，取 rather than 之前表示积极情绪的 excitement。",
     "trap": "nerves 同样能形容这种身体感受，却是文中要替换掉的解释。"
   },
   {
@@ -172,21 +172,21 @@
     "id": "C19-T2-R-P2-Q24",
     "skill": "pairs",
     "quote": "a much larger audience, higher expectations and facing a more skilful opponent",
-    "reason": "C 段列出更多观众、更高期望和更强对手，解释温网中哪些因素可能加大她的压力。D 对应这组比赛条件。",
+    "reason": "原文列出更多观众、更高期望和更强对手，解释温网中哪些因素可能加大她的压力。D 对应这组比赛条件。",
     "trap": "F 段的减压方法是一般建议，未说明她本人已尝试，排除 C。"
   },
   {
     "id": "C19-T2-R-P2-Q25",
     "skill": "pairs",
     "quote": "The intensity with which a person experiences anxiety depends on the demands and resources they have",
-    "reason": "E 段用 depends on 给出焦虑强度的决定因素，即所面临的要求和可用资源。intensity 对应 how severe，选 A。",
+    "reason": "作者用 depends on 给出焦虑强度的决定因素，即所面临的要求和可用资源。题干问严重程度由什么决定，选 A。",
     "trap": "列举很多症状没有按出现频率排序，不能支持 C。"
   },
   {
     "id": "C19-T2-R-P2-Q26",
     "skill": "pairs",
     "quote": "repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression",
-    "reason": "E 段末写反复焦虑伴随负面反应时，身心健康风险可能上升。repeated episodes 对应 too often，潜在危害正是 E。",
+    "reason": "段末写反复焦虑伴随负面反应时，身心健康风险可能上升。repeated episodes 对应过于频繁，而潜在危害正是 E 关注的后果。",
     "trap": "B 问多久后出现影响，重复发生的频率不能当作起效时间。"
   },
   {
@@ -207,14 +207,14 @@
     "id": "C19-T2-R-P3-Q29",
     "skill": "paraphrase",
     "quote": "He shared a famous maths problem from a magazine that fascinated her",
-    "reason": "哥哥分享的数学难题激起她浓厚兴趣。原文主动的 fascinated her 被摘要改成 she was ... by 的被动结构，选 C 的 intrigued。",
+    "reason": "哥哥分享的数学难题激起她浓厚兴趣。原文主动的 fascinated her 被摘要改成她被一道难题吸引的被动结构，选 C 的 intrigued。",
     "trap": "G 的 involved 不能自然表达被一道难题吸引而着迷。"
   },
   {
     "id": "C19-T2-R-P3-Q30",
     "skill": "paraphrase",
     "quote": "she was curious, excited by what she did and also resolute in the face of setbacks",
-    "reason": "when things did not go smoothly 对应面对挫折时。原文用 resolute 形容她仍然坚定，选 B 的 determined。",
+    "reason": "把题干中的事情进展不顺还原为原文所说的面对挫折。她在这种处境下依旧意志坚定，resolute 与 B 的 determined 同义。",
     "trap": "inquiring mind 已经转写了 curious，这一空要取后一个面对困难的品质。"
   },
   {
@@ -250,7 +250,7 @@
     "id": "C19-T2-R-P3-Q35",
     "skill": "paraphrase",
     "quote": "the jury is out on giftedness being innate",
-    "reason": "the jury is out 表示争论尚无定论，being innate 指与生俱来。作者承认天赋是否天生仍难形成一致看法，故为 YES。",
+    "reason": "the jury is out 表示争论尚无定论，being innate 指与生俱来。作者承认孩子的特殊能力是否天生仍难形成一致看法，故为 YES。",
     "trap": "下一分句确定可教的是高表现相关行为，和天赋来源是两个议题。"
   },
   {

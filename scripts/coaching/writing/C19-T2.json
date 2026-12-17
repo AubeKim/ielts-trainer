@@ -1,0 +1,39 @@
+[
+  {
+    "id": "C19-T2-W-TASK1",
+    "target": "对照2000年与今天的港口，交代泊位交换、客运扩展和海岸用途变化。",
+    "plan": [
+      "以西侧主路和北箭头定向",
+      "总览港口仍兼顾不同船只并新增旅游设施",
+      "比较西侧两组泊区与停车场",
+      "沿南岸写至酒店，再对照北侧码头"
+    ],
+    "evidence": [
+      "西北原私人游艇区现停渔船，西南原渔船区成为游艇区",
+      "南边停车场入口改接西侧主路，旁边增设淋浴和厕所",
+      "渡轮码头由一座增至两座，救生艇西侧新增咖啡馆和商店",
+      "东南废弃城堡原址现为酒店，南滩改供酒店私用，北滩仍开放"
+    ],
+    "trap": "若只说新增游艇区，会遗漏原有泊区的位置互换。两处海滩不能合写为全部私有化。",
+    "model": "Fishing boats now occupy the north-western basin where private yachts once moored. The marina has moved south into the former fishing basin. Beside it, motorists can now enter the southern car park directly from the main road to the west.",
+    "revise": "遮住解析，在图上画两根反向箭头后重写泊位句。次日拿新地图盲写一项迁移和一项保留，逐句核实方位及参照物。"
+  },
+  {
+    "id": "C19-T2-W-TASK2",
+    "target": "判断是否赞成缩短工作周并延长周末，说明工时和连续休息怎样共同变化。",
+    "plan": [
+      "开头有条件支持",
+      "解释连续休息如何帮助恢复",
+      "用轮班服务检验可行性",
+      "以实际减时和覆盖需求限定立场"
+    ],
+    "evidence": [
+      "若周五能处理家务，照护者周末可留下整天休息",
+      "门诊若全员同日停诊，病人等待可能延长，错开休息可保留服务",
+      "把五天工时压进四天可能加剧晚班疲劳"
+    ],
+    "trap": "只讨论居家办公没有改变工作周长度。须说明少掉的时间由精简任务还是延长每日工时换来。",
+    "model": "A clinic could give each receptionist a longer weekend by staggering days off. Patients would still be able to book appointments on Fridays. I would support this arrangement if simpler paperwork actually cut working hours, since four longer shifts could leave staff equally exhausted.",
+    "revise": "遮住示范，补出哪项工作被省掉、谁在休息日接班。次日换一道工作制度题盲写一项收益和一个执行条件，核实两句都回应原提议。"
+  }
+]

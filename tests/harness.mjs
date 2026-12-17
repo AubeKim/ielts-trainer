@@ -1,3 +1,4 @@
+import {browserOptions} from './engine.mjs'
 import {chromium} from 'playwright'
 import {spawn} from 'node:child_process'
 import {existsSync,readFileSync,mkdirSync,writeFileSync,mkdtempSync,rmSync} from 'node:fs'
@@ -39,7 +40,7 @@ export async function server(privateData=true){
  throw Error('Local test server timed out')
 }
 export async function launch(){
- return chromium.launch({channel:process.env.TRAINER_CHROME||'chrome',headless:true,args:['--mute-audio']})
+ return chromium.launch({...browserOptions(),headless:true,args:['--mute-audio']})
 }
 export async function clean(){
  for(const p of sessions)if(p.exitCode===null){p.kill('SIGTERM');await Promise.race([once(p,'exit'),delay(1000)])}

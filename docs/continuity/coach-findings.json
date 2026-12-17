@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Europe/Paris",
+  "units": 42,
+  "calendar": {
+    "rest": [
+      7,
+      14,
+      21,
+      28
+    ],
+    "check": [
+      1,
+      8,
+      15,
+      22,
+      29
+    ],
+    "summary": "2027-01-18",
+    "early": true,
+    "finished": true,
+    "gateOnDayTwo": true,
+    "gateOnRest": false,
+    "streakAfterRest": 2
+  },
+  "assessment": {
+    "D1NoSource": [
+      [
+        "L",
+        "ORIG-T1",
+        "mock",
+        false
+      ],
+      [
+        "R",
+        "C20-T1",
+        "mock",
+        false
+      ],
+      [
+        "W",
+        "C20-T1",
+        "mock",
+        false
+      ],
+      [
+        "S",
+        "C20-T1",
+        "speaking",
+        false
+      ]
+    ],
+    "D1Native": [
+      "L",
+      "C20-T1",
+      "mock",
+      false
+    ],
+    "D8Narrated": [
+      "L",
+      "C19-T1",
+      "probe",
+      false
+    ],
+    "D8NoTracks": [
+      "L",
+      "ORIG-T1",
+      "mock",
+      false
+    ],
+    "D8Incomplete": [
+      "L",
+      "ORIG-T1",
+      "mock",
+      false
+    ]
+  },
+  "reserve": {
+    "sequence": [
+      "C20-T1",
+      "C21-T1",
+      "C21-T3",
+      "C20-T1"
+    ],
+    "sticky": "C21-T1",
+    "usedSpeaking": "C21-T1"
+  },
+  "blank": [
+    {
+      "answered": 0,
+      "done": false,
+      "fresh": false,
+      "scheduled": 0
+    },
+    {
+      "answered": 1,
+      "done": false,
+      "fresh": false,
+      "scheduled": 39,
+      "priority": [
+        "有未复查的首答或标记题"
+      ]
+    },
+    {
+      "answered": 32,
+      "done": true,
+      "fresh": true,
+      "scheduled": 8,
+      "priority": [
+        "有未复查的首答或标记题"
+      ]
+    },
+    {
+      "answered": 40,
+      "done": true,
+      "fresh": true,
+      "scheduled": 0
+    }
+  ],
+  "fresh": {
+    "original": false,
+    "probe": false,
+    "seen": false
+  },
+  "daily": {
+    "sameDay": [],
+    "tomorrow": [
+      {
+        "id": "MINI-R-1-0",
+        "goal": "R-absence",
+        "failures": 1,
+        "reason": "微练习盲改成功，隔日验证",
+        "level": 0
+      }
+    ],
+    "next": {
+      "unit": 28,
+      "index": 1,
+      "linked": false,
+      "exact": true
+    }
+  },
+  "limits": [
+    {
+      "budget": 30,
+      "length": 2,
+      "skills": "LR",
+      "extra": [],
+      "valid": true
+    },
+    {
+      "budget": 45,
+      "length": 3,
+      "skills": "LRL",
+      "extra": [
+        "L",
+        "R"
+      ],
+      "valid": true
+    },
+    {
+      "budget": 60,
+      "length": 3,
+      "skills": "LRL",
+      "extra": [
+        "L",
+        "R"
+      ],
+      "valid": true
+    },
+    {
+      "budget": 75,
+      "length": 4,
+      "skills": "LRLL",
+      "extra": [
+        "L",
+        "R"
+      ],
+      "valid": true
+    },
+    {
+      "budget": 90,
+      "length": 6,
+      "skills": "LRLLLL",
+      "extra": [
+        "L",
+        "R"
+      ],
+      "valid": true
+    }
+  ],
+  "recall": {
+    "success": {
+      "dueD3": [],
+      "dueD5": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "间隔复查",
+          "level": 1
+        }
+      ],
+      "trials": 1,
+      "both": 1
+    },
+    "incorrect": {
+      "dueD3": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 2,
+          "reason": "原题已改对，换题仍错",
+          "level": 0
+        },
+        {
+          "id": "MINI-R-28-1",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "上次换题失分",
+          "level": 0
+        }
+      ],
+      "dueD5": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 2,
+          "reason": "原题已改对，换题仍错",
+          "level": 0
+        },
+        {
+          "id": "MINI-R-28-1",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "上次换题失分",
+          "level": 0
+        }
+      ],
+      "trials": 1,
+      "both": 0
+    },
+    "pending": {
+      "dueD3": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "还缺换题验证",
+          "level": 0
+        }
+      ],
+      "dueD5": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "还缺换题验证",
+          "level": 0
+        }
+      ],
+      "trials": 0,
+      "both": 0
+    },
+    "otherGoal": {
+      "dueD3": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "还缺换题验证",
+          "level": 0
+        }
+      ],
+      "dueD5": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "还缺换题验证",
+          "level": 0
+        }
+      ],
+      "trials": 0,
+      "both": 0
+    },
+    "retentionOnly": {
+      "dueD3": [],
+      "dueD5": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "间隔复查",
+          "level": 1
+        }
+      ],
+      "trials": 0,
+      "both": 0
+    },
+    "skipped": {
+      "dueD3": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "微练习盲改成功，隔日验证",
+          "level": 0
+        }
+      ],
+      "dueD5": [
+        {
+          "id": "MINI-R-1-0",
+          "goal": "R-absence",
+          "failures": 1,
+          "reason": "微练习盲改成功，隔日验证",
+          "level": 0
+        }
+      ],
+      "trials": 0,
+      "both": 0
+    }
+  },
+  "twoDifferent": {
+    "first": {
+      "unit": 28,
+      "index": 1,
+      "linked": false,
+      "exact": true
+    },
+    "second": {
+      "unit": 30,
+      "index": 1,
+      "linked": false,
+      "exact": true
+    },
+    "orig": "MINI-R-1-0",
+    "secondGoal": "R-absence",
+    "secondDue": [
+      {
+        "id": "MINI-R-1-0",
+        "goal": "R-absence",
+        "failures": 1,
+        "reason": "间隔复查",
+        "level": 1
+      }
+    ]
+  },
+  "interval": [
+    {
+      "stage": 0,
+      "next": "2026-12-19"
+    },
+    {
+      "stage": 0,
+      "next": "2026-12-19"
+    },
+    {
+      "stage": 1,
+      "next": "2026-12-22"
+    },
+    {
+      "stage": 2,
+      "next": "2026-12-27"
+    }
+  ],
+  "midnight": {
+    "actual": "2026-12-21",
+    "original": "2026-12-20",
+    "asToday": true,
+    "asYesterday": false,
+    "minutesByDay": {
+      "2026-12-20": 300000,
+      "2026-12-21": 300000
+    }
+  },
+  "writing": {
+    "failed": {
+      "goal": "W-support",
+      "from": 1797591600000,
+      "hint": "只写了结果，下一次解释因果关系。",
+      "passed": 0,
+      "failures": 1
+    },
+    "incompatible": {
+      "goal": "W-overview",
+      "from": 0,
+      "passed": 0,
+      "failures": 0
+    },
+    "oneSuccess": {
+      "goal": "W-support",
+      "from": 1797678000000,
+      "hint": "A direct consequence is that workers spend less on travel.",
+      "passed": 1,
+      "failures": 1
+    },
+    "repeatedSame": {
+      "goal": "W-support",
+      "from": 1797678000000,
+      "hint": "A direct consequence is that workers spend less on travel.",
+      "passed": 1,
+      "failures": 1
+    },
+    "independent": {
+      "goal": "W-coverage",
+      "from": 0,
+      "passed": 0,
+      "failures": 0
+    },
+    "missingEvidence": {
+      "goal": "W-support",
+      "from": 1797591600000,
+      "hint": "只写了结果，下一次解释因果关系。",
+      "passed": 0,
+      "failures": 1
+    },
+    "sameFirstDayLaterReview": {
+      "goal": "W-support",
+      "from": 1797678000000,
+      "hint": "A direct consequence is that workers spend less on travel.",
+      "passed": 1,
+      "failures": 1
+    },
+    "laterFailSameDate": {
+      "goal": "W-support",
+      "from": 1797678000000,
+      "hint": "只写了结果，下一次解释因果关系。",
+      "passed": 0,
+      "failures": 2
+    }
+  },
+  "speaking": {
+    "failed": {
+      "goal": "S-grammar",
+      "from": 1797591600000,
+      "hint": "过去时需要统一。",
+      "passed": 0,
+      "failures": 1
+    },
+    "oneSuccess": {
+      "goal": "S-grammar",
+      "from": 1797678000000,
+      "hint": "00:41 I took the bus yesterday.",
+      "passed": 1,
+      "failures": 1
+    },
+    "repeatedSame": {
+      "goal": "S-grammar",
+      "from": 1797678000000,
+      "hint": "00:41 I took the bus yesterday.",
+      "passed": 1,
+      "failures": 1
+    },
+    "independent": {
+      "goal": "S-flow",
+      "from": 0,
+      "passed": 0,
+      "failures": 0
+    },
+    "missingEvidence": {
+      "goal": "S-grammar",
+      "from": 1797591600000,
+      "hint": "过去时需要统一。",
+      "passed": 0,
+      "failures": 1
+    },
+    "wrongPart": {
+      "goal": "S-extend",
+      "from": 1797591600000,
+      "hint": "过去时需要统一。",
+      "passed": 0,
+      "failures": 1
+    }
+  },
+  "allocation": [
+    {
+      "budget": 30,
+      "minutes": {
+        "L": 6,
+        "R": 8,
+        "W": 8,
+        "S": 8
+      },
+      "total": 30,
+      "focus": "L"
+    },
+    {
+      "budget": 45,
+      "minutes": {
+        "L": 14,
+        "R": 12,
+        "W": 10,
+        "S": 9
+      },
+      "total": 45,
+      "focus": "L"
+    },
+    {
+      "budget": 60,
+      "minutes": {
+        "L": 19,
+        "R": 17,
+        "W": 13,
+        "S": 11
+      },
+      "total": 60,
+      "focus": "L"
+    },
+    {
+      "budget": 75,
+      "minutes": {
+        "L": 24,
+        "R": 20,
+        "W": 17,
+        "S": 14
+      },
+      "total": 75,
+      "focus": "L"
+    },
+    {
+      "budget": 90,
+      "minutes": {
+        "L": 28,
+        "R": 23,
+        "W": 22,
+        "S": 17
+      },
+      "total": 90,
+      "focus": "L"
+    }
+  ],
+  "deferred": {
+    "rest": false,
+    "afterTests": [
+      [
+        "R",
+        "R-form",
+        "微练习首答失分"
+      ]
+    ]
+  },
+  "exposedByTiming": {
+    "blank": [
+      "W",
+      "C20-T1",
+      "mock",
+      false
+    ],
+    "single": [
+      "W",
+      "C20-T1",
+      "mock",
+      false
+    ],
+    "both": [
+      "W",
+      "C20-T1",
+      "mock",
+      false
+    ]
+  },
+  "silent": {
+    "firstSeen": false,
+    "reviews": 8,
+    "priority": [
+      "8 道到期"
+    ],
+    "recalls": 4,
+    "actualDue": 8
+  },
+  "ordinaryTimeout": {
+    "answered": 8,
+    "minutes": 60,
+    "done": true,
+    "fresh": true,
+    "reviews": 32
+  },
+  "secondDraftOnly": {
+    "goal": "W-coverage",
+    "from": 0,
+    "passed": 0,
+    "failures": 0
+  },
+  "secondOralOnly": {
+    "goal": "S-flow",
+    "from": 0,
+    "passed": 0,
+    "failures": 0
+  },
+  "sameDateTwoTopics": {
+    "goal": "W-support",
+    "from": 1797678000000,
+    "hint": "A direct consequence is that workers spend less on travel.",
+    "passed": 1,
+    "failures": 1
+  },
+  "monthlyDrills": {
+    "calendarDays": 31,
+    "active": 27,
+    "unitsRegular": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27
+    ]
+  }
+}

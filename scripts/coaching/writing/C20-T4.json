@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C20-T4-W-TASK1",
+    "target": "按九个图示阶段说明竹子如何变成织物，区分制浆、取纤维、纺纱与织布。",
+    "plan": [
+      "概括春种到成衣的单向过程",
+      "写秋收、切条和压碎",
+      "追踪过滤后保留的部分与软化剂",
+      "从纱线写到布和服装"
+    ],
+    "evidence": [
+      "春季种竹，秋季收获，切条后压成液态浆",
+      "过滤把长纤维从液体中分出，加入水和氧化胺使纤维柔软",
+      "纤维纺成纱，纱织成布，末图示意上衣和袜子"
+    ],
+    "trap": "中间一行从右向左读。若把滤液当成纺纱原料，后面的软化与纺织就失去了正确主语。",
+    "model": "The strips are crushed to form a liquid pulp. Filtering separates the long fibres from the liquid, and water and amine oxide are then added to soften them. The softened fibres are spun into yarn, which is woven into fabric.",
+    "revise": "遮住示范，圈出过滤后保留物，逐句替换含糊的代词。次日盲写另一张分离加工图，核查每步输入能否追溯到上一步产物。"
+  },
+  {
+    "id": "C20-T4-W-TASK2",
+    "target": "解释全球时尚如何影响日常穿着，再判断这一影响整体好坏。",
+    "plan": [
+      "先分别回答传播机制和评价",
+      "沿跨国曝光到本地购买写原因",
+      "承认多样选择再分析快速淘汰",
+      "按服装实际使用寿命作结"
+    ],
+    "evidence": [
+      "同一款式经多地创作者反复展示，购买链接让观众立即模仿",
+      "接触异地搭配也能让人重新利用旧衣",
+      "若社交压力让仍合身的衣服提前闲置，替换开支与浪费可能更突出"
+    ],
+    "trap": "只罗列社交平台名称没有解释看见如何变成穿上。只谈工厂污染又缺少趋势推动消费的环节。",
+    "model": "When viewers repeatedly see the same jacket on creators in different countries, it can start to look like the expected choice. A shopping link makes imitation easy. I find this influence troubling when it persuades people to replace perfectly usable clothes each season.",
+    "revise": "盖住例段，把平台影响大改成曝光、模仿、后果三句，并标出评价。次日盲答另一道原因加评价题，检查第二问是否评价了第一问解释的行为。"
+  }
+]

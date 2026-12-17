@@ -53,14 +53,14 @@
     "id": "C19-T4-R-P1-Q08",
     "skill": "paraphrase",
     "quote": "some develop into butterflies early in spring",
-    "reason": "题干将 early in 换成 at the start of，所问季节在该短语后直接出现。小蓝蝶部分个体早春就发育为成蝶，填 spring。",
+    "reason": "题干将 early in 换成 at the start of，所问季节在该短语后直接出现。小蓝蝶部分个体早春就发育为成蝶，填春季 spring。",
     "trap": "夏季与秋季都出现在后文，属于下一轮繁殖的时间。"
   },
   {
     "id": "C19-T4-R-P1-Q09",
     "skill": "form",
     "quote": "often described as Britain’s most endangered butterfly",
-    "reason": "原文用最高级 most endangered 描写这种蝶在英国的处境，题干改成 more ... than other species，空格保留形容词 endangered。",
+    "reason": "原文说这种蝶在英国的处境最危险。摘要将最高级转换成它比其他种类更濒危，保留 most 后面的形容词 endangered。",
     "trap": "most 已经变为 more，不要把两个程度词叠用。"
   },
   {
@@ -82,7 +82,7 @@
     "id": "C19-T4-R-P1-Q12",
     "skill": "form",
     "quote": "The White Admiral of southern England",
-    "reason": "原文直接给出英格兰南部，笔记把 southern England 展开成某方位的 areas of England。修饰地区仍用形容词 southern。",
+    "reason": "原文直接给出英格兰南部，笔记把这个地名拆成英格兰某一方位的地区。修饰 areas 仍用原文表示南部的形容词 southern。",
     "trap": "不要自行改成名词 south，本题要求沿用原文字形。"
   },
   {
@@ -136,7 +136,7 @@
     "skill": "paraphrase",
     "quote": "a general disregard for environmental and social impacts",
     "second": "the marginalisation of indigenous peoples and their rights",
-    "reason": "D 段三位论文作者指出环境与社会影响受忽视，原住民及其权利被边缘化。题干的 local areas 和 inhabitants 分别对应两方面，选 B。",
+    "reason": "三位论文作者指出，环境与社会影响受忽视，原住民及其权利被边缘化。题干将这两方面概括成当地环境及居民都被忽略，选 B。",
     "trap": "从文中 a paper 的署名确认三人组合，别按某一位受访专家匹配。"
   },
   {
@@ -158,7 +158,7 @@
     "id": "C19-T4-R-P2-Q22",
     "skill": "detail",
     "quote": "The surface of the Moon, Mars and even Venus have all been mapped and studied in much greater detail",
-    "reason": "题干把月球、火星和金星的例子概括为外太空。D 段三位作者说这些天体表面比深海研究得更细，故选 B。",
+    "reason": "题干把月球、火星和金星的例子概括为外太空。三位作者认为这些天体表面比深海研究得更细，故选 B。",
     "trap": "找比较标志 greater detail，别只按开头海洋尚未充分探索的说法猜人名。"
   },
   {
@@ -173,14 +173,14 @@
     "id": "C19-T4-R-P2-Q24",
     "skill": "scope",
     "quote": "could yield far superior ore to land mining with little, if any, waste",
-    "reason": "采矿公司声称废料即使有也很少。摘要用 without producing much 复述 little, if any，much 后填不可数名词 waste。",
+    "reason": "采矿公司声称废料即使有也很少。摘要从否定的角度把它改写成不会产生大量废料，much 后填原文不可数名词 waste。",
     "trap": "这是企业的观点，后文批评者提到排放物并不改变此处取词。"
   },
   {
     "id": "C19-T4-R-P2-Q25",
     "skill": "form",
     "quote": "converted machinery previously used in terrestrial mining",
-    "reason": "converted 对应 adapting，terrestrial mining 即陆地开采。两个线索共同限定被改装且曾在陆上使用的设备，取集合名词 machinery。",
+    "reason": "converted 提示设备经过改装，terrestrial mining 指陆地开采。两个线索共同限定曾在陆上使用的设备，取集合名词 machinery。",
     "trap": "按原文保留不可数形式，不要自行改成复数 machines。"
   },
   {
@@ -232,7 +232,7 @@
     "id": "C19-T4-R-P3-Q32",
     "skill": "paraphrase",
     "quote": "preserving egalitarianism by ensuring that disparities of status don't arise",
-    "reason": "disparities 对应 differences，don’t arise 换写成 prevent ... occurring。社会要防止成员之间出现地位差异，填 status。",
+    "reason": "在这个群体中，分享资源有助于保持平等。摘要用防止差异出现换写原文的 disparities，空格问哪方面的差别，填地位 status。",
     "trap": "property 只在前句讲个人不积累财产，别混入控制地位差异的手段。"
   },
   {
@@ -253,7 +253,7 @@
     "id": "C19-T4-R-P3-Q35",
     "skill": "paraphrase",
     "quote": "Women in hunter-gatherer groups worldwide often benefit from a high level of autonomy",
-    "reason": "女性能自行选择伴侣和工作，这些实例体现自主权。题干把 a high level of 改成 a considerable amount of，后接原词 autonomy。",
+    "reason": "女性能自行选择伴侣和工作，这些实例体现自主权。题干只替换了表示程度高的短语，of 后保留原文表示自主权的名词 autonomy。",
     "trap": "前面的平等是群体结构特点，这一空强调个人拥有选择权。"
   },
   {
@@ -266,7 +266,7 @@
   {
     "id": "C19-T4-R-P3-Q37",
     "skill": "logic",
-    "quote": "traits such as racism, warfare and male domination should have been selected by evolution",
+    "quote": "there seems little reason to assume that traits such as racism, warfare and male domination",
     "second": "they would have been of little benefit in the prehistoric era",
     "reason": "作者明确认为好战等特征在史前时期几乎无益，因而质疑其受到进化选择。题干却说具备这类特性的人有优势，判 NO。",
     "trap": "前文先介绍竞争求生的旧说，答题要跟进作者转折后的立场。"
@@ -275,7 +275,7 @@
     "id": "C19-T4-R-P3-Q38",
     "skill": "paraphrase",
     "quote": "cooperation, egalitarianism, altruism and peacefulness as innate characteristics of human beings",
-    "reason": "作者将合作与和平等列为人的先天特质。innate 对应题干 natural，两项行为都在同一清单内，故选 YES。",
+    "reason": "作者将合作与和平等列为人的先天特质。innate 对应题干 natural，两项行为都在同一份先天特质清单内，故选 YES。",
     "trap": "作者说这些特质出于天性，没有断言每个人时时刻刻都这样做。"
   },
   {

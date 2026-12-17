@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C20-T1-W-TASK1",
+    "target": "结合三表比较纽约全市人口与曼哈顿、其余四区合计的规模及份额变化。",
+    "plan": [
+      "说明1800、1900、2000三个截面",
+      "总览全市扩张和人口重心转移",
+      "比较前一世纪曼哈顿人数与份额反向变化",
+      "以后一个世纪四区增长对照曼哈顿回落"
+    ],
+    "evidence": [
+      "全市从79,216人增至3,437,202人，再达8,009,185人",
+      "曼哈顿由60,515人增至1,850,093人，占比却由76%降至54%，2000年为1,538,096人和19%",
+      "其余四区合计由18,701人增至1,587,109人再达6,471,089人，占比从24%经46%升至81%"
+    ],
+    "trap": "合计数没有给出布鲁克林等各区的排名。看到份额持续下降就写曼哈顿人口一直减少，会错过1900年的峰值。",
+    "model": "Manhattan grew from just over 60,000 residents in 1800 to 1.85 million in 1900. Even so, its share of the city's population fell from 76% to 54% as the other four districts combined grew faster in proportional terms.",
+    "revise": "遮住示范，将人口与份额分两行画箭头，重写方向相反的世纪。次日盲写另一张总量与构成表，验证占比变化和人数变化各有一对同口径数字。"
+  },
+  {
+    "id": "C20-T1-W-TASK2",
+    "target": "判断清洁用水权能否推出每户免费供水，说明支持免费到什么范围。",
+    "plan": [
+      "区分基本用量与额外消费",
+      "解释收费门槛怎样危及卫生",
+      "检验全部免单对维护和节水的影响",
+      "给出按家庭人数保障基本量的立场"
+    ],
+    "evidence": [
+      "收入中断时仍需做饭洗手，免费基本额度可避免最急需时断供",
+      "若给花园大量浇水也免费，用户缺少节水激励",
+      "公共预算承担基本量，超额收费可分担管网维护成本"
+    ],
+    "trap": "证明水很重要仅回应前提。若提出阶梯收费，要明确对每户全部用水免费的主张持何态度。",
+    "model": "Every household should receive enough clean water for drinking, cooking and washing without charge. I would charge for consumption beyond that allowance. Otherwise, a family struggling to pay taxes could end up subsidising a neighbour's extensive lawn watering.",
+    "revise": "遮住例段，在赞成基本权利后补一句对全免的直接回答和费用承担者。次日盲答另一道由权利推出政策的题，分别标出认可的前提与政策边界。"
+  }
+]

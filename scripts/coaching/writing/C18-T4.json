@@ -1,0 +1,39 @@
+[
+  {
+    "id": "C18-T4-W-TASK1",
+    "target": "描述2014年铜、镍、锌价格相对上月的百分比变化，比较波幅和正负转换。",
+    "plan": [
+      "界定环比",
+      "总览镍波动最大、铜较平稳",
+      "追踪年初到六月的下滑",
+      "比较夏季分化及年底共同转正"
+    ],
+    "evidence": [
+      "镍从一月的+6%到六月的−3%，相差9个百分点",
+      "锌二月达+3%，六月约−1%",
+      "七至九月铜约+1%，锌约−0.5%，镍约−1%",
+      "十二月锌约+2%、铜+1.5%、镍+1%"
+    ],
+    "trap": "镍一月到二月从+6%降到+4%，价格仍在上涨。把增速放缓写成跌价会把方向写反。",
+    "model": "Nickel prices rose by 6% in January and by a further 4% in February. By June the direction had reversed, with nickel losing 3% of its May value. Copper fell by only about half a per cent that month.",
+    "revise": "遮住范例，改写一处涨幅收窄和一处实际下跌，标出比较基期。次日盲读另一张增速图，选两个下降点，逐点按零线判断原量方向。"
+  },
+  {
+    "id": "C18-T4-W-TASK2",
+    "target": "权衡人口老龄化给政府带来的压力与给社会带来的收益，说明哪方更大及程度。",
+    "plan": [
+      "先给有条件的净判断",
+      "解释长期照护如何占用公共资源",
+      "分析健康长者提供照料的价值",
+      "比较两种照护能否互相替代"
+    ],
+    "evidence": [
+      "高龄失能者可能需要持续专业护理，培训人手和支付费用都需时间",
+      "有意愿且健康的祖辈可接送孩子，使父母维持工时",
+      "家庭互助能省托育费，却难填补专业护理缺口"
+    ],
+    "trap": "把所有老人都当作受养人会削弱论证。只列两面而不比较覆盖范围，也没有回答程度。",
+    "model": "Grandparents who collect children from school can make full-time work possible for parents. That contribution is substantial, but it cannot readily replace skilled care for people with dementia. Where trained carers are scarce, I therefore give greater weight to the pressure on public services.",
+    "revise": "遮住示范，给收益加适用人群，再写一句为何仍不足以抵消成本。次日换一道利弊权衡题，独立按可替代性比较两项影响并保留判断句。"
+  }
+]

@@ -107,7 +107,7 @@
     "skill": "gist",
     "quote": "from algae that live within them, which in turn get protection",
     "second": "their photosynthesising of the sun's rays provides nutrients for the polyps",
-    "reason": "B 段分别写藻类得到庇护、珊瑚虫得到营养，in turn 提示双方互惠。这种水下合作正是 ii 的概括。",
+    "reason": "B 段分别写藻类得到庇护、珊瑚虫得到营养，in turn 提示双方互惠。这种水下合作正是标题 ii 的概括。",
     "trap": "结尾的百分比说明共生带来的影响，不能代替整段主线。"
   },
   {
@@ -150,7 +150,7 @@
     "id": "C20-T3-R-P2-Q21",
     "skill": "pairs",
     "quote": "deoxygenation and ocean current changes, while the climate crisis is also increasing habitat destruction",
-    "reason": "同一清单中的 ocean current changes 即海流改变。E 把海流展开为海水通常的流动方式，把 changes 换成 alterations。",
+    "reason": "同一清单中的 ocean current changes 即海流改变。选项 E 把海流展开为海水通常的流动方式，保留了原文中发生变化的含义。",
     "trap": "wave erosion 只说波浪侵蚀，不能推出 A 的极端风暴次数增加。"
   },
   {
@@ -163,7 +163,7 @@
   {
     "id": "C20-T3-R-P2-Q23",
     "skill": "pairs",
-    "quote": "Another will be to try to increase coral breeding rates",
+    "quote": "try to increase coral breeding rates",
     "second": "coral-spawning programmes several times a year",
     "reason": "研究人员想提高繁殖率，后文用一年多次产卵说明可能的实现方式。D 的 speed up reproduction 正好概括研究方向。",
     "trap": "A 说增加繁育品种数量，原文把推广到所有种类放在条件句中。"
@@ -172,21 +172,21 @@
     "id": "C20-T3-R-P2-Q24",
     "skill": "form",
     "quote": "with tentacles for capturing small marine creatures in the sea water",
-    "reason": "collect their food 对应捕捉小型海洋生物，for 前的 tentacles 指承担这一功能的部位。a number of 后应抄原文复数。",
+    "reason": "捕捉小型海洋生物就是题干说的收集食物。for 前的 tentacles 指承担这一功能的部位，空格前的数量短语也要求名词复数。",
     "trap": "polyps 是构成珊瑚的小动物，题目问它们靠什么捕食。"
   },
   {
     "id": "C20-T3-R-P2-Q25",
     "skill": "paraphrase",
     "quote": "algae that live within them, which in turn get protection",
-    "reason": "先判断受益者。题干主语是藻类，which 指回 algae，住在珊瑚内部获得的是 protection，直接接在 gain 后。",
+    "reason": "先判断受益者。题干主语是藻类，which 指回 algae，住在珊瑚内部获得的是庇护，取表示这一结果的名词 protection 放在 gain 后。",
     "trap": "nutrients 的受益者为珊瑚虫，把共生关系两端分别画箭头。"
   },
   {
     "id": "C20-T3-R-P2-Q26",
     "skill": "logic",
     "quote": "Rising ocean temperatures are triggering bleaching events that strip reefs of their colour",
-    "reason": "海水升温会引发白化，strip reefs of their colour 可改写为 remove the colour from coral。空格问被夺走的东西，填 colour。",
+    "reason": "海水升温会引发白化。原文用 strip ... of 表示夺去某物，题干改问从珊瑚身上拿走什么，介词 of 后的 colour 正是答案。",
     "trap": "bleaching 是中间过程，填空时沿因果关系再向后读一步。"
   },
   {
@@ -208,7 +208,7 @@
     "id": "C20-T3-R-P3-Q29",
     "skill": "detail",
     "quote": "Expecting a machine close to the creative intelligence of a human within the next 50 years would be highly ambitious",
-    "reason": "imaginative 对应创造性智能。Wolpert 认为指望它在五十年内接近人类都很难，说明仍需数十年，选 B。",
+    "reason": "imaginative 对应创造性智能。Wolpert 认为指望它在五十年内接近人类都很难，说明发展这种能力仍需数十年，选 B。",
     "trap": "记忆和搜索已超过人类，判断时保留题干的能力类别。"
   },
   {

@@ -24,7 +24,7 @@
     "id": "C20-T2-R-P1-Q04",
     "skill": "locate",
     "quote": "Seagrasses and other marine plants make up most of a manatee's diet",
-    "reason": "such as 要求水生植物的具体例子。原文先点名海草，再概括为其他海洋植物，所以填复数 seagrasses。",
+    "reason": "such as 要求水生植物的具体例子。原文先点名海草，再概括为其他海洋植物，所以填表示海草的复数名词 seagrasses。",
     "trap": "鱼和软体动物仅占非洲海牛饮食的小部分，无法放进植物这一类别。"
   },
   {
@@ -38,7 +38,7 @@
     "id": "C20-T2-R-P1-Q06",
     "skill": "form",
     "quote": "manatees use their muscular diaphragm and breathing to adjust their buoyancy",
-    "reason": "题干用 regulate 改写 adjust，询问横膈膜活动控制的身体属性。动词后的名词 buoyancy 表示浮力。",
+    "reason": "题干用 regulate 改写 adjust，询问横膈膜活动控制的身体属性。动词后的名词 buoyancy 表示海牛在水中的浮力。",
     "trap": "气体是储存的东西，浮力才是调节的目标。按动作的宾语筛选名词。"
   },
   {
@@ -46,42 +46,42 @@
     "skill": "paraphrase",
     "quote": "It moves between fresh water and salt water",
     "second": "taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons",
-    "reason": "It 指上一句的西印度海牛。原文既说它能在淡水和咸水间活动，又列出多种海岸及内陆水域，支持栖息环境多样。",
+    "reason": "It 指上一句的西印度海牛。原文既说它能在淡水和咸水间活动，又列出多种海岸及内陆水域，支持栖息环境多样，选 TRUE。",
     "trap": "先把代词还原到具体物种，避免误用后文亚马孙海牛的淡水分布。"
   },
   {
     "id": "C20-T2-R-P1-Q08",
     "skill": "absence",
     "quote": "When the ambient water temperature drops below 20°C, it takes refuge in naturally and artificially warmed water",
-    "reason": "原文说明佛罗里达海牛遇到低温会寻找温暖水域，却没有给出安的列斯海牛的对应水温信息，无法完成两种亚种的比较。",
+    "reason": "原文说明佛罗里达海牛遇到低温会寻找温暖水域，却没有给出安的列斯海牛的对应水温信息，无法完成两种亚种的比较，选 NOT GIVEN。",
     "trap": "后段高于 23°C 的偏好属于亚马孙海牛，不能借另一个物种的数据判错。"
   },
   {
     "id": "C20-T2-R-P1-Q09",
     "skill": "scope",
     "quote": "The species also makes use of rivers, with the mammals seen in landlocked countries such as Mali and Niger",
-    "reason": "题干用 limited to 把非洲海牛限定在西部沿海水域。原文还记录了河流和内陆国家的目击，提供了限制范围之外的反例。",
+    "reason": "题干用 limited to 把非洲海牛限定在西部沿海水域。原文还记录了河流和内陆国家的目击，提供了限制范围之外的反例，选 FALSE。",
     "trap": "海岸两端的国家名确实吻合，陷阱在是否仅限于这一范围。"
   },
   {
     "id": "C20-T2-R-P1-Q10",
     "skill": "absence",
     "quote": "It is estimated that 140,000 Amazonian manatees were killed between 1935 and 1954",
-    "reason": "原文给出估计损失量和捕杀发生的年代。题干问的是人们何时才得知这一损失规模，文中没有公布或发现的日期。",
+    "reason": "原文给出估计损失量和捕杀发生的年代。题干问的是人们何时才得知这一损失规模，文中没有公布或发现的日期，判 NOT GIVEN。",
     "trap": "把事件发生时间与资料披露时间分成两列，现有年份只能填前一列。"
   },
   {
     "id": "C20-T2-R-P1-Q11",
     "skill": "paraphrase",
     "quote": "Both are also expected to undergo a decline of 20% over the next 40 years",
-    "reason": "Both 回指西印度海牛的两个亚种。未来四十年预计下降两成，正支持题干所概括的未来几十年种群将减少。",
+    "reason": "Both 回指西印度海牛的两个亚种。未来四十年预计下降两成，正支持题干所概括的未来几十年种群将减少，选 TRUE。",
     "trap": "注意 expected 对应 predicted。题干是预测，不要求观察到已经发生的下降。"
   },
   {
     "id": "C20-T2-R-P1-Q12",
     "skill": "absence",
     "quote": "from 2009 to 2020 found that at least 700 cases involved manatees",
-    "reason": "调查统计期内至少七百起案例涉及海牛，这只说明累计规模。缺少期初期末风险或分年趋势，无法判断风险是否显著上升。",
+    "reason": "调查统计期内至少七百起案例涉及海牛，这只说明累计规模。缺少期初期末风险或分年趋势，无法判断风险是否显著上升，选 NOT GIVEN。",
     "trap": "近一千八百起是各类海洋哺乳动物的总案例，别把两个不同范围的数字当作前后数据。"
   },
   {
@@ -89,7 +89,7 @@
     "skill": "logic",
     "quote": "laws in certain parts of Florida now limit boat speeds during winter",
     "second": "allowing slow-moving manatees more time to respond",
-    "reason": "部分地区冬季有法定船速限制，让行动缓慢的海牛有更多反应时间。这与题干所说已有旨在减少撞击风险的法规一致。",
+    "reason": "部分地区冬季有法定船速限制，让行动缓慢的海牛有更多反应时间。这与题干所说已有旨在减少撞击风险的法规一致，选 TRUE。",
     "trap": "some 允许法规只覆盖部分地点和季节，题干也没有声称实际死亡率已经下降。"
   },
   {
@@ -124,28 +124,28 @@
     "id": "C20-T2-R-P2-Q18",
     "skill": "form",
     "quote": "threatens our sense of self-worth or makes us anxious",
-    "reason": "自我价值感受威胁对应题干损害自尊。or 连接另一种可能，makes us anxious 改成 feel 后仍需形容词 anxious。",
+    "reason": "自我价值感受威胁对应题干损害自尊。or 连接另一种可能，原文说任务会使人焦虑，改成 feel 后仍需表示焦虑的形容词 anxious。",
     "trap": "别把后文谈健康问题的名词 anxiety 接到 feel 后，沿用该处形容词。"
   },
   {
     "id": "C20-T2-R-P2-Q19",
     "skill": "paraphrase",
     "quote": "areas of the brain linked to detection of threats and emotion regulation",
-    "reason": "题干把原文两个脑区功能倒序排列。情绪调节已给出，identifying 改写 detection of，后接原文复数 threats。",
+    "reason": "题干把原文两个脑区功能倒序排列。情绪调节已给出，identifying 改写发现这一动作，后接表示威胁的原文复数 threats。",
     "trap": "先把两个并列项分别画出来，别照原句顺序误填 emotions。"
   },
   {
     "id": "C20-T2-R-P2-Q20",
     "skill": "paraphrase",
     "quote": "Tasks that are emotionally loaded or difficult, such as preparing for exams",
-    "reason": "原文举备考说明带有情绪负担的任务更易引发拖延。Getting ready to take 改写 preparing for，后面应填复数 exams。",
+    "reason": "原文举备考说明带有情绪负担的任务更易引发拖延。题干已把准备过程改写出来，空格要保留所参加的考试，填复数 exams。",
     "trap": "题干已经提供备考动作，只需填参加什么，避免重复写 preparing。"
   },
   {
     "id": "C20-T2-R-P2-Q21",
     "skill": "form",
     "quote": "Another group of people who tend to procrastinate are perfectionists",
-    "reason": "原文先列自尊偏低者，再列担心被严厉评价的完美主义者。摘要用 either 和 or 调换顺序，要补后者的人群名称。",
+    "reason": "原文先列自尊偏低者，再列担心被严厉评价的完美主义者。摘要调换顺序，要补后者的人群名称 perfectionists。",
     "trap": "与 those with low self-esteem 并列的是人，不能填表示抽象倾向的 perfectionism。"
   },
   {
@@ -153,7 +153,7 @@
     "skill": "logic",
     "quote": "people tend to be left with a sense of guilt",
     "second": "reinforces their tendency to procrastinate",
-    "reason": "短暂的情绪修复过后会产生内疚，这种感受让心情更差，又强化拖延。a feeling of 对应 a sense of，故填 guilt。",
+    "reason": "短暂的情绪修复过后会产生内疚，这种感受让心情更差，又强化拖延。a feeling of 对应原文的 a sense of，故填 guilt。",
     "trap": "按先后次序排除短期的 mood boost，题干要的是随后出现的感受。"
   },
   {
@@ -174,7 +174,7 @@
     "id": "C20-T2-R-P2-Q25",
     "skill": "pairs",
     "quote": "We should admit that we feel bad, but not be overly critical of ourselves",
-    "reason": "作者建议承认负面感受，同时对自己宽容。overly critical 与 judging ourselves harshly 同义，否定后对应 A。",
+    "reason": "作者建议承认负面感受，同时对自己宽容。不要过分苛责自己与 A 中避免严厉地评判自己相符，否定词的作用尤其关键。",
     "trap": "C 里的奖励容易让人想到前文 rewarding，但那里描述回避任务后的感受，未提出奖励建议。"
   },
   {
@@ -196,7 +196,7 @@
     "skill": "paraphrase",
     "quote": "players complained about some strange calls",
     "second": "In response, MLB decided to tweak the dimensions of the zone",
-    "reason": "球员抱怨后，联盟决定微调好球区的尺寸。In response 连接批评和行动，tweak the dimensions 对应 amend the size，支持 YES。",
+    "reason": "球员抱怨后，联盟决定微调好球区的尺寸。In response 连接球员的批评和联盟的回应，tweak 对应题干的修改，支持 YES。",
     "trap": "下一年的一致好评是调整后的情况，别把时间倒置。"
   },
   {
@@ -248,14 +248,14 @@
     "id": "C20-T2-R-P3-Q35",
     "skill": "detail",
     "quote": "an imaginary zone about seventeen inches wide, stretching from the batter's knees to the middle of his chest",
-    "reason": "从膝部到胸部的高度锁定好球区定义。imaginary 表明这是想象中的空间，H 的 perceived area 与之相符。",
+    "reason": "从膝部到胸部的高度锁定好球区定义。imaginary 表明这是想象中的空间，H 的 perceived area 与这种区域性质相符。",
     "trap": "A 中 boundary 是边界线，球穿过的是有宽度的区域。"
   },
   {
     "id": "C20-T2-R-P3-Q36",
     "skill": "paraphrase",
     "quote": "countless arguments between a team's manager and the umpire have taken place over its boundaries",
-    "reason": "围绕好球区边界曾有无数争执，题干用双重否定 not uncommon 表示常见。对应 numerous disputes，选 B。",
+    "reason": "围绕好球区边界曾有无数争执，题干用双重否定 not uncommon 表示这类争论很常见。将争执与数量合并，正对应 numerous disputes，选 B。",
     "trap": "后文禁止推搡只限制行为方式，不能推出过去人人拥护判决。"
   },
   {

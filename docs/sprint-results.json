@@ -1,0 +1,103 @@
+{
+  "build": "13aa01c682786bc3",
+  "started": "2026-12-17T22:11:08.039Z",
+  "suites": [
+    {
+      "name": "daily",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Five checkpoints, four free days and four assessments on 18 Dec",
+      "details": ""
+    },
+    {
+      "name": "Daily-first gate precedes new targeted sessions",
+      "details": ""
+    },
+    {
+      "name": "Offline lesson reload and concealed transcript",
+      "details": ""
+    },
+    {
+      "name": "Lesson title does not give the first answer away",
+      "details": ""
+    },
+    {
+      "name": "A real listening pass is required before marking",
+      "details": ""
+    },
+    {
+      "name": "Blind correction shows only the failed item without its correct answer",
+      "details": ""
+    },
+    {
+      "name": "Correcting did not overwrite the failed first response",
+      "details": ""
+    },
+    {
+      "name": "Reading evidence button highlights the cited paragraph",
+      "details": ""
+    },
+    {
+      "name": "Writing draft survives immediate offline refresh, examples still concealed",
+      "details": ""
+    },
+    {
+      "name": "All four steps stored with original and corrected answers, rewrite and self-evidence",
+      "details": ""
+    },
+    {
+      "name": "Microphone sample and collected expression stored in local database",
+      "details": ""
+    },
+    {
+      "name": "Daily completion hands back the chosen paper, scope, limit and time",
+      "details": ""
+    },
+    {
+      "name": "Day two retrieves both prior mistakes and yesterday’s writing objective",
+      "details": ""
+    },
+    {
+      "name": "Due expression hides its English form until retrieval",
+      "details": ""
+    },
+    {
+      "name": "Delayed retrieval advances card and stores the learner sentence",
+      "details": ""
+    },
+    {
+      "name": "Rest day does not schedule another session",
+      "details": ""
+    },
+    {
+      "name": "Restored a completed day, an active day, collected card and voice blob into a fresh browser profile",
+      "details": ""
+    },
+    {
+      "name": "Restored local microphone recording plays",
+      "details": ""
+    }
+  ],
+  "metrics": {},
+  "errors": [],
+  "screenshots": [
+    "sprint-start.png",
+    "sprint-start-small.png",
+    "sprint-listening.png",
+    "sprint-reading.png",
+    "sprint-writing.png",
+    "sprint-speaking.png",
+    "sprint-next.png",
+    "sprint-delayed.png"
+  ],
+  "network": {
+    "requests": 58,
+    "offlineResponses": 41
+  },
+  "chrome": "159.0.8154.108",
+  "passed": true,
+  "finished": "2026-12-17T22:13:12.826Z"
+}

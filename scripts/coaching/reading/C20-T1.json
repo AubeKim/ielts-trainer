@@ -3,14 +3,14 @@
     "id": "C20-T1-R-P1-Q01",
     "skill": "scope",
     "quote": "It is the world's only flightless parrot",
-    "reason": "题干说还有别的鹦鹉也不会飞，原文用 only 把这种特征限定在鸮鹦鹉身上。两者直接冲突，应判错。",
+    "reason": "题干说还有别的鹦鹉也不会飞，原文用 only 把这种特征限定在鸮鹦鹉身上。两者直接冲突，选 FALSE。",
     "trap": "先找 only 修饰的名词。后半句 possibly 限定的是寿命推测。"
   },
   {
     "id": "C20-T1-R-P1-Q02",
     "skill": "scope",
     "quote": "Kākāpō breed in summer and autumn, but only in years when food is plentiful",
-    "reason": "题干把繁殖频率写成每年一次不落。原文在列出夏秋季后又加了食物充足这一年份条件，排除了无条件的每年繁殖。",
+    "reason": "题干把繁殖频率写成每年一次不落。原文列出夏秋季后又加了食物充足这一年份条件，排除了无条件的每年繁殖，判 FALSE。",
     "trap": "分清两个时间问题。夏秋回答在哪个季节，食物条件决定哪一年。"
   },
   {
@@ -18,7 +18,7 @@
     "skill": "logic",
     "quote": "Males play no part in incubation or chick-rearing",
     "second": "The female kākāpō has to spend long periods away from the nest searching for food",
-    "reason": "题干给雄鸟安排了送食职责。原文说明雄鸟不参与孵育，雌鸟还得长时间离巢觅食。结合分工和行动可判断题干有误。",
+    "reason": "题干给雄鸟安排了送食职责。原文说明雄鸟不参与孵育，雌鸟还得长时间离巢觅食。结合分工和行动可知应判 FALSE。",
     "trap": "把送食对象看准。后面谈成年鸟补饲时，实施者是保护人员。"
   },
   {
@@ -26,7 +26,7 @@
     "skill": "absence",
     "quote": "For the early settlers, the flightless kākāpō was easy prey",
     "second": "the Polynesian dog and rat, which also preyed on kākāpō",
-    "reason": "定居者和鼠都捕食鸮鹦鹉，also 只增加了一类捕食者。文章没有比较二者造成的损失，无法判定鼠的威胁更大。",
+    "reason": "定居者和鼠都捕食鸮鹦鹉，also 只增加了一类捕食者。文章没有比较二者造成的损失，无法判定鼠的威胁更大，选 NOT GIVEN。",
     "trap": "圈出 greater than。要判错也需要相反的强弱比较，仅有并列不够。"
   },
   {
@@ -34,14 +34,14 @@
     "skill": "logic",
     "quote": "predation by feral cats on Rakiura Island led to a rapid decline in kākāpō numbers",
     "second": "As a result, during 1980-97, the surviving population was evacuated to three island sanctuaries",
-    "reason": "前句指出野猫捕食导致数量骤减，后句用 As a result 引出转移到三个保护岛。原因、地点和行动与题干一致。",
+    "reason": "前句指出野猫捕食导致数量骤减，后句用 As a result 引出转移到三个保护岛。原因、地点和行动与题干一致，选 TRUE。",
     "trap": "鼠出现在迁移后的幼鸟存活问题中，别把两个阶段的威胁互换。"
   },
   {
     "id": "C20-T1-R-P1-Q06",
     "skill": "paraphrase",
     "quote": "rescuing and hand-raising any failing chicks",
-    "reason": "保护计划下的精细管理包括救助并人工养育状况不佳的雏鸟。failing chicks 对应题干的 struggling young birds。",
+    "reason": "保护计划下的精细管理包括救助并人工养育状况不佳的雏鸟。原文的 failing chicks 对应题干所说难以存活的幼鸟，判 TRUE。",
     "trap": "题干只说这是其中一项措施，不要求它是种群增长的唯一原因。"
   },
   {
@@ -55,7 +55,7 @@
     "id": "C20-T1-R-P1-Q08",
     "skill": "locate",
     "quote": "The 1-4 eggs are laid in soil",
-    "reason": "抓住题干从句 where eggs are laid，原文完全对应的被动结构后面用 in 引出产卵地点，即土壤。",
+    "reason": "抓住题干从句 where eggs are laid，原文完全对应的被动结构后面用 in 引出产卵的具体地点，即表示土壤的名词 soil。",
     "trap": "前一段出现树木和地面，讲的是觅食活动，换到产卵动作再找地点。"
   },
   {
@@ -69,21 +69,21 @@
     "id": "C20-T1-R-P1-Q10",
     "skill": "logic",
     "quote": "introduced species such as deer depleted the remaining forests of food",
-    "reason": "这道题找的是与鸮鹦鹉争夺食物的外来动物。鹿耗尽林中食物，正好对应题干说的吃掉其食物来源。",
+    "reason": "这道题找的是与鸮鹦鹉争夺食物的外来动物。鹿耗尽林中食物，正好对应题干说的吃掉其食物来源，填 deer。",
     "trap": "下一句的猫和鼬捕食鸟本身。核对 eat 后的宾语再决定选哪种动物。"
   },
   {
     "id": "C20-T1-R-P1-Q11",
     "skill": "detail",
     "quote": "in 1980 it was confirmed females were also present",
-    "reason": "definite sighting 要求的是确认有雌鸟的年份。先前在岛上发现的是大批雄鸟，到 1980 年才确认雌鸟也在。",
+    "reason": "definite sighting 要求的是确认有雌鸟的年份。先前在岛上发现的是大批雄鸟，到 1980 年才确认雌鸟也在该岛。",
     "trap": "给 1977 和 1980 各配一个动作，区分首次发现与后来证实。"
   },
   {
     "id": "C20-T1-R-P1-Q12",
     "skill": "paraphrase",
     "quote": "a specialist advisory group called the Kākāpō Scientific and Technical Advisory Committee and a higher amount of funding",
-    "reason": "笔记把 a higher amount of 改写为 an increase in。与新顾问组并列的另一项支持是增加经费，填不可数名词 funding。",
+    "reason": "顾问组名称后用 and 并列另一项政策支持，题干用 an increase in 表示金额增加。被增加的经费用不可数名词 funding。",
     "trap": "看到很长的委员会名称先跳到并列连词后，找直接受数量修饰的名词。"
   },
   {
@@ -136,14 +136,14 @@
     "skill": "paraphrase",
     "quote": "'The effects are very quick,' says Russell",
     "second": "those that are susceptible show leaf loss and may even have died completely",
-    "reason": "Russell 谈幼树测试时先概括影响来得很快，再说明易感树会落叶甚至死亡。可见损害出现迅速对应她的说法。",
+    "reason": "Russell 谈幼树测试时先概括影响来得很快，再说明易感树会落叶甚至死亡。可见损害出现迅速对应她的说法，选 B。",
     "trap": "Bourne 也回忆树木落叶，但强调的是童年印象，没有评价发病速度。"
   },
   {
     "id": "C20-T1-R-P2-Q20",
     "skill": "distractor",
     "quote": "give nature time to recover ... over time, you might get resistance,' says Elliot",
-    "reason": "Elliot 倾向于给自行存活的榆树留下空间，让自然恢复，未来也许会出现抗性。题干的 wait and see 正转述这种主张。",
+    "reason": "Elliot 倾向于给自行存活的榆树留下空间，让自然恢复，未来也许会出现抗性。题干的 wait and see 正转述这种主张，选 A。",
     "trap": "Russell 也谈幸存大树，她着眼于研究其原因，和主张先等待有区别。"
   },
   {
@@ -151,14 +151,14 @@
     "skill": "logic",
     "quote": "'What are the reasons for their survival?' asks Russell",
     "second": "I don't see how it can be entirely down to luck",
-    "reason": "Russell 虽不确定不同因素各占多大作用，却认为无法完全归因于运气，暗示这些树能幸存一定另有原因。",
+    "reason": "Russell 虽不确定不同因素各占多大作用，却认为无法完全归因于运气，暗示这些树能幸存一定另有原因，选 B。",
     "trap": "区分确信存在解释与已经知道具体原因。前者成立并不要求后者成立。"
   },
   {
     "id": "C20-T1-R-P2-Q22",
     "skill": "paraphrase",
     "quote": "the threat is right on our doorstep,' says Bourne",
-    "reason": "Bourne 警告稍不留意甲虫就能进入。on our doorstep 表示威胁近在咫尺，对应题干中病媒昆虫离得不远。",
+    "reason": "Bourne 警告稍不留意甲虫就能进入。on our doorstep 表示威胁近在咫尺，对应题干中传播病害的昆虫离得不远，选 C。",
     "trap": "同段海风能阻碍甲虫，并不保证城市能永远免受侵害。"
   },
   {
@@ -166,21 +166,21 @@
     "skill": "locate",
     "quote": "The impact of the disease is difficult to picture if you hadn't seen what was there before",
     "second": "says Matt Elliot of the Woodland Trust",
-    "reason": "Elliot 借旧照片说明，要看出这种病造成的影响，得先了解榆树过去何等显眼。题干把原文的否定条件改写为肯定说法。",
+    "reason": "Elliot 借旧照片说明，要看出这种病造成的影响，得先了解榆树过去何等显眼。题干把原文的否定条件改写为肯定说法，选 A。",
     "trap": "两人都提到过去。旧照片对应 Elliot，童年目睹落叶对应 Bourne。"
   },
   {
     "id": "C20-T1-R-P2-Q24",
     "skill": "paraphrase",
     "quote": "For centuries, elm ran a close second to oak as the hardwood tree of choice in Britain",
-    "reason": "ran a close second to 表示紧随其后、排第二。榆树仅次于橡树，换成题干问唯一更受欢迎的树种，就应填 oak。",
+    "reason": "ran a close second to 表示紧随其后、排第二。榆树在受欢迎程度上仅次于橡树，题干反过来问唯一更受欢迎的树种，填 oak。",
     "trap": "把比较关系写成第一橡树、第二榆树，再核对空格问的是哪一名。"
   },
   {
     "id": "C20-T1-R-P2-Q25",
     "skill": "form",
     "quote": "its wood was used for items such as storage crates and flooring",
-    "reason": "十八世纪这一时间点锁定并列用途。题干把 storage crates 换成 boxes，空格要补另一用途，沿用原文 flooring。",
+    "reason": "用十八世纪这个时间点锁定榆木的并列用途。题干把储物箱概括为 boxes，空格要补另一种铺地用途，沿用原文 flooring。",
     "trap": "别把表示铺地材料的名词缩写成 floor，题目要求直接取原文用词。"
   },
   {
@@ -202,7 +202,7 @@
     "skill": "logic",
     "quote": "Firefighters' workdays vary quite a bit",
     "second": "These ups and downs presented the perfect setting for an experiment",
-    "reason": "消防员有时很放松，有时任务紧急。压力水平自然起伏，方便研究者比较不同状态下的信息处理能力，所以他们是理想研究对象。",
+    "reason": "消防员有时很放松，有时任务紧急。压力水平自然起伏，方便研究者比较不同状态下的信息处理能力，所以他们是理想研究对象，选 A。",
     "trap": "B 把研究目标换成减压技巧，D 又把工作环境的差异归因于性格。"
   },
   {
@@ -210,7 +210,7 @@
     "skill": "gist",
     "quote": "We asked the firefighters to estimate their likelihood of experiencing 40 different adverse events",
     "second": "and asked them to provide new estimates",
-    "reason": "第四段按顺序介绍估计风险、接收好坏消息、再次估计的步骤，说明实验怎样做，对应方法描述。",
+    "reason": "第四段按顺序介绍估计风险、接收好坏消息、再次估计的步骤，说明实验怎样做，对应 D 的研究方法描述。",
     "trap": "区分说明过程与论证方法合理。这里没有为选择这套方法辩护。"
   },
   {
@@ -226,7 +226,7 @@
     "skill": "scope",
     "quote": "they will ignore bad news and embrace the good",
     "second": "This is what happened when the firefighters were relaxed",
-    "reason": "第二句的 This 指向前一句的通常反应，即忽略坏消息、接受好消息。放松状态下消防员也如此，故接较少理会坏消息。",
+    "reason": "第二句的 This 指向前一句的通常反应，即忽略坏消息、接受好消息。放松状态下消防员也如此，故接 B，较少理会坏消息。",
     "trap": "先给题干 relaxed 做标记，后面 but 引出的反应属于受压状态。"
   },
   {
@@ -241,7 +241,7 @@
     "id": "C20-T1-R-P3-Q33",
     "skill": "scope",
     "quote": "stress didn't change how they responded to good news",
-    "reason": "限定信息类型为好消息，原文明说压力没有改变对此类消息的反应，故应接不论处境如何，反应都相近。",
+    "reason": "限定信息类型为好消息，原文明说压力没有改变对此类消息的反应，所以无论放松还是受压，反应都相近，接 F。",
     "trap": "F 比较同一消息在两种压力状态下的反应，C 比较的是好坏两类消息。"
   },
   {
@@ -257,7 +257,7 @@
     "skill": "paraphrase",
     "quote": "perceived threat acted as a trigger for a stress reaction",
     "second": "they suddenly became better at processing unrelated, yet alarming, information",
-    "reason": "消防员感到威胁时更能处理坏消息，学生在突发演讲压力下也更能处理令人不安的信息。共同条件是受试者感到压力。",
+    "reason": "消防员感到威胁时更能处理坏消息，学生在突发演讲压力下也更能处理令人不安的信息。共同条件是受试者感到压力，接 D。",
     "trap": "主语 subjects 要接自身所处状态。E 描述施加压力的人，方向正好相反。"
   },
   {
@@ -265,21 +265,21 @@
     "skill": "paraphrase",
     "quote": "if we observe positive feeds on social media",
     "second": "we are more likely to post uplifting messages ourselves",
-    "reason": "看到积极内容后，人更可能发布鼓舞人心的信息。下文又举负面内容的平行例子，支持自己帖子的语气会呼应所见内容。",
+    "reason": "看到积极内容后，人更可能发布鼓舞人心的信息。下文又举负面内容的平行例子，支持自己帖子的语气会呼应所见内容，选 YES。",
     "trap": "tends to 表示倾向，原文 more likely 足以支持，无须证明人人每次都如此。"
   },
   {
     "id": "C20-T1-R-P3-Q37",
     "skill": "absence",
     "quote": "Repeatedly checking your phone, according to a survey conducted by the American Psychological Association, is related to stress",
-    "reason": "原文只确认反复看手机与压力有关，没有将手机和其他电子设备的压力影响作比较。题干多出的强弱关系没有依据。",
+    "reason": "原文只确认反复看手机与压力有关，没有将手机和其他电子设备的压力影响作比较。题干多出的强弱关系没有依据，选 NOT GIVEN。",
     "trap": "后文 more than most daily activities 比较的是发帖与日常活动，比较对象不同。"
   },
   {
     "id": "C20-T1-R-P3-Q38",
     "skill": "logic",
     "quote": "temporarily enhances the likelihood that people will take in negative reports",
-    "reason": "作者描述压力传播后，人们暂时更容易吸收负面报道。题干却说接触相关报道越多越难吸收，方向与作者描述的循环相反。",
+    "reason": "作者描述压力传播后，人们暂时更容易吸收负面报道。题干却说接触相关报道越多越难吸收，方向与作者描述的循环相反，判 NO。",
     "trap": "把 take in 理解为接收信息。原文谈夸大危险，并未说接收能力变弱。"
   },
   {
@@ -287,7 +287,7 @@
     "skill": "logic",
     "quote": "can create collective fear that is not always justified",
     "second": "trips are cancelled, even if the disaster took place across the globe",
-    "reason": "社交媒体引发的压力会放大危险感，连远在地球另一边的灾害也能让人取消行程。这正是可能采取多余防范措施的实例。",
+    "reason": "社交媒体引发的压力会放大危险感，连远在地球另一边的灾害也能让人取消行程。这正是可能采取多余防范措施的实例，选 YES。",
     "trap": "can 只需有可能。用 even if 后的情境判断例子为何体现反应过度。"
   },
   {
@@ -295,7 +295,7 @@
     "skill": "logic",
     "quote": "positive emotions, such as hope, are contagious too",
     "second": "are powerful in inducing people to act to find solutions",
-    "reason": "结尾指出希望等积极情绪也能传染，进而推动人们采取行动寻找解决办法。这正说明受他人情绪影响的倾向也能用于积极目的。",
+    "reason": "结尾指出希望等积极情绪也能传染，进而推动人们采取行动寻找解决办法。这正说明受他人情绪影响的倾向也能用于积极目的，选 YES。",
     "trap": "看清 however 后的转向。前段集体恐惧是负面后果，末段谈的是另一面。"
   }
 ]

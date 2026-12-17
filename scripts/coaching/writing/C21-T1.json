@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C21-T1-W-TASK1",
+    "target": "用百万个岗位比较美国四行业1960至2020年的规模，区分峰值与末年并列。",
+    "plan": [
+      "交代四个观测年份",
+      "总览制造业先领跑后回落，零售与医疗追平",
+      "并写制造业和农业的不同降势",
+      "比较两个增长行业的起点和终点"
+    ],
+    "evidence": [
+      "制造业由1500万升至1980年的2000万，再降到约1700万和1300万",
+      "农业从约600万减至300万，1980与2000两点持平，末年约200万",
+      "零售与医疗1960年各约600万和200万，2000年约1500万和1100万，2020年同为约1600万"
+    ],
+    "trap": "图例三角与菱形在末年重叠，漏看其一会写错第一名。纵轴是岗位数，无法推出就业率。",
+    "model": "Manufacturing peaked at 20 million jobs in 1980. It still led retail by about two million in 2000, but by 2020 both retail and healthcare had overtaken it, with roughly 16 million jobs apiece.",
+    "revise": "遮住示范，从终点逆向描两条重叠线，重写并列与反超句。次日盲写另一张行业图，逐条核验峰值年、末年排名和数量单位。"
+  },
+  {
+    "id": "C21-T1-W-TASK2",
+    "target": "评价建高层公寓是否是大城市提供足够住房的最佳途径，与可行替代方案比较。",
+    "plan": [
+      "承认土地紧张时高层的优势",
+      "说明一块地可容纳更多住户的条件",
+      "对比空置楼改造的交付速度",
+      "按实际可入住套数和时限限定同意程度"
+    ],
+    "evidence": [
+      "轨道站旁地块有限，多层叠加能在同一占地上增加住宅",
+      "若城区已有采光合规的空楼，改造可能比等待高层地基和电梯施工更快",
+      "若管网容量不足，楼建成也未必能马上接纳住户"
+    ],
+    "trap": "只谈高层视野或拥挤属于居住体验，尚未比较哪种办法能更有效填补住房缺口。",
+    "model": "A tower may yield the most flats on a small plot near a station. Yet a city with suitable vacant offices might house more families before winter by converting those buildings. I would judge each option by the number of homes people can actually occupy by the deadline.",
+    "revise": "遮住例段，让两种方案回答同一个期限内能入住多少户的问题。次日换另一道最佳方案题，独立写出替代办法及会令排名逆转的条件。"
+  }
+]

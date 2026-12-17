@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C18-T2-W-TASK1",
+    "target": "比较美国五档年收入对应的家庭户数，抓住三个年份中最大组的更替。",
+    "plan": [
+      "说明横轴年份和纵轴百万户",
+      "概括中间两档平稳而最高档后期突出",
+      "对照两档低收入的先升后退",
+      "用最高档的逆转收尾"
+    ],
+    "evidence": [
+      "低于25,000美元的家庭约为2500万、2900万、2800万户",
+      "25,000至49,999美元组在2011年接近3000万户，居首",
+      "50,000至74,999美元组约2100万户，75,000至99,999美元组约1400万至1500万户且始终最少",
+      "至少100,000美元组约2950万降至2800万后升至3300万户"
+    ],
+    "trap": "最高柱代表该档家庭最多。把它写成平均工资上涨，既换了统计对象又失去了分组比较。",
+    "model": "In 2011, just under 30 million households earned between $25,000 and $49,999 a year. By 2015 this group had slipped to second place as the number earning at least $100,000 climbed to about 33 million.",
+    "revise": "盖住解析，给每个数字补上美元或百万户，重写名次交换句。次日换一张分档柱图盲写最大组与最稳定组，逐一核对单位和区间端点。"
+  },
+  {
+    "id": "C18-T2-W-TASK2",
+    "target": "分别解释跨学科学习和专注取得资格的理由，给出大学生分配时间的原则。",
+    "plan": [
+      "开头提出先满足核心要求再选修",
+      "展示跨学科知识如何改善主修成果",
+      "说明资格训练的时间约束",
+      "落到一项具体选课决定"
+    ],
+    "evidence": [
+      "建筑学生修心理学可观察访客怎样辨别出口，据此调整布局",
+      "临床学生若为选修挤掉必修实习，可能延迟取得资格，即使选修有益也应延后"
+    ],
+    "trap": "把专注学业一方说成反对一切兴趣，回避了有限学时与资格要求之间的真实冲突。",
+    "model": "A design student might learn from psychology why visitors overlook a sign in a crowded hall. She could then test two layouts with unfamiliar users. I would make room for that elective once she had secured the studio hours required for graduation.",
+    "revise": "不看示范，给两方各补一句时间花在哪里、换来什么，写出自己的分界线。次日换一道资源分配讨论题盲写两方最强理由和同一标准下的判断。"
+  }
+]

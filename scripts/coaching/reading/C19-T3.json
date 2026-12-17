@@ -39,7 +39,7 @@
   {
     "id": "C19-T3-R-P1-Q06",
     "skill": "absence",
-    "quote": "Judging by the bones which the researchers unearthed in the Kelo caves",
+    "quote": "the researchers unearthed in the Kelo caves, people living there mainly hunted the Rothschild’s cuscus",
     "reason": "作者写研究人员根据出土骨骼推断居民主要猎取哪种动物，没有描述团队见到证据时的情绪。是否出乎意料无从判断，选 NOT GIVEN。",
     "trap": "Judging by 表示推断依据，不能解读成研究人员感到惊讶。"
   },
@@ -55,7 +55,7 @@
     "id": "C19-T3-R-P1-Q08",
     "skill": "locate",
     "quote": "found two caves containing prehistoric rock shelters that were suitable for excavation",
-    "reason": "笔记把洞穴包含岩棚换写成岩棚位于某处内部。顺着 containing 反推外层地点，取 two 后的复数 caves。",
+    "reason": "笔记把洞穴包含岩棚换写成岩棚位于某处内部。顺着 containing 反推外层地点，取 two 后表示洞穴的复数名词 caves。",
     "trap": "Kelo 是附近的村庄，空后 near the village 已经给出它的位置作用。"
   },
   {
@@ -63,7 +63,7 @@
     "skill": "detail",
     "quote": "Roughly 11,700 years ago, as the most recent ice age ended",
     "second": "around this time the first axes crafted from stone rather than sea shells appear",
-    "reason": "用约一万一千七百年前定位，再把 around this time 连回该年代。rather than 前是这一阶段出现的材质名 stone。",
+    "reason": "用约一万一千七百年前定位，再把 around this time 连回该年代。rather than 前是考古证据显示这一阶段新出现的材质名 stone。",
     "trap": "前一条笔记对应更早的年代，不能沿用上一阶段的材质。"
   },
   {
@@ -77,14 +77,14 @@
     "id": "C19-T3-R-P1-Q11",
     "skill": "paraphrase",
     "quote": "particular types of beads, similar to those previously found on islands in southern Wallacea",
-    "reason": "题干的 resembled 对应 similar to，ones 指其他岛上已发现的同类物件。回到比较主语，提取珠子这个复数名词 beads。",
+    "reason": "题干的 resembled 对应 similar to，ones 指其他岛上已发现的同类物件。回到比较的主语，提取表示珠子的复数名词 beads。",
     "trap": "obsidian 已独立列在上一条，下一条要找另一件跨岛往来的证据。"
   },
   {
     "id": "C19-T3-R-P1-Q12",
     "skill": "locate",
     "quote": "people who owned pottery as well as items made out of gold and silver",
-    "reason": "重新入住者拥有陶器及金银制品。题干把金银概括成金属，保留 as well as 之前的另一类物品 pottery。",
+    "reason": "重新入住者拥有陶器及金银制品。题干把金银概括成金属，保留 as well as 之前的另一类出土物品 pottery。",
     "trap": "八千年前指开始离开，具体器物见约一千年前重新入住的叙述。"
   },
   {
@@ -113,7 +113,7 @@
     "id": "C19-T3-R-P2-Q16",
     "skill": "paraphrase",
     "quote": "Awareness of the importance of wetlands is growing",
-    "reason": "题干的 beginning to appreciate 表示逐渐认识到价值。H 段说人们对湿地重要性的认识在增加，growing 对应这一变化。",
+    "reason": "题干的 beginning to appreciate 表示逐渐认识到价值。H 段说人们对湿地重要性的认识在增加，growing 对应这一变化趋势。",
     "trap": "段首还谈各国政府态度有别，注意找带趋势变化的后一句。"
   },
   {
@@ -134,7 +134,7 @@
     "id": "C19-T3-R-P2-Q19",
     "skill": "form",
     "quote": "The clearance of peatlands for planting also increases the risk of forest fires",
-    "reason": "increases the risk 换写成 are more likely to occur，题干要发生概率升高的事件。一词限制下从 forest fires 取复数核心词 fires。",
+    "reason": "清理泥炭地增加了森林火灾风险。题干把风险上升换成事件更有可能发生，按一词限制从 forest fires 取复数核心词 fires。",
     "trap": "are 提示复数，不能只写单数 fire。"
   },
   {
@@ -164,7 +164,7 @@
     "id": "C19-T3-R-P2-Q23",
     "skill": "paraphrase",
     "quote": "it’s essential that local people are involved in wetland planning and decision making",
-    "reason": "McCartney 说当地人必须参与湿地规划和决策。题干把这些活动概括成讨论地区未来，must 对应 essential，选 A。",
+    "reason": "McCartney 说当地人必须参与湿地规划和决策。题干把这些活动概括成讨论地区的未来发展，must 对应 essential，选 A。",
     "trap": "同段 Silvius 先谈收入，明确提出参与决策的是后面换过的发言人。"
   },
   {
@@ -187,7 +187,7 @@
     "id": "C19-T3-R-P2-Q26",
     "skill": "paraphrase",
     "quote": "It can be as simple as planting a few trees per hectare to create shade",
-    "reason": "van Eijk 用每公顷只种几棵树形成遮阴的例子说明修复措施可以很简单。as simple as 对应 need not be complex，选 B。",
+    "reason": "van Eijk 以每公顷只种几棵树形成遮阴的例子说明修复措施可以很简单。选项 B 把简单换成不必复杂，保留了原文的可能语气。",
     "trap": "后一句谈资金，题目中的 complex 指实施复杂程度。"
   },
   {
@@ -203,7 +203,7 @@
     "skill": "locate",
     "quote": "It helps that lecturers speak clearly, don’t have to compete with background chatter",
     "second": "say much the same thing each year",
-    "reason": "It helps 引出有利于翻译的条件，末项说讲师每年讲的内容相近。A 的 repeated content 精确概括这一点。",
+    "reason": "It helps 引出有利于翻译的几个条件，末项说讲师每年讲的内容相近。A 的 repeated content 概括了课程内容的重复性。",
     "trap": "学生能在屏幕读到译文是输出形式，不能推出 B 的阅读能力帮助翻译。"
   },
   {
@@ -266,7 +266,7 @@
     "id": "C19-T3-R-P3-Q36",
     "skill": "paraphrase",
     "quote": "Whether it will help people conduct their family lives or relationships is open to question",
-    "reason": "open to question 表示家庭与人际关系方面的整体作用仍不确定，题干用 yet to be shown 表达尚待证明，选 YES。",
+    "reason": "open to question 表示家庭与人际关系方面的整体作用仍不确定，题干用 yet to be shown 表达其价值尚待证明的意思，选 YES。",
     "trap": "下一句只提出一种可能用途，不能当作对所有家庭效果的证明。"
   },
   {

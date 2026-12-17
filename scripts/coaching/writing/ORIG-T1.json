@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ORIG-T1-W-TASK1",
+    "target": "分别比较2005与2025年前往科技园的五种出行占比和平均耗时，找出排名与方向的变化。",
+    "plan": [
+      "开篇说明百分比和分钟两种单位",
+      "总览汽车份额虽降仍居首，耗时却变为最长",
+      "比较公交与火车的份额互换",
+      "对照汽车、火车与步行的时间变化"
+    ],
+    "evidence": [
+      "汽车从62%降至34%，平均耗时由24增至36分钟，公交从18%升至22%，耗时42降至33分钟",
+      "火车从12%升至26%，耗时38降至26分钟，2025年份额超过公交",
+      "骑车占比5%升至13%，耗时23降至21分钟，步行占比3%升至5%，耗时14升至16分钟仍最短"
+    ],
+    "trap": "汽车少了28个百分点，未给总出行量，无法断言少了多少人。耗时和份额同时变化也不能证明因果。",
+    "model": "Car travel still accounted for the largest share of journeys in 2025, despite a fall of 28 percentage points. The average car trip took 36 minutes, up from 24. By contrast, train journeys became 12 minutes shorter as their share more than doubled.",
+    "revise": "遮住示范，将汽车与火车的变化各配成一组百分点和分钟，删去因果推断。次日盲写另一组双表，核实两组对象都能在两张表里逐行对应。"
+  },
+  {
+    "id": "ORIG-T1-W-TASK2",
+    "target": "讨论公共图书馆是否应在书籍之外出借实用品，公平比较有限经费的两种用途。",
+    "plan": [
+      "开头支持保障阅读预算后的有限试借",
+      "解释共享工具或乐器怎样降低试用门槛",
+      "用维护费用和等候名单说明只买读物的理由",
+      "以实际需求和机会成本决定续办"
+    ],
+    "evidence": [
+      "初学者可先借小提琴体验课程，避免尚未确定兴趣就购买",
+      "维修和清点配件会占用经费与馆员工时，热门书可能更难增购",
+      "若捐赠乐器且维修有保障，可小规模试借，跟踪使用率及图书排队时间"
+    ],
+    "trap": "只说共享很环保，没有回应预算有限时牺牲了什么。捐赠也不能自动免掉维护成本。",
+    "model": "A borrowed violin could let a child try lessons before the family commits to a purchase. Yet repairs could absorb money earmarked for extra copies of books with long waiting lists. I would run a small lending trial only if maintenance had separate funding.",
+    "revise": "遮住范例，给每项新增服务写出一项被挤占的用途，再补决策门槛。次日换公共预算讨论题，独立写出双方受益人和一条可检验的取舍条件。"
+  }
+]

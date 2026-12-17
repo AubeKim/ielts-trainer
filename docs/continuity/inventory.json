@@ -1,0 +1,640 @@
+{
+  "counts": {
+    "reading": {
+      "summary": 110,
+      "tfng": 101,
+      "note": 86,
+      "ynng": 70,
+      "information": 65,
+      "choice": 65,
+      "features": 55,
+      "sentence": 25,
+      "multiple": 22,
+      "endings": 16,
+      "headings": 13,
+      "table": 9,
+      "flow": 3
+    },
+    "reading1": {
+      "tfng": 89,
+      "note": 78,
+      "table": 9,
+      "information": 9,
+      "summary": 8,
+      "features": 5,
+      "multiple": 4,
+      "sentence": 3,
+      "flow": 3
+    },
+    "reading2": {
+      "information": 46,
+      "summary": 36,
+      "features": 33,
+      "sentence": 22,
+      "multiple": 18,
+      "choice": 15,
+      "headings": 13,
+      "ynng": 12,
+      "note": 8,
+      "tfng": 5
+    },
+    "reading3": {
+      "summary": 66,
+      "ynng": 58,
+      "choice": 50,
+      "features": 17,
+      "endings": 16,
+      "information": 10,
+      "tfng": 7
+    },
+    "listening": {
+      "note": 241,
+      "matching": 105,
+      "choice": 103,
+      "multiple": 82,
+      "table": 59,
+      "map": 21,
+      "form": 20,
+      "flow": 9
+    },
+    "listening1": {
+      "note": 81,
+      "table": 59,
+      "form": 20
+    },
+    "listening2": {
+      "choice": 50,
+      "matching": 47,
+      "multiple": 42,
+      "map": 21
+    },
+    "listening3": {
+      "matching": 58,
+      "choice": 53,
+      "multiple": 40,
+      "flow": 9
+    },
+    "listening4": {
+      "note": 160
+    }
+  },
+  "tests": {
+    "C18-T1": {
+      "L": [
+        {
+          "note": 10
+        },
+        {
+          "choice": 3,
+          "multiple": 2,
+          "matching": 5
+        },
+        {
+          "choice": 6,
+          "multiple": 4
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "sentence": 3,
+          "table": 4,
+          "tfng": 6
+        },
+        {
+          "information": 5,
+          "features": 3,
+          "sentence": 5
+        },
+        {
+          "information": 5,
+          "summary": 4,
+          "features": 5
+        }
+      ]
+    },
+    "C18-T2": {
+      "L": [
+        {
+          "note": 5,
+          "table": 5
+        },
+        {
+          "multiple": 4,
+          "map": 6
+        },
+        {
+          "choice": 4,
+          "multiple": 2,
+          "matching": 4
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 8,
+          "tfng": 5
+        },
+        {
+          "choice": 6,
+          "ynng": 4,
+          "summary": 3
+        },
+        {
+          "tfng": 7,
+          "summary": 7
+        }
+      ]
+    },
+    "C18-T3": {
+      "L": [
+        {
+          "form": 4,
+          "table": 6
+        },
+        {
+          "multiple": 4,
+          "choice": 6
+        },
+        {
+          "multiple": 4,
+          "matching": 6
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "information": 4,
+          "summary": 4,
+          "features": 5
+        },
+        {
+          "headings": 7,
+          "choice": 3,
+          "summary": 3
+        },
+        {
+          "choice": 4,
+          "summary": 5,
+          "ynng": 5
+        }
+      ]
+    },
+    "C18-T4": {
+      "L": [
+        {
+          "note": 10
+        },
+        {
+          "choice": 4,
+          "matching": 6
+        },
+        {
+          "multiple": 2,
+          "matching": 5,
+          "choice": 3
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "information": 5,
+          "summary": 4,
+          "multiple": 4
+        },
+        {
+          "choice": 3,
+          "features": 6,
+          "ynng": 4
+        },
+        {
+          "ynng": 4,
+          "summary": 6,
+          "choice": 4
+        }
+      ]
+    },
+    "C19-T1": {
+      "L": [
+        {
+          "note": 10
+        },
+        {
+          "choice": 5,
+          "map": 5
+        },
+        {
+          "multiple": 4,
+          "matching": 6
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "tfng": 7,
+          "note": 6
+        },
+        {
+          "information": 6,
+          "multiple": 4,
+          "summary": 3
+        },
+        {
+          "choice": 4,
+          "summary": 6,
+          "ynng": 4
+        }
+      ]
+    },
+    "C19-T2": {
+      "L": [
+        {
+          "form": 6,
+          "table": 4
+        },
+        {
+          "choice": 6,
+          "multiple": 4
+        },
+        {
+          "choice": 6,
+          "matching": 4
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 7,
+          "tfng": 6
+        },
+        {
+          "information": 5,
+          "sentence": 4,
+          "multiple": 4
+        },
+        {
+          "summary": 6,
+          "ynng": 5,
+          "choice": 3
+        }
+      ]
+    },
+    "C19-T3": {
+      "L": [
+        {
+          "note": 6,
+          "table": 4
+        },
+        {
+          "matching": 6,
+          "multiple": 4
+        },
+        {
+          "choice": 5,
+          "flow": 5
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "tfng": 7,
+          "note": 6
+        },
+        {
+          "information": 4,
+          "sentence": 5,
+          "features": 4
+        },
+        {
+          "choice": 4,
+          "endings": 4,
+          "ynng": 6
+        }
+      ]
+    },
+    "C19-T4": {
+      "L": [
+        {
+          "note": 6,
+          "table": 4
+        },
+        {
+          "multiple": 4,
+          "matching": 4,
+          "choice": 2
+        },
+        {
+          "choice": 5,
+          "matching": 5
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "tfng": 6,
+          "note": 7
+        },
+        {
+          "information": 4,
+          "features": 6,
+          "summary": 3
+        },
+        {
+          "choice": 4,
+          "summary": 5,
+          "ynng": 5
+        }
+      ]
+    },
+    "C20-T1": {
+      "L": [
+        {
+          "table": 10
+        },
+        {
+          "choice": 6,
+          "multiple": 4
+        },
+        {
+          "multiple": 6,
+          "choice": 4
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "tfng": 6,
+          "note": 7
+        },
+        {
+          "information": 5,
+          "features": 5,
+          "summary": 3
+        },
+        {
+          "choice": 4,
+          "endings": 5,
+          "ynng": 5
+        }
+      ]
+    },
+    "C20-T2": {
+      "L": [
+        {
+          "note": 10
+        },
+        {
+          "matching": 6,
+          "choice": 4
+        },
+        {
+          "matching": 5,
+          "choice": 5
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 6,
+          "tfng": 7
+        },
+        {
+          "information": 3,
+          "summary": 6,
+          "multiple": 4
+        },
+        {
+          "ynng": 6,
+          "summary": 5,
+          "choice": 3
+        }
+      ]
+    },
+    "C20-T3": {
+      "L": [
+        {
+          "table": 10
+        },
+        {
+          "choice": 6,
+          "map": 4
+        },
+        {
+          "choice": 6,
+          "matching": 4
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 7,
+          "tfng": 6
+        },
+        {
+          "headings": 6,
+          "multiple": 4,
+          "sentence": 3
+        },
+        {
+          "features": 7,
+          "endings": 3,
+          "choice": 4
+        }
+      ]
+    },
+    "C20-T4": {
+      "L": [
+        {
+          "note": 10
+        },
+        {
+          "multiple": 4,
+          "matching": 6
+        },
+        {
+          "multiple": 4,
+          "choice": 6
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 7,
+          "tfng": 6
+        },
+        {
+          "information": 4,
+          "sentence": 5,
+          "features": 4
+        },
+        {
+          "information": 5,
+          "features": 5,
+          "summary": 4
+        }
+      ]
+    },
+    "C21-T1": {
+      "L": [
+        {
+          "table": 6,
+          "note": 4
+        },
+        {
+          "choice": 6,
+          "matching": 4
+        },
+        {
+          "multiple": 4,
+          "matching": 6
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 7,
+          "tfng": 6
+        },
+        {
+          "information": 4,
+          "summary": 4,
+          "features": 5
+        },
+        {
+          "choice": 4,
+          "summary": 6,
+          "ynng": 4
+        }
+      ]
+    },
+    "C21-T2": {
+      "L": [
+        {
+          "table": 10
+        },
+        {
+          "multiple": 4,
+          "map": 6
+        },
+        {
+          "multiple": 6,
+          "flow": 4
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "table": 5,
+          "tfng": 8
+        },
+        {
+          "information": 6,
+          "multiple": 2,
+          "summary": 5
+        },
+        {
+          "choice": 4,
+          "summary": 6,
+          "ynng": 4
+        }
+      ]
+    },
+    "C21-T3": {
+      "L": [
+        {
+          "note": 10
+        },
+        {
+          "multiple": 4,
+          "choice": 2,
+          "matching": 4
+        },
+        {
+          "multiple": 4,
+          "matching": 6
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "note": 7,
+          "tfng": 6
+        },
+        {
+          "tfng": 5,
+          "note": 8
+        },
+        {
+          "choice": 4,
+          "endings": 4,
+          "ynng": 6
+        }
+      ]
+    },
+    "C21-T4": {
+      "L": [
+        {
+          "form": 10
+        },
+        {
+          "multiple": 4,
+          "matching": 6
+        },
+        {
+          "choice": 3,
+          "matching": 7
+        },
+        {
+          "note": 10
+        }
+      ],
+      "R": [
+        {
+          "tfng": 7,
+          "flow": 3,
+          "note": 3
+        },
+        {
+          "summary": 6,
+          "ynng": 4,
+          "choice": 3
+        },
+        {
+          "summary": 6,
+          "ynng": 4,
+          "choice": 4
+        }
+      ]
+    }
+  }
+}

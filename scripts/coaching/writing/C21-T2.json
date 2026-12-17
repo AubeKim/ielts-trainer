@@ -1,0 +1,39 @@
+[
+  {
+    "id": "C21-T2-W-TASK1",
+    "target": "比较学院咖啡馆改造前后的供餐分区、座位范围与保留设施。",
+    "plan": [
+      "交代两版布局",
+      "概括统一供餐改为分点服务且座位向室外延伸",
+      "沿上方比较厨房和原员工餐室",
+      "补左墙、右侧及下方室外区"
+    ],
+    "evidence": [
+      "左上厨房位置不变，原综合供餐处现供应热餐，左墙增设沙拉吧",
+      "两间员工餐室从左至右改为外带食品区和咖啡吧",
+      "右侧垃圾桶换为回收箱，右下厕所保留",
+      "下方新增两处通往室外座位的门，烧烤区在室外左端"
+    ],
+    "trap": "新旧平面都留有室内桌椅，不能说所有座位移到室外。图中也没有室内座位总数。",
+    "model": "The two rooms formerly reserved for staff dining now serve different purposes. The one nearer the kitchen offers takeaway food, while the other houses a coffee bar. Hot meals are available at the old serving counter beside the kitchen.",
+    "revise": "盖住示范，用厨房定位原员工餐室，重写左右两间的去向。次日换室内平面图盲写邻接关系和一处扩展，用图上边界检查室内外。"
+  },
+  {
+    "id": "C21-T2-W-TASK2",
+    "target": "讨论线上娱乐能否取代剧院和电影院的作用，回应实体场馆的经济与文化价值。",
+    "plan": [
+      "先给数字渠道拓宽选择但场馆仍重要的判断",
+      "从出行和时间成本解释线上替代",
+      "分别说明线下客流与共同文化体验",
+      "回扣哪些功能难以替代"
+    ],
+    "evidence": [
+      "轮班者能在下班后点播，免去固定场次和交通限制",
+      "影院晚场可带动附近餐馆消费并提供放映岗位",
+      "地方剧团用方言演出并与观众问答，可让社区参与创作"
+    ],
+    "trap": "只称现场气氛好会漏掉经济维度。不要默认影院也有现场演员，分别给两种场馆合适的例子。",
+    "model": "Streaming suits a shift worker who cannot attend a fixed screening. A cinema, however, can bring evening customers to nearby cafés, while a theatre can invite residents to discuss a play in their own dialect. Those local functions give venues a continuing purpose.",
+    "revise": "遮住示范，为线上便利、线下经济、线下文化各标出受益人，补缺失链条。次日盲答另一道技术替代题，逐项核对题干并列的价值是否有独立例证。"
+  }
+]

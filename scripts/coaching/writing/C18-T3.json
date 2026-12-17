@@ -1,0 +1,39 @@
+[
+  {
+    "id": "C18-T3-W-TASK1",
+    "target": "以入口为定位点，说明图书馆二十年来空间用途的改变和藏书位置的调整。",
+    "plan": [
+      "交代前后两个平面",
+      "概括中央腾空和新增活动空间",
+      "沿入口两边比较电脑室与咖啡馆",
+      "向内追踪儿童区和成人小说区"
+    ],
+    "evidence": [
+      "入口仍在下方中央，原有两组桌椅已移除",
+      "左下阅览室改成电脑室，右下咨询台原址为咖啡馆",
+      "左上影音游戏室改设儿童小说、沙发和故事活动，右上原儿童书区成为讲座室",
+      "成人小说由左侧移至右侧，左侧现放参考书，右侧增设三台自助机"
+    ],
+    "trap": "把右上儿童书区直接写成儿童活动室会混淆位置与功能。图上未标北向，用左右和入口定位。",
+    "model": "Visitors still enter in the middle of the same wall, but the tables that once stood ahead of them have gone. On their left, computers have replaced the newspaper reading room. A café now occupies the former enquiry area on their right.",
+    "revise": "遮图凭原稿画出入口和两个新房间，回图纠正一处含糊指代。次日换未见平面图盲写两处原址改用和一项搬迁，让读者能画出终点。"
+  },
+  {
+    "id": "C18-T3-W-TASK2",
+    "target": "评价乡村人口向城市流动并导致乡村人口减少的整体影响，明确净判断。",
+    "plan": [
+      "开头承认个人机会但担忧持续流失",
+      "从迁入者就业与汇款写收益",
+      "从客源减少追到留守居民出行困难",
+      "按影响持续时间作结"
+    ],
+    "evidence": [
+      "进城找到稳定工作的人可汇款支付家人医疗费",
+      "若村镇客流跌到不足以维持日班车，留守者复诊成本增加",
+      "汇款能补贴车费，却很难单独恢复一条线路"
+    ],
+    "trap": "只写城市拥堵会漏掉题干强调的乡村人口下降。要把迁出、服务收缩和受影响者连起来。",
+    "model": "A worker who moves to a city may be able to pay for a parent's medical care. Yet if enough neighbours leave, the village bus may cease to run. Money for an appointment is of limited use when the patient cannot reach the clinic.",
+    "revise": "盖住范例，删掉一句泛泛的城市弊端，换成村民失去服务的因果链。次日换一道迁移影响题，盲写同一家庭的得失并给出净判断。"
+  }
+]
