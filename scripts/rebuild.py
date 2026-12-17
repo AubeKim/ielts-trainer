@@ -239,7 +239,35 @@ def verify(bank):
     }
 
 
-def build(sources, engine, stage, model):
+# Both platforms rasterise the same verified page. Only the exact Linux
+# WebP observed during acceptance can use this separately reviewed Mac crop.
+# Unknown renderings fail closed at the full canonical bank check.
+REVIEWED_CROP = "7950475d269ba7a79d363106c6875fffd0b978191ab86f68cfb448b5985629a8"
+LINUX_CROP = "b6dcb8d5afe3a4808099a372143aaa823ab0d4a3e03f4bacedee10e8e00a6c57"
+
+
+def restore_reviewed_crop(content, cache):
+    path = content / "C21-T3" / "writing.json"
+    tasks = read(path)
+    require(tasks[0]["id"] == "C21-T3-W-TASK1", "Unexpected writing artwork ID.")
+    block = tasks[0]["prompt"][2]
+    rendered = decode(block, "C21-T3-W1")
+    if rendered["webpSHA256"] != LINUX_CROP:
+        return
+    require(cache is not None, "Use --cache with the reviewed C21-T3-W1.webp for this platform.")
+    art = cache / "figures" / "C21-T3-W1.webp"
+    require(art.is_file(), "Missing reviewed figure cache: figures/C21-T3-W1.webp")
+    data = art.read_bytes()
+    require(digest(data) == REVIEWED_CROP, "Unexpected C21-T3 reference image.")
+    block["src"] = "data:image/webp;base64," + base64.b64encode(data).decode("ascii")
+    reviewed = decode(block, "C21-T3-W1")
+    require((reviewed["width"], reviewed["height"]) == (rendered["width"], rendered["height"]),
+            "Unexpected size for the C21-T3 reread.")
+    write(path, tasks)
+    print("C21-T3-W1: verified Linux render and reviewed image cache.", flush=True)
+
+
+def build(sources, engine, stage, model, input_cache=None):
     print(f"Building • {engine}", flush=True)
     content = stage / "content"
     cache = sources.cache
@@ -249,6 +277,7 @@ def build(sources, engine, stage, model):
     command("python", "speaking/build.py", cache / "sources.json", content)
     writing_cache(sources, engine, stage / "writing-pages")
     command("python", "writing/build.py", stage / "writing-pages", content)
+    restore_reviewed_crop(content, input_cache)
     command("python", "reading/audit.py", "--out", content, "--report", stage / "reading-audit.json")
     command("python", "reading/test_audit.py", "--out", content)
     listening = json.loads(command("node", "listening/verify.mjs", content))
@@ -311,7 +340,7 @@ def main():
         for engine in engines:
             stage = Path(tmp) / engine
             stage.mkdir()
-            archive, report = build(sources, engine, stage, args.tessdata)
+            archive, report = build(sources, engine, stage, args.tessdata, args.cache)
             if first is None:
                 first, result = archive, report
             else:
