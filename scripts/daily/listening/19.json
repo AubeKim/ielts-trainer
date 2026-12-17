@@ -1,0 +1,219 @@
+{
+  "title": "A street of small shops",
+  "format": "Part 3 · Discussion",
+  "intro": "Two geography students review their fieldwork on the independent shops in a suburban shopping street.",
+  "segments": [
+    {
+      "voice": "J",
+      "text": "I thought we'd agreed there were thirty independent shops. Your table only lists twenty eight."
+    },
+    {
+      "voice": "R",
+      "text": "Two of the bakeries have different names, but I checked and a national company owns them both."
+    },
+    {
+      "voice": "J",
+      "text": "Ah, so the signs are misleading. I'll update the map before we send it in."
+    },
+    {
+      "voice": "R",
+      "text": "Thanks. We also need to explain why we counted customers on a Wednesday."
+    },
+    {
+      "voice": "J",
+      "text": "Because it was the only day we were both free?"
+    },
+    {
+      "voice": "R",
+      "text": "We were free on Friday too, remember? We ruled Friday out because of the weekly street market."
+    },
+    {
+      "voice": "J",
+      "text": "Of course. All those extra stalls would have attracted people who don't usually shop there."
+    },
+    {
+      "voice": "R",
+      "text": "What did you think of the interviews? I was surprised by the comments about opening hours."
+    },
+    {
+      "voice": "J",
+      "text": "Me too. Various owners said they'd happily stay open later if their neighbours did the same."
+    },
+    {
+      "voice": "R",
+      "text": "Yes. Being the only shop with its lights on didn't seem worth the expense."
+    },
+    {
+      "voice": "J",
+      "text": "The florist tried opening earlier instead. She said passing commuters hardly ever stopped."
+    },
+    {
+      "voice": "R",
+      "text": "Yet she kept doing it because she could prepare orders before the phone started ringing."
+    },
+    {
+      "voice": "J",
+      "text": "That's interesting. Do you think we should recommend a joint delivery service in our conclusion?"
+    },
+    {
+      "voice": "R",
+      "text": "Possibly, but the only people who mentioned deliveries were customers in the furniture shop."
+    },
+    {
+      "voice": "J",
+      "text": "So we can't say the demand is widespread. We'd need to ask people buying other things."
+    },
+    {
+      "voice": "R",
+      "text": "Exactly. One more point. Your graph of customer numbers makes the bookshop look busiest."
+    },
+    {
+      "voice": "J",
+      "text": "That's because it shows totals for the whole day. The clothes shop was open for only half that time."
+    },
+    {
+      "voice": "R",
+      "text": "Then let's show the number entering per hour. I'll work it out now."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why did the number of shops in the study decrease?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "两家面包店招牌不同，但归全国性企业所有，因此不符合独立商店的筛选条件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two shops had closed down."
+        },
+        {
+          "key": "B",
+          "text": "The ownership of two shops was clarified."
+        },
+        {
+          "key": "C",
+          "text": "Two shops were outside the study area."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why was Friday considered unsuitable for counting customers?",
+      "answers": [
+        "C"
+      ],
+      "proof": 6,
+      "why": "两人周五也有空，但街市会额外吸引非常客，使客流失去代表性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The students had other commitments."
+        },
+        {
+          "key": "B",
+          "text": "Several shops were normally closed."
+        },
+        {
+          "key": "C",
+          "text": "An event would have affected the figures."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What surprised both students about the owners' attitudes to evening trading?",
+      "answers": [
+        "A"
+      ],
+      "proof": 8,
+      "why": "业主愿意延长开门时间，条件是附近商户共同参与。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Their decisions depended on other businesses."
+        },
+        {
+          "key": "B",
+          "text": "They preferred to employ additional staff."
+        },
+        {
+          "key": "C",
+          "text": "They had little interest in opening later."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did the florist continue to open early?",
+      "answers": [
+        "B"
+      ],
+      "proof": 11,
+      "why": "通勤者很少停留，实际好处是电话响起前能安静地准备订单。",
+      "options": [
+        {
+          "key": "A",
+          "text": "She had gained regular commuters as customers."
+        },
+        {
+          "key": "B",
+          "text": "She could work without interruptions."
+        },
+        {
+          "key": "C",
+          "text": "Her suppliers made deliveries before dawn."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What weakness do the students identify in the evidence for a delivery service?",
+      "answers": [
+        "A"
+      ],
+      "proof": 14,
+      "why": "意见只来自家具店顾客，尚不足以推断其他类型商品的顾客也需要配送。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It represents a narrow range of customers."
+        },
+        {
+          "key": "B",
+          "text": "The owners gave contradictory answers."
+        },
+        {
+          "key": "C",
+          "text": "It was collected several years ago."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What will the students do to make the graph fairer?",
+      "answers": [
+        "C"
+      ],
+      "proof": 17,
+      "why": "两家店营业时长不同，按每小时进店人数比较才能控制这一差异。",
+      "options": [
+        {
+          "key": "A",
+          "text": "remove the smallest shop"
+        },
+        {
+          "key": "B",
+          "text": "add figures for another day"
+        },
+        {
+          "key": "C",
+          "text": "adjust for differences in opening hours"
+        }
+      ]
+    }
+  ]
+}

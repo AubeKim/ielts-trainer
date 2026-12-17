@@ -1,0 +1,147 @@
+{
+  "title": "Where the beach used to be",
+  "format": "Academic Reading",
+  "intro": "An imaginary coastal community sets out to measure the effect of a dune restoration project.",
+  "paragraphs": [
+    "A line of weathered wooden posts is almost all that remains of a promenade once popular with visitors to Greyhaven. When the local council invited residents to contribute old photographs of the seafront, the posts proved unexpectedly useful. Several family albums contained pictures taken beside precisely the same post at intervals of twenty years or more.",
+    "A group of volunteers hoped to use the photographs to investigate a claim that the beach had narrowed since the council began encouraging the growth of dunes. In recent pictures, the distance between the posts and the nearest patch of vegetation was certainly smaller. The outer edge of the beach was harder to establish. A child apparently standing at the water’s edge in an early photograph might have been photographed at any stage of a rising or falling tide.",
+    "One contributor had kept an unusually detailed holiday diary. Her entries included the times at which the family left the beach to catch a bus, and a number of photographs showed the children collecting their belongings immediately before departure. By consulting historical tide tables, the volunteers could estimate water levels for this small selection of images.",
+    "Even these pictures had to be treated with caution. A surveyor discovered that several posts had been lifted and replaced when a section of the promenade was rebuilt. The repair accounts gave the cost of the work but made no mention of the exact positions in which the posts had been reinstalled.",
+    "A second collection, held by a firm that once sold aerial photographs to seaside hotels, offered a way forward. The roof corners of two substantial buildings inland were visible in every image. Measurements taken from these fixed points showed that the vegetation had advanced towards the sea while the position of the posts had also changed.",
+    "The council has retained the family photographs in its exhibition. They show, among other things, where people once spread their towels in relation to the dunes. The labels now distinguish this evidence of recreational use from the more uncertain estimates of the beach’s former width."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes how maintenance work weakened the value of an apparent reference point?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "维修时木桩被拔起重装，账目又没有精确位置，原以为固定的参照点失去了可靠性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph explains why material was kept despite its limitations for the original enquiry?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "照片难以准确估算过去的海滩宽度，但能显示当年游客如何使用沙丘附近的空间，仍有展出价值。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph mentions a transport arrangement that helped investigators reconstruct natural conditions?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "赶公交车的时间可用于推算收拾物品时的拍摄时刻，再查历史潮汐表估算当时水位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Some photographs taken decades apart featured the same individual post.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 0,
+      "why": "precisely the same post 表示同一根木桩，时间间隔至少二十年。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The council began its dune project in response to complaints from hotel owners.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "本段说明市政部门鼓励沙丘生长，没有交代最初的政策动因，也未提到酒店业主投诉。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Measurements from the buildings indicated that the position of the vegetation had remained constant.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 4,
+      "why": "固定的是内陆建筑屋顶的角点，植被边缘实际向海推进。题干混淆了参照物和被测对象。"
+    }
+  ]
+}

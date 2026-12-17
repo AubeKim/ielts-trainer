@@ -1,0 +1,311 @@
+[
+  {
+    "id": "C21-T3-L-S1-Q01",
+    "skill": "detail",
+    "quote": "There's only one - it's called Northern Ferries.",
+    "reason": "询问船公司后，it's called 明确引出全称。题面已印 Ferries，只填前面的 Northern，保留形容词结尾。",
+    "trap": "Aberdeen 是所有渡船的出发地。听到 leave from 时信息类别已经改变。",
+    "second": "The ferries all leave from Aberdeen."
+  },
+  {
+    "id": "C21-T3-L-S1-Q02",
+    "skill": "paraphrase",
+    "quote": "one ferry leaving every evening in summer anyway, seven days a week",
+    "reason": "夏季每天傍晚一班，一周七天，合成笔记就是每周七班。题干将 a 换成 per，后面仍用单数 week。",
+    "trap": "后面的每周四五天说的是冬季猜测。题面用 in summer 划定了季节。"
+  },
+  {
+    "id": "C21-T3-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "four people and a car worked out at just under £250",
+    "reason": "四人带车实际合计略低于二百五十英镑。just under 与题面 a little less than 同义，空格直接写比较基准。",
+    "trap": "四百是对旺季票价的预想。不要为体现略低于而把二百五十再减一。",
+    "second": "I was expecting it to be more like £400"
+  },
+  {
+    "id": "C21-T3-L-S1-Q04",
+    "skill": "distractor",
+    "quote": "I don't think it's their policy to give refunds - just a voucher",
+    "reason": "Paul 认为公司不给现金退款，只发日后可使用的凭券，提前一个月取消才可拿到。that 回指这张凭券。",
+    "trap": "给第一处 refunds 标上句首的否定。题干 receive a 要填能实际拿到的单数物品。",
+    "second": "you have to cancel a month in advance to get that"
+  },
+  {
+    "id": "C21-T3-L-S1-Q05",
+    "skill": "scope",
+    "quote": "We booked too late to get a cabin with a window.",
+    "reason": "Paul 当时订晚了没订到带窗舱，却认为它比内舱好得多。这里问他建议预订什么配置，应填窗户。",
+    "trap": "电视归豪华双人舱，他并不推荐。分清亲身经历、建议和其他舱型。",
+    "second": "They're more expensive but much nicer than the inner cabins."
+  },
+  {
+    "id": "C21-T3-L-S1-Q06",
+    "skill": "logic",
+    "quote": "make sure you bring snacks for the kids",
+    "reason": "零食后隔了一轮关于网络质量的问答。船上网络不理想，因此 Paul 建议给孩子再带些书，them 回指孩子。",
+    "trap": "wifi 是引出建议的原因。题面 bring 应接适合携带的物品，并保留复数。",
+    "second": "So it's best to bring some books for them."
+  },
+  {
+    "id": "C21-T3-L-S1-Q07",
+    "skill": "locate",
+    "quote": "The kennels on board are OK",
+    "reason": "船上已有较大的犬舍，仍需主人提供一条毯子。题面把主动结构 need to provide 换成被动的 is required。",
+    "trap": "犬舍是已有设施。a 后取具体要自备的单数物品。",
+    "second": "you just need to provide a blanket"
+  },
+  {
+    "id": "C21-T3-L-S1-Q08",
+    "skill": "paraphrase",
+    "quote": "in the morning keeping a lookout for dolphins - we saw loads",
+    "reason": "在早晨留意海豚，对应题面 Try to see。Paul 还说见到许多只，答案应保留 dolphins 的复数词尾。",
+    "trap": "夜晚是孩子喜欢在海上的时段，早晨才是观察动物的时间。"
+  },
+  {
+    "id": "C21-T3-L-S1-Q09",
+    "skill": "detail",
+    "quote": "Drum Castle.",
+    "reason": "提前数小时到港后，他们改去参观城堡。来电者追问是否和乐器鼓拼法相同，Paul 予以肯定，因此填 Drum。",
+    "trap": "Castle 已给出。遇到生疏地名，可利用说话人补充的熟词拼写线索。",
+    "second": "Is that spelt like the instrument?"
+  },
+  {
+    "id": "C21-T3-L-S1-Q10",
+    "skill": "scope",
+    "quote": "It's only got a coffee shop - no restaurant.",
+    "reason": "城堡内只有咖啡店，真正推荐的餐馆位于附近村子。one 回指 restaurant，Italian 说明餐馆的菜系。",
+    "trap": "店名还得回去查，录音没有当场给出。空格应写已确定的类型。",
+    "second": "found an Italian one in a village nearby"
+  },
+  {
+    "id": "C21-T3-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "seeing food prepared in front of them",
+    "reason": "顾客喜欢看食物在眼前烹制，还强调并非直接从冰柜取出。两条线索共同对应 C 的现场新鲜制作。",
+    "trap": "制作地点和原料产地不同，现场做不能推出食材来自本地。",
+    "second": "hasn't come straight out of a freezer"
+  },
+  {
+    "id": "C21-T3-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "What you get with street food on the other hand is something different.",
+    "reason": "讲者把随处相同的快餐与别处买不到的街头食品对照。人们喜欢这种独特体验，对应 E 所说的新奇食物。",
+    "trap": "便宜、容易找到描述的是快餐。听到 on the other hand 后重新确定被描述对象。",
+    "second": "trying something they can't get anywhere else"
+  },
+  {
+    "id": "C21-T3-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "Food markets, on the other hand, are great",
+    "reason": "美食市场的顾客本来就对吃感兴趣，还会给出有价值的反馈，适合新经营者了解产品反响，故选 B。",
+    "trap": "音乐节看似适合起步，后面却有高额摊位费和竞争激烈两点保留意见。",
+    "second": "customers are always really interested in food and give great feedback"
+  },
+  {
+    "id": "C21-T3-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "if you can get a spot in your local park - fantastic",
+    "reason": "讲者明确称赞能在附近公园占到摊位的机会，理由是环境轻松且有大量潜在顾客经过，对应 E。",
+    "trap": "聚会业务要等站稳脚跟以后，婚礼更要求经验。题干特别限定新手。",
+    "second": "Usually very relaxed but with lots of customers passing by."
+  },
+  {
+    "id": "C21-T3-L-S2-Q15",
+    "skill": "distractor",
+    "quote": "I'd try to get things like hobs and fridges second hand",
+    "reason": "起步时讲者建议尽量买二手设备，生意做起来再升级，故选 B。高品质设备属于带有条件的后续计划。",
+    "trap": "租赁虽被列为另一种选择，接着却说最后反而花得更多。",
+    "second": "You can replace them with better quality stuff if your business takes off."
+  },
+  {
+    "id": "C21-T3-L-S2-Q16",
+    "skill": "logic",
+    "quote": "how you're going to serve it",
+    "reason": "用盘还是袋、要不要配叉子，都是呈现和供应方式的例子。讲者强调必须方便食用且好看，对应 C。",
+    "trap": "提及同类商品和过敏情况只是预设听众已想过的事，But 后才是特别提醒。",
+    "second": "It's got to be easy to eat and look attractive"
+  },
+  {
+    "id": "C21-T3-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "working til midnight in the restaurant all week",
+    "reason": "平时在餐馆工作到午夜，休息日又开餐车去市场。几乎没有私人时间，这正是 F 所说的总工时过长。",
+    "trap": "这一项说的是经营者整周的时间负担，别选每份食物制作耗时。",
+    "second": "took their food truck to markets on their days off"
+  },
+  {
+    "id": "C21-T3-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "the price of fish - essential for some of their dishes - was so high",
+    "reason": "主料鱼价很高，又难把成本转嫁给顾客，导致利润低。问题归到食材太贵，选 A。",
+    "trap": "后来增加素食是应对措施。先听清 because 后的经营困难，再与解决办法分开。",
+    "second": "hard to charge customers a lot more for those dishes"
+  },
+  {
+    "id": "C21-T3-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "making salads to order from their van",
+    "reason": "沙拉现点现做，部分菜又复杂，顾客排队超过十五分钟而失去耐性。B 把这一结果追溯到备餐费时。",
+    "trap": "这里的时间单位是每批顾客等餐的分钟数，与前一家通宵工作的工时不同。",
+    "second": "people standing in a long queue for more than 15 minutes"
+  },
+  {
+    "id": "C21-T3-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "they'd need a special licence",
+    "reason": "海滩附近需要单独办理特别许可，手续复杂到店主最终放弃。licence 与 D 中的 permit 同义。",
+    "trap": "该地点没有其他同类餐车，恰好排除竞争者。市场和节庆适用不同规定。",
+    "second": "It was a complicated process and in the end they gave up."
+  },
+  {
+    "id": "C21-T3-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "most people use these terms interchangeably",
+    "reason": "许多人把这两个词互换使用，体现 B 所说的误以为同义。两人进一步解释环境影响和工人、动物待遇的侧重有别。",
+    "trap": "题目问大众怎样使用词语。两名学生自己分得清，并不妨碍他们指出大众的误解。",
+    "second": "the difference is quite distinct when you think about it"
+  },
+  {
+    "id": "C21-T3-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "They're often deliberately vague, I think",
+    "reason": "公司用这些词描述商品时常故意说得含糊，制作信息也不充分。vague 与 D 的 imprecisely 表达相同评价。",
+    "trap": "批评表述不精确不等于主张标签禁用。另一个术语还被评价为没什么实际意义。",
+    "second": "don't provide enough information about how their products are made"
+  },
+  {
+    "id": "C21-T3-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "I wasn't convinced by the argument that wool production is sustainable because it doesn't use many chemicals",
+    "reason": "男生不接受羊毛生产很少用化学品的说法，并列举养羊时使用的多类药剂，女生回应有道理。D 正是被质疑的主张。",
+    "trap": "题干含 disagree，选被反驳的原说法。耐用和可回收反而被当成优点。",
+    "second": "what about all the fungicides and insecticides used in sheep farming?"
+  },
+  {
+    "id": "C21-T3-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "couldn't find any evidence for the claim about sheep farming being better for the environment than cattle farming",
+    "reason": "女生找不到养羊比养牛更环保的证据，男生也说两者影响都不好。所以 E 所说的绵羊造成的环境损害更小，正是被质疑的观点。",
+    "trap": "后面谈的是在什么条件下认可剪羊毛，并未否定羊通常能得到良好照顾。",
+    "second": "No - they're both really bad."
+  },
+  {
+    "id": "C21-T3-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "Over 99% of dissolving agents used in the manufacturing process are used again.",
+    "reason": "制备莱赛尔时，超过百分之九十九的溶剂可再次使用。dissolving agents 属于生产化学品，used again 对应 G。",
+    "trap": "数字描述溶剂回用比例，没有比较燃料消耗。注意百分比后 of 的宾语。"
+  },
+  {
+    "id": "C21-T3-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "so many reports of pollution caused by the manufacturing process",
+    "reason": "铜氨纤维的生产有多起污染报道，与他们研究的其他替代面料相比表现最差，B 概括了这项组内比较。",
+    "trap": "原料虽来自棉业副产品，评价却转向加工污染。不要只根据原料推断环保性。",
+    "second": "It doesn't compare favourably with all the other sustainable fabrics we've looked at"
+  },
+  {
+    "id": "C21-T3-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "only organic bamboo that's truly sustainable",
+    "reason": "两人强调只有满足有机等条件，竹纤维才真正可持续，因为许多竹料的加工要大量使用化学品。F 保留了这一条件。",
+    "trap": "only 限定范围，不能把有条件成立扩大成所有来源都完全可持续。",
+    "second": "the manufacturing process for a significant proportion of bamboo is chemically quite intensive"
+  },
+  {
+    "id": "C21-T3-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "manufacturing causes 50 percent fewer emissions and takes up half as much energy as conventional fabrics",
+    "reason": "生产所耗能源约为传统面料的一半。题目用 fuel efficient 概括生产中的节能特点，对应 A。",
+    "trap": "下文还说能节省生产成本，方向与 C 的成本高相反。"
+  },
+  {
+    "id": "C21-T3-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "the cork trees it comes from are renewable",
+    "reason": "软木来源树种可再生，讲者还认为采收对树有益，概括为使用这一来源没有不利之处，因此选 H。",
+    "trap": "本题看来源是否可持续。产品自身还能回收，不等于生产溶剂可重复使用。",
+    "second": "There are no downsides to using this source at all."
+  },
+  {
+    "id": "C21-T3-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "clothes made from hemp protect the wearer from the sun and it's also antibacterial?",
+    "reason": "对话提到这种纤维制成的衣服可帮助防晒，还具有抗菌特性。选项 D 把两项用途归为额外的健康益处。",
+    "trap": "难种植是解释它不常见的猜测，无法由此确定生产成本高。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "they may bring a disease with them",
+    "reason": "外来物种可能带来当地物种从未接触过的疾病。题干把 bring 换成 introduces，又把从未遇见压缩为 new。",
+    "trap": "后面灰松鼠的具体例子才问病毒。此处在定义部分，要提取一般性名词。",
+    "second": "native species have never faced before"
+  },
+  {
+    "id": "C21-T3-L-S4-Q32",
+    "skill": "paraphrase",
+    "quote": "one of the biggest causes of damage in an ecosystem",
+    "reason": "一个生态系统的存续可能受到危险。its 回指 ecosystem，putting at risk 改写为 threatens，加 entire 强调整体。",
+    "trap": "an 后的 entire 已给出，填单数系统名称。不要复用上句作为受害者的本地物种。",
+    "second": "actually putting its survival at risk"
+  },
+  {
+    "id": "C21-T3-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "people who've been on holiday in another country come back",
+    "reason": "人们出国度假后，可能无意中把种子带回。题面将 been on holiday 和 come back 缩成度假归来，填 holiday。",
+    "trap": "衣服、鞋子说明种子附着在哪里。空格问人们结束什么活动后回来。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q34",
+    "skill": "form",
+    "quote": "to use them to control pests on farms, or to be pets",
+    "reason": "人为引入的两个目的并列，前一个是农场防治害物，另一个是让动物成为宠物。题干 as 后保留原文的复数名词。",
+    "trap": "pests 和 pets 只差一个辅音。前者是要控制的对象，后者才是第二种用途。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q35",
+    "skill": "paraphrase",
+    "quote": "beetles responsible for destroying crops of sugar on many of the plantations",
+    "reason": "题面先概括甲虫破坏作物，再将作物名提前修饰 plantations。原话 crops of 后的 sugar 说明种植园所产的作物类型。",
+    "trap": "甲虫是原有害虫，蟾蜍是后来引入的物种。两者都不是种植园的作物。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q36",
+    "skill": "logic",
+    "quote": "they block out so much light that native wild flowers can't grow beneath them",
+    "reason": "杜鹃花丛遮住大量光线，导致下方的本地野花无法生长。block out 在笔记中改成阻止光线到达本地植物。",
+    "trap": "按因果区分被挡住的东西和受影响的物种。空格应放在 prevent 之后。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q37",
+    "skill": "locate",
+    "quote": "grey squirrels carry a type of virus that is deadly to the red squirrels",
+    "reason": "灰松鼠除了争夺食物，还携带一种对红松鼠致命的病毒。deadly 对应题干 kills，a type of 后面的核心名词可直接填入。",
+    "trap": "先前定义中出现的 disease 更宽泛。定位到灰松鼠这段再取具体词。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q38",
+    "skill": "form",
+    "quote": "learning about the behaviour of new species coming into the country",
+    "reason": "控制入侵物种的第一步是了解其行为，随后用 this 把监测与前句相连。空格和影响并列，写行为这个名词。",
+    "trap": "impact 已经印在后半句。英式 behaviour 和美式 behavior 拼写均可。",
+    "second": "Monitoring is an important part of this"
+  },
+  {
+    "id": "C21-T3-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "One effective way to keep track of invasive species is to create a database for the whole country.",
+    "reason": "建立覆盖全国的数据库有助追踪入侵物种。题面把 for the whole country 提前压缩为 national，后面保留数据库名称。",
+    "trap": "各机构共享 information 是建成后的作用，题干 setting up 问建立的设施。"
+  },
+  {
+    "id": "C21-T3-L-S4-Q40",
+    "skill": "form",
+    "quote": "They should be encouraged to photograph harmful species",
+    "reason": "公众先拍下发现的有害物种以便辨认，再报告观察地点和时间。空格与 report 并列，photograph 在这里作动词。",
+    "trap": "题目限一词，不能写 take photos。后面的否定提醒只涉及触碰或破坏。",
+    "second": "then to report when and where these were observed"
+  }
+]

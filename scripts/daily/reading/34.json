@@ -1,0 +1,126 @@
+{
+  "title": "Shade on the way home",
+  "format": "Academic Reading",
+  "intro": "This fictional planning exercise considers how a city might allocate a limited number of shade structures during summer.",
+  "paragraphs": [
+    "A map of the hottest surfaces in a city can be a persuasive document. In a plan prepared for the district of Eastbank, a long strip of dark red followed an abandoned railway yard. At a public meeting, several residents pointed out that the yard was fenced off. The nearest pedestrian route was a narrow pavement on the other side of a row of warehouses.",
+    "The planning office had been given funds for twelve temporary canopies. Its original brief was to locate them where they would provide the greatest reduction in exposure to direct sunshine for people on foot. The surface map, compiled from images taken at midday, offered only a partial answer to that question.",
+    "A second map was produced with the assistance of school pupils, who traced their usual routes home on transparent sheets. When the sheets were laid over one another, a cluster of lines converged on a crossing beside a sports ground. The crossing looked unremarkable on the original map because it lay in the shadow of a tall building at noon.",
+    "By half past three the shadow had moved across the road. Pupils waiting to cross stood in direct sunshine, sometimes for two complete cycles of the traffic lights. A few metres further along, a shop awning already provided shade over an equally busy section of pavement where pedestrians rarely stopped.",
+    "Staff began recording both the number of people passing each proposed site and their average waiting time. Multiplying the two quantities produced an estimate of the total minutes of stationary exposure during a particular period. The crossing rose to the top of the list for the afternoon installation programme.",
+    "The estimate had one conspicuous weakness. A street so uncomfortable that people made a lengthy detour to avoid it would score poorly. For the final two canopy sites, the planners invited residents to mark routes they would like to take if conditions improved. These additions to the map were drawn in a different colour, preserving the distinction between observed journeys and possible future ones."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes how a lack of users might conceal a strong case for intervention?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "一条街可能因太难走而被绕开，按现有使用人数排序反而会排得很低。低人流可能恰好说明需要改善。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph identifies a physical restriction that makes a prominent feature of a map less relevant to pedestrians?",
+      "answers": [
+        "A"
+      ],
+      "proof": 0,
+      "why": "地图最显眼的红色区域是围起来的废弃铁路用地，行人无法进入，实际步行路线在仓库另一侧。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Pupils marked their journeys on ____ which could be placed on top of one another.",
+      "answers": [
+        "transparent sheets",
+        "sheets"
+      ],
+      "proof": 2,
+      "why": "laid over one another 对应 placed on top of one another。路线画在可叠放的透明薄片上。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Some pupils had to wait through two full cycles of the ____.",
+      "answers": [
+        "traffic lights"
+      ],
+      "proof": 3,
+      "why": "full cycles 对应 complete cycles，题目问的是控制过街等待时间的设施 traffic lights。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The new calculation took account of the length of time people remained in one place.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 4,
+      "why": "估算将经过人数乘以平均等待时间，因而纳入了人停在原地的时长。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Most of the suggested future routes were shorter than the journeys residents currently made.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 5,
+      "why": "文中举了绕路的例子，但没有统计多数备选路线是否更短，不能从一个可能性推到多数。"
+    }
+  ]
+}

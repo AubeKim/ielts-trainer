@@ -1,0 +1,139 @@
+{
+  "title": "What comes back on the tray?",
+  "format": "Part 4 · Lecture",
+  "intro": "A lecturer describes an investigation into the food left uneaten in two college dining halls.",
+  "segments": [
+    {
+      "voice": "L",
+      "text": "An empty kitchen bin might suggest that a dining hall has solved its waste problem."
+    },
+    {
+      "voice": "L",
+      "text": "That impression can change quite dramatically if you follow the trays as far as the washing area."
+    },
+    {
+      "voice": "L",
+      "text": "In our college study, that's where we installed a pair of scales to weigh what came back."
+    },
+    {
+      "voice": "L",
+      "text": "We chose two halls with identical menus. The buildings themselves differed considerably in size."
+    },
+    {
+      "voice": "L",
+      "text": "To make a fair comparison, we calculated the weight discarded per meal served."
+    },
+    {
+      "voice": "L",
+      "text": "For the first week, our assistants simply recorded the total for each sitting."
+    },
+    {
+      "voice": "L",
+      "text": "We then sorted the leftovers and discovered that bread accounted for the largest share by weight."
+    },
+    {
+      "voice": "L",
+      "text": "Fruit looked more prominent in the bins, but most of what we could see was peel."
+    },
+    {
+      "voice": "L",
+      "text": "At both halls a roll was automatically placed on every tray, including those of people buying sandwiches."
+    },
+    {
+      "voice": "L",
+      "text": "We wondered what would happen if taking a roll became a separate decision."
+    },
+    {
+      "voice": "L",
+      "text": "In one hall we moved the basket to a shelf just beyond the till."
+    },
+    {
+      "voice": "L",
+      "text": "A notice explained that rolls were still free and diners could take as many as they wanted."
+    },
+    {
+      "voice": "L",
+      "text": "Waste fell sharply there, although the longer queue at the till concerned the manager."
+    },
+    {
+      "voice": "L",
+      "text": "It turned out that people were stopping to read the notice while trying to pay."
+    },
+    {
+      "voice": "L",
+      "text": "Eventually we put the message on the menu at the entrance, where people had time to consider it."
+    },
+    {
+      "voice": "L",
+      "text": "Our next step is to repeat the experiment during exams, when patterns of demand may change."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Equipment fitted near the washing area included a pair of ____.",
+      "answers": [
+        "scales"
+      ],
+      "proof": 2,
+      "why": "称量餐盘里剩下的食物用的是秤。英语中这里用复数形式。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The two halls were selected because they had the same ____.",
+      "answers": [
+        "menus"
+      ],
+      "proof": 3,
+      "why": "两栋楼面积差别很大，研究者控制的是菜单这一变量。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The largest contribution to waste by weight came from ____.",
+      "answers": [
+        "bread"
+      ],
+      "proof": 6,
+      "why": "果皮在视觉上很显眼，按重量统计时面包占比最高。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The basket was transferred to a ____ on the far side of the till.",
+      "answers": [
+        "shelf"
+      ],
+      "proof": 10,
+      "why": "题目问篮子放在什么上面。收银台只用来说明架子的位置。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "One disadvantage of the change was a longer ____ at the point of payment.",
+      "answers": [
+        "queue"
+      ],
+      "proof": 12,
+      "why": "经理担心的是收银处排队变长。后面才解释原因。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The researchers plan another trial during ____.",
+      "answers": [
+        "exams"
+      ],
+      "proof": 15,
+      "why": "最后一句的下一步计划对应考试期间的重复试验，注意复数。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

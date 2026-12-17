@@ -1,0 +1,123 @@
+{
+  "title": "What happens in the interval?",
+  "format": "Academic Reading",
+  "intro": "A hypothetical learning experiment examines two explanations for a difference in performance after a break.",
+  "paragraphs": [
+    "A tutor teaching a group of adults to recognise unfamiliar symbols notices that some students improve between the end of one lesson and the beginning of the next. The improvement is especially striking on pairs of symbols that differ only in the position of a short horizontal stroke. The tutor wonders whether a period away from the task has helped the distinction become more firmly established.",
+    "A simpler possibility occurs to a colleague. By the end of a long lesson, students may have become tired of examining nearly identical shapes. Returning the following day, they may merely be able to demonstrate knowledge they already possessed. The two accounts make similar predictions about performance immediately after a break.",
+    "To investigate, the tutors prepare two sets of symbols of comparable difficulty. Each participant practises one set in a continuous session and the other in two shorter sessions separated by a quiet interval. Total practice time is identical. Half the participants encounter the divided schedule first, and the remainder begin with the continuous schedule.",
+    "At the end of each schedule, participants identify the symbols they have studied. Accuracy is higher after the divided sessions. The tutors then give everyone the same lengthy rest before a further test, this time using fresh examples drawn in a slightly different style. The advantage associated with the divided sessions is still detectable, although it has diminished.",
+    "The second result makes it difficult to attribute the entire advantage to tiredness at the moment of testing. It also indicates that the distinction learnt during practice can be applied to examples whose exact appearance is unfamiliar. Neither finding establishes what participants actually did during the quiet interval.",
+    "In interviews several participants mention silently describing the two most confusing symbols to themselves. Others say they deliberately turned their thoughts to the journey home. The tutors plan to repeat the comparison with prescribed activities during the interval. Until then, they prefer to reserve judgement about whether a period free of any mental work on the symbols would have produced the same effect."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The tutor noticed particularly marked progress with symbols distinguished by a minor difference in the location of a line.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 0,
+      "why": "短横的所在位置是两种符号唯一的差异，especially striking 对应 particularly marked。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Participants following the divided schedule spent more time practising the symbols in total.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "Total practice time is identical 表明总练习时长相同，变化的是时间分配。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The order in which the two schedules were experienced was determined by a random draw.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "文中说明各有一半的人先做不同安排，却没说明用抽签或随机方法分组。人数均衡不能证明随机。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "What feature of the further test made it possible to investigate transfer of learning?",
+      "answers": [
+        "B"
+      ],
+      "proof": 3,
+      "why": "第二次测试换用了画法略有不同的新样例，借此检验能否把学到的区别应用到陌生外观上。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The tutors reduced the number of symbols in the two sets."
+        },
+        {
+          "key": "B",
+          "text": "The symbols were presented in a style that differed from the practice material."
+        },
+        {
+          "key": "C",
+          "text": "Participants were asked to describe their own performance in words."
+        },
+        {
+          "key": "D",
+          "text": "The length of the rest depended on each participant’s earlier score."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What interpretation of the results do the tutors regard as increasingly difficult to sustain?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "受到质疑的是 entirely 这一绝对归因。充分休息后仍有差异，不能把全部优势都归因于测试时的疲劳。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The difference between schedules may include a temporary component."
+        },
+        {
+          "key": "B",
+          "text": "Learners can apply a distinction to previously unseen examples."
+        },
+        {
+          "key": "C",
+          "text": "Some participants may have thought about the symbols during the interval."
+        },
+        {
+          "key": "D",
+          "text": "The entire advantage arose from differences in fatigue when participants were tested."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why will the tutors specify what participants should do in the interval next time?",
+      "answers": [
+        "A"
+      ],
+      "proof": 5,
+      "why": "有些人在心里描述符号，相当于继续复习。统一安排间隔中的活动，有助于分离停练和默练的作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To separate a pause in formal practice from continued mental rehearsal"
+        },
+        {
+          "key": "B",
+          "text": "To identify which symbols are easiest to describe aloud"
+        },
+        {
+          "key": "C",
+          "text": "To give slower learners additional time to complete the test"
+        },
+        {
+          "key": "D",
+          "text": "To find out whether journeys home affect attendance at the next lesson"
+        }
+      ]
+    }
+  ]
+}

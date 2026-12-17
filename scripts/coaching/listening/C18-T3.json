@@ -1,0 +1,310 @@
+[
+  {
+    "id": "C18-T3-L-S1-Q01",
+    "skill": "detail",
+    "quote": "It's 52 Marrowfield Street.",
+    "reason": "地址栏已给门牌和 Street。工作人员把街名拆成字母复核，double R 要展开，前半是 MARROW，后半是 FIELD。",
+    "trap": "把两部分连成一个词，检查 r 有两个、field 中 i 在 e 前。",
+    "second": "Is that M-A double R-O-W-F-I-E-L-D?"
+  },
+  {
+    "id": "C18-T3-L-S1-Q02",
+    "skill": "distractor",
+    "quote": "I usually do that, but this time",
+    "reason": "Dan 平时会在网上查询，这次却是与一位亲戚交谈时得知俱乐部。this time 将答案限定为本次信息来源。",
+    "trap": "亲戚参加的是另一家俱乐部。题面 a 后面填介绍人身份，不写网站。",
+    "second": "I was talking to a relative the other day and he suggested it."
+  },
+  {
+    "id": "C18-T3-L-S1-Q03",
+    "skill": "form",
+    "quote": "I also like to socialise with other photographers.",
+    "reason": "参赛是第一项目的，also 后补充还喜欢和其他摄影者交往。空格前的 to 要接动词原形 socialise。",
+    "trap": "不能只写表示人的 photographers。英式 socialise 和美式 socialize 都接受。"
+  },
+  {
+    "id": "C18-T3-L-S1-Q04",
+    "skill": "distractor",
+    "quote": "It's £30 a year for full membership",
+    "reason": "工作人员先列出两种会籍，Dan 用 go for 明确选了三十英镑的正式会员。题面已经给出 membership，只缺 full。",
+    "trap": "二十英镑对应 associate，且不能在会上投票。用题干所给价格复核。",
+    "second": "I think I'll go for the full membership, then."
+  },
+  {
+    "id": "C18-T3-L-S1-Q05",
+    "skill": "locate",
+    "quote": "Well, the theme was entitled 'Domestic Life'.",
+    "reason": "entitled 后是第一场比赛完整名称。对方用家庭场景再次解释，两词 Domestic Life 与说明栏的 home 对应。",
+    "trap": "全家围桌吃饭是 Dan 选择的具体画面。题目第一列问比赛标题，别写作品内容。",
+    "second": "so it had to be something related to the home?"
+  },
+  {
+    "id": "C18-T3-L-S1-Q06",
+    "skill": "scope",
+    "quote": "The instructions were to capture the clouds as well",
+    "reason": "日落题材除夕阳和蓝天之外，还明确要求拍进云朵。as well 和 couldn't just 强调额外的必备元素。",
+    "trap": "粉色和紫色是云层能呈现的颜色。some 后保留原文的 clouds 复数。",
+    "second": "it couldn't just be blue sky and a setting sun"
+  },
+  {
+    "id": "C18-T3-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "I should have waited a bit longer to get the shot.",
+    "reason": "评委说应该多等一会儿再拍，对方概括为时机不对，Dan 也确认按快门太早。题面 The 和 was 之间填 timing。",
+    "trap": "第一场评价构图，这一场评价拍摄时刻。按表格横行对齐不同反馈。",
+    "second": "So the timing wasn't right."
+  },
+  {
+    "id": "C18-T3-L-S1-Q08",
+    "skill": "locate",
+    "quote": "the third competition I entered was called 'Animal Magic'",
+    "reason": "听到 third competition 就进入最后一行，was called 后面两个词构成正式标题 Animal Magic。",
+    "trap": "fox 是后来拍到的具体动物。别把参赛作品和比赛名称混为一项。"
+  },
+  {
+    "id": "C18-T3-L-S1-Q09",
+    "skill": "form",
+    "quote": "because animals move all the time",
+    "reason": "对方先说动物一直在动，Dan 回应这恰是画面需要呈现的内容。原来的动词 move 在确认句里变成名词 movement。",
+    "trap": "画面要求与拍了多少张无关。限两词，可写 movement 或 animal movement。",
+    "second": "there had to be some movement in the scene"
+  },
+  {
+    "id": "C18-T3-L-S1-Q10",
+    "skill": "pairs",
+    "quote": "I took it at night",
+    "reason": "夜里拍的狐狸照片，Dan 自己就怀疑偏暗，which is what I was told 又确认评委反馈相同。too 后填 dark。",
+    "trap": "night 是拍摄时间，题目问照片的问题。不要照抄 a bit，题干已有程度副词。",
+    "second": "I suspected that it was a bit dark, which is what I was told."
+  },
+  {
+    "id": "C18-T3-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "The other thing to avoid is mushrooms growing beside busy roads",
+    "reason": "题目要求识别 Dan 明确提出的警示。the other thing to avoid 引出繁忙道路旁这一地点，等同选项 B 中的 near busy roads。",
+    "trap": "后面说商店里的蘑菇可能已不够新鲜，只是在比较品质，不能作为另一个采摘警示。"
+  },
+  {
+    "id": "C18-T3-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "you should never consume mushrooms picked by friends or neighbours",
+    "reason": "Dan 谈安全时明确说不要食用由朋友或邻居采来的蘑菇，C 将这种来源概括为他人给自己的蘑菇。",
+    "trap": "听清 picked by 后面是谁。这里强调来源，没有提到边采边吃或一次只采一种。",
+    "second": "it's easy for people to get confused"
+  },
+  {
+    "id": "C18-T3-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "just because deer or squirrels eat a particular mushroom doesn't mean that you can",
+    "reason": "讲者用 just because ... doesn't mean 否定从动物取食推断人也可食用。B 用 may be unsafe 保留这种不确定性。",
+    "trap": "不要漏听 doesn't。题目考查讲话中的逻辑关系，不能据动物行为判断可食性。"
+  },
+  {
+    "id": "C18-T3-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "this is completely untrue. Some edible mushrooms are bright red, for example",
+    "reason": "Dan 先否定只有浅色或暗淡的才可能食用，接着又用鲜红色举例。选项 D 的 can 表示存在可能，符合这个反例的范围。",
+    "trap": "can 没有断言所有鲜艳的都能吃。这里只考讲者措辞，不能凭颜色判断能否食用。"
+  },
+  {
+    "id": "C18-T3-L-S2-Q15",
+    "skill": "scope",
+    "quote": "you need to be there first thing in the morning",
+    "reason": "讲者谈公园时强调 first thing in the morning，还用竞争者多解释原因。选项 C 把这句时间要求概括为早到。",
+    "trap": "林地只是可能的环境之一，鹿则用于说明竞争，不能把名词出现当成具体建议。",
+    "second": "there's likely be a lot of competition"
+  },
+  {
+    "id": "C18-T3-L-S2-Q16",
+    "skill": "distractor",
+    "quote": "I wouldn't recommend going alone or relying on photos in a book",
+    "reason": "针对初学者，Dan 否定独自前往或只依赖书中照片，随后明确提出由专家带领的小组。B 保留结伴学习的做法。",
+    "trap": "他称赞过一些手机应用，但接着指出可能没有好信号。要跟到 you should 引出的建议。",
+    "second": "If possible, you should go with a group led by an expert"
+  },
+  {
+    "id": "C18-T3-L-S2-Q17",
+    "skill": "scope",
+    "quote": "You should never pick all the mushrooms in one area",
+    "reason": "保护自然这部分有两次数量限定，不能全部采走，数量只需满足自身需要。选项 B 的 limited amount 与之对应。",
+    "trap": "别踩到幼小蘑菇并不等于只采成熟蘑菇，保护特定物种也不等于回避整片区域。",
+    "second": "collect only enough for your own needs"
+  },
+  {
+    "id": "C18-T3-L-S2-Q18",
+    "skill": "logic",
+    "quote": "the biggest problem is that so many new houses have been built in this area",
+    "reason": "讲者用 biggest problem 强调当地新增住宅很多，继而描述用水增加、栖息地遭破坏，符合 C 的建设活动增多。",
+    "trap": "餐馆兴趣增加出现在 but 之前。更多水被取用也不能改写成当地降雨减少。",
+    "second": "mushroom habitats have been destroyed"
+  },
+  {
+    "id": "C18-T3-L-S2-Q19",
+    "skill": "scope",
+    "quote": "as soon as you get home, put them in the fridge",
+    "reason": "根据 Dan 在录音里的说法，回家后放进冰箱，时间表述为 a couple of days。A 同时匹配他说的地点和时长。",
+    "trap": "棕色纸袋出现在收集阶段，不能据此选暗室存放。这里只核对讲话内容。",
+    "second": "They'll be fine for a couple of days"
+  },
+  {
+    "id": "C18-T3-L-S2-Q20",
+    "skill": "paraphrase",
+    "quote": "Be adventurous! They're great in so many dishes - stir fries, risottos, pasta.",
+    "reason": "Dan 在 Be adventurous 后列举多种菜式，用具体例子展开了尝试不同食谱的意思。因此 A 最能概括他在此处的话。",
+    "trap": "后面关于起初食用量的提醒没有谈烹饪时长。选项 C 偷换了数量和时间。"
+  },
+  {
+    "id": "C18-T3-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "ultimately, they didn't achieve anything",
+    "reason": "一人直接说抗议者最终没有达到目的，另一人表示同意。didn't achieve anything 与 A 所说的行动没有成效同义。",
+    "trap": "他们担心工作消失，但后面说工业化创造更多职位。不能把忧虑当成后来得到证实。",
+    "second": "industrialisation created more jobs than it destroyed"
+  },
+  {
+    "id": "C18-T3-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "I can see why the Luddites felt so threatened.",
+    "reason": "男生表示能理解他们当年的威胁感，女生也说换作自己会有同样感受。这种设身处地的回应支持 E。",
+    "trap": "理解当时的心情与认为抗议手段有效是两个判断，两题的评价并不矛盾。",
+    "second": "I'm sure I would have felt the same."
+  },
+  {
+    "id": "C18-T3-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "what about lower unemployment? I'm not so sure about that",
+    "reason": "女生对失业率降低没把握，男生只承认长期可能，认为可预见的未来不会实现。因此 B 属于被质疑的预测。",
+    "trap": "perhaps 后还有时间限制，不能只听到肯定可能性就忽略 but 后的保留。",
+    "second": "Perhaps in the long term - but not in the foreseeable future."
+  },
+  {
+    "id": "C18-T3-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "I can't see how people are about to have more leisure time",
+    "reason": "更多闲暇隐含工时缩短，男生却用人们工作时间更长来质疑，女生认同。因此 D 是双方存疑的另一项预测。",
+    "trap": "关键词 leisure 与 working hours 指时间分配的相反两面。先把它们统一成同一种比较。",
+    "second": "people are spending longer than ever at work"
+  },
+  {
+    "id": "C18-T3-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "there are more of them than ever",
+    "reason": "会计人数比以往更多，同时工作效率显著提高。G 把这两个比较分别改写为就业人数和生产率的增长。",
+    "trap": "开头“技术会让他们失业”由 You might think 引出，but in fact 后才是实际情况。",
+    "second": "They're still really in demand and have become far more efficient."
+  },
+  {
+    "id": "C18-T3-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "demand for hairdressing would have gone up so much",
+    "reason": "理发服务需求大涨，女生解释说收入能力提高使人们能花更多钱购买个人服务。E 把收入增加和行业岗位增长联系起来。",
+    "trap": "每位理发师对应的人数变少，意味着同等人口有更多理发师，别把比例方向读反。",
+    "second": "people's earning power has gone up so they can afford to spend more on personal services like that"
+  },
+  {
+    "id": "C18-T3-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "secretaries doing dictation and typing",
+    "reason": "以前秘书常做听写打字，和如今更有责任、更高地位的工作相比显得乏味。由这一对照可推出如今工作更有趣，选 B。",
+    "trap": "现在很多毕业生进入该行业，不能推出未来任职资格一定提高。",
+    "second": "Really boring compared to these days, when they're given much more responsibility and higher status."
+  },
+  {
+    "id": "C18-T3-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "the 1871 census showed that roughly 25% of the population worked on the land",
+    "reason": "历史普查里约四分之一人口务农，现在比例已不到百分之零点二。两人强调农业从业比重大幅下降，对应 C。",
+    "trap": "超过一半只是男生原先猜想，比较时用实际普查结果和现状。",
+    "second": "Now it's less than 0.2%."
+  },
+  {
+    "id": "C18-T3-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "But now of course this sector will see huge growth.",
+    "reason": "谈照护岗位时，男生预测该领域会大幅增长，女生补充目前需求就难以满足。F 与未来服务需求明显增加吻合。",
+    "trap": "十九世纪几乎没有这类岗位是背景。区分 will see 的预测与已经发生的变化。",
+    "second": "it's hard enough to meet current demand"
+  },
+  {
+    "id": "C18-T3-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "The future looks quite bleak for bank clerks.",
+    "reason": "双方认为银行柜员前景黯淡，技术可能让他们现在承担的大量工作变得多余。这意味着岗位面临风险，符合 A。",
+    "trap": "自动柜员机出现后人数已下降，但这里还特别预测未来会怎样。别只匹配过去的降幅。",
+    "second": "technology will certainly make most of the jobs they do now redundant"
+  },
+  {
+    "id": "C18-T3-L-S4-Q31",
+    "skill": "form",
+    "quote": "we'd need to have a set of legal measures",
+    "reason": "讲者将法律措施与技术系统并列，笔记把两者压缩为共同修饰 ways 的两个形容词。与 legal 并列应取 technical。",
+    "trap": "不要写 technology。空格后已有复数名词，先用并列结构核对词性。",
+    "second": "we'd also have to develop the technical systems"
+  },
+  {
+    "id": "C18-T3-L-S4-Q32",
+    "skill": "logic",
+    "quote": "satellites are relatively cheap these days",
+    "reason": "卫星比过去更便宜，更多人能承担相关开销，所以数量增加。题干 quite 对应 relatively，填价格方面的形容词。",
+    "trap": "widespread 是价格变化带来的结果。题目要求填原因，不是再写数量多。",
+    "second": "more people can afford to put them into space"
+  },
+  {
+    "id": "C18-T3-L-S4-Q33",
+    "skill": "form",
+    "quote": "whole constellations, consisting of thousands of them designed to work together",
+    "reason": "讲者将单颗卫星与整组星座对照，consisting of 对应 made up of。空后已有 of，写不确指数目的复数 thousands。",
+    "trap": "thousands of 中 s 不能省。后面提到每小时数千公里属于速度，与星座规模无关。"
+  },
+  {
+    "id": "C18-T3-L-S4-Q34",
+    "skill": "form",
+    "quote": "doesn't have to send back any information to Earth to allow its identification",
+    "reason": "transmit 对应原文 send back，help with 对应 allow。their 后要填表示身份识别的名词 identification。",
+    "trap": "下句谈追踪，先在当前句听清 allow 后的目的。不能用动词 identify 接物主代词。"
+  },
+  {
+    "id": "C18-T3-L-S4-Q35",
+    "skill": "paraphrase",
+    "quote": "we don't have anything like enough proper ways of tracking them",
+    "reason": "讲者说现有追踪途径远不够，题干改成 systems 很少。of tracking them 在题面换成 for tracking satellites。",
+    "trap": "上一空强调辨认身份，这一空强调持续追踪。for 后填写 ing 形式。"
+  },
+  {
+    "id": "C18-T3-L-S4-Q36",
+    "skill": "form",
+    "quote": "a satellite may be designed for military purposes",
+    "reason": "讲者并列两类可能导致运营方不愿分享信息的用途。笔记让第一项与 commercial 共用 reasons，所以只填 military。",
+    "trap": "purposes 和 reasons 在这里承担相同作用，限一词时留下区分用途的形容词。",
+    "second": "or it may have been launched for commercial reasons"
+  },
+  {
+    "id": "C18-T3-L-S4-Q37",
+    "skill": "paraphrase",
+    "quote": "about its location at a particular time",
+    "reason": "at a particular time 与题面 at a given time 同义，说明所需信息是某个时刻的位置。物主所有格后接 location。",
+    "trap": "随后谈速度是解释为何难以采集。不要将造成采集困难的因素当成所需数据。"
+  },
+  {
+    "id": "C18-T3-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "put forward a prediction concerning where the satellite is heading next",
+    "reason": "科学家对卫星接下来往哪里去只能作预测。题目用 make 代替 put forward，用 about 代替 concerning，保留 prediction。",
+    "trap": "a 后需要可数单数名词。注意与上一题某个既定时刻的位置区别开。"
+  },
+  {
+    "id": "C18-T3-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "it needs to be put together",
+    "reason": "信息汇集后需放在同一数据库中。put together 对应 combined，single 对应 one，后面的名词就是答案。",
+    "trap": "共同标准规定信息如何呈现，本题问呈现后将其放在哪里，属于下一项方案。",
+    "second": "creating a single database on which it can be entered"
+  },
+  {
+    "id": "C18-T3-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "this system is one that establishes trust in the people that use it",
+    "reason": "系统既要协调多方工作，还要让使用者产生信任。题面 create 对应 establishes，users 概括 the people that use it。",
+    "trap": "国内和全球两个层面描述使用范围，空格要求系统在用户中建立的态度。"
+  }
+]

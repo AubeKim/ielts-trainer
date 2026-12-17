@@ -1,0 +1,74 @@
+{
+  "title": "The street behind the postcard",
+  "format": "Academic Reading",
+  "intro": "An invented conservation project explores the history of a much photographed shopping street.",
+  "paragraphs": [
+    "Walk into Bell Lane from the market square and the view is remarkably uniform. Above the shops, a row of blue wooden shutters extends almost to the river. Reproductions of a postcard dated 1912, displayed in several windows, suggest that these shutters have looked much the same for over a century.",
+    "When shopkeepers applied for a grant to repaint them, a local archivist examined the original card. A faint ridge of blue extended beyond the outline of one window and on to the brickwork. The photographer had supplied a black and white print to a publisher, whose staff added colour by hand. A surviving order form specified the shade of blue to be used on every card in the series, including views of other towns.",
+    "For an independent account of the buildings, the archivist turned to the notebooks of a carpenter who had worked in the lane. His entries recorded the dimensions of each pair of shutters and the pigments he had bought for particular customers. Green appeared frequently, as did a dark red. Only one customer had requested blue.",
+    "The shopkeepers were surprised by these findings. They had assumed that a decision to restore the original appearance of the street would be fairly simple. A further complication was that visitors had come to identify the lane by its colour. Several businesses even used a blue shutter as a symbol on their packaging.",
+    "In the end, the grant paid for the repair of damaged wood. Each shopkeeper was given a choice of historically documented colours. Visitors can now follow a short trail through the lane, comparing details of the postcard with extracts from the carpenter’s records. One stop invites them to look for evidence of a change made as recently as last winter."
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "A ____ from 1912 appears to show a long tradition of blue shutters.",
+      "answers": [
+        "postcard"
+      ],
+      "proof": 0,
+      "why": "年份指向 postcard。appears to show 提醒读者，这一印象后来会受到质疑。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The publisher’s choice of colour was set out in an ____.",
+      "answers": [
+        "order form"
+      ],
+      "proof": 1,
+      "why": "specified the shade of blue 与题干同义。印刷商指定色调的文件是 order form。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Along with the measurements, the carpenter noted which ____ he had purchased for individual clients.",
+      "answers": [
+        "pigments"
+      ],
+      "proof": 2,
+      "why": "题干把 dimensions 改写为 measurements。木匠还记录了为各位顾客购买的颜料，沿用原文复数 pigments。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Blue was the colour most commonly requested by the carpenter’s customers.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "只有一位客户要求蓝色，绿色和深红色都经常出现。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The colour of the shutters formed part of the commercial identity of some shops.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 3,
+      "why": "部分商家用蓝色百叶窗作包装上的标志，这就是商业标识的一部分。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The new trail has increased the length of time visitors spend in Bell Lane.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 4,
+      "why": "末段交代了路线的内容，未比较设立路线前后的停留时间。"
+    }
+  ]
+}

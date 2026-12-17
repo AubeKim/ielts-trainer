@@ -1,0 +1,239 @@
+{
+  "title": "A walk through Mill Square",
+  "format": "Part 2 · Talk",
+  "intro": "A town planner explains to residents how a redevelopment project has made the town centre easier to use.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "Before we set off, I'd like to thank the residents who helped us decide what to change in Mill Square."
+    },
+    {
+      "voice": "M",
+      "text": "Our first survey asked people to mark difficult places on a printed plan."
+    },
+    {
+      "voice": "M",
+      "text": "It was only when we accompanied residents on their usual journeys that we spotted the smaller obstacles."
+    },
+    {
+      "voice": "M",
+      "text": "A flowerpot, for instance, left just enough space for a wheelchair to pass until a shop door swung open."
+    },
+    {
+      "voice": "M",
+      "text": "Now let's look at the results, starting with the passage beside the theatre."
+    },
+    {
+      "voice": "M",
+      "text": "We've moved all the advertising boards against one wall, leaving a much wider strip for people to walk along."
+    },
+    {
+      "voice": "M",
+      "text": "The crossing at the far end already had a signal that made a sound when it was safe to cross."
+    },
+    {
+      "voice": "M",
+      "text": "What people needed there was a few more seconds to get across, and the timing has now been adjusted."
+    },
+    {
+      "voice": "M",
+      "text": "If you look towards the fountain, you may notice an unusual feature on the ground."
+    },
+    {
+      "voice": "M",
+      "text": "A strip of rough paving guides people with limited vision from the fountain to the market entrance."
+    },
+    {
+      "voice": "M",
+      "text": "At the market itself, traders asked us to leave the old wooden stalls exactly as they were."
+    },
+    {
+      "voice": "M",
+      "text": "Instead, we've added a low shelf to the front of each stall so that seated customers can reach the goods."
+    },
+    {
+      "voice": "M",
+      "text": "We're still deciding what to do about the slope leading up to the station."
+    },
+    {
+      "voice": "M",
+      "text": "Two solutions are being drawn up, and models will be on display at the town hall in June."
+    },
+    {
+      "voice": "M",
+      "text": "Please try moving the little figures around on them and tell us which route you'd find easier."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What revealed problems that the initial survey had missed?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "纸质平面图调查没有暴露小障碍，规划人员陪居民走日常路线时才发现问题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "photographing the square from above"
+        },
+        {
+          "key": "B",
+          "text": "comparing two printed plans"
+        },
+        {
+          "key": "C",
+          "text": "travelling with local people"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made beside the theatre?",
+      "answers": [
+        "E"
+      ],
+      "proof": 5,
+      "why": "把广告牌移到同一侧墙边后，供通行的区域加宽了。",
+      "options": [
+        {
+          "key": "A",
+          "text": "additional time for pedestrians"
+        },
+        {
+          "key": "B",
+          "text": "a surface that can be felt underfoot"
+        },
+        {
+          "key": "C",
+          "text": "extra space for resting"
+        },
+        {
+          "key": "D",
+          "text": "a reduction in the height at which items are displayed"
+        },
+        {
+          "key": "E",
+          "text": "more room to pass through"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made at the crossing?",
+      "answers": [
+        "A"
+      ],
+      "proof": 7,
+      "why": "路口原来就有声音提示，这次调整的是给行人的过街时间。",
+      "options": [
+        {
+          "key": "A",
+          "text": "additional time for pedestrians"
+        },
+        {
+          "key": "B",
+          "text": "a surface that can be felt underfoot"
+        },
+        {
+          "key": "C",
+          "text": "extra space for resting"
+        },
+        {
+          "key": "D",
+          "text": "a reduction in the height at which items are displayed"
+        },
+        {
+          "key": "E",
+          "text": "more room to pass through"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made on the route from the fountain?",
+      "answers": [
+        "B"
+      ],
+      "proof": 9,
+      "why": "粗糙路面形成一条能靠触觉辨认的引导带，帮助视力受限的行人到达市场。",
+      "options": [
+        {
+          "key": "A",
+          "text": "additional time for pedestrians"
+        },
+        {
+          "key": "B",
+          "text": "a surface that can be felt underfoot"
+        },
+        {
+          "key": "C",
+          "text": "extra space for resting"
+        },
+        {
+          "key": "D",
+          "text": "a reduction in the height at which items are displayed"
+        },
+        {
+          "key": "E",
+          "text": "more room to pass through"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made at the market stalls?",
+      "answers": [
+        "D"
+      ],
+      "proof": 11,
+      "why": "保留旧摊位，在前方增加低层货架，让坐着的顾客也能够到商品。",
+      "options": [
+        {
+          "key": "A",
+          "text": "additional time for pedestrians"
+        },
+        {
+          "key": "B",
+          "text": "a surface that can be felt underfoot"
+        },
+        {
+          "key": "C",
+          "text": "extra space for resting"
+        },
+        {
+          "key": "D",
+          "text": "a reduction in the height at which items are displayed"
+        },
+        {
+          "key": "E",
+          "text": "more room to pass through"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What will the planner ask residents to do at the town hall?",
+      "answers": [
+        "B"
+      ],
+      "proof": 14,
+      "why": "届时会展示两个方案的模型，请居民模拟通行后反馈哪条路更方便。",
+      "options": [
+        {
+          "key": "A",
+          "text": "design a new station entrance"
+        },
+        {
+          "key": "B",
+          "text": "compare proposed routes"
+        },
+        {
+          "key": "C",
+          "text": "help build a scale model"
+        }
+      ]
+    }
+  ]
+}

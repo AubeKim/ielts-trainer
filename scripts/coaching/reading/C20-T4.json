@@ -1,0 +1,297 @@
+[
+  {
+    "id": "C20-T4-R-P1-Q01",
+    "skill": "form",
+    "quote": "she became an art teacher and taught in elementary schools, high schools, and colleges",
+    "reason": "学画后在美国多地任职对应她在各级学校教美术。题干 worked as a 要人称职业名词，又限定一词，保留中心词 teacher。",
+    "trap": "若填 art teacher 会超词数，art 单独也不能表示职业。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q02",
+    "skill": "locate",
+    "quote": "began to experiment with creating abstract compositions in charcoal",
+    "second": "exhibited the drawings later that year at his gallery",
+    "reason": "从纽约展览回溯 the drawings 的来源，前一段说她尝试用炭笔创作抽象画。in 表示所用媒材，对应题干 using，填 charcoal。",
+    "trap": "abstract 是作品风格，不能作这道题要求的绘画材料。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q03",
+    "skill": "paraphrase",
+    "quote": "widely known for the architectural pictures that dramatically depict the soaring skyscrapers of New York",
+    "reason": "became famous 对应 widely known。建筑画描绘的具体城市景物是纽约高耸的摩天大楼，空格接在 city's 后，填 skyscrapers。",
+    "trap": "pictures 是作品本身，题目问作品中画的对象。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q04",
+    "skill": "paraphrase",
+    "quote": "In her magnified images depicting flowers, begun in 1924",
+    "second": "Such daring compositions helped establish O'Keeffe's reputation as an innovative modernist",
+    "reason": "特写的提示词是 magnified，后文说这种大胆构图为她赢得创新声誉。找到 depicting 的宾语，即被放大描绘的 flowers。",
+    "trap": "她后来也画岩石特写，按前后年份先定位到纽约时期。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q05",
+    "skill": "scope",
+    "quote": "at first, it was the numerous sun-bleached bones she came across",
+    "reason": "题干的 initially 和 many 分别对应 at first 和 numerous。最先引发创作欲的是大量晒白的骨头，填复数 bones。",
+    "trap": "cow skull 是随后具体作品的例子，范围比原句小。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q06",
+    "skill": "gist",
+    "quote": "it was the region's spectacular landscape, with its unusual geological formations",
+    "second": "that held the artist's imagination for more than four decades",
+    "reason": "四十多年对应 more than four decades。把 with 引导的地貌、色彩等细节暂时括起，主干中概括这些特征的景观一词是 landscape。",
+    "trap": "逐项检查 rocks 和 cliffs，会发现它们只覆盖局部。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q07",
+    "skill": "locate",
+    "quote": "aerial views of rivers and expansive paintings of the sky viewed from just above clouds",
+    "reason": "乘飞机带来两组创作，题干已经给出云层，另一组是从上空俯瞰河流。aerial views 与 seen from above 同义，填 rivers。",
+    "trap": "原文列举次序和题干相反，别只往 clouds 后找词。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q08",
+    "skill": "logic",
+    "quote": "she remained independent from shifting art trends and her work stayed true to her own vision",
+    "reason": "题干说艺术风尚的变化深刻影响了她，首段却指出她独立于潮流，一直忠于个人构想。两种描述方向相反，选 FALSE。",
+    "trap": "七十年职业生涯是共同背景，真正待核的是影响程度。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q09",
+    "skill": "detail",
+    "quote": "By the time she graduated from high school in 1905, she had determined to make her way as an artist",
+    "reason": "By the time 配合过去完成时，表示高中毕业时她已经决定当艺术家。题干的 had already made her mind up 正是这一时间关系，选 TRUE。",
+    "trap": "后面开始受专业训练的日期与作出职业决定的日期不同。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q10",
+    "skill": "detail",
+    "quote": "She sent some of these drawings to a friend in New York",
+    "second": "who showed them to art collector and photographer Alfred Stieglitz",
+    "reason": "原文交代寄件对象是纽约的一位朋友，由朋友转给 Stieglitz 看。题干改成她直接寄往其画廊，首次接触作品的途径不符，判 FALSE。",
+    "trap": "画廊是后来展出的地点，别把展出地点当收件地址。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q11",
+    "skill": "paraphrase",
+    "quote": "Stieglitz's celebrated black-and-white portraits of O'Keeffe, taken over the course of twenty years",
+    "reason": "摄影师为她拍摄黑白肖像长达二十年。of 后的人物就是拍摄对象，时间跨度也支持题干的 many years，故为 TRUE。",
+    "trap": "许多个展属于她的绘画事业，切换到摄影师视角再找依据。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q12",
+    "skill": "absence",
+    "quote": "the large walled patio with its black door - was particularly inspirational",
+    "second": "In more than thirty pictures between 1946 and 1960, she reinvented the patio",
+    "reason": "庭院给她灵感，她也以此作画三十多幅。文中未评价她对这些成品的喜爱程度，更没列出个人最爱，故为 NOT GIVEN。",
+    "trap": "区分喜欢取材的地点和最喜欢的画作，二者评价对象不同。"
+  },
+  {
+    "id": "C20-T4-R-P1-Q13",
+    "skill": "absence",
+    "quote": "In both series, O'Keeffe increased the size of her canvases",
+    "second": "The last two decades of the artist's life were relatively unproductive",
+    "reason": "文中写这一阶段画布变大，晚年产量相对少，却没有比较五十至七十年代与其余所有阶段的作品数量。无法认定这是最高产时期，选 NOT GIVEN。",
+    "trap": "全生涯约九百幅是总量，不能拿来推算某一时期的排名。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q14",
+    "skill": "locate",
+    "quote": "trapping sediment in their net-like root systems, elevating the sea bed and dampening the energy of waves",
+    "reason": "题干问植物怎样保护海岸。C 段给出红树林根系截留沉积物、抬高海床、削弱海浪能量的作用过程，正好回答 how。",
+    "trap": "F 段也提种树，目标却是城市降温，先用 coastlines 限定场景。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q15",
+    "skill": "detail",
+    "quote": "scientists forecasting that global warming would continue for around 40 years",
+    "reason": "用 prediction 找到 forecasting。A 段设想即使明天停止排放，变暖仍会继续约四十年，这就是对影响持续时间的预测。",
+    "trap": "B 段也有四十年，那是未来要再次施工的时间。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "It's much cheaper than permanently elevating houses",
+    "second": "about a third of what it would cost to completely replace a building's foundations",
+    "reason": "cost-effective 要找同类方案的成本比较。D 段先说浮动改造更便宜，再用仅需更换地基费用的约三分之一来量化优势，选 D。",
+    "trap": "从费用找证据，工程规模小或效果好都不能单独说明省钱。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q17",
+    "skill": "locate",
+    "quote": "Using a Geographic Information System data mapping tool, the programme identified streets with low tree canopy cover",
+    "reason": "F 段用地理信息系统标出树冠覆盖率低的街道，从而决定优先在哪些地方降温。identified 对应题干 locate，选 F。",
+    "trap": "空间站热成像显示改造后的效果，别当成最初选址工具。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q18",
+    "skill": "form",
+    "quote": "the city has set up new pumps that can remove up to 75,000 litres of water per minute",
+    "reason": "迈阿密海滩项目中，set up 对应安装，每分钟的排水量解释了 efficient。被安装的具体设备是 pumps，原文用复数。",
+    "trap": "道路被抬高，设备才是安装的对象，按动词搭配筛选。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q19",
+    "skill": "detail",
+    "quote": "Wetlands International started out with a different approach, building semi-permeable dams",
+    "reason": "first stage 对应 started out。机构起初建造半透水坝，模仿红树林根部功能，construction of 后提取建筑物的中心词 dams。",
+    "trap": "bamboo poles 和 brushwood 是材料，一词空格只需建筑名称。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q20",
+    "skill": "form",
+    "quote": "these ones had been built to float",
+    "reason": "洪水上涨时新房随之升高，原文用 built to float 概括这种设计。题干把目的不定式换成 can 加动词原形，填 float。",
+    "trap": "rose 是过去式，且这里只能填一个不带 to 的动词。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q21",
+    "skill": "scope",
+    "quote": "start cultivating naturally salt-tolerant crops in the region",
+    "reason": "high salt content 和 salt-tolerant 呼应。题干的 various 要统摄后面举例的胡萝卜、马铃薯等多种植物，填复数 crops。",
+    "trap": "rice 和 wheat 是原先通常种植的作物，耐盐性相对较弱。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q22",
+    "skill": "paraphrase",
+    "quote": "which include the planting of trees and the installation of a 'cool pavement' system",
+    "reason": "洛杉矶列出种树和铺设降温路面两项措施。题干把 planting 改写为街道上某物数量上升，能自然接在 number of 后的是 trees。",
+    "trap": "涂层颜色和降温幅度是另一项干预的细节。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q23",
+    "skill": "paraphrase",
+    "quote": "it's critical that we transition towards multifunctional approaches",
+    "second": "that engage and benefit communities and local decision-makers",
+    "reason": "题干包含居民参与和从中获益两个要求。Tol 谈长期成功时用 engage 和 benefit 并列说明两点，选 B。",
+    "trap": "孟加拉国农民确实受益，但题干问谁明确提出制定策略的原则。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q24",
+    "skill": "paraphrase",
+    "quote": "Urban cooling is literally a matter of life and death for our future in LA",
+    "reason": "把 absolutely vital for survival 还原为事关生死，再结合 reduce heat 找到洛杉矶项目负责人 Spotts 对城市降温的评价，选 E。",
+    "trap": "题干的 this location 由引语中的 LA 确认，不必在洪水段找生命危险。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q25",
+    "skill": "detail",
+    "quote": "in 20, 30, 40 years, we'll need to go back in there and adjust to the changing environment",
+    "reason": "Pineda 预言二十、三十或四十年后仍要回到当地调整措施。题干合并具体数字为 future decades，并强调还要继续工作，选 A。",
+    "trap": "这里的人物谈返工，开篇科学家预测的却是变暖持续时间。"
+  },
+  {
+    "id": "C20-T4-R-P2-Q26",
+    "skill": "logic",
+    "quote": "this technology is becoming necessary in places that didn't previously need it",
+    "reason": "English 指出从前无须使用这种技术的地点现在也有需要。对比过去与现在，即可推出需要防洪适应措施的地区增多，选 C。",
+    "trap": "不要把受影响人数众多的描述理解成受影响地点数量增长。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q27",
+    "skill": "locate",
+    "quote": "In Namibia, more than 90 per cent of cheetahs live outside protected areas",
+    "second": "said that as a result they were less likely to kill predators",
+    "reason": "题目找保护某一种捕食者的实例。D 段给出纳米比亚猎豹的案例，使用护畜犬后牲畜损失减少，农户也更少萌生杀死捕食者的想法。",
+    "trap": "G 段保护的是容易受袭的鸟类，先辨清谁是受益者。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q28",
+    "skill": "gist",
+    "quote": "there may be a bright future for guard dogs in promoting harmonious coexistence between humans and wildlife",
+    "reason": "optimistic 对应 bright future，possible 对应 may。G 段末尾展望护畜犬可能促进人与野生动物和谐共处，两处信号都吻合。",
+    "trap": "A 段的职业复兴已经发生，题干要找对将来的乐观推想。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q29",
+    "skill": "locate",
+    "quote": "The dogs will place themselves between the livestock and any threat, barking loudly",
+    "second": "If necessary, they will chase away predators",
+    "reason": "B 段连续描述犬只如何隔在牲畜与危险之间、高声吠叫，必要时追赶捕食者。这些动作直接回答靠什么方法驱离威胁。",
+    "trap": "C 段用数据展示成效，无法回答犬具体会做什么。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q30",
+    "skill": "detail",
+    "quote": "rate the performance of the dogs as very good or excellent",
+    "second": "more than 65 per cent of herders reported that predation stopped completely",
+    "reason": "题干强调不同学者。C 段并列葡萄牙和澳大利亚研究，一项报告农户高度评价，一项报告袭击停止，都支持护畜有效。",
+    "trap": "别见到百分比就选 D，那里侧重保护捕食者的连带作用。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "raised from an early age with the animals they will be watching",
+    "second": "Their initial training is to make them understand that livestock is going to be their life",
+    "reason": "B 段解释犬从小与将守护的牲畜共同生活，训练让它们把畜群视作生活中心，对应题干所问的本领如何养成。",
+    "trap": "第 29 题找实际行为，本题找学习过程，两条信息可同在 B。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q32",
+    "skill": "logic",
+    "quote": "There is common ground from the livestock perspective and from the conservation perspective",
+    "second": "If ranchers don't have a dead cow, they will not make a call",
+    "reason": "Young 用牛和狼说明农户若没损失牲畜，也就不急于申请捕杀狼。畜牧和保护两个角度都受益，正好对应 both，选 D。",
+    "trap": "先找能把牲畜存活与野生动物存活连起来的同一位发言人。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "but warned that such self-reported results must be taken with a pinch of salt",
+    "reason": "Smith 提醒农户自己报告的行为变化需保留看法。take with a pinch of salt 表示不能尽信，因此题干说可能不完全准确，选 E。",
+    "trap": "百分比高与数据可靠是两个问题，重点读 but 后的评价。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q34",
+    "skill": "logic",
+    "quote": "If we are not working with everybody, we are transferring the wolf pressure to the neighbour's herd",
+    "reason": "Ribeiro 说若覆盖不到全部农户，狼群威胁就可能转移到邻居的牲畜身上。条件和后果分别对应使用不普及与负面影响，选 B。",
+    "trap": "E 段先提 Smith，后半段直接引语的说话人已换成 Ribeiro。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q35",
+    "skill": "scope",
+    "quote": "If they are managed and used properly",
+    "second": "livestock guard dogs are the most efficient control method that we have",
+    "reason": "van Bommel 先设定正确管理和使用的条件，才给出效率最高的评价。题干把 if 移到句尾作 as long as，选 C。",
+    "trap": "只报告效果良好还不等于最好，须同时找到最高级和条件。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q36",
+    "skill": "distractor",
+    "quote": "too much human affection makes it a great dog for guarding the front porch",
+    "second": "rather than a great livestock guard dog",
+    "reason": "Macon 借守门和守畜的差别提醒训练者，过度亲近人会让犬偏向看家，守畜则要让犬亲近牲畜。两类训练侧重点有别，选 A。",
+    "trap": "front porch 指家庭门廊，是识别 house guard dog 的线索。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q37",
+    "skill": "detail",
+    "quote": "the number of jackals killed by dogs and people actually increased",
+    "reason": "题干问猎豹以外死亡数反而增加的捕食者。F 段研究用 actually increased 标出反常结果，number of 后的 jackals 就是目标。",
+    "trap": "cheetahs 是前面的保护对象，注意 other 要求切换物种。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q38",
+    "skill": "form",
+    "quote": "They have been found to spread diseases to wild animals",
+    "reason": "原文写护畜犬把疾病传给野生动物，题干改成犬可能带有影响其他物种的东西。取 spread 的宾语 diseases，保留复数。",
+    "trap": "wolves 是受影响动物的例子，不能填入致害因素的位置。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q39",
+    "skill": "paraphrase",
+    "quote": "They may also compete with other carnivores for food",
+    "reason": "犬与其他食肉动物争夺食物，意味着后者可获得的食物可能变少。compete for 后的资源就是题干 amount of 修饰的 food。",
+    "trap": "carnivores 是竞争者，空格要求被争夺的不可数名词。"
+  },
+  {
+    "id": "C20-T4-R-P3-Q40",
+    "skill": "locate",
+    "quote": "birds which build their nests on the ground in fields, where foxes would normally raid them",
+    "reason": "转折后要找犬可能带来的益处。G 段说在田间地面筑巢的鸟通常会遭狐狸袭扰，raid 的主语 foxes 就是题干中的捕食者例子。",
+    "trap": "These 在摘要里回指鸟巢，从巢穴面临的威胁找动物。"
+  }
+]

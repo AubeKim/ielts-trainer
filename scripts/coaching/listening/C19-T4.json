@@ -1,0 +1,312 @@
+[
+  {
+    "id": "C19-T4-L-S1-Q01",
+    "skill": "detail",
+    "quote": "I'm Kaeden, one of the supervisors.",
+    "reason": "新员工先把主管名字听成 Aiden，主管马上纠正，随后把名字拼成六个字母。按 KAE 和 DEN 两组写成 Kaeden。",
+    "trap": "不要漏掉开头的 K。以本人逐字拼读为准，尤其注意第三个字母是 E。",
+    "second": "It's K-A-E-D-E-N, in case you ever need to write it."
+  },
+  {
+    "id": "C19-T4-L-S1-Q02",
+    "skill": "paraphrase",
+    "quote": "Put your coat and rucksack in one of the lockers there.",
+    "reason": "把外套和背包放进休息室中任一空储物柜。one of the lockers 可从使用单个柜子或这类设施两方面记录。",
+    "trap": "钥匙是之后追问的物件。locker 和 lockers 都可，别把 in staffroom 重复填入。",
+    "second": "Take whichever one is free."
+  },
+  {
+    "id": "C19-T4-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "I was told to bring my passport with me.",
+    "reason": "人事部门要记录证件里的号码，it 回指 Charlotte 已被告知带来的护照。空格在 number 前填证件名称。",
+    "trap": "身份证只是主管给的替代选项，Charlotte 随即说自己没有。",
+    "second": "HR need to take a note of the number in it."
+  },
+  {
+    "id": "C19-T4-L-S1-Q04",
+    "skill": "paraphrase",
+    "quote": "Tiffany will give you a uniform.",
+    "reason": "Tiffany 会发给新员工一套制服，还会按尺码选择。笔记改从领用者角度写 collect，物品仍是 uniform。",
+    "trap": "胸牌由前台发放。先把发放地点和经手人配对，避免把两个领取动作混在一起。",
+    "second": "They have lots in different sizes"
+  },
+  {
+    "id": "C19-T4-L-S1-Q05",
+    "skill": "detail",
+    "quote": "The staffroom's on the first floor",
+    "reason": "员工休息室在一楼，人事办公室比它高两层，随后直接报出在第三层。floor 前用序数词 third 或 3rd。",
+    "trap": "a couple of floors 表示楼层差，不能把 two 当成办公室楼层。",
+    "second": "HR are a couple of floors above that, on the third floor."
+  },
+  {
+    "id": "C19-T4-L-S1-Q06",
+    "skill": "detail",
+    "quote": "I'll just give you my phone number",
+    "reason": "主管的号码分三组读。oh 表示零，double six 要写两个六，拼合成 0412 665 903，共十位。",
+    "trap": "保留开头的零。中间一组是 665，double 只作用于紧随的 six。",
+    "second": "It's oh-four-one-two double-six-five nine-oh-three."
+  },
+  {
+    "id": "C19-T4-L-S1-Q07",
+    "skill": "form",
+    "quote": "put a yellow one on the package, next to the original price",
+    "reason": "需要新价格标签时，主管让她贴一张黄色的。one 代替 price label，题面已有 labels，因此只填写颜色。",
+    "trap": "original price 说明新标签贴在什么旁边，不能作为标签颜色。"
+  },
+  {
+    "id": "C19-T4-L-S1-Q08",
+    "skill": "distractor",
+    "quote": "Beneath those is where we keep the plastic boxes",
+    "reason": "台面一端先看到的是扁纸盒，下面才放塑料盒。后一句说很快用完、需从库房补充的是后一种。",
+    "trap": "连续两个 those 指代不同。第一个指上层纸盒，第二个指刚提到的塑料盒。",
+    "second": "we run out of those really quickly"
+  },
+  {
+    "id": "C19-T4-L-S1-Q09",
+    "skill": "paraphrase",
+    "quote": "The fish is laid on ice",
+    "reason": "鱼摆在冰上，冰融化后要从冷库再取一些。题目把 get more 改成 Collect，省去的宾语要从前句找回来。",
+    "trap": "fish 已经印在 for 后面。用能融化这一特性核对所填物品。",
+    "second": "when that starts to melt, you'll need to get more from the cold-room"
+  },
+  {
+    "id": "C19-T4-L-S1-Q10",
+    "skill": "distractor",
+    "quote": "You won't be serving customers directly, so no.",
+    "reason": "她不直接服务顾客，所以不必像柜台人员那样戴帽。真正需要穿戴的是取冷库物品时用的保暖手套。",
+    "trap": "special 已概括 thermal，一词限制下只写手套，别忘通常成双使用的复数词尾。",
+    "second": "make sure you put on thermal gloves"
+  },
+  {
+    "id": "C19-T4-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "they don't work for everyone - especially if you suffer from something like a heart condition or asthma",
+    "reason": "Liz 说有些计划是为体能和跑步能力一般的人设计的，又以心脏问题和哮喘为例说明适用范围有限。C 将两者归为健康问题。",
+    "trap": "开头提到各年龄段都有人参赛，不能据此选年龄限制。",
+    "second": "aimed at people with average fitness and running ability"
+  },
+  {
+    "id": "C19-T4-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "specific questions related to your needs",
+    "reason": "跑者想根据自己的需要提问，却找不到人答疑。缺少这种一对一的回应，正对应 E 的个别支持不足。",
+    "trap": "网上计划容易跟随是前面谈到的优点，与是否有人回应个人问题分开判断。",
+    "second": "there's no one to provide any answers"
+  },
+  {
+    "id": "C19-T4-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "you need to be consistent",
+    "reason": "讲者从一天中的时段转到规律性，最后明确把每周两次作为起步频率。A 准确保留了次数和单位。",
+    "trap": "有人喜欢晚上，有人适合早晨。提及 evening 没有把它定为统一建议。",
+    "second": "aim to train regularly - twice a week is enough to begin with"
+  },
+  {
+    "id": "C19-T4-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "Listening to music can be very helpful",
+    "reason": "Liz 认为听音乐能让身体找到节奏，接着又把它和结伴跑步对比，直接表示更看好前者，因此选 D。",
+    "trap": "一开始提到的慢跑是别人常给的建议，well 后她表达了不同看法。",
+    "second": "better than running with a friend"
+  },
+  {
+    "id": "C19-T4-L-S2-Q15",
+    "skill": "pairs",
+    "quote": "She'd always enjoyed running at school but wasn't sure if she'd be able to do it.",
+    "reason": "Ceri 上学时一直喜欢跑步，却担心现在跟不上、成为最慢的人。这是对自己能力没把握，匹配 A。",
+    "trap": "四十岁是入会时的年龄。找真正阻碍她的担忧，不能因后来犹豫就推断她讨厌跑步。",
+    "second": "worried about being left behind and being the slowest runner"
+  },
+  {
+    "id": "C19-T4-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "James had always hated the idea of running",
+    "reason": "James 原先一想到跑步就很反感，朋友鼓励试课后态度才改变。入会前的障碍是 B 的不喜欢跑步。",
+    "trap": "工作繁忙出现在 despite 后，说明后来再忙也不缺席，并非最初没加入的理由。",
+    "second": "He never misses a training session despite having a really demanding job."
+  },
+  {
+    "id": "C19-T4-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "wasn't sure he'd be able to fit training into his busy schedule",
+    "reason": "Leo 担心每周的训练无法排进忙碌日程。fit into a busy schedule 指能否腾出时间，因此选 C。",
+    "trap": "工作压力是后来促使他尝试的原因。题目问在此之前妨碍参加的因素。"
+  },
+  {
+    "id": "C19-T4-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "He's never considered himself to be a sporty person",
+    "reason": "Mark 觉得自己不擅长运动，花了几个月才鼓起勇气联系俱乐部。courage 暗示原先欠缺自信，选 A。",
+    "trap": "退休说明何时决定尝试，并未说之前没空。本组同一原因可以对应多名成员。",
+    "second": "It took him months to find the courage to contact us"
+  },
+  {
+    "id": "C19-T4-L-S2-Q19",
+    "skill": "distractor",
+    "quote": "I felt like giving up halfway through",
+    "reason": "Liz 的第一次马拉松最终跑完，但中途很想放弃，是观众支持让她坚持。C 中 nearly gave up 与这段经历相符。",
+    "trap": "丈夫有多年参赛经验，录音没有说是他劝她参加。她还说自己从没想过一起跑。",
+    "second": "only the support of the spectators that kept me going"
+  },
+  {
+    "id": "C19-T4-L-S2-Q20",
+    "skill": "scope",
+    "quote": "after you've been training for a few weeks",
+    "reason": "题干 sign up 对应 put your name down。讲者说开始训练几周后就值得报名五公里，因此选 B。",
+    "trap": "报名时间和真正参赛的准备时间不同。六个月是她个人第一次跑十公里的经历。",
+    "second": "it's worth putting your name down for a 5K"
+  },
+  {
+    "id": "C19-T4-L-S3-Q21",
+    "skill": "paraphrase",
+    "quote": "Yeah - that's obvious.",
+    "reason": "Jane 讲到要保护书脊、平放书本时，Kieran 分别回应显而易见和很清楚。两个评价合起来就是 A 的常识。",
+    "trap": "他批评有人懒得保护书，并没有说这些建议本身难以执行。",
+    "second": "it's pretty clear that ruins them"
+  },
+  {
+    "id": "C19-T4-L-S3-Q22",
+    "skill": "distractor",
+    "quote": "I should dump them really if they're going to deteriorate further, but I'd feel bad.",
+    "reason": "书虽然泛黄，Jane 一想到扔掉就难过，因为它们总让她想起祖父。这正是 C 所说的感情价值。",
+    "trap": "collector 描述祖父本人，不能理解成要把书送给其他收藏者。",
+    "second": "They'll always remind me of him."
+  },
+  {
+    "id": "C19-T4-L-S3-Q23",
+    "skill": "logic",
+    "quote": "people don't keep them out on shelves as much as they used to",
+    "reason": "Kieran 觉得精装书很少摆出来很可惜，Jane 也说封面本身就像艺术品。两人赞成让人看得见这些书，选 A。",
+    "trap": "他们称赞现有封面很吸引人，没有要求重新设计。拜访时注意到书也不等于赠书。",
+    "second": "I agree - and book covers can be a work of art in themselves."
+  },
+  {
+    "id": "C19-T4-L-S3-Q24",
+    "skill": "scope",
+    "quote": "when I was small, and it fell on the floor and broke apart",
+    "reason": "Jane 被问何时学会取书，便忆起小时候拿一本重书，书掉地摔散，至今难忘。B 概括了这段童年经历。",
+    "trap": "说人们通常取书方法不对的是 Kieran。题目限定 Jane，不要混淆话轮。",
+    "second": "I can still remember it!"
+  },
+  {
+    "id": "C19-T4-L-S3-Q25",
+    "skill": "logic",
+    "quote": "New books aren't cheap, though, are they?",
+    "reason": "Jane 说新书不便宜，Kieran 认为自己有能力购买已经很幸运。两句合起来暗示并非人人都负担得起，选 C。",
+    "trap": "父母发笑是因为他爱闻书香。对书味的喜爱不能直接推出想买更多。",
+    "second": "I guess we're lucky we can buy them."
+  },
+  {
+    "id": "C19-T4-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "you might think he'd keep those in the attic",
+    "reason": "祖父希望顾客看见珍本，却要借助梯子才能拿到。由此推断书公开放在较高的书架上，对应 D。",
+    "trap": "阁楼由 might think 引出，是预想位置。后面 But 转向真实做法。",
+    "second": "he puts them out in the shop but makes sure you need a ladder to get them"
+  },
+  {
+    "id": "C19-T4-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "a dedicated area on the ground floor with cushions",
+    "reason": "儿童书放在底层专门设置、铺有软垫的共读区，方便父母带幼儿阅读。dedicated area 对应 F 的专设空间。",
+    "trap": "楼梯下是祖父儿时读书的地方，前门旁则停婴儿车。两者都不是儿童书区。",
+    "second": "parents can enter with their toddlers"
+  },
+  {
+    "id": "C19-T4-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "he just leaves unwanted books by the front door for customers to take",
+    "reason": "不再需要的书放在前门边，顾客可以自行取走。by the front door 等于 near the entrance，故选 A。",
+    "trap": "店后储物区先被问及，但对方只是猜那里放弃书。以 Jane 的纠正为准。"
+  },
+  {
+    "id": "C19-T4-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "books people or institutions have requested, they all go at the far end",
+    "reason": "个人或机构已预订的书装箱后放在店铺最里面，避开主要购物区。at the far end 与 C 的店后方相符。",
+    "trap": "同样提到新书时，按 requested 限定范围，别和普通新书或教材混在一起。",
+    "second": "keep these out of the main shopping area"
+  },
+  {
+    "id": "C19-T4-L-S3-Q30",
+    "skill": "distractor",
+    "quote": "He used to keep these books on the first floor",
+    "reason": "教材原先在楼上，大学开办后为了吸引学生移到楼下，具体在咖啡店四周的低书架，选 G。",
+    "trap": "若只听到 downstairs 只能知道楼层，继续听 actually 后精确到功能区。",
+    "second": "They're actually part of the coffee shop, on low shelves all around it."
+  },
+  {
+    "id": "C19-T4-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "are often in competition with native species",
+    "reason": "入侵物种会与本地物种争夺资源。原文 in competition with 在题面换成 possible competition with，保留名词。",
+    "trap": "长期生存受到威胁是竞争的潜在后果。用空格后的 with 锁定关系词。",
+    "second": "may threaten their long-term survival"
+  },
+  {
+    "id": "C19-T4-L-S4-Q32",
+    "skill": "paraphrase",
+    "quote": "improve the availability of food for the local community",
+    "reason": "项目的多重目标中，提升当地社区的食物可获得性，被改写为给居民提供可持续的食物来源。of 后补 food。",
+    "trap": "碳吸收和环境保护已是前两项目标，第三项要关注 local community 的直接需要。"
+  },
+  {
+    "id": "C19-T4-L-S4-Q33",
+    "skill": "logic",
+    "quote": "Using seeds with low genetic diversity generally lowers the resilience of restored forests",
+    "reason": "录音从反面说基因多样性低会让森林易受疾病影响。题干把条件转为高多样性，结果也改为增强抵抗力，疾病仍是同一对象。",
+    "trap": "看清 vulnerable 和 resistance 方向相反，别把已经列在 and 后的气候变化再填一次。",
+    "second": "vulnerable to disease and unable to adapt to climate change"
+  },
+  {
+    "id": "C19-T4-L-S4-Q34",
+    "skill": "scope",
+    "quote": "Reforesting areas which are currently exploited for agriculture should be avoided",
+    "reason": "讲者强调避免在现用于农业的地方造林。题干把 currently exploited for 改成 being used for，保留土地用途。",
+    "trap": "草地和湿地是自然景观的例子。空格前的 used for 要求人为使用方式。"
+  },
+  {
+    "id": "C19-T4-L-S4-Q35",
+    "skill": "form",
+    "quote": "Having detailed and up-to-date maps identifying high-priority areas for intervention is essential.",
+    "reason": "规划要依靠详尽、最新的地图来识别优先区域。题面用 accurate 归纳对资料的要求，保留复数信息载体 maps。",
+    "trap": "information 已在 from 前，空格问它来自什么资料。无人机是后一句的监测工具。"
+  },
+  {
+    "id": "C19-T4-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "human activities such as rearing cattle and illegal logging",
+    "reason": "巴西的例子将饲养牛群与非法采伐并列。题干用 keeping 换掉 rearing，其宾语 cattle 就是饲养对象。",
+    "trap": "cattle 本身就是表示牛群的复数集合名词，末尾不加 s。"
+  },
+  {
+    "id": "C19-T4-L-S4-Q37",
+    "skill": "paraphrase",
+    "quote": "they accelerate the speed of the recovery process by attracting animals and birds",
+    "reason": "无花果树吸引动物和鸟类传播种子，使恢复过程加快。题面用 increasing 换成同方向表达，the 和 of 之间填 speed。",
+    "trap": "多样性是下一句提到的另一项好处。与 recovery 直接组成词组的是恢复速度。"
+  },
+  {
+    "id": "C19-T4-L-S4-Q38",
+    "skill": "locate",
+    "quote": "after only three rainy seasons, monkeys started visiting to eat the fig fruits",
+    "reason": "用 for example 找到泰国项目的具体观察。仅过三个雨季，猴子就来吃无花果，soon 对应等待时间很短。",
+    "trap": "空后 were 提醒填来访动物的复数。monkey 的复数直接加 s。"
+  },
+  {
+    "id": "C19-T4-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "badly affected the fishing industry",
+    "reason": "红树林破坏使当地主要就业来源渔业受到影响。题面 make a living from 把行业转成谋生活动，因此取 fishing。",
+    "trap": "industry 仅说明行业，限一词时留下具体活动。后面的植树工作属于修复项目创造的新岗位。",
+    "second": "which was a major source of employment for local people living in coastal areas"
+  },
+  {
+    "id": "C19-T4-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "act as a defence against the increased threat of flooding caused by climate change",
+    "reason": "红树林可以起到防护作用。increased threat 在笔记换成 higher risk，of 后要写防范的洪涝现象 flooding。",
+    "trap": "climate change 出现在 caused by 后说明风险上升的成因，不能替代眼前要防范的灾害。"
+  }
+]

@@ -1,0 +1,304 @@
+[
+  {
+    "id": "C21-T2-L-S1-Q01",
+    "skill": "distractor",
+    "quote": "I think that was on the 13th of January.",
+    "reason": "来电者一口气猜了日期和价格。工作人员明确肯定日期，只修正了价格。因此一月十三日仍然成立，写 13 January。",
+    "trap": "先看清这是 Date 栏。听见 but 不必清空前面所有信息，检查究竟修正了哪项。",
+    "second": "you're right about the date, but it's 59 pounds actually"
+  },
+  {
+    "id": "C21-T2-L-S1-Q02",
+    "skill": "scope",
+    "quote": "The actual cost is £48",
+    "reason": "面包课本身的费用是四十八英镑。食材费被说明是 extra，题目也将其放在备注栏，所以不用把两个数字相加。",
+    "trap": "二十只是食材附加费的估计上限，不能代替明确报出的课程费。",
+    "second": "an extra charge as well as that for the ingredients"
+  },
+  {
+    "id": "C21-T2-L-S1-Q03",
+    "skill": "locate",
+    "quote": "they make white bread and then they make sourdough",
+    "reason": "先连续听到白面包和酸面团面包，插入一句流行程度的评价后，又回到 learn how to make，引出第三样食品。",
+    "trap": "并列项之间可能隔着评论。听到 at present 后别急着换行，等下一个制作对象。",
+    "second": "they learn how to make pizza"
+  },
+  {
+    "id": "C21-T2-L-S1-Q04",
+    "skill": "paraphrase",
+    "quote": "a traditional technique used in India and she actually did her training there",
+    "reason": "老师教的是印度传统技法，后半句用 there 回指印度，补充她本人也在那里受训。空格问的是培训地点。",
+    "trap": "仅听到技法发源地还不够，要核对 she did her training 所指的地方。"
+  },
+  {
+    "id": "C21-T2-L-S1-Q05",
+    "skill": "logic",
+    "quote": "You practise it on yourself so you have to take a mirror to the class",
+    "reason": "学员在自己脸上练习，为了看清动作需要带一面镜子。so 在这里把练习方法和必备物品连接起来。",
+    "trap": "Bring a 要求可数单数物品。后文的皱纹是课程涉及的效果，不能填进装备栏。"
+  },
+  {
+    "id": "C21-T2-L-S1-Q06",
+    "skill": "distractor",
+    "quote": "that's sometime in April, I think. Let me check ... yes, it's on the 6th",
+    "reason": "工作人员先说四月，查表后补出六号。后来的一月二十三日前有过去时 was，而且明确说已改期，因此现日期写 6 April。",
+    "trap": "本题旧日期后出现。判断新旧靠时态和 change，不能总取最后报出的数字。",
+    "second": "It was on the 23rd of January but they had to change the date."
+  },
+  {
+    "id": "C21-T2-L-S1-Q07",
+    "skill": "form",
+    "quote": "the candles are all made out of natural products",
+    "reason": "讲者说所有蜡烛均以天然材料制成。题干把 products 换成 ingredients，把 all 换成 Only，材料性质不变。",
+    "trap": "空后已有复数名词，要填形容词 natural。礼物用途是下一条备注。"
+  },
+  {
+    "id": "C21-T2-L-S1-Q08",
+    "skill": "distractor",
+    "quote": "It's £67.50, which is really good value",
+    "reason": "丝绸绘画课报六十七英镑五十便士，随后用价格更高的类似课程作比较来说明划算。当前收费写 67.50。",
+    "trap": "similar class 已换了收费主体。听到小数金额时检查两位便士有没有漏掉。",
+    "second": "there's a similar class I've seen that was £110"
+  },
+  {
+    "id": "C21-T2-L-S1-Q09",
+    "skill": "paraphrase",
+    "quote": "like an apron if you've got one",
+    "reason": "为避免染料弄脏衣服，可以穿围裙或不再使用的衬衫。题干用 old 压缩定语从句，只留下衣服名称要填。",
+    "trap": "丝绸无需自备。or 后是围裙的替代品，应与前面的单数冠词搭配。",
+    "second": "or a shirt that you don't use any more"
+  },
+  {
+    "id": "C21-T2-L-S1-Q10",
+    "skill": "pairs",
+    "quote": "I even need to learn how to use a hammer",
+    "reason": "男方只列出电钻和锯，第三种工具由来电者主动补问，随后得到确认。that 指她刚说想学用的锤子。",
+    "trap": "最后的架子是利用工具完成的练习成品，不能放进工具并列清单。",
+    "second": "Yes, you'll do that too."
+  },
+  {
+    "id": "C21-T2-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "The castle's now just a pile of stones",
+    "reason": "城堡如今只剩石堆，但讲者特意推荐在那里拍照、看介绍牌。选项 B 把残存的石堆概括为建筑遗址。",
+    "trap": "附近旧集镇已消失，中午前可返回说的是时间，讲者没建议在那里午餐。",
+    "second": "it's a great place to take photos"
+  },
+  {
+    "id": "C21-T2-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "clear signposts all along the way",
+    "reason": "一路上都有清楚的路标，连地图都不必带。由此可把具体建议转述为 E 中无需担心迷路。",
+    "trap": "渡船在港口和岛屿间往返，港口本身就是起点，讲者没要求先乘船抵达起点。",
+    "second": "you don't even need to take a map with you"
+  },
+  {
+    "id": "C21-T2-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "brings you back down to the starting point - the car park at Melby Coal Mine",
+    "reason": "步道先上到高处，再沿山顶前行，最后回到出发时的矿场停车场。起点和终点重合，说明它是一条环线，选 C。",
+    "trap": "back down 只说明最后一段是下坡，不能推断大部分路程都向下。"
+  },
+  {
+    "id": "C21-T2-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "climb the tower that's situated where there was once a seventeenth century hunting lodge",
+    "reason": "可以登上的塔楼坐落在十七世纪狩猎小屋原址。where there was once 表明同一位置先后有两座建筑，对应 D。",
+    "trap": "夜间有人专程拍星空，白天反而安静。高处有景也不代表沿途全程有远景。"
+  },
+  {
+    "id": "C21-T2-L-S2-Q15",
+    "skill": "direction",
+    "quote": "Go through the ticket office to an area where there are lockers",
+    "reason": "从停车场沿有顶通道向左进游客中心，依次穿过售票处和放储物柜的房间，再往里才是展区 F。",
+    "trap": "Beyond 要求越过刚才那间房。不要停在与售票处直接相邻的 G。",
+    "second": "Beyond that room is the exhibition."
+  },
+  {
+    "id": "C21-T2-L-S2-Q16",
+    "skill": "direction",
+    "quote": "in the building directly to the north of the engine house",
+    "reason": "用图中左侧标出的机房作参照。指北针向上，沿机房正上方找独立的小建筑，浴室在 B。",
+    "trap": "C 虽与机房相接，却位于它的东面。directly 要求对准同一竖向位置。"
+  },
+  {
+    "id": "C21-T2-L-S2-Q17",
+    "skill": "direction",
+    "quote": "a small L-shaped building in the middle of the northern boundary of the site",
+    "reason": "工具展位于北边界中段的小型 L 形建筑。先沿最上方找中点，再核对轮廓和大小，对应 D。",
+    "trap": "E 也是 L 形，却更大且靠近游客中心，不能只匹配建筑形状。"
+  },
+  {
+    "id": "C21-T2-L-S2-Q18",
+    "skill": "direction",
+    "quote": "in the southwest corner of the site, and can be accessed via a covered walkway",
+    "reason": "车辆棚位于西南角，按指北针即左下方的 A。这里还有图例所示的双虚线通道相连，可以交叉验证。",
+    "trap": "C 也有带顶通道，只有方位和通道两个条件同时成立才可选。"
+  },
+  {
+    "id": "C21-T2-L-S2-Q19",
+    "skill": "direction",
+    "quote": "on the north-eastern boundary of the site, not approached via a covered walkway",
+    "reason": "小马所在区域位于东北边界，又不能由有顶步道进入。右上方 H 四周没有双虚线连接，符合两项条件。",
+    "trap": "下方的 I 与停车场之间有通道。注意 not 否定的是到达方式。"
+  },
+  {
+    "id": "C21-T2-L-S2-Q20",
+    "skill": "direction",
+    "quote": "The centre is connected to the ticket office via a short section of covered walkway.",
+    "reason": "从售票处沿一小段双虚线向上，到达独立的 L 形楼 E，这便是教育中心。它与售票处之间有遮盖通道。",
+    "trap": "向右的短通道通往已标明的停车场。别把停车场再往上的 I 算作直接相连。"
+  },
+  {
+    "id": "C21-T2-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "unsafe food causes more than 200 different diseases",
+    "reason": "Fergus 说自己以前不知道不安全食品会引起两百多种疾病，Nadia 也对数量惊讶。B 问的正是疾病的种类数。",
+    "trap": "肥胖增长和塑料污染此前已经知道。课程中提及的事实未必都是新信息。",
+    "second": "I'd no idea it was that many."
+  },
+  {
+    "id": "C21-T2-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "I knew resistance to antibiotics is on the increase, but I didn't know why.",
+    "reason": "一人知道耐药性在增加，却不知道原因。另一人补充课堂提到的动物用药进入食物链这一解释，也说此前不知情，选 E。",
+    "trap": "区分早就知道的趋势和这次才了解到的用药后果。either 是两人都意外的信号。",
+    "second": "the antibiotics get into the food chain. I had no idea about that either"
+  },
+  {
+    "id": "C21-T2-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "we've had effective ways of analysing DNA for some time now",
+    "reason": "DNA 分析方法早已存在，Fergus 肯定的是研究者让检测覆盖从生产者到消费者的多个环节，对应多次检测的 C。",
+    "trap": "先听清 for some time now，再追到 But 后的新贡献，不能因为术语专业就说技术新。",
+    "second": "these tests were carried out at different stages in the food's journey from the producer to the consumer"
+  },
+  {
+    "id": "C21-T2-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "a problem that's faced by so many different groups",
+    "reason": "Fergus 欣赏项目顾及有宗教饮食限制的人、素食者和纯素者等不同群体。D 将这些例子概括为多种饮食要求。",
+    "trap": "宣传工作得到的是 Nadia 的肯定，Fergus 随后说有问题。题干只问他的评价。",
+    "second": "people with special religious rules, as well as vegetarians and vegans"
+  },
+  {
+    "id": "C21-T2-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "not so much on the seafood industry, where stocks are in danger of being overexploited",
+    "reason": "农业增产与环保已学得较多。Fergus 建议关注怎样避免海产资源过度开发，Nadia 明确赞成，对应 A 的可持续捕捞。",
+    "trap": "区分作物与渔业两个领域。前者被指出课程已覆盖，后者才是共同建议。",
+    "second": "Yes, that'd be a good topic."
+  },
+  {
+    "id": "C21-T2-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "the variety of food and eating habits around the world?",
+    "reason": "Nadia 建议讨论世界各地不同的食物和饮食习惯，Fergus 说全班都会感兴趣。C 的全球消费差异概括了这项提议。",
+    "trap": "个性化饮食被认为太像医学，数字技术又太专门。判断另一人是否明确接受。",
+    "second": "I think the whole class would be interested in that."
+  },
+  {
+    "id": "C21-T2-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "we wanted to create something people could eat on the go",
+    "reason": "他们要做可在路上吃的食品，随后很快选定小吃。made up our minds quickly 说明最初目标容易确定，选 C。",
+    "trap": "浪费很多时间、难以选择的是其他同学，听清 some students 已经换了主语。",
+    "second": "We made up our minds about that pretty quickly."
+  },
+  {
+    "id": "C21-T2-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "the handout with advice for the project was very useful here",
+    "reason": "两人此前没做过文献综述，项目讲义里的指导很有帮助，尤其是如何呈现资料。选项 D 把讲义建议概括为指南。",
+    "trap": "第一次做说明经验不足，不能推断他们认为综述阶段多余。",
+    "second": "especially the advice on how to present the information"
+  },
+  {
+    "id": "C21-T2-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "deciding what we'd use to make the falafel",
+    "reason": "开发环节关注用什么制作新产品。他们选了两人都没尝过的菠萝蜜，让食品区别于常规版本，对应 F 的新原料。",
+    "trap": "把 what we'd use 与后面的 how to make 分开，前者选材料，后者才进入制作。",
+    "second": "we finally decided to use jackfruit"
+  },
+  {
+    "id": "C21-T2-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "was harder than I expected because I'd never made them before",
+    "reason": "实际制作时反复试错，难度超乎预期，最后又很享受这个过程。A 同时涵盖挑战和乐趣两面。",
+    "trap": "出现错误并不意味着两人意见相左。试配方失败和组员争执是不同事件。",
+    "second": "in the end it turned out fine and we had a lot of fun"
+  },
+  {
+    "id": "C21-T2-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "Pollution, for example, is among the greatest threats to many popular tourist destinations.",
+    "reason": "介绍过度旅游后，讲者用污染举例。among the greatest threats 在题干换成 one of the worst problems，主语不变。",
+    "trap": "overtourism 是整个问题的标题。空格要写它带来的一种严重后果。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q32",
+    "skill": "locate",
+    "quote": "Several cities, such as Barcelona, have responded by imposing a tax",
+    "reason": "巴塞罗那等地向邮轮访客征税，imposing 与题干 is being introduced 对应。tourist 后需补征收项目的名词。",
+    "trap": "后文怀疑金额太小、效果有限，并没有否定征税安排本身。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q33",
+    "skill": "locate",
+    "quote": "shops only catering for tourists, selling chocolate, which Belgium is famous for, and other souvenirs",
+    "reason": "布鲁日的店铺越来越迎合游客。selling 对应 stocking，先提一项比利时特产，再补其他纪念品，空格就是巧克力。",
+    "trap": "国家名所在部分是对特产的插入说明，听完插入语再接回 and。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "control the timing of all cruise ship entries to the city's port",
+    "reason": "杜布罗夫尼克控制邮轮进港的时机。control 换成 managing，entries 换成 arrivals，of 前保留表示时间安排的名词。",
+    "trap": "限制数量是目标，题干 by 后问具体管理手段，不能重复 number。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q35",
+    "skill": "distractor",
+    "quote": "cost is also a major factor in putting younger groups off going on a cruise",
+    "reason": "调查说费用会让年轻人却步，讲者接着纠正他们对性价比的印象。题干 assumption about 问的就是价格这一方面。",
+    "trap": "活动和饮料常已包含在内，是用来纠正这一印象的理由，不是另一项顾虑。",
+    "second": "cruises can actually be good value"
+  },
+  {
+    "id": "C21-T2-L-S4-Q36",
+    "skill": "form",
+    "quote": "another perception is that cruises have lots of rules about what to wear and how to behave",
+    "reason": "穿着和举止只是规定的两个方面。题面把 lots of 换成 too many，空格要写统领这两个例子的可数复数 rules。",
+    "trap": "这是人们的既有印象。后面说如今不再拘谨，并不会改变印象题的答案。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q37",
+    "skill": "locate",
+    "quote": "There's even a boxing ring on one ship, and most offer diving expeditions.",
+    "reason": "船上活动先举拳击，再说多数邮轮提供潜水活动，之后才讲身心健康项目。空格位于首末两个已知信息之间。",
+    "trap": "expeditions 是活动的组织形式。与 boxing 并列要取具体运动名称。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "update their menus to suit the tastes of their younger customers",
+    "reason": "菜单调整后，纯素菜已经成为常规选择。笔记用 options 替换 dishes，前面保留表示餐食类别的形容词 vegan。",
+    "trap": "paperless 说的是菜单展示方式，不能写成食物种类。",
+    "second": "Vegan dishes are standard, for example."
+  },
+  {
+    "id": "C21-T2-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "companies have to guarantee wifi that can be relied upon at all times",
+    "reason": "年轻人要联络亲友，长途旅客还可能办公。能随时依赖的无线网络被改写为 reliable 加服务名称，写 wifi。",
+    "trap": "前文的屏幕只涉及餐厅菜单。这里要听工作和保持联络共同需要的服务。"
+  },
+  {
+    "id": "C21-T2-L-S4-Q40",
+    "skill": "form",
+    "quote": "produce first rate videos for social media channels",
+    "reason": "邮轮公司请专业机构制作高水平视频用于社交媒体。first rate 对应 high quality，宾语 videos 仍须保留复数。",
+    "trap": "宣传手册和电视广告都属于过去的推广方式，关注 now 之后的做法。"
+  }
+]

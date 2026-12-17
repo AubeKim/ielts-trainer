@@ -1,0 +1,144 @@
+{
+  "title": "A garden water check",
+  "format": "Part 1 · Conversation",
+  "intro": "A resident arranges a visit from the local water saving team and asks what the service includes.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Water advice service. Are you calling about the free home checks?"
+    },
+    {
+      "voice": "T",
+      "text": "Yes. I had the kitchen and bathroom checked last year. It's the garden I'm curious about now."
+    },
+    {
+      "voice": "R",
+      "text": "We cover that too. Could I take the address where you'd like us to visit?"
+    },
+    {
+      "voice": "T",
+      "text": "It's number forty on Orchard Lane. People often write fourteen, but it's four followed by a zero."
+    },
+    {
+      "voice": "R",
+      "text": "Thank you. And what's the main reason for requesting a visit?"
+    },
+    {
+      "voice": "T",
+      "text": "We hardly water the lawn. It's the vegetables that seem to need endless buckets of water in summer."
+    },
+    {
+      "voice": "R",
+      "text": "Do you collect any rainwater at the moment?"
+    },
+    {
+      "voice": "T",
+      "text": "A little. We've got a barrel beside the shed, but there's usually nothing in it by July."
+    },
+    {
+      "voice": "R",
+      "text": "Our adviser can look at that. We'll also bring some free equipment for you to keep."
+    },
+    {
+      "voice": "T",
+      "text": "Would that include a new hose? The rubber on ours is beginning to crack."
+    },
+    {
+      "voice": "R",
+      "text": "I'm afraid we only supply a timer. It works with most garden taps."
+    },
+    {
+      "voice": "T",
+      "text": "That sounds useful. What days are you in this area?"
+    },
+    {
+      "voice": "R",
+      "text": "Usually Mondays, but next week it's Tuesday because of the public holiday. Would the afternoon be convenient?"
+    },
+    {
+      "voice": "T",
+      "text": "Yes, after two. Is there anything you'd like me to have ready?"
+    },
+    {
+      "voice": "R",
+      "text": "Your most recent bill would help. We can then compare this summer with last year's figures."
+    },
+    {
+      "voice": "T",
+      "text": "I receive those by email. Can I just show you the message on my phone?"
+    },
+    {
+      "voice": "R",
+      "text": "That's absolutely fine. There's no need to print anything out."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "House number in Orchard Lane ____",
+      "answers": [
+        "40",
+        "forty"
+      ],
+      "proof": 3,
+      "why": "来电者提醒常被误写成十四，又用四后接零确认了门牌号。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "The resident uses most of the garden water for ____.",
+      "answers": [
+        "vegetables"
+      ],
+      "proof": 5,
+      "why": "草坪几乎不用浇水，夏天消耗大量水的是蔬菜。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A rainwater barrel is located next to the ____.",
+      "answers": [
+        "shed"
+      ],
+      "proof": 7,
+      "why": "水桶位于棚屋旁。七月是桶里常常没水的月份。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The adviser will provide a free ____.",
+      "answers": [
+        "timer"
+      ],
+      "proof": 10,
+      "why": "住户问能否换软管，工作人员明确说明只免费提供定时器。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The visit will take place on ____ afternoon.",
+      "answers": [
+        "Tuesday"
+      ],
+      "proof": 12,
+      "why": "通常周一上门，预约这一周因公共假期顺延至周二。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The resident should have the latest ____ available for comparison.",
+      "answers": [
+        "bill"
+      ],
+      "proof": 14,
+      "why": "上门人员需要最近一期账单，电子邮件版也可以，无须打印。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+[
+  {
+    "id": "C20-T2-R-P1-Q01",
+    "skill": "distractor",
+    "quote": "the manatee has a broad, rounded tail, whereas the dugong's is fluked",
+    "reason": "题干要找形状有差别的部位。海牛尾巴宽而圆，儒艮尾部有分叉，whereas 把两种形态对照起来，所以填 tail。",
+    "trap": "前文同时出现鳍肢，却是两者相似之处。看到 but 后再寻找差别。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q02",
+    "skill": "paraphrase",
+    "quote": "a manatee must turn its entire body, steering with its flippers",
+    "reason": "海牛要看向侧面就得转动整个身体，steering 指控制转向。原文 with 后的复数 flippers 就是协助转身的部位。",
+    "trap": "后句 tail for propulsion 表示尾巴用于推进，推进和转向的功能要分开。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q03",
+    "skill": "form",
+    "quote": "some hairs covering their bodies which help them sense vibrations in the water",
+    "reason": "感受水中振动的线索直接指向体表毛发。所供 PDF 第 47 页正文写 hairs，第 63 页答案列 hair，系统按答案页判分。",
+    "trap": "若写了 hairs，复盘时留意这个版本的单复数差异，分别核对定位与词形。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q04",
+    "skill": "locate",
+    "quote": "Seagrasses and other marine plants make up most of a manatee's diet",
+    "reason": "such as 要求水生植物的具体例子。原文先点名海草，再概括为其他海洋植物，所以填复数 seagrasses。",
+    "trap": "鱼和软体动物仅占非洲海牛饮食的小部分，无法放进植物这一类别。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q05",
+    "skill": "paraphrase",
+    "quote": "manatees have lips which function like a pair of hands to help tear food away from the seafloor",
+    "reason": "题干问抓住和拔起植物用什么。原文把嘴唇比作一双手，说明它能把食物从海底扯下来，因而填写 lips。",
+    "trap": "门牙出现在 Instead of having 后，被原文明示排除。臼齿则负责磨碎食物。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q06",
+    "skill": "form",
+    "quote": "manatees use their muscular diaphragm and breathing to adjust their buoyancy",
+    "reason": "题干用 regulate 改写 adjust，询问横膈膜活动控制的身体属性。动词后的名词 buoyancy 表示浮力。",
+    "trap": "气体是储存的东西，浮力才是调节的目标。按动作的宾语筛选名词。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q07",
+    "skill": "paraphrase",
+    "quote": "It moves between fresh water and salt water",
+    "second": "taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons",
+    "reason": "It 指上一句的西印度海牛。原文既说它能在淡水和咸水间活动，又列出多种海岸及内陆水域，支持栖息环境多样。",
+    "trap": "先把代词还原到具体物种，避免误用后文亚马孙海牛的淡水分布。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q08",
+    "skill": "absence",
+    "quote": "When the ambient water temperature drops below 20°C, it takes refuge in naturally and artificially warmed water",
+    "reason": "原文说明佛罗里达海牛遇到低温会寻找温暖水域，却没有给出安的列斯海牛的对应水温信息，无法完成两种亚种的比较。",
+    "trap": "后段高于 23°C 的偏好属于亚马孙海牛，不能借另一个物种的数据判错。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q09",
+    "skill": "scope",
+    "quote": "The species also makes use of rivers, with the mammals seen in landlocked countries such as Mali and Niger",
+    "reason": "题干用 limited to 把非洲海牛限定在西部沿海水域。原文还记录了河流和内陆国家的目击，提供了限制范围之外的反例。",
+    "trap": "海岸两端的国家名确实吻合，陷阱在是否仅限于这一范围。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q10",
+    "skill": "absence",
+    "quote": "It is estimated that 140,000 Amazonian manatees were killed between 1935 and 1954",
+    "reason": "原文给出估计损失量和捕杀发生的年代。题干问的是人们何时才得知这一损失规模，文中没有公布或发现的日期。",
+    "trap": "把事件发生时间与资料披露时间分成两列，现有年份只能填前一列。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q11",
+    "skill": "paraphrase",
+    "quote": "Both are also expected to undergo a decline of 20% over the next 40 years",
+    "reason": "Both 回指西印度海牛的两个亚种。未来四十年预计下降两成，正支持题干所概括的未来几十年种群将减少。",
+    "trap": "注意 expected 对应 predicted。题干是预测，不要求观察到已经发生的下降。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q12",
+    "skill": "absence",
+    "quote": "from 2009 to 2020 found that at least 700 cases involved manatees",
+    "reason": "调查统计期内至少七百起案例涉及海牛，这只说明累计规模。缺少期初期末风险或分年趋势，无法判断风险是否显著上升。",
+    "trap": "近一千八百起是各类海洋哺乳动物的总案例，别把两个不同范围的数字当作前后数据。"
+  },
+  {
+    "id": "C20-T2-R-P1-Q13",
+    "skill": "logic",
+    "quote": "laws in certain parts of Florida now limit boat speeds during winter",
+    "second": "allowing slow-moving manatees more time to respond",
+    "reason": "部分地区冬季有法定船速限制，让行动缓慢的海牛有更多反应时间。这与题干所说已有旨在减少撞击风险的法规一致。",
+    "trap": "some 允许法规只覆盖部分地点和季节，题干也没有声称实际死亡率已经下降。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q14",
+    "skill": "locate",
+    "quote": "Contrary to popular belief, procrastination is not due to laziness or poor time management",
+    "reason": "题干要找大众对拖延原因的误判。B 段起句直接否定懒惰和时间管理差两种流行解释，随后才提出情绪管理这一研究结论。",
+    "trap": "把片语 Contrary to popular belief 看作纠正误解的信号，别只找拖延的定义。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q15",
+    "skill": "distractor",
+    "quote": "We should remind ourselves that we're not the first person to procrastinate, nor the last",
+    "reason": "F 段建议主动提醒自己，别人也曾经或将会拖延。题干的 realisation 强调意识到还有其他人也会这样，正合这条建议。",
+    "trap": "A 段也提人人偶有拖延，但只在描述普遍现象。这里要找引导自我认识的句子。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q16",
+    "skill": "locate",
+    "quote": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation",
+    "reason": "B 段援引脑成像研究，比较长期拖延者与其他人的情绪调节相关脑区。神经层面的研究证据对应题干 neurological evidence。",
+    "trap": "C 段解释情绪如何强化拖延，却未提供脑区证据。此组段号可以复用。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q17",
+    "skill": "distractor",
+    "quote": "procrastination is not due to laziness or poor time management",
+    "reason": "摘要开头先复述大众误解。时间安排低效已经在第二句表达，第一空缺少并列的另一常见解释，即懒惰 laziness。",
+    "trap": "观察主语 Many people 和后面的 But，空格还属于被研究纠正的旧看法。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q18",
+    "skill": "form",
+    "quote": "threatens our sense of self-worth or makes us anxious",
+    "reason": "自我价值感受威胁对应题干损害自尊。or 连接另一种可能，makes us anxious 改成 feel 后仍需形容词 anxious。",
+    "trap": "别把后文谈健康问题的名词 anxiety 接到 feel 后，沿用该处形容词。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "areas of the brain linked to detection of threats and emotion regulation",
+    "reason": "题干把原文两个脑区功能倒序排列。情绪调节已给出，identifying 改写 detection of，后接原文复数 threats。",
+    "trap": "先把两个并列项分别画出来，别照原句顺序误填 emotions。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q20",
+    "skill": "paraphrase",
+    "quote": "Tasks that are emotionally loaded or difficult, such as preparing for exams",
+    "reason": "原文举备考说明带有情绪负担的任务更易引发拖延。Getting ready to take 改写 preparing for，后面应填复数 exams。",
+    "trap": "题干已经提供备考动作，只需填参加什么，避免重复写 preparing。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q21",
+    "skill": "form",
+    "quote": "Another group of people who tend to procrastinate are perfectionists",
+    "reason": "原文先列自尊偏低者，再列担心被严厉评价的完美主义者。摘要用 either 和 or 调换顺序，要补后者的人群名称。",
+    "trap": "与 those with low self-esteem 并列的是人，不能填表示抽象倾向的 perfectionism。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q22",
+    "skill": "logic",
+    "quote": "people tend to be left with a sense of guilt",
+    "second": "reinforces their tendency to procrastinate",
+    "reason": "短暂的情绪修复过后会产生内疚，这种感受让心情更差，又强化拖延。a feeling of 对应 a sense of，故填 guilt。",
+    "trap": "按先后次序排除短期的 mood boost，题干要的是随后出现的感受。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q23",
+    "skill": "pairs",
+    "quote": "participants who said they regularly procrastinated had less annual income and less employment stability",
+    "reason": "美国雇员调查同时提到两种差别。第一项是经常拖延者的年收入较少，正对应 A 所说的薪资较低。",
+    "trap": "切换到 employees 后再找数据。前面的学习表现和学术违规讲的是学生。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q24",
+    "skill": "pairs",
+    "quote": "had less annual income and less employment stability",
+    "reason": "并列的另一项是工作稳定性较低。选项 C 把抽象的就业稳定性改写为同一份工作持续时间较短，对应这一比较。",
+    "trap": "生产效率受影响不等于已比较工作成果质量，B 看似合理却缺少对应调查结论。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q25",
+    "skill": "pairs",
+    "quote": "We should admit that we feel bad, but not be overly critical of ourselves",
+    "reason": "作者建议承认负面感受，同时对自己宽容。overly critical 与 judging ourselves harshly 同义，否定后对应 A。",
+    "trap": "C 里的奖励容易让人想到前文 rewarding，但那里描述回避任务后的感受，未提出奖励建议。"
+  },
+  {
+    "id": "C20-T2-R-P2-Q26",
+    "skill": "pairs",
+    "quote": "evidence-based strategies that can help us fend off distractions",
+    "reason": "作者主张管理所处环境，挡开分散注意力的事物，让人重新专注任务。E 把 distractions 展开成妨碍集中注意力的东西。",
+    "trap": "提醒自己任务为何重要，是改善对任务的感受。D 则要求按重要性排序，动作不同。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q27",
+    "skill": "logic",
+    "quote": "Instead of making any judgments himself about a strike",
+    "reason": "题干的 shared 要求人和机器都参与判定。开头的 instead of 已排除裁判本人作判断，他通过耳机接收判决再宣告，故为 NO。",
+    "trap": "把作出判决和宣布判决两个动作分开标注。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q28",
+    "skill": "paraphrase",
+    "quote": "players complained about some strange calls",
+    "second": "In response, MLB decided to tweak the dimensions of the zone",
+    "reason": "球员抱怨后，联盟决定微调好球区的尺寸。In response 连接批评和行动，tweak the dimensions 对应 amend the size，支持 YES。",
+    "trap": "下一年的一致好评是调整后的情况，别把时间倒置。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q29",
+    "skill": "absence",
+    "quote": "MLB says the device is near-perfect, precise to within fractions of an inch",
+    "reason": "联盟说明了装置的精度，却没有说为提高精度花了多少钱，或是否急于证明开销合理。题干加入了为经费辩护的动机，故为 NOT GIVEN。",
+    "trap": "委托开发能说明谁提出需求，不能推出其对支出的态度。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q30",
+    "skill": "logic",
+    "quote": "It flattened the game into strikeouts, walks, and home runs",
+    "second": "a type of play lacking much action",
+    "reason": "高速球登场后，比赛变得单调，场上动作减少。作者将这种打法与球迷想看的丰富攻防相对照，方向与 more exciting 相反，选 NO。",
+    "trap": "先确认 It 指前句的高速球，别把球速快等同于比赛精彩。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q31",
+    "skill": "absence",
+    "quote": "Any rule that existed, they talked about changing",
+    "second": "from changing the bats to changing the geometry of the field",
+    "reason": "文中列举团队讨论的改革范围，球棒只是其中一项。没有描述球棒改法有几种，讨论是否激烈也无从判断，故为 NOT GIVEN。",
+    "trap": "ruled out 说明最后未采纳，不表示此前发生过争执。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q32",
+    "skill": "detail",
+    "quote": "you can load any strike zone you want into the system",
+    "second": "It might be a triangle, or a blob",
+    "reason": "系统允许输入任意好球区，三角形和不规则形状就是例子。题干只说改变形状在技术上可行，这与 Sword 的说法一致，选 YES。",
+    "trap": "feasible 问能否实现，无须找到正式比赛已采用的证据。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "wanted human umpires to announce the calls, just as they would have done in the past",
+    "reason": "空格解释人工裁判从前如何履职。联盟要求他们沿用过去宣告判决的做法，in the past 转成名词短语 former roles，选 F。",
+    "trap": "their 指裁判，先排除只适合球队或观众的选项。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q34",
+    "skill": "paraphrase",
+    "quote": "calling a strike was a judgment call on the part of the umpire",
+    "reason": "判断好球原本依赖裁判个人裁量，judgment call 指需要凭个人判断做出的决定，因此选表示主观评估的 D。",
+    "trap": "看 a 后所需的单数名词，争执是判罚的后果。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q35",
+    "skill": "detail",
+    "quote": "an imaginary zone about seventeen inches wide, stretching from the batter's knees to the middle of his chest",
+    "reason": "从膝部到胸部的高度锁定好球区定义。imaginary 表明这是想象中的空间，H 的 perceived area 与之相符。",
+    "trap": "A 中 boundary 是边界线，球穿过的是有宽度的区域。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "countless arguments between a team's manager and the umpire have taken place over its boundaries",
+    "reason": "围绕好球区边界曾有无数争执，题干用双重否定 not uncommon 表示常见。对应 numerous disputes，选 B。",
+    "trap": "后文禁止推搡只限制行为方式，不能推出过去人人拥护判决。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q37",
+    "skill": "locate",
+    "quote": "there was no heckling and no shouted disagreement. Nobody said a word",
+    "reason": "题干把时间限定在首次启用系统的那场比赛。没人起哄、没人出声，补充句又明确全场无言，因此 G 的完全沉默最贴合。",
+    "trap": "没有反对声并不能证明广泛赞成，排除 E。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q38",
+    "skill": "logic",
+    "quote": "ABS works as designed, but that it was also unforgiving and pedantic",
+    "second": "There was a dialogue between pitcher and umpire",
+    "reason": "教练承认系统按设计工作，却怀念真人裁判曾认可技巧、与投手互动。这种人情味可能消失，作者暗示比赛魅力会减弱，选 B。",
+    "trap": "too precise 批评的是过于刻板，不能用来证明 A 的错判。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q39",
+    "skill": "logic",
+    "quote": "ABS was part of a larger project to make baseball more exciting",
+    "second": "executives are terrified of losing younger fans",
+    "reason": "项目希望提高比赛观赏性，直接动机是管理层担心年轻球迷流失。D 把负面的担忧改写为正面的留住年轻观众。",
+    "trap": "赛马和拳击在这里是流失观众的警示，排除追随技术潮流的 B。"
+  },
+  {
+    "id": "C20-T2-R-P3-Q40",
+    "skill": "gist",
+    "quote": "use algorithms to take the hard choices of living out of life",
+    "second": "I think perfect would be weird",
+    "reason": "Noe 反感算法替人做艰难选择，Russo 则说完美生活会让人无话可谈。两人共同质疑精准能带来乐趣，作者以此支持 C。",
+    "trap": "先找两人立场的交集，二者都持保留态度，无法支持 A 的分歧。"
+  }
+]

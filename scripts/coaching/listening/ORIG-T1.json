@@ -1,0 +1,318 @@
+[
+  {
+    "id": "ORIG-T1-L-S1-Q01",
+    "skill": "detail",
+    "quote": "Of course, it's L, E, double N, O, X.",
+    "reason": "表格已填名字 Helen，需要补姓氏。double N 展开为两个连续的 n，工作人员又专门确认了一遍中间的重复字母。",
+    "trap": "按 LE、NN、OX 三组核对，共六个字母。结尾读出的 X 也是姓氏的一部分。",
+    "second": "that's two Ns in the middle?"
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q02",
+    "skill": "distractor",
+    "quote": "We did have one on a Wednesday, but that's moved to Tuesday",
+    "reason": "周六虽空出一个名额，来电者却要上班。工作日课程又从周三改到周二，最后一句明确请对方预订周二。",
+    "trap": "先在备选日期旁记上“冲突”和“改期”。重点听 moved to 后的新日期。",
+    "second": "Book me in for Tuesday, please."
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "there's a chair in the kitchen with a loose leg, but it's quite awkward to carry",
+    "reason": "最先想到的厨房椅子不便搬运，Helen 用 instead 提出改带一张木凳。它没有软垫，符合课程要求。",
+    "trap": "piano 说明从前坐这张凳子做什么。表格只问要维修的家具。",
+    "second": "I was wondering if I could bring a stool instead."
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q04",
+    "skill": "detail",
+    "quote": "We've stopped providing food, so we've taken five pounds off.",
+    "reason": "传单上的四十英镑包含午餐。取消供餐后减掉五英镑，工作人员又用 now 报出现价三十五英镑，材料仍包含在内。",
+    "trap": "五英镑是降价幅度，金额栏要填最终收费，货币符号已给出。",
+    "second": "It's thirty-five pounds now, and that covers all the materials."
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q05",
+    "skill": "locate",
+    "quote": "Is that the old factory where they made buttons?",
+    "reason": "顾客先认出从前做纽扣的工厂，工作人员确认并说明作坊占顶楼。former 与问句中的 old 对应。",
+    "trap": "体育中心在河对岸。用顶楼和建筑原用途这两个条件一起定位。",
+    "second": "That's the one. We've got the whole of the top floor."
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q06",
+    "skill": "paraphrase",
+    "quote": "take a few photos of the piece, from different angles",
+    "reason": "从不同角度拍照能帮助拆开后记住原有装配关系，这正是表格里 reassembly 所指。several 要接复数名词。",
+    "trap": "对方否认用于网站，不影响拍照这件事本身。核对 photos 的结尾。",
+    "second": "hard to remember how the bits went together"
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q07",
+    "skill": "distractor",
+    "quote": "I'll show you how to get the wax off",
+    "reason": "工作人员根据表面光亮推测是蜡，并承诺演示怎样把蜡去掉。get something off 是题目 remove 的口语说法。",
+    "trap": "来电者先提到油漆斑点，随后却被告知先别处理油漆。",
+    "second": "Leave the paint alone until we've seen it."
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q08",
+    "skill": "scope",
+    "quote": "We'll lend you an apron, and there are safety glasses in the cupboard.",
+    "reason": "题干 own 限定必须自备的物品。围裙可借，柜里也有护目镜，唯独手套需要个人带合手的一双。",
+    "trap": "限一词，删去 a pair of 后仍要保留 gloves 的复数形式。",
+    "second": "The one thing you'll need to supply yourself is a pair of gloves."
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q09",
+    "skill": "paraphrase",
+    "quote": "If it's dry we all go down to the garden to eat.",
+    "reason": "题面的 in good weather 与对话中条件句 if it's dry 对应。不下雨时大家会一起去花园吃自带的午餐。",
+    "trap": "马路对面的咖啡馆中午就关门，空格要写实际用餐地点。"
+  },
+  {
+    "id": "ORIG-T1-L-S1-Q10",
+    "skill": "scope",
+    "quote": "if you live locally, there's room in our van",
+    "reason": "听到住在附近和周五下午这两个条件，就能锁定作坊送货上门的安排。by 后面填他们运家具用的厢式车。",
+    "trap": "bus 是顾客原先打算乘坐的交通工具，和作坊负责的送货分开记。",
+    "second": "We take things round to people's houses on Friday afternoons."
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q11",
+    "skill": "distractor",
+    "quote": "sixty years ago tomorrow, an enormous crowd turned out to wave the very last tram off",
+    "reason": "讲者澄清公众猜测后，用六十年前送别末班电车的场面解释周末庆祝的缘由。末次行车对应 B，甚至还有当年的乘客到场。",
+    "trap": "门上年份让人误以为纪念竣工，博物馆满二十五年则还要再等几年。",
+    "second": "among the passengers on that final journey"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q12",
+    "skill": "scope",
+    "quote": "arrange a bus to meet every train that gets in before three",
+    "reason": "三点前到站的火车有接驳巴士。出示预订凭证即可免付这段车费，对应 C 中从车站出发的免费接送。",
+    "trap": "铁路票价折扣没有谈成，停车仍按天收费。把免费优惠对应到具体路段。",
+    "second": "show the driver their museum booking, on paper or on a phone, and there's nothing to pay for the ride"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q13",
+    "skill": "logic",
+    "quote": "people left with things they were still dying to ask",
+    "reason": "去年的反馈显示离场时仍有人很想提问。把每场人数降到二十，是为了给更多人向讲者提问的机会，符合 A。",
+    "trap": "礼堂和座位数都没变，排队问题早已由提前预订解决。",
+    "second": "we hope everyone will get the opportunity to put a question to the speaker"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q14",
+    "skill": "paraphrase",
+    "quote": "jot down what the person wants to know on one of the cards",
+    "reason": "遇到答不出的细节，负责人让志愿者把问题记在随身卡片上。jot down 就是 B 中作书面记录的意思。",
+    "trap": "办公室忙于票务，对讲机留给紧急消息。注意 Instead 引出的处理办法。"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q15",
+    "skill": "direction",
+    "quote": "you'll see the office on your left",
+    "reason": "从图下方大门向北走，左边是办公室，另一侧紧贴入口的房间就是登记处。右手第一间对应图中 G。",
+    "trap": "immediately 要求紧邻大门。H 虽也在右侧，却还隔着一间。",
+    "second": "immediately on your right, is where we've set up the registration desk"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q16",
+    "skill": "direction",
+    "quote": "until you're level with the turntable",
+    "reason": "向前走到与转盘齐平，两个门相对。面向北时左边即西侧，西边中段的 D 是领制服的位置。",
+    "trap": "先沿纵向走到转盘高度再左转，否则容易落到南侧的 F。",
+    "second": "on your left, in the middle of the west side of the yard"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q17",
+    "skill": "direction",
+    "quote": "come out of the uniform room and turn left",
+    "reason": "从西侧制服室走出时面向东，左转便朝北。拐角后遇到沿河三间房中的第一间，是西北角的 A。",
+    "trap": "这里已经换了出发点。先把手指放在制服室门口，再按新的朝向判断左转。",
+    "second": "the first of the three rooms that back onto the river"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q18",
+    "skill": "direction",
+    "quote": "We'd planned to use a room overlooking the water",
+    "reason": "临水房间因光线太强被放弃。实际放映室隔着转盘正对制服室，由西向东横穿院子即可到达 E。",
+    "trap": "听到 had planned 先保留原方案，等 will take place 给出最终安排。",
+    "second": "The screenings will take place directly opposite the uniform room, across the turntable."
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q19",
+    "skill": "direction",
+    "quote": "go back to the main gate",
+    "reason": "重新回到大门面向场内。模型铁路与登记处同侧，再越过登记处到尽头的角落，因此落在东南角 H。",
+    "trap": "同侧只能确定方向，还需用 beyond 排除登记处本身。",
+    "second": "on the same side as registration, but in the room beyond it, right in the corner"
+  },
+  {
+    "id": "ORIG-T1-L-S2-Q20",
+    "skill": "direction",
+    "quote": "we've reserved the middle room along the river",
+    "reason": "工作人员休息室在临河一排的中间。它隔着转盘正对大门，三点在同一条南北线上，只有 B 同时符合。",
+    "trap": "此处 middle 修饰沿河三间房，别把庭院中央的转盘当作目的地。",
+    "second": "It looks straight across the turntable towards the main gate."
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "Nearly everyone reckoned they threw away practically nothing.",
+    "reason": "问卷中学生几乎都说没扔什么食物，两人却从公用厨房的垃圾桶产生怀疑，想比较估计量与实际量的差距，选 B。",
+    "trap": "导师只框定学生生活这个大方向，具体研究食物浪费是两名学生自己的选择。",
+    "second": "how far people's estimates were from the amount they really got rid of"
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "money to spend on improving the kitchens, but no evidence to help them decide what to buy",
+    "reason": "宿舍管理部门有经费改善厨房却缺少采购依据。研究结果能支持这一决策，符合 E 中为大学厨房改造提供决策依据的说法。",
+    "trap": "慈善机构在选题后才联系他们，个人购物省钱的方向又被明确放弃。",
+    "second": "someone could make practical use of what we found"
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "we gave them a choice of three sizes for each portion instead",
+    "reason": "试做时逐一称重让人很快厌倦，正式研究改成一勺、一把或更多三个量级。可见他们接受粗略数量，选 D。",
+    "trap": "拍照只是假设再加一项任务会更麻烦，并没有作为新要求实施。",
+    "second": "A spoonful, a handful, or more than that."
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "The other problem was the midnight deadline.",
+    "reason": "午夜交记录对晚归的人不便。正式研究允许次日午饭前再提交，改变的是单次记录的截止时间，对应 E。",
+    "trap": "研究仍需覆盖两个周末。不要把宽限提交时间误读成缩短总观察周期。",
+    "second": "let them send in the previous day's entry any time before lunch"
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "We keep talking about avoidable waste, but would a reader know what that covers?",
+    "reason": "引言中读者可能不明白可避免的浪费指什么。两人要用面包与蛋壳的区别界定这个术语，因此选 E。",
+    "trap": "全国数据看似过时，却已经是能查到的最新数据，更新数字的建议未被采纳。",
+    "second": "I'll spell out the distinction between things you could have eaten, like bread, and things like eggshells."
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "What I couldn't find was anything about how we got people to take part.",
+    "reason": "方法部分缺少怎样让人参与研究的说明。补写网站上的招募邀请及后续联系，就对应 G 的招募过程。",
+    "trap": "数量换算本已交代清楚。对方用 I don't think so 否决了另加算例。",
+    "second": "the invitation we put on the student website?"
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "How about just showing an average for each building?",
+    "reason": "结果图把每户都画上去，蓝色深浅难以区分。改为每栋楼只呈现平均数，细节留在附录，对应 B 的简化展示。",
+    "trap": "平均数是新的呈现层级，讨论没有涉及重新采集更新的数据。",
+    "second": "Much clearer, and the details are all in the appendix anyway."
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q28",
+    "skill": "logic",
+    "quote": "larger fridges leading to less waste",
+    "reason": "冰箱更大的厨房浪费较少，但住户年龄和膳食计划能力也可能解释差异，所以他们会按 C 所说的撤回因果推断。",
+    "trap": "把 leading to 圈出。删去的是因果推断，两项观察到的事实仍然成立。",
+    "second": "we can't be sure what caused it. I'll take that sentence out"
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "why not let her tell it in her own words?",
+    "reason": "建议部分原来概述了学生发现六罐相同芥末的经历。改为从录音找出本人措辞，等于加入直接引语，选 H。",
+    "trap": "已有故事和新增引语的内容相同，变的是叙述形式。不要误选补充事例。",
+    "second": "I'll find the exact wording in the recording."
+  },
+  {
+    "id": "ORIG-T1-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "all three suggestions on the previous page, almost word for word",
+    "reason": "结论几乎逐字重复上一页的三条建议。双方同意删去重叠内容，直接写下次会怎样调整研究，选 D。",
+    "trap": "女生担心篇幅太短，男生的回应却是还可以更短。按最后达成的一致判断。",
+    "second": "I'll cut that bit and go straight to what we'd do differently next time."
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q31",
+    "skill": "scope",
+    "quote": "water in the production of leather",
+    "reason": "题干问利用溪水制造什么，再供给本地厂家。用水生产的是皮革，骑马靴则是接收皮革的厂家制成的下游产品。",
+    "trap": "磨坊和谷物是开场背景，But the oldest business 标志转向本题的行业。",
+    "second": "went to a local firm that made riding boots"
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q32",
+    "skill": "distractor",
+    "quote": "what prompted a group of neighbours to write to the council was the smell",
+    "reason": "邻居写信投诉的是溪水散发的气味。信上每个签名下都有地址，所以研究者能用来缩小溪流的位置范围。",
+    "trap": "车声和路况前有 You might expect，都是讲者设想的投诉。听 In fact 后的实情。",
+    "second": "underneath each signature there's an address"
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q33",
+    "skill": "scope",
+    "quote": "The first really detailed plans were commissioned much later, by a group of insurance companies.",
+    "reason": "题目限定第一批详细平面图。保险公司需要判断火灾传播和取水情况，因此委托绘制，填修饰 companies 的词。",
+    "trap": "更早的地图为处理土地产权纠纷而画。别漏掉 detailed 这个筛选条件。"
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "Consult the key and you'll find that these symbols represent bridges.",
+    "reason": "图例揭示短小的平行线代表桥梁。即使水道没画出来，一串桥的位置仍能提示溪流经过的地点，填复数名词。",
+    "trap": "题目问符号代表的实物。lines 只是纸上图形，不能替代其含义。"
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q35",
+    "skill": "logic",
+    "quote": "Several of those dark strips have changed position.",
+    "reason": "对照一天中不同时刻拍的航片，移动过的深色条带可判断为阴影。disregard 在题干换成了 rule out。",
+    "trap": "只排除会移位的条带，剩余部分仍值得研究，不能把所有条带一概排除。",
+    "second": "They're simply shadows, and you can safely disregard them."
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q36",
+    "skill": "distractor",
+    "quote": "The market, despite having the same name on both maps, was relocated",
+    "reason": "对齐两张地图需要从未移动的参照点。市场虽同名却已迁址，教堂仍在原址，因而可作为固定点。",
+    "trap": "北向一致是对齐地图的另一个要求。空格问地物，别写方向。",
+    "second": "The church, on the other hand, is still on its original site."
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q37",
+    "skill": "paraphrase",
+    "quote": "sketch in a route that connects them",
+    "reason": "先在描图纸上标点并连出假定路线，讲者接着说此时用铅笔，方便后面擦改。题干把这两步合在一句。",
+    "trap": "transparent sheet 已交代绘图载体。空前 in 提示填写作图工具。",
+    "second": "At this stage, work in pencil."
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q38",
+    "skill": "locate",
+    "quote": "make do with the three-dimensional model",
+    "reason": "借三维模型检查的是坡面朝哪边倾斜。如果画出的路线意味着水要上坡，就必须重新审视路线。",
+    "trap": "模型是检查手段。把题干 which way 和原文 direction 对上，再找 of 后的名词。",
+    "second": "What you're checking here is the direction of the slope."
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q39",
+    "skill": "form",
+    "quote": "These are with residents who can remember the town",
+    "reason": "访谈对象是记得溪流被覆盖前情形的居民。多份叙述重复出现的细节更有用，several 后要填表示人的复数名词。",
+    "trap": "account 表示一份讲述。题面 by 后问的是提供这些讲述的人。",
+    "second": "Listen for details that occur in more than one account"
+  },
+  {
+    "id": "ORIG-T1-L-S4-Q40",
+    "skill": "distractor",
+    "quote": "Keep the width of your line constant",
+    "reason": "线条粗细要保持一致，免得被误解成河道宽度。用不同颜色再配图例，才表示各段路线的确定程度。",
+    "trap": "把 keep 和 vary 分别连向各自的宾语。colour 和 color 两种拼写都可用。",
+    "second": "Instead, vary its colour, and provide a key"
+  }
+]

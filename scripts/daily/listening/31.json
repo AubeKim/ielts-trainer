@@ -1,0 +1,223 @@
+{
+  "title": "A classroom market",
+  "format": "Part 3 · Discussion",
+  "intro": "Two trainee teachers discuss a lesson in which pupils ran imaginary stalls at a school fair.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Looking back at our lesson, I wonder whether giving out the bags of coins straight away was a mistake."
+    },
+    {
+      "voice": "T",
+      "text": "It did take ages to get everyone quiet again. They were too busy making little towers with the coins."
+    },
+    {
+      "voice": "R",
+      "text": "Exactly. Next time let's explain the task first, then hand out the money."
+    },
+    {
+      "voice": "T",
+      "text": "Fine. What did you make of the group selling postcards? They sold more items than anyone else."
+    },
+    {
+      "voice": "R",
+      "text": "They were so pleased until they added up what they'd spent on paper and printing."
+    },
+    {
+      "voice": "T",
+      "text": "I know. They were charging less for each card than it cost them to make one."
+    },
+    {
+      "voice": "R",
+      "text": "Discovering that for themselves was probably worth more than a page of sums."
+    },
+    {
+      "voice": "T",
+      "text": "The cake stall had a different problem. Every cake was the same price, whatever the size."
+    },
+    {
+      "voice": "R",
+      "text": "Which meant that by lunchtime all the small ones were still sitting on the table."
+    },
+    {
+      "voice": "T",
+      "text": "The children decided to sell the small cakes in pairs. I liked the way they worked that out together."
+    },
+    {
+      "voice": "R",
+      "text": "So did I. But the children at the book stall seemed to want our approval for every decision."
+    },
+    {
+      "voice": "T",
+      "text": "Possibly because I stood too close to them. I was trying to hear how they settled on a price."
+    },
+    {
+      "voice": "R",
+      "text": "We could put a recorder on each table next time, if the school agrees."
+    },
+    {
+      "voice": "T",
+      "text": "Good idea. And for the final activity, shall we ask the class to write down everything they sold?"
+    },
+    {
+      "voice": "R",
+      "text": "They already do that during the fair. I'd rather ask them to explain one decision they'd change."
+    },
+    {
+      "voice": "T",
+      "text": "That would show us what they'd learnt. Let's put it on the lesson plan."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What adjustment will the teachers make at the beginning of the lesson?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "硬币一到手，学生就分心去搭塔。下次先讲任务，再发硬币，改变的是活动顺序。",
+      "options": [
+        {
+          "key": "A",
+          "text": "use a different type of currency"
+        },
+        {
+          "key": "B",
+          "text": "demonstrate how to count the coins"
+        },
+        {
+          "key": "C",
+          "text": "reverse the order of two activities"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What happened at the postcard stall?",
+      "answers": [
+        "D"
+      ],
+      "proof": 5,
+      "why": "明信片销量高，但每张售价低于制作成本。销量和盈利是两个不同指标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Customers preferred one version of the product."
+        },
+        {
+          "key": "B",
+          "text": "The pupils relied heavily on an adult."
+        },
+        {
+          "key": "C",
+          "text": "The pupils failed to record their sales."
+        },
+        {
+          "key": "D",
+          "text": "Production costs exceeded the selling price."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What happened at the cake stall?",
+      "answers": [
+        "A"
+      ],
+      "proof": 8,
+      "why": "大小蛋糕同价，小的全剩下了，可见买家更喜欢大份。后来小蛋糕才改为成对卖。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Customers preferred one version of the product."
+        },
+        {
+          "key": "B",
+          "text": "The pupils relied heavily on an adult."
+        },
+        {
+          "key": "C",
+          "text": "The pupils failed to record their sales."
+        },
+        {
+          "key": "D",
+          "text": "Production costs exceeded the selling price."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What happened at the book stall?",
+      "answers": [
+        "B"
+      ],
+      "proof": 10,
+      "why": "卖书的孩子每作一次决定都想征求老师同意，表现出对成人的依赖。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Customers preferred one version of the product."
+        },
+        {
+          "key": "B",
+          "text": "The pupils relied heavily on an adult."
+        },
+        {
+          "key": "C",
+          "text": "The pupils failed to record their sales."
+        },
+        {
+          "key": "D",
+          "text": "Production costs exceeded the selling price."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did the male trainee stand near the book stall?",
+      "answers": [
+        "B"
+      ],
+      "proof": 11,
+      "why": "他想听孩子们怎样定价。学生寻求指导是他站得近可能造成的影响。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to help the pupils set a price"
+        },
+        {
+          "key": "B",
+          "text": "to follow the pupils' reasoning"
+        },
+        {
+          "key": "C",
+          "text": "to check the pupils' arithmetic"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What will pupils be asked to do at the end of the lesson?",
+      "answers": [
+        "C"
+      ],
+      "proof": 14,
+      "why": "销售清单在活动中已经记过，收尾改为解释一项自己想重新作出的决定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "prepare totals for each stall"
+        },
+        {
+          "key": "B",
+          "text": "recommend another product"
+        },
+        {
+          "key": "C",
+          "text": "reflect on a choice they made"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Where should a beginner start?",
+  "format": "Academic Reading",
+  "intro": "The writer considers how adult musicians might use the limited time they have for practice.",
+  "paragraphs": [
+    "Ask a roomful of adults who have just taken up an instrument to play something they know, and many will begin at the very first bar. That seems a reasonable habit. It gives the player a moment to settle into the rhythm before the difficult passages arrive. Yet for a learner with ten minutes to spare before work, starting at the beginning every morning can be an expensive use of time.",
+    "Consider an imaginary piano student called Mira. She can play the opening of a short piece fluently, but the left hand repeatedly loses its place at a change of key on the second page. Each time this happens she goes back to the opening. By Friday, the music that already sounded good on Monday has had considerably more attention than the troublesome passage.",
+    "I would encourage Mira to mark several starting points in the score. One might fall a bar before the change of key. Another could be halfway through the final line. She could write the corresponding bar numbers on slips of paper and draw one at random each morning. In this way she would have to work out where to put her hands without relying on the movement that usually comes just before.",
+    "There is an obvious objection. A piece learned in fragments may sound like a collection of separate exercises when it is finally played to an audience. This is precisely why I would reserve one longer session each week for playing the piece straight through. During that session, the challenge is to recover from a slip while keeping the music moving.",
+    "Adults are often admirably systematic about recording the minutes they spend practising. A more revealing entry in a notebook might be the location of the first bar they played that day. A week of identical entries would give both teacher and student something useful to discuss."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer recommends that adults with very little practice time always begin with the opening bars.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 0,
+      "why": "作者承认从开头弹有助于进入节奏，但指出每天只有十分钟时，固定从头弹代价很高。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that adult beginners generally find changes of key harder than younger learners do.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "Mira 的困难是一个假想例子，作者没有把成年人和年轻学习者作比较。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer sees value in being able to start playing without the physical cue provided by the previous bar.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 2,
+      "why": "without relying on the movement 指摆脱前一个动作的提示，正是随机选起点的目的。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why does the writer suggest using slips of paper?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "随机抽取小节号让练习的起点难以预料。纸条记录的是起点，并非错误或练习时长。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To record which hand was responsible for each error"
+        },
+        {
+          "key": "B",
+          "text": "To divide a piece into sections of equal length"
+        },
+        {
+          "key": "C",
+          "text": "To make the starting point of a practice session unpredictable"
+        },
+        {
+          "key": "D",
+          "text": "To keep track of the time spent on each passage"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What skill should the longer weekly session develop?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "整首连弹时要在出错后继续保持音乐的连贯性，区别于短时练习中反复处理难点。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Continuing to play after making a mistake"
+        },
+        {
+          "key": "B",
+          "text": "Recognising the key of unfamiliar music"
+        },
+        {
+          "key": "C",
+          "text": "Playing short passages at a greater speed"
+        },
+        {
+          "key": "D",
+          "text": "Remembering a piece without looking at the score"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The writer suggests noting the position of the ____ played in each practice session.",
+      "answers": [
+        "first bar"
+      ],
+      "proof": 4,
+      "why": "location 与 position 是同义替换。作者建议记录当天最先弹的小节，两个词都需要填写。",
+      "limit": 2,
+      "allowNumber": false
+    }
+  ]
+}

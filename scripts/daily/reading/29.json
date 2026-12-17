@@ -1,0 +1,134 @@
+{
+  "title": "The last spoonful in the jar",
+  "format": "Academic Reading",
+  "intro": "The writer proposes a way of assessing the convenience of food packaging over its entire period of use.",
+  "paragraphs": [
+    "There is a moment in the life of a jar of fruit preserve when it becomes disproportionately interesting to a designer. The level of the contents has fallen below the shoulder of the jar. A spoon lowered vertically now comes up almost clean, yet a generous helping remains visible through the glass. To retrieve it, the user must invent a way of reaching round a corner.",
+    "I have sat through presentations in which an impressive amount of attention was devoted to the force needed to open a lid. Such measurements matter, particularly to people with limited strength in their hands. I would nevertheless hesitate to describe a container as convenient on the basis of an operation that, for many products, occupies only the first few seconds of several weeks of use.",
+    "One obvious addition to a design trial would be to weigh the contents left behind when users decide that a jar is empty. The word ‘decide’ is important here. In a laboratory, a patient technician with a flexible scraper might recover nearly everything from either of two competing designs. A parent preparing breakfast for three children on a school morning may reach a quite different conclusion about when a jar is finished.",
+    "Even a trial in people’s homes needs careful planning. Giving a household a new scraper along with the experimental jar may seem a generous gesture. It could also disguise a defect that would become apparent to anyone relying on an ordinary teaspoon. I would want to know which utensils the household normally kept within reach and whether these proved sufficient.",
+    "Finally, the same feature may serve opposing purposes at different stages. A narrow opening that frustrates someone trying to remove the last spoonful may have helped that same person control the quantity poured out when the container was full. A sensible evaluation would follow the fortunes of a single container from the first breakfast to the last and record the benefits as faithfully as the inconveniences."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes how a judgement about when to stop using a product may depend on the time available?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "有耐心的实验员与赶着给孩子准备早餐的家长可能在不同阶段认定瓶子已经空了，关键是可投入的时间。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph identifies a point at which the appearance of a container’s contents conflicts with what a user can easily obtain?",
+      "answers": [
+        "A"
+      ],
+      "proof": 0,
+      "why": "隔着玻璃还能看到不少果酱，垂直伸入的勺子却几乎带不出东西。视觉存量与可取出的量有差距。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph suggests that supplying an extra item could make a design appear more successful than it is?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "随瓶赠送新刮刀可能掩盖平时仅用茶匙时会暴露的缺陷，从而高估包装本身的便利性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer regards measurements of the force required to remove a lid as having little practical value.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 1,
+      "why": "作者承认测量开盖力度很有价值，尤其对手部力量有限的人。质疑的是用单项指标概括全部体验。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer expects households with larger kitchens to own a wider selection of utensils.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "作者想了解各家平时有哪些工具可用，却未涉及厨房大小与工具种类的关系。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that a feature causing difficulty towards the end of use may have been helpful earlier.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 4,
+      "why": "窄瓶口在快用完时难以取物，装满时却有助于控制倒出的量。同一设计的作用随使用阶段而变化。"
+    }
+  ]
+}

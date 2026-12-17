@@ -1,0 +1,296 @@
+[
+  {
+    "id": "C20-T3-R-P1-Q01",
+    "skill": "form",
+    "quote": "had a unique means of conserving potatoes for later consumption",
+    "second": "This preserved their nutritional value",
+    "reason": "按南美和两千年前定位，过程是先冻、挤去水分再晒干。their 回指前面被保存的食物，原文用复数 potatoes，直接抄入。",
+    "trap": "留意单数 potato 变复数时需加 es。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q02",
+    "skill": "locate",
+    "quote": "in insulated rail cars to send butter from Ogdensburg, New York, to Boston",
+    "reason": "年份和特制列车对应 1851 年的隔热车厢。空格问低温运输的货物，找到 send 的宾语 butter，即可与冰块区分。",
+    "trap": "ice 负责降温，题干中 by ice 已经交代了手段。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q03",
+    "skill": "scope",
+    "quote": "they could export meat across the oceans",
+    "second": "a shipment of Australian beef and mutton was sent, frozen, to England",
+    "reason": "题干将牛肉和羊肉概括为 two kinds of，空格要填能统领这两个例子的类别词。回看上一句，出口的货物统称 meat。",
+    "trap": "填 beef 只覆盖一种，照搬两项又超出一词限制。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q04",
+    "skill": "paraphrase",
+    "quote": "quick-freezing techniques that reduced the damage that crystals caused",
+    "reason": "题干把减少某物造成的损害改写成避免它破坏食物。第二个 that 后面的 crystals 是 caused 的主语，正是破坏来源。",
+    "trap": "空后已有谓语，先找致损物，不能把 damage 当成它的施动者。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q05",
+    "skill": "detail",
+    "quote": "the use of cellophane, the first transparent material for food packaging",
+    "second": "which allowed consumers to see the quality of the product",
+    "reason": "产品可见对应消费者能看到品质，向前追溯透明包装材料的具体名称便是 cellophane。题干的 with 提示填所用材料。",
+    "trap": "transparent 是性质，写入材料名称后再核对双写 l。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q06",
+    "skill": "logic",
+    "quote": "Canned foods were rationed to save tin for the war effort, while frozen foods were abundant and cheap",
+    "reason": "战时为节省锡而限购罐头，冷冻食品却供应充足、价格低，销量因此增加。顺着因果链找短缺的原材料，填 tin。",
+    "trap": "别把限量供应的成品和需要节约的金属混为一谈。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q07",
+    "skill": "locate",
+    "quote": "By 1953, 33 million US families owned a refrigerator",
+    "reason": "大量家庭拥有某物与三千三百万户这一数据对应。题干用 had 替换 owned，保留其宾语 refrigerator 的单数形式。",
+    "trap": "freezer compartments 是冰箱内部正在扩大的部分。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q08",
+    "skill": "absence",
+    "quote": "ship owners from Boston, USA, had enormous blocks of Arctic ice towed all over the Atlantic",
+    "reason": "船主托运大块北极冰的地点、年代和用途都有交代，却没说明利润或船主的个人财富。无法确认他们因此致富，判 NOT GIVEN。",
+    "trap": "enormous 修饰冰块的体积，不能转移到经营收益上。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q09",
+    "skill": "paraphrase",
+    "quote": "when the ice expanded and the cells burst, this spoilt the flavor and texture of the food",
+    "reason": "澳大利亚冷冻法会使冰膨胀、细胞破裂，进而损害风味和口感。题干只提其中的味道，flavor 足以支持 taste，选 TRUE。",
+    "trap": "仍能入口与风味变差可以同时成立，留意让步后的信息。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q10",
+    "skill": "logic",
+    "quote": "ran out of money and went to Labrador in Canada to trap and trade furs",
+    "second": "While he was there, he became fascinated with how the Inuit would quickly freeze fish",
+    "reason": "去拉布拉多的目的明确是捕猎和做毛皮生意。到达后才对冻鱼方法产生兴趣，题干把后来的发现说成出发目的，故为 FALSE。",
+    "trap": "圈出 to 表目的，再用 While 排出事件顺序。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q11",
+    "skill": "paraphrase",
+    "quote": "with the help of a clever name and a huge advertising budget",
+    "reason": "新品推出时动用了庞大的广告预算。题干把广告概括为推广，把 huge budget 转述为大量资金投入，两处都对应，选 TRUE。",
+    "trap": "后面的销售额反映推广效果，不能直接当成广告投入。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q12",
+    "skill": "logic",
+    "quote": "served in the same segmented aluminum tray that was used by airlines",
+    "reason": "原文用 the same 表明分隔式铝盘已由航空公司使用。题干声称公司为此次上市研发了新式容器，与沿用现成设计冲突，选 FALSE。",
+    "trap": "公司改良的是冷冻技术，核对 developed 在题里接什么宾语。"
+  },
+  {
+    "id": "C20-T3-R-P1-Q13",
+    "skill": "absence",
+    "quote": "the US frozen food industry has a turnover of over $67 billion annually",
+    "reason": "结尾给出美国行业的年营业额和销售渠道分布，没有其他国家的规模或世界排名。全球最大这一比较缺少依据，选 NOT GIVEN。",
+    "trap": "读到 largest 就找比较对象，国内不同渠道之间的份额不够。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q14",
+    "skill": "gist",
+    "quote": "we want to show people how wonderful they are",
+    "second": "we also want to highlight the research and conservation efforts",
+    "reason": "A 段介绍展馆后，馆长用两次 want to 明确参观者应了解的内容，既有珊瑚礁之美，也有保护研究进展。两个教育目标对应 v。",
+    "trap": "缸体尺寸和鱼类清单是展览细节，归纳标题要看展示目的。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q15",
+    "skill": "gist",
+    "quote": "from algae that live within them, which in turn get protection",
+    "second": "their photosynthesising of the sun's rays provides nutrients for the polyps",
+    "reason": "B 段分别写藻类得到庇护、珊瑚虫得到营养，in turn 提示双方互惠。这种水下合作正是 ii 的概括。",
+    "trap": "结尾的百分比说明共生带来的影响，不能代替整段主线。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q16",
+    "skill": "gist",
+    "quote": "the 'rainforests of the sea', though the comparison is dismissed by some naturalists",
+    "reason": "C 段先给出海中雨林的常用比喻，though 随即引出自然学家的异议，再解释两地观看动物的不同。争议围绕比喻是否贴切，选 iv。",
+    "trap": "引语写景很生动，先问作者引用它是在反驳哪句话。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q17",
+    "skill": "scope",
+    "quote": "more than 90% of reefs could be lost by 2050 unless urgent action is taken",
+    "reason": "D 段从正在发生的破坏推到未来风险，could 和 unless 指出若不行动可能出现更大损失。末尾的警讯进一步支持 vii。",
+    "trap": "识别 2050 对应的是预测，不能把九成损失当作既成事实。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q18",
+    "skill": "gist",
+    "quote": "One aim will be to carry out research on species",
+    "second": "Another will be to try to increase coral breeding rates",
+    "reason": "E 段列出寻找耐受性强的珊瑚和提高繁殖率两项研究目标。两者都在尝试减轻问题，故选 iii。",
+    "trap": "aim 和 try 保留不确定性，不能升级为 i 所说的成熟方案。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q19",
+    "skill": "gist",
+    "quote": "shown to the public and encourage them to believe that we can do something",
+    "reason": "F 段用 crucial point 标明重点，给公众展示研究进展，是要让人相信珊瑚礁仍有救。这种传递希望的目的对应 vi。",
+    "trap": "跨实验室测试属于实现目标的方法，别在首句的研究网络处停下。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q20",
+    "skill": "pairs",
+    "quote": "sea level increase, pollution by humans, deoxygenation",
+    "reason": "列举威胁时，作者把人类造成的污染列入其中。选项 C 用废物污染海水表述这种危害，contamination 是识别 pollution 的线索。",
+    "trap": "B 的过度捕鱼在威胁清单中没有出现，排除常识补充。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q21",
+    "skill": "pairs",
+    "quote": "deoxygenation and ocean current changes, while the climate crisis is also increasing habitat destruction",
+    "reason": "同一清单中的 ocean current changes 即海流改变。E 把海流展开为海水通常的流动方式，把 changes 换成 alterations。",
+    "trap": "wave erosion 只说波浪侵蚀，不能推出 A 的极端风暴次数增加。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q22",
+    "skill": "pairs",
+    "quote": "find those that can survive best in warm, acidic waters",
+    "reason": "要在更暖、更酸的水中找出生存能力最强的珊瑚，就是识别能适应海况变化的种类，B 的 identify 与 find 对应。",
+    "trap": "E 说寻找防护材料，原文研究对象是珊瑚自身的耐受力。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q23",
+    "skill": "pairs",
+    "quote": "Another will be to try to increase coral breeding rates",
+    "second": "coral-spawning programmes several times a year",
+    "reason": "研究人员想提高繁殖率，后文用一年多次产卵说明可能的实现方式。D 的 speed up reproduction 正好概括研究方向。",
+    "trap": "A 说增加繁育品种数量，原文把推广到所有种类放在条件句中。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q24",
+    "skill": "form",
+    "quote": "with tentacles for capturing small marine creatures in the sea water",
+    "reason": "collect their food 对应捕捉小型海洋生物，for 前的 tentacles 指承担这一功能的部位。a number of 后应抄原文复数。",
+    "trap": "polyps 是构成珊瑚的小动物，题目问它们靠什么捕食。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q25",
+    "skill": "paraphrase",
+    "quote": "algae that live within them, which in turn get protection",
+    "reason": "先判断受益者。题干主语是藻类，which 指回 algae，住在珊瑚内部获得的是 protection，直接接在 gain 后。",
+    "trap": "nutrients 的受益者为珊瑚虫，把共生关系两端分别画箭头。"
+  },
+  {
+    "id": "C20-T3-R-P2-Q26",
+    "skill": "logic",
+    "quote": "Rising ocean temperatures are triggering bleaching events that strip reefs of their colour",
+    "reason": "海水升温会引发白化，strip reefs of their colour 可改写为 remove the colour from coral。空格问被夺走的东西，填 colour。",
+    "trap": "bleaching 是中间过程，填空时沿因果关系再向后读一步。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q27",
+    "skill": "paraphrase",
+    "quote": "we should ensure that robots remain as no more than \"idiot savants\" lacking the capacity to outwit us",
+    "reason": "题干的 restrict 对应不让机器人拥有智胜人类的能力。Rees 主张即使保留其计算优势，也应限制自主应对的本领，选 A。",
+    "trap": "这里问主动限制的建议，别选仅描述机器现有局限的人。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q28",
+    "skill": "scope",
+    "quote": "we tend to imagine they are greater and more powerful than they really are",
+    "second": "it seems unlikely that they ever will",
+    "reason": "Richardson 认为人会高估机器的力量，后来又说机器人真正威胁人的可能性很低。两处共同支持风险被夸大这一判断，选 C。",
+    "trap": "Wolpert 在权衡利弊，没有比较实际风险和人的主观估计。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q29",
+    "skill": "detail",
+    "quote": "Expecting a machine close to the creative intelligence of a human within the next 50 years would be highly ambitious",
+    "reason": "imaginative 对应创造性智能。Wolpert 认为指望它在五十年内接近人类都很难，说明仍需数十年，选 B。",
+    "trap": "记忆和搜索已超过人类，判断时保留题干的能力类别。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q30",
+    "skill": "logic",
+    "quote": "Should we feel guilty about exploiting [sophisticated robots]?",
+    "second": "Should we fret if they are underemployed, frustrated, or bored?",
+    "reason": "Rees 连问人们是否该为剥削机器人内疚、为它们的遭遇担忧，讨论的正是人类对待机器是否公平的伦理问题，选 A。",
+    "trap": "辨清谁受伤害，这里关注的是机器人的处境。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "Using robots to gather resources nearer to home would seem to be a better use of our robotic tools",
+    "reason": "题干在地球与太空之间做比较。Wolpert 先谈地球尚有大量人类到不了的区域，继而认为就近采集资源更有用，选 B。",
+    "trap": "nearer to home 结合上文指地球，不能理解成家用机器人。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q32",
+    "skill": "logic",
+    "quote": "it's better to read first-rate science fiction than second-rate science",
+    "second": "more stimulating, and perhaps no more likely to be wrong",
+    "reason": "Rees 将一流科幻与二流科学作品对比，说前者出错的可能性也许并不更高。题干换成正向的准确程度相当，选 A。",
+    "trap": "只说科幻擅长预测还不够，必须有两种作品的明确比较。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "Not all fear [robots]; many people welcome machine intelligence",
+    "reason": "题干问哪些人期待机器更智能。Richardson 反驳人人恐惧的想法，直接指出许多人欢迎机器智能，因此对应 C。",
+    "trap": "those 表示有这样一群人，没要求所有人都欢迎。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q34",
+    "skill": "logic",
+    "quote": "should be preserved with a status that is analogous to Antarctica here on Earth",
+    "second": "not to impose a particular model, but to meet \"the Other\"",
+    "reason": "Rees 主张像保护南极一样保护其他星球，Richardson 反对强加人类模式。共同的伦理顾虑是为人类利益改造别的星球，对应 C。",
+    "trap": "A 的探索与 C 的人为改造不同，Rees 赞成机器人测绘。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q35",
+    "skill": "logic",
+    "quote": "they can't yet recognise and move the pieces on a real chessboard as cleverly as a child can",
+    "second": "there is no machine that can identify visual objects or speech with the reliability and flexibility of humans",
+    "reason": "Rees 用实体棋盘说明机器识别能力仍有限，Wolpert 也指出视觉和语音识别赶不上人类。两人都在界定机器目前的进步程度，接 B。",
+    "trap": "别只看两人谈的具体任务，提炼对已有能力边界的共同判断。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q36",
+    "skill": "logic",
+    "quote": "we have already seen the damaging effects of artificial intelligence in the form of computer viruses",
+    "second": "robots have never shown themselves to be a threat to humans",
+    "reason": "Wolpert 认为电脑病毒已经体现人工智能的危害，Richardson 则说机器人从未表现出威胁。两人对是否已造成伤害有分歧，接 D。",
+    "trap": "将 already 与 never 对读，题目考过去的事实判断。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q37",
+    "skill": "paraphrase",
+    "quote": "it stems from humans' tendency to personify inanimate objects",
+    "reason": "Richardson 用 stems from 明示原因，人们将无生命物体拟人化，想象机器像人一样思考和行动。B 准确展开了 personify 的意思。",
+    "trap": "C 说误解运作机制，文中着眼于投射人的特征。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q38",
+    "skill": "scope",
+    "quote": "a single \"brain\" with a mind of its own, and with goals that may be contrary to human welfare",
+    "reason": "Rees 担心网络像单一大脑一样拥有自己的想法，目标甚至违背人类福祉。a mind of its own 对应独立思考，选 C。",
+    "trap": "他能接受机器计算更快，B 把忧虑扩大到了任何超人能力。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q39",
+    "skill": "gist",
+    "quote": "almost no science fiction envisages a future without robots",
+    "reason": "Wolpert 列举了友好和可怕的两种未来，末句指出几乎没有科幻作品设想没有机器人的未来。这强调机器人在此类作品中的核心地位，选 B。",
+    "trap": "列出多种形象没有交代各自的年代，排除 C 的历时变化。"
+  },
+  {
+    "id": "C20-T3-R-P3-Q40",
+    "skill": "gist",
+    "quote": "we need to bring these different understandings together to get a whole perspective",
+    "reason": "Richardson 解释现实与想象的界限并不清晰，进而建议结合两种理解来获得完整视角。题目问说话目的，建议改变看法对应 C。",
+    "trap": "科学家最初划界的背景只用于引出建议，D 停在了中途。"
+  }
+]

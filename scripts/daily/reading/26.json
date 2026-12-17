@@ -1,0 +1,134 @@
+{
+  "title": "The last few metres",
+  "format": "Academic Reading",
+  "intro": "The writer follows an imagined visitor through a public building to examine how access is assessed.",
+  "paragraphs": [
+    "The photograph chosen for the cover of a new exhibition centre’s brochure shows the approach to the entrance. A gently sloping path curves through a garden and arrives at an automatic door. As a statement of welcome, the photograph works rather well. As evidence that a visitor can make independent use of the centre, it leaves a great many questions unanswered.",
+    "Let us follow a visitor who uses a wheelchair and who has come to attend a talk. Immediately inside the building she finds a row of ticket machines. The screens are at a convenient height and the instructions are clear. A low shelf beneath each screen, intended to hold bags, prevents her from getting close enough to reach the controls comfortably.",
+    "A member of staff comes over and issues a ticket. In a conventional customer survey this encounter might be recorded as an example of excellent service. The visitor herself may well praise the employee. Yet a report confined to the helpfulness of the staff would conceal the fact that she had been obliged to ask for assistance with a routine transaction.",
+    "The talk is in an upstairs room reached by a lift. At the end, several members of the audience gather round the speaker at the front. The only route from the wheelchair spaces to this part of the room runs through a door that has just been locked in preparation for the evening performance. Attendance at the talk has been possible, participation in the discussion afterwards considerably less so.",
+    "I would ask an access assessor to begin with a list of ordinary intentions. These might include buying a ticket privately, choosing whom to sit beside and asking a speaker a question before leaving. Following each intention through to its conclusion would expose difficulties that can survive a remarkably thorough inspection of paths, doors and lifts taken in isolation."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph shows how a change made for a later event affected people still taking part in an earlier one?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "为晚间演出锁门时，前一场讲座的听众仍在提问交流，锁门妨碍了访客加入讨论。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph identifies a barrier created by a feature meant to be convenient?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "原本供人放包的搁板挡住了轮椅，导致访客难以靠近机器。便利设计反而形成障碍。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph distinguishes the impression created by a photograph from what it can demonstrate?",
+      "answers": [
+        "A"
+      ],
+      "proof": 0,
+      "why": "作者肯定入口照片营造的欢迎感，同时指出它不能证明访客能独立使用整座中心。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer suggests that a positive assessment of staff behaviour can coexist with a failure to provide independent access.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 2,
+      "why": "服务人员可以很热心，访客却仍被迫求助。这两个判断可以同时成立。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer considers a detailed inspection of individual building features sufficient to establish accessibility.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 4,
+      "why": "即使逐项检查路径、门和电梯，也可能漏掉实际使用中的困难。作者主张跟完整个活动过程。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that a visit by a professional assessor costs more than a survey of visitors.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 4,
+      "why": "作者介绍评估员应怎样开展工作，没有比较专业评估与访客调查的费用。"
+    }
+  ]
+}

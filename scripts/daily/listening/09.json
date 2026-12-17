@@ -1,0 +1,146 @@
+{
+  "title": "Joining the neighbourhood meal team",
+  "format": "Part 1 · Conversation",
+  "intro": "A caller registers with a volunteer group that delivers meals to residents who live alone.",
+  "segments": [
+    {
+      "voice": "H",
+      "text": "Hello, Hilltop Neighbours. How can I help?"
+    },
+    {
+      "voice": "J",
+      "text": "I picked up one of your leaflets at the sports centre. Are you still looking for volunteer cooks?"
+    },
+    {
+      "voice": "H",
+      "text": "We've got enough people in the kitchen now, but we're short of drivers to deliver the meals."
+    },
+    {
+      "voice": "J",
+      "text": "I've got a car, so I could help with that. Is it a regular commitment?"
+    },
+    {
+      "voice": "H",
+      "text": "We'd like you to do at least two shifts a month. You choose the dates."
+    },
+    {
+      "voice": "J",
+      "text": "Good. I sometimes work at weekends. What time would I need to be there?"
+    },
+    {
+      "voice": "H",
+      "text": "The cooks arrive at eight. You'd be coming in at eleven to load up before lunch."
+    },
+    {
+      "voice": "J",
+      "text": "Fine. My car's quite small. Do I have to provide large containers?"
+    },
+    {
+      "voice": "H",
+      "text": "No, we supply insulated boxes. You'll just need a blanket to stop them sliding around in the boot."
+    },
+    {
+      "voice": "J",
+      "text": "I can manage that. The leaflet mentions an introduction for new volunteers."
+    },
+    {
+      "voice": "H",
+      "text": "Yes. That's a short session at the museum. We used to meet at the sports centre, but it's being painted."
+    },
+    {
+      "voice": "J",
+      "text": "And will somebody show me the route before I go out on my own?"
+    },
+    {
+      "voice": "H",
+      "text": "On your first shift an experienced volunteer will come with you. They'll introduce you to everyone."
+    },
+    {
+      "voice": "J",
+      "text": "Lovely. Shall I give you my name now?"
+    },
+    {
+      "voice": "H",
+      "text": "Yes, please, together with a phone number where we can reach you during the day."
+    },
+    {
+      "voice": "J",
+      "text": "It's Felix Narden. That's N, A, R, D, E, N.",
+      "spoken": "It's Felix Narden. That's en, ay, ar, dee, ee, en."
+    },
+    {
+      "voice": "H",
+      "text": "Thank you, Felix. Let me open the contact form before you give me the number."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The group currently has vacancies for volunteer ____.",
+      "answers": [
+        "drivers"
+      ],
+      "proof": 2,
+      "why": "来电者原想帮厨，但厨房已满员，现在缺送餐司机。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Minimum number of shifts each month ____",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "proof": 4,
+      "why": "每月最少值班两次，具体哪天由志愿者选。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "The caller should arrive at ____ in the morning.",
+      "answers": [
+        "11",
+        "eleven"
+      ],
+      "proof": 6,
+      "why": "八点是厨师到场时间，司机十一点来装车。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "An item needed to keep the boxes in place is a ____.",
+      "answers": [
+        "blanket"
+      ],
+      "proof": 8,
+      "why": "保温箱由团队发放，志愿者要用毯子防止箱子在车里滑动。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The introductory meeting will take place at the ____.",
+      "answers": [
+        "museum"
+      ],
+      "proof": 10,
+      "why": "体育中心是旧会址，目前粉刷中，这次培训改在博物馆。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The new volunteer's surname is ____.",
+      "answers": [
+        "Narden"
+      ],
+      "proof": 15,
+      "why": "先听出名字 Felix，再依次记录拼读的六个字母。注意中间是 r 和 d。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

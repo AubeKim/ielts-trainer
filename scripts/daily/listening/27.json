@@ -1,0 +1,188 @@
+{
+  "title": "Decisions on a packing line",
+  "format": "Part 3 · Discussion",
+  "intro": "Two management students discuss their visit to a company that has introduced an automated system for sorting fruit.",
+  "segments": [
+    {
+      "voice": "T",
+      "text": "When we write up the visit, shall we start with the manager's claim that the machine saves time?"
+    },
+    {
+      "voice": "H",
+      "text": "I'd be careful there. She was talking about how many apples the machine can sort in a minute."
+    },
+    {
+      "voice": "T",
+      "text": "True. She didn't include the half hour someone spends cleaning the cameras between batches."
+    },
+    {
+      "voice": "H",
+      "text": "Precisely. We should compare the time needed to process an entire delivery, from arrival to dispatch."
+    },
+    {
+      "voice": "T",
+      "text": "All right. I liked the way the operator explained what the cameras can actually recognise."
+    },
+    {
+      "voice": "H",
+      "text": "So did I. Apparently, they judge colour accurately even when the light in the building changes."
+    },
+    {
+      "voice": "T",
+      "text": "But a tiny piece of leaf stuck to the skin can be mistaken for a bruise."
+    },
+    {
+      "voice": "H",
+      "text": "Which explains why there's still someone at the end of the line checking the rejected fruit."
+    },
+    {
+      "voice": "T",
+      "text": "I expected that job to be quite dull. The woman doing it seemed to enjoy it, though."
+    },
+    {
+      "voice": "H",
+      "text": "She said she'd started keeping a list of the mistakes and suggesting changes to the engineers."
+    },
+    {
+      "voice": "T",
+      "text": "Yes, and seeing her ideas put into practice was what she liked most."
+    },
+    {
+      "voice": "H",
+      "text": "We should make that the focus of our final section. How do staff influence the design once a system is in use?"
+    },
+    {
+      "voice": "T",
+      "text": "We could ask the engineers for copies of their weekly reports."
+    },
+    {
+      "voice": "H",
+      "text": "I've already looked at one. It records the changes but doesn't say who proposed them."
+    },
+    {
+      "voice": "T",
+      "text": "Then let's interview the engineers and operators separately about the same change and compare their accounts."
+    },
+    {
+      "voice": "H",
+      "text": "Great. We could start with the new setting for apples that are smaller than usual."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "How do the students propose to assess the time saved by automation?",
+      "answers": [
+        "B"
+      ],
+      "proof": 3,
+      "why": "每分钟分拣量忽略批次间清洁等耗时，两人决定比较整批到货至发出的总时长。",
+      "options": [
+        {
+          "key": "A",
+          "text": "count the apples sorted in a minute"
+        },
+        {
+          "key": "B",
+          "text": "measure the duration of a complete order"
+        },
+        {
+          "key": "C",
+          "text": "time the cleaning staff alone"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The cameras are reliable at assessing ____ under different lighting conditions.",
+      "answers": [
+        "colour",
+        "color"
+      ],
+      "proof": 5,
+      "why": "光线变化时仍能准确判断的是颜色，英美拼写均可。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A fragment of a ____ may look like damage to the skin.",
+      "answers": [
+        "leaf"
+      ],
+      "proof": 6,
+      "why": "果皮上的小片叶子会被误认成碰伤。空格要填引起误判的物体。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What did the worker find particularly satisfying?",
+      "answers": [
+        "A"
+      ],
+      "proof": 10,
+      "why": "记录机器错误只是过程，她最满意的是自己提出的建议得到了采用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "seeing her suggestions adopted"
+        },
+        {
+          "key": "B",
+          "text": "working without supervision"
+        },
+        {
+          "key": "C",
+          "text": "finding a high number of mistakes"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What do the engineers' reports fail to indicate?",
+      "answers": [
+        "C"
+      ],
+      "proof": 13,
+      "why": "周报写了改动内容，却没有写最初是谁提出的，这正是学生想研究的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "how often equipment was changed"
+        },
+        {
+          "key": "B",
+          "text": "which parts of the system were modified"
+        },
+        {
+          "key": "C",
+          "text": "where the ideas for changes came from"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the next step the students agree on?",
+      "answers": [
+        "B"
+      ],
+      "proof": 14,
+      "why": "两人决定围绕同一项改动，分别访谈工程师和操作员，比较双方的讲述。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to observe another delivery"
+        },
+        {
+          "key": "B",
+          "text": "to collect different perspectives on one event"
+        },
+        {
+          "key": "C",
+          "text": "to arrange a joint meeting of both groups"
+        }
+      ]
+    }
+  ]
+}

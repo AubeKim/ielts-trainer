@@ -1,0 +1,121 @@
+{
+  "title": "The value of a regular half-hour",
+  "format": "Academic Reading",
+  "intro": "The writer discusses the organisation of volunteer work through the example of a hypothetical community lunch club.",
+  "paragraphs": [
+    "A lunch club that relies on volunteers may look enviably well supported. Suppose it has a list of eighty willing helpers and needs just twelve people to serve a meal. An organiser might be tempted to devote the next publicity campaign to recruiting another eighty. Before investing in a larger list, I would ask how many of the existing volunteers can be relied upon to arrive at half past eleven on a wet Tuesday.",
+    "The point becomes clearer if we follow a loaf of bread through the club. Someone must collect it from the bakery before the morning delivery van goes out. Someone else must cut it up in time for the first hungry guests. A volunteer who can offer thirty minutes at a fixed point in that sequence may be more useful than one who offers an entire afternoon at short notice. A timetable built around small, dependable commitments would make it easier for people with other responsibilities to take part.",
+    "There is a danger in dividing every job into small pieces. Consider the person who welcomes guests at the door. Over several weeks a familiar face may encourage a newcomer to mention a difficulty with the journey to the club. An endlessly changing succession of cheerful greeters could easily miss this opportunity. I would give volunteers in such roles the option of keeping the same responsibility for a season.",
+    "Organisers often publish an impressive total of the hours donated during the year. I would like to see an additional figure alongside it. On how many occasions did a willing volunteer arrive to find that the task had already been done? A high number would suggest that the club could make better use of the generosity it already enjoys."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks that most volunteers first hear about lunch clubs through publicity campaigns.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 0,
+      "why": "作者只是设想下一次宣传活动的招募目标，未说明现有志愿者从什么渠道得知午餐俱乐部。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that an offer of help can be particularly valuable because of its timing.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 1,
+      "why": "短短半小时若恰好落在面包领取、切片等关键节点，就可能比临时提供整个下午更有用。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer recommends that the person greeting guests should change as frequently as possible.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 2,
+      "why": "作者建议让迎宾人员有机会连续一季承担同一职责，熟悉感有利于建立信任。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why does the writer describe what happens to a loaf of bread?",
+      "answers": [
+        "C"
+      ],
+      "proof": 1,
+      "why": "取面包、切面包和接待客人有先后顺序，用来说明不同任务必须衔接。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To identify a donation that would reduce the club’s costs"
+        },
+        {
+          "key": "B",
+          "text": "To illustrate the training needs of new kitchen assistants"
+        },
+        {
+          "key": "C",
+          "text": "To show how one task depends on another being completed in time"
+        },
+        {
+          "key": "D",
+          "text": "To compare the duties of paid workers with those of volunteers"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What benefit might arise from seeing the same person at the entrance regularly?",
+      "answers": [
+        "A"
+      ],
+      "proof": 2,
+      "why": "新来者可能愿意向熟悉的迎宾人员讲出到俱乐部途中遇到的困难。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A guest might become willing to discuss a practical difficulty."
+        },
+        {
+          "key": "B",
+          "text": "Guests could be directed to their seats more quickly."
+        },
+        {
+          "key": "C",
+          "text": "The organiser could reduce the number of meals prepared."
+        },
+        {
+          "key": "D",
+          "text": "A newcomer might agree to take responsibility for the door."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What would the writer’s proposed additional figure help the club to assess?",
+      "answers": [
+        "B"
+      ],
+      "proof": 3,
+      "why": "记录志愿者到场时工作已完成的次数，可以判断人手安排是否造成重复劳动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "How far its volunteers travel to reach the club"
+        },
+        {
+          "key": "B",
+          "text": "How effectively it coordinates the help on offer"
+        },
+        {
+          "key": "C",
+          "text": "Which jobs require the longest training period"
+        },
+        {
+          "key": "D",
+          "text": "Which campaign attracted the most new helpers"
+        }
+      ]
+    }
+  ]
+}

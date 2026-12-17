@@ -1,0 +1,161 @@
+{
+  "title": "The journey back from work",
+  "format": "Academic Reading",
+  "intro": "In this fictional transport study, office workers keep a record of how they travel to and from a business park.",
+  "paragraphs": [
+    "Accounts of the journey to work often end at the office door. A transport officer at Merefield Business Park wanted to know what happened eight hours later. Staff had recently gained a riverside cycle path connecting the park to a residential district. An automatic counter beside the path recorded considerably more bicycles heading towards the park in the morning than leaving it in the evening. Only weekday rush hours were included in these figures.",
+    "One possible explanation was that riders were taking a shorter route home along a busy road. To investigate, the officer recruited forty volunteers who lived near the river. For three weeks they filled in a diary, marking each journey on a map and noting any arrangements they had made before setting out.",
+    "The maps contained surprisingly few examples of the proposed shortcut. Instead, several volunteers described leaving their bicycles at work and catching a bus home. Some needed to collect children from an activity on the far side of town. Others had arranged to meet friends in the centre. Both destinations were awkward to reach from the riverside path.",
+    "For these riders the difficulty came the following morning. With a bicycle still at the office, they had to find another way to get there. Most took the bus again and retrieved the bicycle later, often outside the evening rush hour. The diaries therefore revealed how a single appointment after work could affect the choice of transport on two successive days.",
+    "The park already had a bicycle shelter, but its gates were locked at midnight and a security officer removed any bicycles left inside. During a second trial, staff could book an overnight space there. Riders reported feeling less anxious about changing their plans, although the morning and evening counts on the path grew further apart.",
+    "A judgement based on equal flows in both directions would make the second trial look disappointing. For the transport officer, the more useful question was whether the new arrangement allowed people with complicated evenings to cycle to work at all."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a travel decision that had consequences for the next day?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "D 段从第二天早上写起。车留在公司，前晚的一次安排便影响了次日的通勤方式。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph outlines a method of collecting both route information and details of personal plans?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "B 段同时提到在地图上标记行程以及在日记中记录事先做好的安排。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Several participants left their bicycles at the park and went home by ____.",
+      "answers": [
+        "bus"
+      ],
+      "proof": 2,
+      "why": "catching a bus home 与 went home by bus 同义。车留在园区，骑车走捷径的人很少。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Employees in the second trial could reserve space in the existing bicycle ____ overnight.",
+      "answers": [
+        "shelter"
+      ],
+      "proof": 4,
+      "why": "already had 说明设施原本就有。新增的是过夜预约安排，原设施为 bicycle shelter。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What happened during the second trial?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "骑车者更放心临时改变计划，同时两个方向的流量差距扩大。前者是感受，后者是计数结果。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The difference between the two traffic counts became smaller."
+        },
+        {
+          "key": "B",
+          "text": "Security staff began collecting bicycles earlier in the evening."
+        },
+        {
+          "key": "C",
+          "text": "More staff decided to use the main road on the way home."
+        },
+        {
+          "key": "D",
+          "text": "Riders felt more comfortable about altering their arrangements."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which measure would the transport officer favour when assessing the scheme?",
+      "answers": [
+        "A"
+      ],
+      "proof": 5,
+      "why": "结尾把评估重点放在晚间行程复杂的人是否有机会骑车上班，不能仅看双向流量是否相等。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Whether staff with evening commitments could make a journey by bicycle"
+        },
+        {
+          "key": "B",
+          "text": "How closely the numbers travelling in each direction matched"
+        },
+        {
+          "key": "C",
+          "text": "How many riders used the path twice on the same day"
+        },
+        {
+          "key": "D",
+          "text": "Whether the average journey home had become shorter"
+        }
+      ]
+    }
+  ]
+}

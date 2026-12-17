@@ -1,0 +1,300 @@
+[
+  {
+    "id": "C19-T3-R-P1-Q01",
+    "skill": "scope",
+    "quote": "became the first archaeologists to explore Obi",
+    "reason": "Shipton 一行被称为首批考察奥比岛的考古学家。first 已排除在他们到来之前岛上就有考古考察的说法，选 FALSE。",
+    "trap": "前期研究讨论区域迁徙路线，不等于此前已经在奥比岛实地考古。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q02",
+    "skill": "detail",
+    "quote": "had also previously been found elsewhere in this region, including on the nearby island of Gebe",
+    "reason": "原文明确说本地区其他地点此前已有同类发现，还举出邻近的 Gebe 岛。题干把 Kelo 说成全地区首次发现，选 FALSE。",
+    "trap": "区分文物制作年代和现代考古发现时间，previously 修饰发现。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q03",
+    "skill": "logic",
+    "quote": "dating back around 18,000 years",
+    "second": "Sea levels were about 120 metres lower, meaning Obi was a much larger island",
+    "reason": "约一万八千年前海平面较低，当时的岛屿更大。题干改以今天为比较起点，说现在面积较小，时间和方向同时调换，选 TRUE。",
+    "trap": "一百二十米量的是海平面高度差，面积比较看 larger。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q04",
+    "skill": "absence",
+    "quote": "Roughly 11,700 years ago, as the most recent ice age ended, the climate became significantly warmer and wetter",
+    "reason": "作者说明当时气候变暖变湿以及奥比岛雨林的变化，没有说明邻岛受影响多大。题干要求比较两地影响程度，故为 NOT GIVEN。",
+    "trap": "significantly 是与此前气候相比，不能移作岛屿间的比较。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q05",
+    "skill": "logic",
+    "quote": "the climate became significantly warmer and wetter, no doubt making Obi’s jungle much thicker",
+    "second": "it is no coincidence that around this time the first axes crafted from stone rather than sea shells appear",
+    "reason": "变暖变湿带来更茂密的雨林，研究者认为同期出土物材质发生变化并非巧合。no coincidence 正好支持题干所说的联系，判 TRUE。",
+    "trap": "题目问研究者是否认为有关联，无须作者断言这是唯一原因。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q06",
+    "skill": "absence",
+    "quote": "Judging by the bones which the researchers unearthed in the Kelo caves",
+    "reason": "作者写研究人员根据出土骨骼推断居民主要猎取哪种动物，没有描述团队见到证据时的情绪。是否出乎意料无从判断，选 NOT GIVEN。",
+    "trap": "Judging by 表示推断依据，不能解读成研究人员感到惊讶。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q07",
+    "skill": "detail",
+    "quote": "about 8,000 years ago, both were abandoned",
+    "second": "until about 1,000 years ago, when they were re-occupied",
+    "reason": "两处住所在约八千年前废弃，直至约一千年前才再次有人居住。中间有明显空档，与连续居住到一千年前相冲突，选 FALSE。",
+    "trap": "前面的约一万年是最早一段持续时间，不能跨越废弃期。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q08",
+    "skill": "locate",
+    "quote": "found two caves containing prehistoric rock shelters that were suitable for excavation",
+    "reason": "笔记把洞穴包含岩棚换写成岩棚位于某处内部。顺着 containing 反推外层地点，取 two 后的复数 caves。",
+    "trap": "Kelo 是附近的村庄，空后 near the village 已经给出它的位置作用。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q09",
+    "skill": "detail",
+    "quote": "Roughly 11,700 years ago, as the most recent ice age ended",
+    "second": "around this time the first axes crafted from stone rather than sea shells appear",
+    "reason": "用约一万一千七百年前定位，再把 around this time 连回该年代。rather than 前是这一阶段出现的材质名 stone。",
+    "trap": "前一条笔记对应更早的年代，不能沿用上一阶段的材质。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q10",
+    "skill": "form",
+    "quote": "Judging by the bones which the researchers unearthed in the Kelo caves",
+    "reason": "笔记问什么遗存能证明居民吃过哪些动物。原文以 Judging by 引出推断所根据的出土骨骼，空后已有 of an animal，填 bones。",
+    "trap": "题目要证据的种类，后文的动物专名是根据证据推断的结果。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q11",
+    "skill": "paraphrase",
+    "quote": "particular types of beads, similar to those previously found on islands in southern Wallacea",
+    "reason": "题干的 resembled 对应 similar to，ones 指其他岛上已发现的同类物件。回到比较主语，提取珠子这个复数名词 beads。",
+    "trap": "obsidian 已独立列在上一条，下一条要找另一件跨岛往来的证据。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q12",
+    "skill": "locate",
+    "quote": "people who owned pottery as well as items made out of gold and silver",
+    "reason": "重新入住者拥有陶器及金银制品。题干把金银概括成金属，保留 as well as 之前的另一类物品 pottery。",
+    "trap": "八千年前指开始离开，具体器物见约一千年前重新入住的叙述。"
+  },
+  {
+    "id": "C19-T3-R-P1-Q13",
+    "skill": "paraphrase",
+    "quote": "people involved in the historic trade in spices between the Maluku islands and the rest of the world",
+    "reason": "末段推测住户参与马鲁古群岛与外界的贸易。题干用生产销售提示商品，原文 trade in 后给出交易对象，填 spices。",
+    "trap": "原文重在贸易推测，别把 likely 提升为已经确证的生产记录。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q14",
+    "skill": "logic",
+    "quote": "we recognise there’s a need to provide an income for local people",
+    "second": "people in a developing country will only protect wetlands if they value and profit from them",
+    "reason": "题目找保障居民继续受益的必要性。G 段先说要给当地人收入，再解释居民从湿地获益才有动力保护，正好说明这种需要。",
+    "trap": "B 段描述居民目前靠什么谋生，G 段提出未来保护要满足的条件。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q15",
+    "skill": "detail",
+    "quote": "half of the world’s wetlands have disappeared since 1990",
+    "reason": "题中 proportion 要找湿地已消失多少。A 段直接给出自 1990 年以来全球湿地损失一半，分数词 half 与完成时共同定位。",
+    "trap": "E 段的四成是部分省份未来可能失去的土地，范围和时态都不同。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "Awareness of the importance of wetlands is growing",
+    "reason": "题干的 beginning to appreciate 表示逐渐认识到价值。H 段说人们对湿地重要性的认识在增加，growing 对应这一变化。",
+    "trap": "段首还谈各国政府态度有别，注意找带趋势变化的后一句。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q17",
+    "skill": "scope",
+    "quote": "of considerable religious, historical and archaeological value to many communities around the world",
+    "reason": "B 段用宗教、历史和考古三个具体方面说明湿地对社区的价值。题目把它们统称为文化意义，找这一串并列形容词即可。",
+    "trap": "经济收入也在同一段，但本题的 cultural 只覆盖前半部分。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q18",
+    "skill": "paraphrase",
+    "quote": "When peatlands are drained for cultivation, they become net carbon emitters instead of active carbon stores",
+    "reason": "排水使泥炭地从储存者转成净排放者。题干把 emitters 和 stores 分别改为动词 release 和 store，两边共同涉及的物质是 carbon。",
+    "trap": "下一句的二氧化碳与火灾相关，先用 instead of 锁定同一句中的反差。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q19",
+    "skill": "form",
+    "quote": "The clearance of peatlands for planting also increases the risk of forest fires",
+    "reason": "increases the risk 换写成 are more likely to occur，题干要发生概率升高的事件。一词限制下从 forest fires 取复数核心词 fires。",
+    "trap": "are 提示复数，不能只写单数 fire。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q20",
+    "skill": "paraphrase",
+    "quote": "peatland forests with extremely high biodiversity value being lost for a few decades of oil palm revenues",
+    "reason": "为获得数十年油棕收益而失去的森林具有极高的生物多样性价值。题干从当地环境角度追问哪种特性被破坏，提取 biodiversity。",
+    "trap": "revenues 是开垦所得，空格关注环境失去的部分。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q21",
+    "skill": "locate",
+    "quote": "They dig ditches to enter the peat swamps by boat",
+    "second": "These are then used to drain water out of the peatlands",
+    "reason": "第一句给出伐木公司挖的沟渠，下一句用 These 回指并交代排水用途。两句合读才能把 through 后的设施锁定为 ditches。",
+    "trap": "logs 虽离代词更近，却不能解释排水功能，核对指代的实际用途。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q22",
+    "skill": "logic",
+    "quote": "starts to move downwards, in a process known as subsidence",
+    "second": "landscapes on Sumatra and Borneo will become flooded as the peat drops below water level",
+    "reason": "排水后剩余固体向下移动，known as 给出这个过程的名称 subsidence。地面降到水位以下再引发淹水和土地损失，因果顺序吻合。",
+    "trap": "flooding 已是题干中的后果，空格要写导致它的过程。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q23",
+    "skill": "paraphrase",
+    "quote": "it’s essential that local people are involved in wetland planning and decision making",
+    "reason": "McCartney 说当地人必须参与湿地规划和决策。题干把这些活动概括成讨论地区未来，must 对应 essential，选 A。",
+    "trap": "同段 Silvius 先谈收入，明确提出参与决策的是后面换过的发言人。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q24",
+    "skill": "detail",
+    "quote": "Different governments have different attitudes",
+    "second": "some countries place a high priority on restoring wetlands, while others still deny the issue",
+    "reason": "Silvius 用有些国家优先恢复、有些国家否认问题说明政府态度不同。题干把这种国家间差异写成政策各异，选 C。",
+    "trap": "McCartney 随后表达谨慎乐观，别把后半段观点归给上一位说话人。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q25",
+    "skill": "paraphrase",
+    "quote": "It isn’t something that people generally set out to do",
+    "second": "the effects simply come from people trying to make a living",
+    "reason": "Tickner 说破坏湿地通常并非人们有意为之，有时只是谋生的副作用。set out to do 表示有意去做，否定后对应无意伤害，选 D。",
+    "trap": "这里问动机，别把前面难以察觉的污染误解成故意隐瞒。"
+  },
+  {
+    "id": "C19-T3-R-P2-Q26",
+    "skill": "paraphrase",
+    "quote": "It can be as simple as planting a few trees per hectare to create shade",
+    "reason": "van Eijk 用每公顷只种几棵树形成遮阴的例子说明修复措施可以很简单。as simple as 对应 need not be complex，选 B。",
+    "trap": "后一句谈资金，题目中的 complex 指实施复杂程度。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q27",
+    "skill": "logic",
+    "quote": "I’m struggling to follow him in English, on a scratchy line",
+    "second": "Waibel would have been able to speak more comfortably in his native German",
+    "reason": "作者受线路与背景噪声影响难以听清，Waibel 用母语德语会说得更自在。双方各有沟通障碍，选 D。",
+    "trap": "A 把假想中各用母语的未来当成当下事实，两人实际都在说英语。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q28",
+    "skill": "locate",
+    "quote": "It helps that lecturers speak clearly, don’t have to compete with background chatter",
+    "second": "say much the same thing each year",
+    "reason": "It helps 引出有利于翻译的条件，末项说讲师每年讲的内容相近。A 的 repeated content 精确概括这一点。",
+    "trap": "学生能在屏幕读到译文是输出形式，不能推出 B 的阅读能力帮助翻译。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q29",
+    "skill": "logic",
+    "quote": "devices that technology enthusiasts dream of long before they become practically realisable",
+    "second": "devices that look like prototype Babel fish have started to appear",
+    "reason": "书中的翻译生物代表人们很早就想象的技术，如今类似原型已出现。作者强调这种发展早有预想，因此并不意外，选 C。",
+    "trap": "例子用来说明构想与实现的时间差，B 所说小说创作意图未被评价。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q30",
+    "skill": "paraphrase",
+    "quote": "there’s a barrier with sharing one of the earphones with a stranger",
+    "second": "That can’t have been totally unexpected",
+    "reason": "使用者不愿与陌生人共用耳机，作者用双重否定评论这并不出人意料，说明他能理解这种抗拒，选 B。",
+    "trap": "普及后各自有耳机可消除问题，不能推出大家会习惯共用的 A。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q31",
+    "skill": "logic",
+    "quote": "voice translation has really taken off in countries such as Japan",
+    "second": "There is still a long way to go, though",
+    "reason": "taken off 表示在日本等地迅速发展，though 转出仍有很长的路要走。C 用 but 衔接快速发展与远未完善这两个判断。",
+    "trap": "A 中的顾虑出现在后文云端数据问题，紧跟日本例子的评语谈成熟度。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q32",
+    "skill": "paraphrase",
+    "quote": "A translation system needs to be simultaneous",
+    "second": "like the translator’s voice speaking over the foreign politician being interviewed on the TV",
+    "reason": "电视采访中的翻译声与被访者说话同步出现，用来示范理想的 simultaneous。E 用 immediate 表示无需停顿等待，符合举例目的。",
+    "trap": "D 的噪声来自其他场景，此处要与分段停下来等翻译对比。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "socially aware by addressing people in the right way",
+    "second": "Some cultural traditions demand solemn respect for academic status",
+    "reason": "正确称呼对方还要留意学术身份等礼仪要求。原文把社会意识落实为礼貌得体，F 的 awareness of good manners 与之吻合。",
+    "trap": "题干的 address 在这里是称呼别人，不能解作处理技术问题。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q34",
+    "skill": "logic",
+    "quote": "they might help to preserve local customs",
+    "second": "slowing the spread of habits associated with international English",
+    "reason": "懂礼仪的系统能放缓国际英语习惯的扩散，使用者便可保留当地风俗。B 中无需遵循的统一做法指这类通行惯例。",
+    "trap": "结合直呼其名的例子理解 standard practices，不能误读为无须尊重当地礼仪。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q35",
+    "skill": "scope",
+    "quote": "Professors and other professionals will not outsource language awareness to software, though",
+    "second": "it will actually add value to language skills",
+    "reason": "题干用 throughout 把高度认可推广到整个学术和专业领域。作者却强调专业人士不会把语言意识交给软件，仍重视自身语言能力，判 NO。",
+    "trap": "技术本身成熟是条件假设，不能等同于所有专业人士都高度依赖它。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "Whether it will help people conduct their family lives or relationships is open to question",
+    "reason": "open to question 表示家庭与人际关系方面的整体作用仍不确定，题干用 yet to be shown 表达尚待证明，选 YES。",
+    "trap": "下一句只提出一种可能用途，不能当作对所有家庭效果的证明。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q37",
+    "skill": "logic",
+    "quote": "it could overcome the language barriers that often arise between generations after migration",
+    "reason": "作者说翻译可能帮助移民家庭跨越祖孙之间的语言障碍。题干却说它可能增加生活困难，把文中具体作用的方向颠倒了，选 NO。",
+    "trap": "分清迁移后原有的问题和新技术可能产生的影响。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q38",
+    "skill": "absence",
+    "quote": "Even if voice-morphing technology simulates the speaker’s voice, their lip movements won’t match",
+    "reason": "作者预想译音与口型不匹配的视觉问题，却没有交代科学家目前是否在考虑这类问题。研究者的行动未提及，选 NOT GIVEN。",
+    "trap": "作者能指出缺陷，并不表示他报告了实验室的研究进度。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q39",
+    "skill": "absence",
+    "quote": "international scientists who use English as a lingua franca, where their predecessors used Latin",
+    "reason": "作者对照今天的科学家用英语、前人用拉丁语作为共同语，只谈两个时期的使用习惯。翻译成其他语言的难易没有比较，选 NOT GIVEN。",
+    "trap": "使用范围广不能推出更容易翻译，尤其要核对 easier 后的比较维度。"
+  },
+  {
+    "id": "C19-T3-R-P3-Q40",
+    "skill": "logic",
+    "quote": "Though the practical need for a common language will diminish, the social value of sharing one will persist",
+    "reason": "让步句预言共同语言的实际需要会下降，社交价值却会延续。两者走势不同，支持题干区分实用与社会需求的判断，选 YES。",
+    "trap": "归属感和共同体是社会价值的例子，不能仅按传递信息的效率判断。"
+  }
+]

@@ -1,0 +1,425 @@
+{
+  "controls": {
+    "match": 139,
+    "multiple": 22,
+    "radio": 236,
+    "select": 65,
+    "text": 178
+  },
+  "counts": {
+    "answerVariants": 652,
+    "flowCharts": 1,
+    "groups": 136,
+    "inlineFields": 233,
+    "labelledPassages": 16,
+    "papers": 16,
+    "paragraphs": 434,
+    "passageWords": 42503,
+    "passages": 48,
+    "questions": 640,
+    "questionsWithAlternatives": 12,
+    "tables": 2,
+    "textAnswersFoundInPassage": 177,
+    "unorderedPairs": 11
+  },
+  "literalAnswerExceptions": {
+    "C20-T2-R-P1-Q03": {
+      "answerPage": 63,
+      "inPassage": "hairs",
+      "key": "hair",
+      "passagePage": 47
+    }
+  },
+  "papers": {
+    "C18-T1": {
+      "keyPage": 122,
+      "partSHA256": [
+        "e5134a73ac8f5aa60a6dff278b5cefcf1d7a10e30a8918f61a664005041c2094",
+        "29638d55345dc8ff5315a7f6f6c4ec54ea5315c118c9fbed85b20fa3a6757663",
+        "b7dfd2c592ba4dc6bde6830c69e3881b0816e020c8237533a58b2d6078708d7d"
+      ],
+      "passagePageRanges": [
+        [
+          18,
+          21
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          27,
+          30
+        ]
+      ],
+      "sha256": "3e2e641a7032a26ffca6c6cc611b4a2c024af32a0a14381a14158b7e3ac97939"
+    },
+    "C18-T2": {
+      "keyPage": 124,
+      "partSHA256": [
+        "2c20bce39c40f63885ae62904b8ec3a42c6bc520a25def18920c1dd1d8fbc769",
+        "227041f7d14b3b10488c4ac0a564de5350ed1e7998a2edfeb8cc7fae414ff232",
+        "596835ce4293c2c99b5f2415639647816dbd10ccf4d280b32a7eba1462ed3c6f"
+      ],
+      "passagePageRanges": [
+        [
+          41,
+          44
+        ],
+        [
+          45,
+          49
+        ],
+        [
+          50,
+          53
+        ]
+      ],
+      "sha256": "d813858cfb4ea9fd5b85fe3610bc3690a81c59a43cd57517f17e64f77ee6ec55"
+    },
+    "C18-T3": {
+      "keyPage": 126,
+      "partSHA256": [
+        "ab62445b663c37a188b231ef3116df5850efc9df25ac9b770323f2ef8265e3eb",
+        "3fa2315b55c0492dcd3af679b66a951875dd918670726771ac5535d26bb13ba3",
+        "6e45127b067d87746e413797dcc1accabbd6a0f72c904ec2ccd1b4fbe009a341"
+      ],
+      "passagePageRanges": [
+        [
+          63,
+          66
+        ],
+        [
+          67,
+          71
+        ],
+        [
+          72,
+          76
+        ]
+      ],
+      "sha256": "d4a7d78251b1df10621e09843835a1c2cd07033c7f3240f5c36e126dead4e7ee"
+    },
+    "C18-T4": {
+      "keyPage": 128,
+      "partSHA256": [
+        "4954ad9cd798c36a25132d685308c7508d2b48d58deaafb2329af900185fad20",
+        "cdb73091e455f3b1b1aea0ab05db46e20d5caa187dcea4ffb11bb1c3bddbff96",
+        "0519bd7c94951fca49822190d7fc93195d460074508686adc87f277228d34fce"
+      ],
+      "passagePageRanges": [
+        [
+          86,
+          89
+        ],
+        [
+          90,
+          93
+        ],
+        [
+          94,
+          97
+        ]
+      ],
+      "sha256": "8fb043599f618540fc9c16b5faac7622c208df4b65fee23b6fd68db5a0076a2c"
+    },
+    "C19-T1": {
+      "keyPage": 120,
+      "partSHA256": [
+        "2d5761e0940ab54bb6a2ac7bdc25df64a97b68ef426a3e88636b77f4d849e064",
+        "6988ae1f7fb0951b4e30d39c741dcd74ac9a97164f0e8d6261d3fc696ffc48ed",
+        "6796e4a00f2520eb3d5de86897fbb41f9c65e4781fd1632643a8bc83e7c2fea4"
+      ],
+      "passagePageRanges": [
+        [
+          15,
+          18
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "sha256": "50d1021434a0e8ac7e1f2c159d0c557763dff0898c12e27f84d8b51d516c9cac"
+    },
+    "C19-T2": {
+      "keyPage": 122,
+      "partSHA256": [
+        "d87c14a6d90fb88f1c391e3ab1bb393ebc7f0cfe1e34097e48e5daaa86c42c7d",
+        "cb51b4762e192239d562a4e32ccfceb8f9f00cdb6a61cd663a5f4394967210b3",
+        "0f76e33b1650380ef02172544077d7cb5a4b524498e18b3956f40b22a86e8640"
+      ],
+      "passagePageRanges": [
+        [
+          39,
+          42
+        ],
+        [
+          43,
+          46
+        ],
+        [
+          47,
+          50
+        ]
+      ],
+      "sha256": "7a6fcf269bc0ebc9f610691d401f13fe75627f417665b81bb07188fbc65e8f71"
+    },
+    "C19-T3": {
+      "keyPage": 124,
+      "partSHA256": [
+        "e16d53f8fee2b6e8aa236f452e2d0b9bddce500c0ffd3cb388584019b8d72710",
+        "49dad8a9ae22832321a48f84279d1665c7b46a374c6c8574bf145ef4a16ff755",
+        "0a6ac62da89f671da94afce12d7008b13dc8e66c1c992065c8ecaea5047febfc"
+      ],
+      "passagePageRanges": [
+        [
+          61,
+          64
+        ],
+        [
+          65,
+          68
+        ],
+        [
+          69,
+          73
+        ]
+      ],
+      "sha256": "3817328faa3d29c8e49bf5eb93872fc131d3a900dec5079d42062d25450f9034"
+    },
+    "C19-T4": {
+      "keyPage": 126,
+      "partSHA256": [
+        "d61ddbc7a77e4707de00063163b7d21b0509aa86e79533fcb72f137fdf2bc098",
+        "9e05479b4b8b7f355339394ab31768f1057bab2bc46f20ea8382b165c1dd29f6",
+        "fc25cec89b77eb827a6b3ce18d912254e9b66380a32670d0b96b0b134fa92563"
+      ],
+      "passagePageRanges": [
+        [
+          83,
+          86
+        ],
+        [
+          87,
+          90
+        ],
+        [
+          91,
+          94
+        ]
+      ],
+      "sha256": "1bcc16815555b5dcadeb200a5f485fc56bd57f7e1b44a5538f0c1b87af26f3f6"
+    },
+    "C20-T1": {
+      "keyPage": 27,
+      "partSHA256": [
+        "369c01c0a83345b33be4a8b62e1c1ecbd1ea9a04ce76798dca92fc51d4bef261",
+        "7a306e04e12ff163d022b5d4a9a526718a44bb7392a93aa2ed04bcfdf68550b7",
+        "d0d24ce5ff5aa17417cbc90e14603b7059a260cc6082380ea7ecbf5849f7b51a"
+      ],
+      "passagePageRanges": [
+        [
+          11,
+          15
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          21,
+          26
+        ]
+      ],
+      "sha256": "38c66f25259fdd28390f1b41016d415df93bcf7f145377a225d2f4e1a33c128f"
+    },
+    "C20-T2": {
+      "keyPage": 63,
+      "partSHA256": [
+        "19e8079b96111c925db4d32267f20d41196837638d28259273e756e8ac5cea56",
+        "e9caa1eb8a1a5c9c4e882be7390fecdeec6a80b4a23e9da7c125605f9d57cbe4",
+        "b3de1ce4fba3589372634ffdbee50f789c4fd71695c67c8e69b5e00638eabf7e"
+      ],
+      "passagePageRanges": [
+        [
+          47,
+          51
+        ],
+        [
+          52,
+          56
+        ],
+        [
+          57,
+          62
+        ]
+      ],
+      "sha256": "1e64ca65bb41c6fc4b406ee7daec3a243348de594ffbcdb71b3b866b7ac391d3"
+    },
+    "C20-T3": {
+      "keyPage": 102,
+      "partSHA256": [
+        "b59d2e40bd4a975d65db3cc0a177e5d3b2d3135609a6721f067833af194a11d7",
+        "6b2fbe45eb73467df6406f065ab9fedc15bbb725608f0bb30e4d8edc5493ff42",
+        "93f7d37a0ac50af5fd67d7499852a9121659ed5caae24b8ce42bfa6ea0aea407"
+      ],
+      "passagePageRanges": [
+        [
+          86,
+          90
+        ],
+        [
+          91,
+          95
+        ],
+        [
+          96,
+          101
+        ]
+      ],
+      "sha256": "93017680454daf706a7a89ed5371f6fce303b9b36086af394e99db01686d5655"
+    },
+    "C20-T4": {
+      "keyPage": 137,
+      "partSHA256": [
+        "577dece688a7460692b4865b4eb8d39956822eaaf05d6cb60ba43dd98c69ca42",
+        "45b4015b7c8c1fb6c341884f5cc994ebf62f864c8928431f835a7736ec8c0edf",
+        "b9f1d5ce821ced9f6792b960764bb97fa37d76e208d19a5040d0cd225acfd964"
+      ],
+      "passagePageRanges": [
+        [
+          122,
+          125
+        ],
+        [
+          126,
+          130
+        ],
+        [
+          131,
+          136
+        ]
+      ],
+      "sha256": "94a47a316b7ba2f017d24f793d2d4846bbcfbe9458fe44631073185481bc5360"
+    },
+    "C21-T1": {
+      "keyPage": 119,
+      "partSHA256": [
+        "dd6eaadf7f9afccfb01de46439ee5208c1865f4b7764fdcfa77854d560f73520",
+        "d147f11d2fc6826aaf8397ae7da4008abf3d05aa2df5c61439a1041deeb70e7e",
+        "51a8a9f4171b03c1fc3ca0aa45ffa78a3dc3cc054ad828a96e949bdebf01194a"
+      ],
+      "passagePageRanges": [
+        [
+          17,
+          20
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          26,
+          29
+        ]
+      ],
+      "sha256": "2bcd8323d0da0fdced80464b60ccb8d2e1615d95850fc7bae65f746c17de94fa"
+    },
+    "C21-T2": {
+      "keyPage": 121,
+      "partSHA256": [
+        "b62cf957006d0d3f85e842933e100a0fc75372bb7d0628f534f8eee30dee6ef1",
+        "c5d16990686ba893f59d07ef824f2ec537f1eaf0848e72953094faa8af260825",
+        "2eb0ca141f835ce340955b6b97685c4846700004f22721d304718bcc75365f9c"
+      ],
+      "passagePageRanges": [
+        [
+          39,
+          42
+        ],
+        [
+          43,
+          46
+        ],
+        [
+          47,
+          51
+        ]
+      ],
+      "sha256": "e66e77c01c16897ce61d341b7cab73a4b0e98f9c11e2e9a5d925f7996c74baee"
+    },
+    "C21-T3": {
+      "keyPage": 123,
+      "partSHA256": [
+        "f9343d3db7c6d589234ea0cdbcaee4183853bc2652496dd61c402cd5dedb1e9a",
+        "3c59f68e854c6ba42da35c9c469fd823cb4e98c3cf588df9d05880d4bab76ced",
+        "52f11784991f082ce79a6c4d7084fad8676f2186d0ff818cd620eaf26691dfb4"
+      ],
+      "passagePageRanges": [
+        [
+          61,
+          64
+        ],
+        [
+          65,
+          68
+        ],
+        [
+          69,
+          72
+        ]
+      ],
+      "sha256": "02eac4d2144c8e8d67027cbcfdfa519c65e43ab24565bb9a001ec1369f41cd59"
+    },
+    "C21-T4": {
+      "keyPage": 125,
+      "partSHA256": [
+        "8b532e5416ed9d6a3c7825cb164cdee6c2c25f7647d095efc0c3b664caa187df",
+        "cf8523af177ef9042a8f036039b258cc0b52dc24102ad847891ea4da27a9e8cd",
+        "bd28698c34b9736ebb1432fe89feb0f1cbe80d21e92d6ed689f7326a03eee178"
+      ],
+      "passagePageRanges": [
+        [
+          82,
+          85
+        ],
+        [
+          86,
+          89
+        ],
+        [
+          90,
+          94
+        ]
+      ],
+      "sha256": "cb9b86daa30898b3124a125f0549c6a50522d119df2e5730a0b9ed1bb7380e5a"
+    }
+  },
+  "questionKinds": {
+    "choice": 65,
+    "endings": 16,
+    "features": 55,
+    "flow": 3,
+    "headings": 13,
+    "information": 65,
+    "multiple": 22,
+    "note": 86,
+    "sentence": 25,
+    "summary": 110,
+    "table": 9,
+    "tfng": 101,
+    "ynng": 70
+  },
+  "sourceSHA256": {
+    "18": "c58b5cec138f7bd3b3923b25a1b1273af330c5cb56a79cc52d9c17a0d39c570c",
+    "19": "5b460d32f81cba72576e097dba82d8817717f8ae6a261b428916b49dcbdb86c2",
+    "20": "89e22493812fb2726cf1db66ede2ab13087ea7e276d0c6a2a18348a02e3d62ff",
+    "21": "d14430f7593de2988f3adafc520d8f6777f4eeb78b87e79e5427a9a0588a218f"
+  },
+  "version": 1
+}

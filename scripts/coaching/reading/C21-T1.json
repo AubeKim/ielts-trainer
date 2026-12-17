@@ -1,0 +1,297 @@
+[
+  {
+    "id": "C21-T1-R-P1-Q01",
+    "skill": "distractor",
+    "quote": "amassed a fortune in the shipping and mining industries",
+    "reason": "题干把 shipping 概括成 transportation，且把并列顺序倒过来。因此祖父另一个财富来源是采矿业，填 mining。",
+    "trap": "先把已经给出的运输业划掉，别照原句顺序误填 shipping。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q02",
+    "skill": "paraphrase",
+    "quote": "the sisters’ education was rigorously geared toward such pursuits",
+    "reason": "such pursuits 承接前面的艺术收藏，was geared toward 意为专为这类活动设计。题干问什么受到这种安排，主语为 education。",
+    "trap": "学校只是实施教育的地方，留意空前已有 their。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q03",
+    "skill": "form",
+    "quote": "visiting art galleries and making extensive notes on the collections there",
+    "reason": "参观画廊时记下大量笔记，原文 make notes 改成题干 take notes，extensive 换成 lengthy。意思与搭配均吻合，保留原文的复数形式 notes。",
+    "trap": "collections 是记录的内容，空格要与 took 搭配成记笔记。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q04",
+    "skill": "locate",
+    "quote": "The sisters’ journals reveal their preference for Old Master",
+    "reason": "题目找姐妹俩偏爱古典大师画作的依据。将 showed they liked 换回 reveal their preference，便能定位揭示这种偏好的 journals。",
+    "trap": "她们起初极少购买这类作品，购买记录不能代替私人日记。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q05",
+    "skill": "detail",
+    "quote": "their first purchases of Impressionist art, made in October 1912, were scenes of Venice",
+    "reason": "题目问第一批印象派画作描绘何地，scenes of 后接的 Venice 即答案。十月和首次购买两个线索可帮助锁定这批作品。",
+    "trap": "Paris 是姐妹俩看画的城市，题干中的 showed 指画面内容。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q06",
+    "skill": "paraphrase",
+    "quote": "both sisters decided to volunteer at a canteen for troops at Troyes, in northern France",
+    "reason": "在法国为士兵工作，对应姐妹俩在军人食堂做志愿服务。for troops 与 for soldiers 同义，空格需 a 后的场所名词 canteen。",
+    "trap": "Troyes 是城市名，不能直接与题干中的不定冠词搭配。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q07",
+    "skill": "form",
+    "quote": "they didn’t make friends with artists or gallery owners",
+    "reason": "原文说她们没与艺术家或画廊主交朋友。题干改成没有从事艺术工作的朋友，把 make friends 中的复数名词 friends 移入空格。",
+    "trap": "who were artists 修饰空格所指的人，别重复写职业。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q08",
+    "skill": "logic",
+    "quote": "Their religious upbringing in rural Wales gave them a deep sense of social responsibility",
+    "second": "they chose to use their inheritance for cultural and philanthropic* purposes",
+    "reason": "童年宗教教育培养了强烈的社会责任感，她们随后选择将遗产用于文化与慈善事业。这条因果关系支持童年影响用钱方式，选 TRUE。",
+    "trap": "祖父的行业解释钱从何而来，题干问她们怎样用钱。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q09",
+    "skill": "absence",
+    "quote": "their early purchases were of the fashionable, safe variety",
+    "second": "paintings by the French artist Jean-Baptiste-Camille Corot",
+    "reason": "柯罗的作品被举作早期稳妥选择的例子，文中交代了画家的国籍，却没说明画作买自哪家画廊或哪个国家，判 NOT GIVEN。",
+    "trap": "法国画家与法国购入是两条独立信息，后文巴黎画廊所售另有其画。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q10",
+    "skill": "logic",
+    "quote": "Hugh Blaker, as a champion of contemporary French art had a hand in the decision",
+    "reason": "Blaker 支持法国当代艺术，且参与了姐妹俩转买印象派作品的决定。题干将支持和促成改写成反对，立场颠倒，选 FALSE。",
+    "trap": "champion 在这里指拥护者，别只把它理解成比赛冠军。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q11",
+    "skill": "absence",
+    "quote": "the first works by Cézanne to go on display in a public gallery in Britain",
+    "reason": "原文说明这两幅画开创了塞尚作品在英国公共画廊展出的先例。参观人数和观众反响没有交代，无法确认是否很受欢迎，选 NOT GIVEN。",
+    "trap": "public 修饰画廊的性质，popular 评价公众反应。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q12",
+    "skill": "logic",
+    "quote": "Gwendoline felt increasingly uncomfortable buying art works when faced with the poverty and social upheaval",
+    "second": "Her philanthropic pursuits then became focused almost exclusively on social causes",
+    "reason": "面对战后贫困和社会动荡，Gwendoline 越来越难安心购画，随后将精力转向社会事业。她重新考虑收藏的说法有依据，选 TRUE。",
+    "trap": "留意主语是姐姐本人，妹妹后来恢复收藏并不构成反证。"
+  },
+  {
+    "id": "C21-T1-R-P1-Q13",
+    "skill": "paraphrase",
+    "quote": "at a time when such art was routinely ignored by individuals and institutions alike",
+    "reason": "姐妹购买法国印象派画作时，个人与机构通常都忽视此类艺术。这与题干所说当时很少有人这样买画相符，选 TRUE。",
+    "trap": "such art 仅指印象派，早期买过的流行作品属于另一阶段。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q14",
+    "skill": "locate",
+    "quote": "Other cities have introduced noise-reducing road coatings, for instance, alongside greenery that muffles sound",
+    "reason": "题目找公众降噪措施的例子。C 段从公交、道路、飞机管控说到吸音绿化和路面涂层，多个城市的具体做法都在此处。",
+    "trap": "G 段给个人寻找安静时段的做法，题干中的 public 限定了对象。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q15",
+    "skill": "detail",
+    "quote": "at least 1 in 5 people consistently exposed to levels considered harmful to health",
+    "reason": "extent 问问题影响多大。B 段引用欧洲报告，以至少五分之一的人持续暴露于有害噪声的比例说明波及范围。",
+    "trap": "四十分贝是建议标准，实际受影响人口比例更直接回答规模。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "Our blood pressure goes up, muscles tense and glands release hormones",
+    "reason": "题干的 physiological changes 要落实为可观察的身体反应。A 段在突然声响后列出血压升高、肌肉紧绷和腺体释放激素等变化。",
+    "trap": "先找即时反应，后面长期接触造成的问题属于另一时间尺度。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q17",
+    "skill": "logic",
+    "quote": "more relaxation and less boredom when they sat quietly in an outdoor garden",
+    "second": "compared with a completely silent room",
+    "reason": "G 段给出花园与完全无声房间的比较，参与者在花园里反而更放松、更少无聊。相对安静优于绝对无声的证据正来自这项研究。",
+    "trap": "要同时看到环境和效果的比较，只找到安静让人放松还不够。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q18",
+    "skill": "form",
+    "quote": "it is the ability to focus on the breath that helps people reach a relaxed or meditative state",
+    "reason": "题干的 concentrate on 换回 focus on，后面正是促进放松和冥想的专注对象。抄名词 breath，搭配 their own。",
+    "trap": "breath 是呼吸这个名词，末尾加 e 的 breathe 是动词。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q19",
+    "skill": "locate",
+    "quote": "recruited 50 people with a variety of conditions related to stress",
+    "second": "answer a questionnaire prior to and following a flotation session",
+    "reason": "五十位参与者锁定第一项实验。prior to and following 对应使用前后，两次都要完成的是问卷，填 questionnaire。",
+    "trap": "先核对参与人数，再检查问卷一词中间的双写 n。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q20",
+    "skill": "paraphrase",
+    "quote": "alongside an increase in feelings of relaxation and overall wellbeing",
+    "reason": "与放松感并列提升的是整体幸福感。摘要的 general 替换了原文 overall，后接名词 wellbeing，按文中拼成一个词。",
+    "trap": "肌肉紧张和疼痛在减少，空格要找出现改善的另一项正向指标。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q21",
+    "skill": "locate",
+    "quote": "a collection of brain regions commonly linked with depression",
+    "reason": "第二项实验的扫描发现特定脑区活动减少，题干问这些脑区与什么有关。linked with 和 associated with 同义，填 depression。",
+    "trap": "DMN 是脑区网络的名称，不能替代与它相关的状况。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q22",
+    "skill": "paraphrase",
+    "quote": "When people do not want silence, it can be very distressing",
+    "reason": "Ben-Soussan 强调个人是否愿意参与。do not want 对应违背意愿，distressing 对应令人难受和不安，两点共同锁定 C。",
+    "trap": "Pfeifer 说的是压力过高时难以放松，辨清不愿安静和无法放松。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q23",
+    "skill": "locate",
+    "quote": "People are seeing the benefits of these more quiet environments in their cities",
+    "second": "I expect we will see much more of this in the future",
+    "reason": "Antonio 先谈城市安静环境的益处，再预言今后此类做法会更多。this 回指城市降噪趋势，正合题干的未来判断，选 A。",
+    "trap": "找到 expect 后要回读指代，不能只看到城市名就作答。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q24",
+    "skill": "logic",
+    "quote": "involving subtle humming sounds and visual effects",
+    "second": "When you don’t have external sensory stimuli coming in, the brain tries to fill the void",
+    "reason": "Feinstein 解释外界感觉输入消失后，大脑会试图填补空白，前面的嗡鸣和视觉效果正是例子。题干把机制与现象合并，选 B。",
+    "trap": "听到自己眨眼的声音是另一细节，这里问的是大脑的补偿机制。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q25",
+    "skill": "scope",
+    "quote": "we don’t need a lot of silence to gain benefits",
+    "second": "more frequency of silence for a few minutes at a time",
+    "reason": "Pfeifer 认为无需长时间安静，每次几分钟、经常重复也能受益。题干用 even a short amount 概括短时长，选 D。",
+    "trap": "一小时和九十分钟是漂浮实验设置，不能据此推断推荐时长。"
+  },
+  {
+    "id": "C21-T1-R-P2-Q26",
+    "skill": "logic",
+    "quote": "quiet in our environment, but quiet in our inner selves",
+    "second": "more aware of what is happening around us and what the situation may require from us",
+    "reason": "Ben-Soussan 从外部与内心安静推到更能觉察周围情形、作出恰当回应。题干保留了这条作用链的起点和结果，选 C。",
+    "trap": "注意 surroundings 指周遭事件，与专注自己的呼吸有所区别。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q27",
+    "skill": "logic",
+    "quote": "It has also been massively subsidised and sold at artificially low prices on world markets",
+    "reason": "It 指上一句的甜菜糖。补贴使其在国际市场上能以人为压低的价格出售，甚至威胁蔗糖生产者生计，因此竞争力被提高，选 B。",
+    "trap": "文中比较的是市场价格与待遇，C 的品质高低没有依据。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q28",
+    "skill": "gist",
+    "quote": "cane sugar was imported to Britain from places which retained the practice",
+    "second": "Only in the 20th century was there a move to develop a national beet sugar industry",
+    "reason": "英国案例从自家殖民地写到其他国家，再写欧洲甜菜糖和本土生产。按时间排列的主线是糖的来源变化，选 A。",
+    "trap": "废奴后仍从保留奴隶制的地区进口，不能概括为支持道德种植的 D。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q29",
+    "skill": "gist",
+    "quote": "Contrary to popular belief, cane sugar production was never just restricted to large, dedicated plantations",
+    "reason": "段首引出多种劳动制度，接着否定甘蔗仅在大型专营种植园生产的看法，并举爪哇小农为例。作者在纠正误解，选 C。",
+    "trap": "劳动密集只描述生产方式，没有比较效率或评优，排除 A 和 D。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q30",
+    "skill": "gist",
+    "quote": "his analysis of the multiple tragedies involving sugar",
+    "second": "we could always have done without sugar and that today we have many alternative sources of sweetness",
+    "reason": "末段把糖涉及的多重悲剧与人们一直可以不用糖并列，分别呼应有害和非必需两层判断。A 最能概括书的总体信息。",
+    "trap": "末句提及穷人靠糖谋生是补充困境，没有提出 C 中的改善方案。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "imported labour has been used for much large-scale production",
+    "second": "German beet fields employed Polish workers",
+    "reason": "德国从波兰雇工，美国借助墨西哥等地工人。imported labour 概括从外地引入的劳动力，对应 H 的 migrant workers。",
+    "trap": "来自他国没有说明培训情况，D 的 untrained 缺少依据。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q32",
+    "skill": "scope",
+    "quote": "the continuity of the use of traditional methods on small farms",
+    "second": "this type of sugar production dominated in South Asia and Latin America",
+    "reason": "南亚与拉美的 this type 回指小农场沿用传统方式生产。选项 E 提炼了经营规模，正是题干与大规模产业对比的对象。",
+    "trap": "F 的 outdated 含有过时的贬义，原文 traditional 没作这种评判。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "a history of capitalists and sugar dynasties, as well as corporations",
+    "reason": "书中涉及资本家、制糖家族和企业，后文写他们能影响政策以保护利益。I 同时包括有势力的个人与企业，符合 who 引出的描述。",
+    "trap": "先列出施加影响的一方，下一空才填受影响的机构。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q34",
+    "skill": "paraphrase",
+    "quote": "Great firms and great interests have had profound influence on the policies of states",
+    "second": "a powerful sugar bourgeoisie played a major role in politics",
+    "reason": "古巴等地的糖业势力能影响国家政策，在政治中举足轻重。把政策制定者概括为各国政府，就得到 A。",
+    "trap": "后文的贸易壁垒是政策工具，别把工具放到受影响的主体位置。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "their interests were consequently protected by trade barriers and subsidies",
+    "reason": "题干将被动的利益受到保护改成先说明目的，再问建立了什么措施。贸易壁垒和补贴都属于经济调控手段，对应 G。",
+    "trap": "were established 要能接政策或制度，不能填受益的企业。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "it was inevitably the poor countries which came off worse",
+    "reason": "came off worse 意为在竞争中吃亏，对应题干 were penalised。受损方 poor countries 换成较委婉的 less wealthy nations，选 C。",
+    "trap": "这里的 penalised 指处境不利，无须在文中寻找罚款记录。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q37",
+    "skill": "logic",
+    "quote": "new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical",
+    "reason": "作者对比过去产量极小和今天随处可见，列举技术、品种、肥料及灌溉等多项改进作为原因，支持题干的供应量与成因，选 YES。",
+    "trap": "下一句的消费增长是同期现象，本题要求解释供给变化。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q38",
+    "skill": "absence",
+    "quote": "Once regarded as a luxury, sugar came to be promoted as a valuable source of energy",
+    "reason": "曾被视为奢侈品描述公众看法，明确谈到宣传时卖点却是能提供能量。没有交代最初广告商如何营销，故为 NOT GIVEN。",
+    "trap": "regarded 和 promoted 主体及动作不同，后期宣传也不能反证早期策略。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q39",
+    "skill": "logic",
+    "quote": "the recent past has seen worrying new developments in mass sweetening",
+    "second": "is regarded as a leading cause of obesity",
+    "reason": "作者用 worrying 引出高果糖玉米糖浆，又写出相关负面评价。把这项发明说成可喜进展，与书评人的态度相反，判 NO。",
+    "trap": "生产成本更低是事实细节，不足以推翻作者明确的担忧。"
+  },
+  {
+    "id": "C21-T1-R-P3-Q40",
+    "skill": "paraphrase",
+    "quote": "having been adopted in the making of soft drinks and a large number of processed foods",
+    "reason": "上文的 It 指高果糖玉米糖浆。它被用于制作大量加工食品，换成题干的成分关系就是这些食品含有它，作者明确支持，选 YES。",
+    "trap": "soft drinks 只是并列项目之一，别在第一个食品类别处停读。"
+  }
+]

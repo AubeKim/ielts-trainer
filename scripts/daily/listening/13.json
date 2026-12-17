@@ -1,0 +1,143 @@
+{
+  "title": "Moving into Cedar Court",
+  "format": "Part 1 · Conversation",
+  "intro": "A new tenant calls a residents' representative for information about moving in and getting to know the neighbours.",
+  "segments": [
+    {
+      "voice": "T",
+      "text": "Hi there. I'm moving into flat sixteen next week, and the letting agent gave me your number."
+    },
+    {
+      "voice": "H",
+      "text": "Welcome to Cedar Court. Have you reserved a space for the removal van?"
+    },
+    {
+      "voice": "T",
+      "text": "I thought I could just park in front of the building for an hour or so."
+    },
+    {
+      "voice": "H",
+      "text": "That area's kept clear for buses. I'll reserve a space in the yard behind the flats."
+    },
+    {
+      "voice": "T",
+      "text": "Thanks. How do we get into the building from there?"
+    },
+    {
+      "voice": "H",
+      "text": "Use the green door. The blue one leads to the bicycle store and there's no way through."
+    },
+    {
+      "voice": "T",
+      "text": "I see. Is there a lift we can use for the furniture?"
+    },
+    {
+      "voice": "H",
+      "text": "There are two. The larger one's being serviced until Thursday, but it'll be ready on Friday."
+    },
+    {
+      "voice": "T",
+      "text": "That's lucky. Friday's my moving day. My sister's bringing a trolley to help with the boxes."
+    },
+    {
+      "voice": "H",
+      "text": "She needn't bother. You can borrow one from reception if you leave a deposit."
+    },
+    {
+      "voice": "T",
+      "text": "Right. The agent mentioned some kind of social event for new tenants. Is that still running?"
+    },
+    {
+      "voice": "H",
+      "text": "Yes. We used to have drinks in the garden, but now we get together for breakfast once a month."
+    },
+    {
+      "voice": "T",
+      "text": "I'd love to come along. Do people bring food to share?"
+    },
+    {
+      "voice": "H",
+      "text": "We take turns buying it. This month we're collecting three pounds per person to cover the cost."
+    },
+    {
+      "voice": "T",
+      "text": "Who should I give the money to?"
+    },
+    {
+      "voice": "H",
+      "text": "Ask for the secretary when you arrive. Our treasurer is away until the end of the month."
+    },
+    {
+      "voice": "T",
+      "text": "Great. It'll be good to put some faces to the names on the noticeboard."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The van will be parked in the ____ behind Cedar Court.",
+      "answers": [
+        "yard"
+      ],
+      "proof": 3,
+      "why": "大楼前方留给公交车，搬家车要停在楼后的院内。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Colour of the entrance to use when unloading ____",
+      "answers": [
+        "green"
+      ],
+      "proof": 5,
+      "why": "绿色门通往住宅，蓝色门只通自行车库。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The larger lift will be available again on ____.",
+      "answers": [
+        "Friday"
+      ],
+      "proof": 7,
+      "why": "维修持续到周四，周五才能重新使用大电梯。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A trolley can be borrowed from ____.",
+      "answers": [
+        "reception"
+      ],
+      "proof": 9,
+      "why": "姐姐原计划自带推车，代表说交押金就能从前台借到。空格问地点。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Neighbours now meet each month for ____.",
+      "answers": [
+        "breakfast"
+      ],
+      "proof": 11,
+      "why": "花园饮品聚会是过去的安排，现在大家每月共进早餐。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "This month's contribution should be paid to the ____.",
+      "answers": [
+        "secretary"
+      ],
+      "proof": 15,
+      "why": "财务负责人本月不在，应把费用交给秘书。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

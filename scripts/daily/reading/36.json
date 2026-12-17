@@ -1,0 +1,116 @@
+{
+  "title": "The careers fair in reverse",
+  "format": "Academic Reading",
+  "intro": "In this fictional project, a school changes the way it introduces students to possible occupations.",
+  "paragraphs": [
+    "On the evening of a conventional careers fair, visitors to a school hall might find an architect displaying a model of a completed building or an illustrator showing the cover of a recently published book. At the fair organised by Moor End School, the architect brought a thick folder of unanswered requests for information. The illustrator brought six versions of a cover that a publisher had rejected.",
+    "The school had asked each visitor to bring an example of work that occupied a significant proportion of the working week but was unlikely to appear in a portfolio. Behind the request lay an observation made by a teacher who arranged periods of work experience. Employers often saved an especially interesting assignment for the day a pupil was due to visit. A succession of such visits could leave an energetic pupil with a thoroughly misleading impression of an ordinary week.",
+    "At the fair, pupils were given a set of blank cards. On each they described a task that interested them, leaving out the name of the occupation in which they had encountered it. The cards were then shuffled and distributed among the visitors. Each visitor was invited to claim any task that formed part of their own routine.",
+    "A card describing the process of explaining a technical difficulty to an impatient customer was claimed by a bicycle mechanic, a software developer and a landscape gardener. Another, concerning the selection of a suitable colour under different lighting conditions, found its way to both the illustrator and a member of a theatre company.",
+    "In the following term, pupils chose a task to investigate during a visit to a workplace. They had to discover how often it occurred and how much discretion an inexperienced employee would have in carrying it out. A pupil attracted by the prospect of selecting materials for a building, for example, learnt that junior staff in the office she visited spent much of their time checking whether materials chosen by others were available."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph shows a single demand being made on people in three apparently unrelated occupations?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "自行车修理工、软件开发者和园林从业者都需要向不耐烦的顾客解释技术难题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph suggests that well-intentioned preparations may distort pupils’ perception of working life?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "雇主特地把有趣任务留到参观日，出发点虽好，却让学生误判普通工作周的真实内容。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Visitors had to find an example of regular work that they would rarely include in a ____.",
+      "answers": [
+        "portfolio"
+      ],
+      "proof": 1,
+      "why": "unlikely to appear 对应 rarely include。作品集 portfolio 往往不会展示这些日常工作。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Each card described a task without identifying the ____ associated with it.",
+      "answers": [
+        "occupation"
+      ],
+      "proof": 2,
+      "why": "学生省去职业名称，便于后来者根据任务本身认领。题干问的是与任务相联系的职业。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "One pupil discovered a distinction between choosing a product and checking whether it could be obtained.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 4,
+      "why": "学生原本期待选择材料，实际发现初级员工常做的是核查别人选定的材料能否买到。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "A majority of pupils changed their intended career after the workplace visits.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 4,
+      "why": "文中只给了一个学生的见闻，没有报告参观后改变职业意向的人数或比例。"
+    }
+  ]
+}

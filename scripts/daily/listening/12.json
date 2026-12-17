@@ -1,0 +1,159 @@
+{
+  "title": "Counting movement between lessons",
+  "format": "Part 4 · Lecture",
+  "intro": "A researcher discusses a pilot project to measure how much people move during an ordinary day on campus.",
+  "segments": [
+    {
+      "voice": "L",
+      "text": "When people describe an active day, they tend to mention a swim or perhaps a game of tennis."
+    },
+    {
+      "voice": "L",
+      "text": "Our project focused on a less memorable kind of activity, the walking people do between scheduled events."
+    },
+    {
+      "voice": "L",
+      "text": "We recruited students from two departments based on opposite sides of the same campus."
+    },
+    {
+      "voice": "L",
+      "text": "Each student carried a small movement sensor attached to a belt for five working days."
+    },
+    {
+      "voice": "L",
+      "text": "We also asked them to keep a record of every journey, however short, in a notebook."
+    },
+    {
+      "voice": "L",
+      "text": "Our original plan was to compare their accounts with the readings from the sensors."
+    },
+    {
+      "voice": "L",
+      "text": "We soon found that people often forgot to record visits to the printer, even when it was in another building."
+    },
+    {
+      "voice": "L",
+      "text": "The devices picked up the extra steps, of course, but told us nothing about the reasons for taking them."
+    },
+    {
+      "voice": "L",
+      "text": "So we invited a smaller group to talk us through their movements using a map as a reminder."
+    },
+    {
+      "voice": "L",
+      "text": "One pattern was particularly interesting. Students with gaps between classes sometimes walked considerably less."
+    },
+    {
+      "voice": "L",
+      "text": "These students tended to settle in the library until their next class, often having lunch there too."
+    },
+    {
+      "voice": "L",
+      "text": "Those with a tighter schedule had to move quickly between buildings and tended to buy lunch on the way."
+    },
+    {
+      "voice": "L",
+      "text": "Simply adding breaks to the timetable might therefore have little effect on total movement."
+    },
+    {
+      "voice": "L",
+      "text": "However, our study week was unusually wet. Under different conditions those long breaks might have been spent outside."
+    },
+    {
+      "voice": "L",
+      "text": "We'll run the project again in summer with the same volunteers before making any recommendations."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Location of the sensor on each participant's clothing ____",
+      "answers": [
+        "belt"
+      ],
+      "proof": 3,
+      "why": "设备固定在腰带上。后面的五个工作日说明佩戴时长。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Participants wrote down details of their journeys in a ____.",
+      "answers": [
+        "notebook"
+      ],
+      "proof": 4,
+      "why": "研究同时使用自动感应与手写记录，题目问的是书面记录工具。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Students often left trips to the ____ out of their records.",
+      "answers": [
+        "printer"
+      ],
+      "proof": 6,
+      "why": "即使设备在另一栋楼，学生也常漏记去打印机的路程。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ was used to help students recall individual journeys.",
+      "answers": [
+        "map"
+      ],
+      "proof": 8,
+      "why": "传感器只能记录步数，访谈时研究者用地图帮助学生回忆路线。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did some students walk less when they had longer breaks?",
+      "answers": [
+        "C"
+      ],
+      "proof": 10,
+      "why": "有较长空档的学生常待在图书馆，甚至午饭也在那里解决，因而少走动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "They missed more classes."
+        },
+        {
+          "key": "B",
+          "text": "They often went home."
+        },
+        {
+          "key": "C",
+          "text": "They stayed in one place between classes."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What makes the lecturer cautious about the findings?",
+      "answers": [
+        "B"
+      ],
+      "proof": 13,
+      "why": "观察周雨水异常多，天气可能影响长课间是否外出。换季复测可进一步检验。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Several sensors had stopped working."
+        },
+        {
+          "key": "B",
+          "text": "The weather may have affected behaviour."
+        },
+        {
+          "key": "C",
+          "text": "The volunteers came from only one department."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "title": "Beyond the lending desk",
+  "format": "Part 2 · Talk",
+  "intro": "A librarian describes new services and explains where visitors can find them in a recently reorganised building.",
+  "segments": [
+    {
+      "voice": "H",
+      "text": "While the builders were here, we moved nearly half our books into temporary storage."
+    },
+    {
+      "voice": "H",
+      "text": "They're all back now. We've actually managed to increase the collection by making better use of the walls."
+    },
+    {
+      "voice": "H",
+      "text": "The biggest change, though, is the space we've created for activities requested by library members."
+    },
+    {
+      "voice": "H",
+      "text": "You can use most of these services without joining the library. You only need a card to borrow equipment."
+    },
+    {
+      "voice": "H",
+      "text": "Let me take you through the different rooms, starting just inside the front door."
+    },
+    {
+      "voice": "H",
+      "text": "The little room on the right used to house our collection of local maps."
+    },
+    {
+      "voice": "H",
+      "text": "It's now called the studio. We've fitted thick curtains and a microphone so you can record family stories there."
+    },
+    {
+      "voice": "H",
+      "text": "The maps have gone upstairs to the gallery, along with a large scanner."
+    },
+    {
+      "voice": "H",
+      "text": "You're welcome to bring in old photographs and make digital copies of them in the gallery, free of charge."
+    },
+    {
+      "voice": "H",
+      "text": "Across the landing is the garden room. It still has a fine view of the lawns."
+    },
+    {
+      "voice": "H",
+      "text": "On weekday mornings, a volunteer there helps people prepare for job interviews by playing the part of an employer."
+    },
+    {
+      "voice": "H",
+      "text": "Downstairs again, the old newspaper room has become a workshop."
+    },
+    {
+      "voice": "H",
+      "text": "You can bring a damaged book to the workshop and learn how to put the cover back on."
+    },
+    {
+      "voice": "H",
+      "text": "Now, if you'd like to book any of these spaces, please use the calendar on our website."
+    },
+    {
+      "voice": "H",
+      "text": "You can book up to a week ahead. For a cancellation, however, we ask you to phone the desk."
+    },
+    {
+      "voice": "H",
+      "text": "That gives us a chance to offer the room immediately to someone waiting in the building."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What has happened to the library's book collection?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "近一半图书只是临时寄存。重新利用墙面后，馆藏反而增加了。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Some books have been permanently removed."
+        },
+        {
+          "key": "B",
+          "text": "The collection has grown in size."
+        },
+        {
+          "key": "C",
+          "text": "Most books are still in storage."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "When is a library card essential?",
+      "answers": [
+        "C"
+      ],
+      "proof": 3,
+      "why": "多数新服务面向公众，明确需要借书证的情形是借用设备。",
+      "options": [
+        {
+          "key": "A",
+          "text": "when entering an activity room"
+        },
+        {
+          "key": "B",
+          "text": "when receiving help from a volunteer"
+        },
+        {
+          "key": "C",
+          "text": "when borrowing equipment"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do in the studio?",
+      "answers": [
+        "C"
+      ],
+      "proof": 6,
+      "why": "厚窗帘和麦克风是为录制家族故事准备的。这里以前存放地图。",
+      "options": [
+        {
+          "key": "A",
+          "text": "repair the binding of a book"
+        },
+        {
+          "key": "B",
+          "text": "practise answering an employer's questions"
+        },
+        {
+          "key": "C",
+          "text": "make an audio recording"
+        },
+        {
+          "key": "D",
+          "text": "create electronic versions of family pictures"
+        },
+        {
+          "key": "E",
+          "text": "join a guided walk"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do in the gallery?",
+      "answers": [
+        "D"
+      ],
+      "proof": 8,
+      "why": "楼上有扫描仪，访客可以把老照片转成数字文件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "repair the binding of a book"
+        },
+        {
+          "key": "B",
+          "text": "practise answering an employer's questions"
+        },
+        {
+          "key": "C",
+          "text": "make an audio recording"
+        },
+        {
+          "key": "D",
+          "text": "create electronic versions of family pictures"
+        },
+        {
+          "key": "E",
+          "text": "join a guided walk"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do in the garden room?",
+      "answers": [
+        "B"
+      ],
+      "proof": 10,
+      "why": "志愿者扮演雇主，帮助访客模拟求职面试。房名容易让人联想到户外活动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "repair the binding of a book"
+        },
+        {
+          "key": "B",
+          "text": "practise answering an employer's questions"
+        },
+        {
+          "key": "C",
+          "text": "make an audio recording"
+        },
+        {
+          "key": "D",
+          "text": "create electronic versions of family pictures"
+        },
+        {
+          "key": "E",
+          "text": "join a guided walk"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do in the workshop?",
+      "answers": [
+        "A"
+      ],
+      "proof": 12,
+      "why": "这里曾是阅报室，现在可以学习给破损的书重新装上封面。",
+      "options": [
+        {
+          "key": "A",
+          "text": "repair the binding of a book"
+        },
+        {
+          "key": "B",
+          "text": "practise answering an employer's questions"
+        },
+        {
+          "key": "C",
+          "text": "make an audio recording"
+        },
+        {
+          "key": "D",
+          "text": "create electronic versions of family pictures"
+        },
+        {
+          "key": "E",
+          "text": "join a guided walk"
+        }
+      ]
+    }
+  ]
+}

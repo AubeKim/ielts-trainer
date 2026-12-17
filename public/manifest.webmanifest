@@ -1,0 +1,10 @@
+{
+  "id":"./","name":"IELTS TRAINER · 雅思机考训练","short_name":"IELTS Trainer","description":"Personal, local-first Academic IELTS practice",
+  "start_url":"./","scope":"./","display":"standalone","display_override":["standalone"],"lang":"zh-CN",
+  "theme_color":"#ffffff","background_color":"#f5f6f9","categories":["education","productivity"],
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

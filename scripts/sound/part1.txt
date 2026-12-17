@@ -1,0 +1,94 @@
+# Each non-comment line is role | words | pause AFTER speech (seconds, optional) | spoken form (optional).
+N|Listening practice, part one.|0.65
+N|You will hear a woman phoning a community workshop about a course in furniture repair.
+N|You will hear the conversation once only.
+N|First, you have some time to look at questions one to five.|28
+N|Now listen and answer questions one to five.|1.5
+T|Riverside Workshop, Tom speaking.
+H|Oh, hello.
+H|I picked up a leaflet at the library, about the furniture repair course you run.
+H|It says it's suitable for beginners, but, well, I've never even put a shelf up.
+H|Would I be out of my depth?
+T|Far from it.
+T|Half the people who come haven't so much as held a hammer before.
+T|Is it the one-day course you're after?
+H|Yes, please.
+H|I'd like to try it out before I commit to a whole term.
+T|Right, let's get you on the list, then.
+T|What's the name?
+H|It's Helen Lennox.
+T|Sorry, could you spell the surname for me?
+H|Of course, it's L, E, double N, O, X.|0.5|Of course, it's ell, ee, double en, oh, ex.
+T|So, that's two Ns in the middle?|0.35|So, that's two ens in the middle?
+H|That's right.
+T|Lennox, got it.
+T|Now, Saturday's usually popular.
+T|We've had a cancellation, so there's one place going this weekend.
+H|Oh, I'm working then.
+H|You don't happen to do a weekday session, do you?
+T|We did have one on a Wednesday, but that's moved to Tuesday, to fit in with the tutor's other job.
+H|That's even better, actually.
+H|Book me in for Tuesday, please.
+T|Will do.
+T|You'll be working on a piece of your own furniture.
+T|Have you got something in mind?
+H|Well, there's a chair in the kitchen with a loose leg, but it's quite awkward to carry.
+H|I was wondering if I could bring a stool instead.
+H|It's the one I used to sit on to practise the piano.
+T|Perfect, as long as it hasn't got a padded seat.
+T|We don't do anything with fabric on this course.
+H|No, it's all wood, so I'll bring that.
+H|Now, my leaflet says forty pounds, including lunch.
+H|Is that still right?
+T|That's the old price.
+T|We've stopped providing food, so we've taken five pounds off.
+T|It's thirty-five pounds now, and that covers all the materials.|0.4
+H|Fine, I'll pay by card.
+H|And whereabouts are you, exactly?
+H|I know the sports centre down by the river.
+T|We're on the other bank.
+T|If you cross the footbridge, you'll see a long brick building with a row of little windows just under the roof.
+H|Is that the old factory where they made buttons?
+T|That's the one.
+T|We've got the whole of the top floor.
+H|Oh, I've walked past it dozens of times.|1.2
+N|Before you hear the rest of the conversation, take a look at questions six to ten.|27
+N|Now listen and answer questions six to ten.|1.5
+H|Could you talk me through what happens on the day?
+T|Certainly.
+T|We open at nine and the first thing you'll do is take a few photos of the piece, from different angles.
+H|Oh, for your website?
+T|No, they're for you.
+T|Once you've taken it all apart, it's surprisingly hard to remember how the bits went together.
+H|Ah, I'll make sure my phone's charged.
+T|Then, after a quick demonstration, you'll get to work on the surface.
+T|Any idea what's on there at the moment?
+H|There are a couple of spots of paint, but most of it looks quite shiny.
+T|Probably wax, in that case.
+T|I'll show you how to get the wax off without damaging the wood underneath.
+T|Leave the paint alone until we've seen it.
+H|Right.
+H|Should I wear old clothes?
+T|I'd recommend it.
+T|We'll lend you an apron, and there are safety glasses in the cupboard.
+T|The one thing you'll need to supply yourself is a pair of gloves.
+T|We've got some spares, but you really need a pair that fit properly.
+H|That's no problem.
+H|And I suppose we stop for lunch around midday?
+T|A little later, usually.
+T|The café across the road shuts at twelve, unfortunately, so do bring something with you.
+T|If it's dry we all go down to the garden to eat.
+H|Lovely.
+H|And in the afternoon we put everything back together?
+T|That's the idea.
+T|We aim to finish by four, then there's a bit of clearing up to do.
+H|I was going to get the bus home, but what if the glue's still wet?
+T|Well, you could always come back for it later.
+T|Or, if you live locally, there's room in our van.
+T|We take things round to people's houses on Friday afternoons.
+H|That sounds ideal.
+H|I'm only three streets away.
+T|Excellent, I'll make a note of it.
+T|Now, if you'd like to have your card ready, I'll just get the machine.|1.3
+N|That is the end of part one.
+N|You have half a minute to check your answers.|30

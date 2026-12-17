@@ -1,0 +1,104 @@
+{
+  "title": "An invitation to stay for tea",
+  "format": "Academic Reading",
+  "intro": "The writer considers what it means for residents to benefit from visits to a working neighbourhood.",
+  "paragraphs": [
+    "A walking tour ends in a small courtyard, where residents bring out tea and answer questions about the history of the surrounding workshops. Visitors consistently describe this final half-hour as the most valuable part of the afternoon. If I were responsible for evaluating the tour, that verdict would prompt me to spend a little longer in the courtyard after the visitors had departed.",
+    "I would want to know, for instance, who washed the cups. The question may seem absurdly modest in a discussion about the economic benefits of tourism. Yet identifying the people who prepare the meeting, conduct it and clear up afterwards is a necessary first step towards determining how its rewards are distributed.",
+    "Suppose the operator pays a fee to a local association, which uses the income to maintain a playground. The playground may be warmly appreciated by households throughout the neighbourhood. The work of receiving visitors, however, may fall on three people whose workshops happen to open directly on to the courtyard. A genuine collective benefit can coexist with a surprisingly uneven distribution of effort.",
+    "One response would be to pay those three residents for their time. I would welcome the offer, provided it came with a further choice. A craft worker approaching a deadline might prefer to decline the visit altogether. A system under which payment turned an occasional courtesy into a standing obligation would give the host little control over the working day.",
+    "A more revealing question for an operator than the familiar enquiry about visitor satisfaction might therefore be how often a host had successfully altered the date, length or character of a visit. A record of frequent changes could look like evidence of poor organisation. In a neighbourhood where the demands of work vary from week to week, I would be inclined to read it more favourably. It could indicate that the people whose lives supply the substance of the tour also have a voice in arranging it."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer regards the visitors’ enthusiastic feedback as sufficient for a full evaluation of the tour.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 0,
+      "why": "好评反而促使作者想在游客离开后留下调查，说明游客视角只是起点。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that apparently minor duties are relevant to an assessment of who gains from tourism.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 1,
+      "why": "作者追问谁洗杯子，用小事辨认筹备、接待和清理工作由谁承担，进而评估收益分配。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer accepts that a project can benefit a whole community while placing a burden on a small minority.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 2,
+      "why": "游乐场可能惠及整个社区，接待劳动却可能集中于三名居民。作者认为两种情况能够并存。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks hosts should be paid at the same hourly rate as the tour guide.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "作者有条件地支持给居民报酬，条件是保留拒绝的自由。报酬标准和导游时薪没有比较。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "What risk does the writer associate with paying residents?",
+      "answers": [
+        "C"
+      ],
+      "proof": 3,
+      "why": "若有报酬的接待变成固定义务，手头有截止期限的工匠就可能失去决定是否接待的自由。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The association might have to increase membership fees."
+        },
+        {
+          "key": "B",
+          "text": "Local crafts might become too expensive for visitors."
+        },
+        {
+          "key": "C",
+          "text": "Residents might feel bound to welcome groups at inconvenient times."
+        },
+        {
+          "key": "D",
+          "text": "Visitors might become reluctant to ask questions about the workshops."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why might the writer view frequent changes to the tour schedule positively?",
+      "answers": [
+        "B"
+      ],
+      "proof": 4,
+      "why": "表面上的频繁变更也可能说明接待者能根据工作需要协商安排。作者使用 could，保留了其他解释。",
+      "options": [
+        {
+          "key": "A",
+          "text": "They might show that the tour was attracting larger groups."
+        },
+        {
+          "key": "B",
+          "text": "They might reflect the influence of residents over arrangements."
+        },
+        {
+          "key": "C",
+          "text": "They might enable the operator to employ fewer guides."
+        },
+        {
+          "key": "D",
+          "text": "They might suggest that visitors wanted to explore new areas."
+        }
+      ]
+    }
+  ]
+}

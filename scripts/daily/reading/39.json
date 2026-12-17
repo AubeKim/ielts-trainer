@@ -1,0 +1,109 @@
+{
+  "title": "Friday’s unfinished business",
+  "format": "Academic Reading",
+  "intro": "A hypothetical four-day working week raises questions about how an organisation should define productivity.",
+  "paragraphs": [
+    "At the end of a six-month experiment, a translation agency announces that its employees have produced as much work in four days a week as they previously managed in five. The announcement seems to describe a substantial gain in productivity. Before accepting that interpretation, consider the rather unusual journey a document makes through the agency.",
+    "A translation begins with an allocation meeting, at which editors distribute new commissions. A translator prepares a draft, a colleague checks the technical vocabulary and an editor returns the document to the client. A commission enters the agency’s monthly figures at this point. Any subsequent requests for clarification are recorded in a separate customer service system.",
+    "During the trial, the agency shortened its allocation meetings and allowed translators to select some commissions directly from an electronic list. It also replaced a second reading of every draft with a check of passages identified as particularly demanding. Employees attributed much of the time they had saved to these two changes.",
+    "In the final month, the customer service team reported an increase in requests for clarification. This team, employed by a separate contractor, had continued to work on Fridays throughout the experiment. Several translators mentioned that they occasionally checked messages from the contractor at home on their day off. No record was kept of the time spent doing so.",
+    "A further difficulty concerned the mix of commissions. A regular client had postponed a series of lengthy technical manuals until the autumn. In their place, the agency had accepted a large number of brief product descriptions. Counting each completed document as a single unit gave the two kinds of work identical weight.",
+    "The agency’s published figures accurately represented the number of documents returned to clients. Whether the total effort required to provide a comparable service had fallen was a question those figures could scarcely answer. A follow-up study will track individual commissions from the allocation meeting to the last exchange of correspondence and include the hours contributed by the contractor."
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "A commission is counted as complete for monthly reporting when the document is sent back to the ____.",
+      "answers": [
+        "client"
+      ],
+      "proof": 1,
+      "why": "at this point 回指编辑将文件交还客户的时刻，之后的澄清请求另作记录。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Some assignments could be chosen by translators themselves from an ____.",
+      "answers": [
+        "electronic list"
+      ],
+      "proof": 2,
+      "why": "select some commissions directly 对应自主选任务。题干冠词 an 提示要填完整短语 electronic list。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Most of the additional requests for clarification were received on Fridays.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "承包团队周五仍上班，澄清请求总量也增加了，但两条信息不能推出多数新增请求发生在周五。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "There was no measure of how long translators spent reading work messages on their day off.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 3,
+      "why": "No record was kept of the time 对应没有时长数据。有人提到看过消息并不等于计过时。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "How did the change in commissions complicate the comparison of output?",
+      "answers": [
+        "A"
+      ],
+      "proof": 4,
+      "why": "长技术手册与简短商品描述各算一份。任务组合改变后，同样的件数未必代表同样的工作量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Documents with very different demands were given the same value in the totals."
+        },
+        {
+          "key": "B",
+          "text": "The agency began excluding short commissions from the monthly totals."
+        },
+        {
+          "key": "C",
+          "text": "The agency had to finish all the technical manuals before the trial ended."
+        },
+        {
+          "key": "D",
+          "text": "The agency measured translations by word count for the first time."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "How will the follow-up study broaden the assessment?",
+      "answers": [
+        "C"
+      ],
+      "proof": 5,
+      "why": "新研究把终点延至最后一次往来，还纳入承包方工时，同时扩大了时间范围和参与人员范围。",
+      "options": [
+        {
+          "key": "A",
+          "text": "By comparing translation prices at several competing firms"
+        },
+        {
+          "key": "B",
+          "text": "By measuring employees’ preferences for different working days"
+        },
+        {
+          "key": "C",
+          "text": "By following work beyond delivery and counting labour outside the agency"
+        },
+        {
+          "key": "D",
+          "text": "By restricting the analysis to the first drafts of technical manuals"
+        }
+      ]
+    }
+  ]
+}

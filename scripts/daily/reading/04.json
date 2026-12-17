@@ -1,0 +1,90 @@
+{
+  "title": "What went into the kitchen bin?",
+  "format": "Academic Reading",
+  "intro": "A fictional college dining service investigates an apparent improvement in its waste figures.",
+  "paragraphs": [
+    "The kitchen at Rowan College had an agreeable problem. In the space of a term the weight of food sent for composting had fallen by almost a third. The number of lunches served had barely changed. The catering manager was due to explain the improvement at a meeting of the college governors, yet she was far from certain that her kitchen deserved the credit.",
+    "Until January, the kitchen had taken delivery of whole vegetables. Staff now bought most of their carrots and potatoes ready to cook. The supplier removed the peel at a factory somewhere outside the city. That material had disappeared from the college figures, although nobody at the college knew how much of it the supplier could put to use.",
+    "The manager decided to investigate a smaller question. How much of the food that reached the dining room came back uneaten? For a fortnight, assistants collected leftovers in separate containers for each dish. They placed a photograph of the appropriate dish above each container so that students returning their trays could sort the food themselves.",
+    "Cooked rice accounted for nearly half the weight collected. When asked about this, students frequently mentioned the large spoon used at the serving counter. They could request a second helping free of charge, but even a single spoonful was more than some wanted. Staff substituted a smaller spoon and continued to offer extra helpings on the same terms.",
+    "Over the following fortnight, the weight of rice returned per lunch fell. The amount cooked each morning remained unchanged, however, and a growing quantity of rice was left in the kitchen at closing time. The manager took two sets of figures to the governors and asked for permission to try cooking the rice in smaller batches throughout the lunch period."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The reduction in composting weight was accompanied by little change in the number of meals served.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 0,
+      "why": "barely changed 对应 little change。变化接近三分之一的是送去堆肥的重量。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The vegetable supplier sold the discarded peel to a local farm.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "学院不知道供应商能利用多少果蔬皮，更没有说明是否出售或卖给谁。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Kitchen assistants were responsible for sorting the remains of each student’s meal.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "助理负责收集和摆放容器，实际分类由归还餐盘的学生自己完成。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ above each container indicated where a particular food should go.",
+      "answers": [
+        "photograph"
+      ],
+      "proof": 2,
+      "why": "对应图片放在容器上方这一位置线索，原文用单数 photograph。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The size of the serving ____ was changed in response to comments about the rice.",
+      "answers": [
+        "spoon"
+      ],
+      "proof": 3,
+      "why": "学生指出一勺已经太多，员工后来换了更小的勺子。题干中的 serving 已限定用途。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did the manager want to change the cooking schedule?",
+      "answers": [
+        "C"
+      ],
+      "proof": 4,
+      "why": "餐盘退回的米饭减少了，厨房打烊时剩下的米饭却越来越多。分批煮饭是为了根据实际需求调整供应。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The kitchen was regularly running out of rice."
+        },
+        {
+          "key": "B",
+          "text": "Students were waiting too long for a second helping."
+        },
+        {
+          "key": "C",
+          "text": "Less rice was left on plates but more remained unserved."
+        },
+        {
+          "key": "D",
+          "text": "The price of buying rice had risen during the trial."
+        }
+      ]
+    }
+  ]
+}

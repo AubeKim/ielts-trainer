@@ -1,0 +1,142 @@
+{
+  "title": "Borrowing a heat camera",
+  "format": "Part 1 · Conversation",
+  "intro": "A householder calls a neighbourhood lending scheme to ask about a device for investigating heat loss.",
+  "segments": [
+    {
+      "voice": "H",
+      "text": "I saw your poster about borrowing a camera that shows where heat escapes from a house."
+    },
+    {
+      "voice": "J",
+      "text": "Yes, it's a popular item. Can I ask what kind of property you're looking at?"
+    },
+    {
+      "voice": "H",
+      "text": "It's a cottage. It used to be part of a farm, but the barns have all been sold off."
+    },
+    {
+      "voice": "J",
+      "text": "And is there a particular part of the building you're concerned about?"
+    },
+    {
+      "voice": "H",
+      "text": "Well, we had new windows put in last year. It's the ceiling in the little bedroom that feels cold now."
+    },
+    {
+      "voice": "J",
+      "text": "Right. The camera comes with a short course. We've got places left on the ninth and the twelfth of November."
+    },
+    {
+      "voice": "H",
+      "text": "The ninth is my birthday, so I'll take the twelfth, please. Is that at the community centre?"
+    },
+    {
+      "voice": "J",
+      "text": "That's where we store the equipment. For the course you'll need to go to the college opposite."
+    },
+    {
+      "voice": "H",
+      "text": "Thanks. How long do I get to keep the camera?"
+    },
+    {
+      "voice": "J",
+      "text": "We usually allow three nights, but for the November course we're extending that to four."
+    },
+    {
+      "voice": "H",
+      "text": "Oh, good. Will I need a cable to transfer the pictures to my laptop?"
+    },
+    {
+      "voice": "J",
+      "text": "There's one in the box. There's also a spare battery, which we'd like you to charge before you bring it back."
+    },
+    {
+      "voice": "H",
+      "text": "No problem. And I gather there's a deposit?"
+    },
+    {
+      "voice": "J",
+      "text": "There was last winter. Now we just need to see a document with your current address on it."
+    },
+    {
+      "voice": "H",
+      "text": "Would a bank statement do? I can bring one along to the course."
+    },
+    {
+      "voice": "J",
+      "text": "That would be ideal. I'll put you on the list now."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Type of house to be checked ____",
+      "answers": [
+        "cottage"
+      ],
+      "proof": 2,
+      "why": "房子原属于农场，谷仓已经卖掉。借用人实际住的是乡间小屋。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Main concern in the small bedroom ____",
+      "answers": [
+        "ceiling"
+      ],
+      "proof": 4,
+      "why": "去年已经换了窗户，目前觉得冷的是卧室天花板。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Course date ____ November",
+      "answers": [
+        "12",
+        "12th",
+        "twelfth"
+      ],
+      "proof": 6,
+      "why": "九号是来电者的生日，选定的是十二号。日期用数字或序数词均可。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "Training venue opposite the community centre ____",
+      "answers": [
+        "college"
+      ],
+      "proof": 7,
+      "why": "社区中心只负责存设备，培训在对面的学院进行。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Loan period for this course ____ nights",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "proof": 9,
+      "why": "一般借期是三晚，十一月课程学员可借四晚。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "Before returning the kit, recharge the spare ____.",
+      "answers": [
+        "battery"
+      ],
+      "proof": 11,
+      "why": "传照片的线已随附，需要充好电再归还的是备用电池。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

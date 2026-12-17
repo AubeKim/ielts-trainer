@@ -1,0 +1,106 @@
+{
+  "title": "The foxes beyond the lens",
+  "format": "Academic Reading",
+  "intro": "A fictional survey follows the movements of foxes through a district of small gardens.",
+  "paragraphs": [
+    "Every spring, volunteers in Northbank lend garden space to a wildlife survey. For seven nights a camera faces a gap in the fence through which an animal might enter. The volunteers then count the photographs that contain a fox. In the latest survey, gardens along a newly planted strip of trees produced twice as many such photographs as they had the previous spring.",
+    "One explanation immediately appealed to the planting committee. The trees had created an attractive route through an area where paved yards offered little cover. Yet the survey coordinator noticed something curious about the pictures. In many of them the fox was standing still, its nose close to the base of a young tree.",
+    "Each camera was set to take a photograph when it detected movement. After a pause of ten seconds it was ready to respond again. A fox that lingered to investigate a scent, occasionally lifting its head or turning around, could therefore appear in a whole sequence of pictures during a single visit. An animal passing quickly through the gap might appear just once.",
+    "For a second survey, the volunteers laid a strip of damp sand across each entrance. They smoothed the surface every morning and recorded whether any fox tracks had appeared overnight. This procedure could establish that a garden had been visited on a particular night, though several visits might leave overlapping prints.",
+    "Comparing the two methods produced an intriguing result. The gardens beside the trees still yielded far more photographs than gardens in neighbouring streets. The proportion of nights on which volunteers found tracks, however, was much the same in both areas. The team is now considering how to measure the duration of a visit, a feature of urban animal behaviour that the original survey was never intended to capture."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The first survey involved leaving cameras in place for an entire month.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 0,
+      "why": "原文给出的连续观察期为七个夜晚，和整整一个月冲突。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Some photographs showed foxes pausing near the newly planted trees.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 1,
+      "why": "standing still 说明狐狸停下，鼻子靠近树根说明所处位置，两条线索共同支持题干。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "A single fox entering a garden once could trigger the camera several times.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 2,
+      "why": "相机十秒后可再次响应，停留的狐狸每次转身或抬头都可能触发新的照片。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "Volunteers checked for tracks on a layer of damp ____ at each garden entrance.",
+      "answers": [
+        "sand"
+      ],
+      "proof": 3,
+      "why": "用于留下足迹的是 damp sand，题干已经给出形容词，只填材料名称。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What limitation of the second method is mentioned?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "几次经过留下的足印可能重叠，因此能判断当晚有到访，却难以把不同次到访分开。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The surface could only be prepared on rainy days."
+        },
+        {
+          "key": "B",
+          "text": "Volunteers could inspect only a few of the entrances."
+        },
+        {
+          "key": "C",
+          "text": "The equipment disturbed animals approaching the gardens."
+        },
+        {
+          "key": "D",
+          "text": "Evidence of separate visits might be difficult to distinguish."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which question most directly follows from the team’s final observation?",
+      "answers": [
+        "B"
+      ],
+      "proof": 4,
+      "why": "两地有足迹的夜晚比例接近，但照片数量相差很大。作者由此转向研究单次停留的时长。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do foxes prefer entering gardens in spring or autumn?"
+        },
+        {
+          "key": "B",
+          "text": "Does a fox spend longer in a garden beside the trees?"
+        },
+        {
+          "key": "C",
+          "text": "How many different foxes live in each street?"
+        },
+        {
+          "key": "D",
+          "text": "Will residents agree to plant trees in paved yards?"
+        }
+      ]
+    }
+  ]
+}

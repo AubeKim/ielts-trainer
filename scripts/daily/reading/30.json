@@ -1,0 +1,111 @@
+{
+  "title": "The record of an empty sky",
+  "format": "Academic Reading",
+  "intro": "An imaginary network of amateur observers investigates a sudden change in its records of migrating birds.",
+  "paragraphs": [
+    "On a clear evening in early autumn, a volunteer standing on a hill above the coast may see hundreds of birds following the line of the cliffs. On another evening the sky may remain empty until dark. For the first decade of a regional migration survey, the organisers received detailed accounts of evenings of the first kind and almost no information about evenings of the second.",
+    "The imbalance became apparent after a popular walking magazine published a feature on the survey. Within a year the number of registered observers had trebled, yet the average number of birds per report had declined sharply. Some long-standing contributors feared that the publication of the article had coincided with a collapse in migration along the coast.",
+    "An examination of the original instructions suggested a less alarming possibility. Volunteers had been invited to submit ‘observations of passing flocks’. Many experienced contributors interpreted this as a request to report only when birds appeared. New recruits, following an example in the magazine, tended to upload a completed form even when they had seen nothing.",
+    "To estimate the scale of the discrepancy, the organisers asked a sample of established volunteers to consult personal diaries for the previous autumn. Several had recorded fruitless outings alongside successful ones. Adding these previously missing visits to the survey database brought the earlier average considerably closer to the figure obtained after the publicity.",
+    "The revised reporting form begins by asking for the location of the observation point and the duration of the visit. It then offers two alternatives. A volunteer can enter a positive count or explicitly register an unsuccessful search. An incomplete form is kept separate from both categories, since it may simply indicate that a planned outing never occurred.",
+    "This distinction has proved useful beyond the original investigation. A blank area on a map of recorded sightings can now be compared with a second map showing the distribution of observation time. Researchers planning next season’s fieldwork can identify places where the apparent absence of birds may warrant a visit by a human observer."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The increase in registered observers was accompanied by a fall in the mean number of birds in each report.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 1,
+      "why": "登记人数增至三倍，每份报告的平均鸟数却大幅下降。注意这里比较的是均值。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The organisers had approved the magazine’s example before it was published.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "新加入者参考了杂志示例，但文章没有交代组织者是否在刊登前审阅或批准。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "Previously unreported outings were recovered from volunteers’ ____.",
+      "answers": [
+        "personal diaries",
+        "diaries"
+      ],
+      "proof": 3,
+      "why": "调查者让老志愿者翻阅 personal diaries，找回未上报的无收获观察记录。只填 diaries 也能成立。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A volunteer who sees birds can register a ____ on the revised form.",
+      "answers": [
+        "positive count",
+        "count"
+      ],
+      "proof": 4,
+      "why": "两种正常填报方式中，有目击时填写 positive count，无目击时明确登记未发现。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why does the survey keep incomplete forms in a separate category?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "表格未填完可能意味着计划中的出行根本没有进行，不能据此判定观察者到场后没看到鸟。",
+      "options": [
+        {
+          "key": "A",
+          "text": "They always indicate that the observer saw no birds."
+        },
+        {
+          "key": "B",
+          "text": "They are used to estimate the size of unusually large flocks."
+        },
+        {
+          "key": "C",
+          "text": "They are submitted exclusively by newly recruited volunteers."
+        },
+        {
+          "key": "D",
+          "text": "They may provide no evidence that a search actually took place."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What can researchers infer by comparing the two maps?",
+      "answers": [
+        "A"
+      ],
+      "proof": 5,
+      "why": "将目击记录与观察时间分布对照，可以找出因缺人调查而没有目击记录的潜在区域。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where a lack of sightings may reflect limited observation effort"
+        },
+        {
+          "key": "B",
+          "text": "Which observers are most skilled at identifying individual birds"
+        },
+        {
+          "key": "C",
+          "text": "How far each flock travelled during an evening"
+        },
+        {
+          "key": "D",
+          "text": "Which locations are easiest to reach from the coastal road"
+        }
+      ]
+    }
+  ]
+}

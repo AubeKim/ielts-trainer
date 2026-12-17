@@ -1,0 +1,296 @@
+[
+  {
+    "id": "C18-T2-R-P1-Q01",
+    "skill": "paraphrase",
+    "quote": "primitive tools, which may have been fashioned out of deer antlers",
+    "reason": "题干的 possibly 呼应 may，made from 对应 fashioned out of。空格问挖沟工具可能用的材料，可抄 deer antlers，也接受 antlers。",
+    "trap": "保留 antlers 的复数形式，单写鹿的名称没有指出具体材料。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q02",
+    "skill": "form",
+    "quote": "Deep pits dating back to that era",
+    "second": "may have once held a ring of timber posts",
+    "reason": "原句以深坑作主语，说里面可能曾有一圈木柱。笔记改成木柱被安放在坑内，因此填 timber posts，也可只保留核心名词 posts。",
+    "trap": "a ring of 描述排列形状，不能替代被安放的物件。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q03",
+    "skill": "paraphrase",
+    "quote": "fashioned sledges and rollers out of tree trunks",
+    "reason": "题干保留雪橇和滚轴两个制成品，把原文 out of 后的材料移到 used 后。制作者使用的是树干，抄完整两词 tree trunks。",
+    "trap": "不要套用第一阶段挖沟工具的原料，先锁定运输理论。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q04",
+    "skill": "form",
+    "quote": "with supersized wicker baskets on a combination of ball bearings and long grooved planks, hauled by oxen",
+    "reason": "giant baskets 定位较新的运输假说，hauled by 引出施力者。摘要改为主动句，pulled 前要填原文的复数主语 oxen。",
+    "trap": "ox 的复数是不规则形式，不能再给 oxen 加 s。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q05",
+    "skill": "distractor",
+    "quote": "it was glaciers, not humans, that carried the bluestones to Salisbury Plain",
+    "reason": "笔记已切换到地质学解释。强调句用 glaciers 排除人为搬运，改成被动 brought ... by 后，实施搬运的自然力量仍填 glaciers。",
+    "trap": "前一空的牲畜属于考古学假说，先看小标题再选择。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q06",
+    "skill": "detail",
+    "quote": "In the 17th century, archaeologist John Aubrey made the claim that Stonehenge was the work of druids",
+    "reason": "十七世纪与 Aubrey 的主张锁定提出的旧说。the work of 后直接给出他认为的建造群体，Celtic 后填复数 druids。",
+    "trap": "题干问当时提出何种理论，后来测年推翻它不改变这里的取词。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q07",
+    "skill": "form",
+    "quote": "consensus among the majority of modern scholars that Stonehenge once served the function of burial ground",
+    "reason": "many experts agree 对应多数现代学者的共识。原文的 ground 被题干改成 site，保留前面说明用途的名词 burial。",
+    "trap": "单写 ground 会与 site 重复，空格缺的是这片场地用来做什么。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q08",
+    "skill": "paraphrase",
+    "quote": "the cluster of megalithic stones operated as a form of calendar",
+    "reason": "六十年代 Hawkins 提出巨石可能发挥历法作用。operated as a form of 改写成 worked as a kind of，后接名词 calendar。",
+    "trap": "至日和日食是这种用途对应的天象例子，题目问整体功能。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q09",
+    "skill": "locate",
+    "quote": "sandstone slabs — known as ‘sarsens’ — were arranged into an outer crescent or ring",
+    "second": "some were assembled into the iconic three-pieced structures called trilithons that stand tall in the centre of Stonehenge",
+    "reason": "第三阶段的砂岩既排成外围弧形或环形，又有一部分组成中心的三石结构。some 回指砂岩，两处位置都成立，判 TRUE。",
+    "trap": "先跨过插入语确定材料，再把 outer 和 centre 分别对到 both 的两项。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q10",
+    "skill": "logic",
+    "quote": "Radiocarbon dating has revealed that work continued at Stonehenge until roughly 1600 BCE",
+    "second": "the bluestones in particular being repositioned multiple times",
+    "reason": "测年说明施工持续到约公元前 1600 年，同句还明确蓝石曾反复移动。题干却说它们始终在同一处，选 FALSE。",
+    "trap": "年份吻合只说明定位正确，判断重点是位置是否变化。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q11",
+    "skill": "detail",
+    "quote": "Stonehenge was the work of druids",
+    "second": "Stonehenge stood more than 1,000 years before the Celts inhabited the region",
+    "reason": "Aubrey 认为建造者属于凯尔特社会，二十世纪测年却显示巨石阵早于凯尔特人进驻一千多年。时间冲突推翻了支持旧说的判断，选 FALSE。",
+    "trap": "Stukeley 曾推广该理论，题干指定要看二十世纪的新发现。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q12",
+    "skill": "paraphrase",
+    "quote": "several distinct tribes of people contributed to Stonehenge",
+    "second": "Bones, tools and other artefacts found on the site seem to support this hypothesis",
+    "reason": "this hypothesis 回指不同部族分别参与建造的看法。现场骨骼、工具等发现似乎支持这一说法，与题干保留的 seem 一致，选 TRUE。",
+    "trap": "各群体来自哪里尚有分歧，并不妨碍多群体参与得到支持。"
+  },
+  {
+    "id": "C18-T2-R-P1-Q13",
+    "skill": "absence",
+    "quote": "critics maintain that Stonehenge’s builders probably lacked the knowledge necessary to predict such events",
+    "reason": "原文列出反对者质疑的理由，例如建造者知识不足，却未说明批评者的职业组成，无法判断是否主要来自天文学家，选 NOT GIVEN。",
+    "trap": "astronomer 明确修饰提出假说的 Hawkins，不能转给批评他的人。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q14",
+    "skill": "scope",
+    "quote": "many experts believe this restriction is very temporary",
+    "second": "human-level performance on the full range of tasks that we ourselves can tackle",
+    "reason": "当前系统限于专门任务，作者接着说专家认为这一限制短暂，将来或能覆盖人类能做的各类任务。C 最符合能力范围将扩大的观点。",
+    "trap": "棋类是现有专用能力的例子，段落重点落在 But 之后的前景。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q15",
+    "skill": "gist",
+    "quote": "Machines will be free of many of the physical constraints on human intelligence",
+    "reason": "第二段从脑的处理速度、能耗和尺寸解释人的物理局限，再指出机器可摆脱其中许多限制。这是为机器可能超越人类提供原因，选 A。",
+    "trap": "望远镜是说明潜力差距的类比，文中没有介绍机器智能的开发历程。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q16",
+    "skill": "logic",
+    "quote": "the more important it will be to specify its goals with great care",
+    "second": "but didn’t really intend this to apply to his breakfast",
+    "reason": "国王希望碰到什么都变成黄金，却没想到早餐也会变。例子说明目标若少写必要限定，即便愿望实现也可能带来灾难，选 B。",
+    "trap": "黄金只是故事道具，D 的经济收益不是这则寓言要说明的论点。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q17",
+    "skill": "logic",
+    "quote": "we are far from reliably human-friendly ourselves",
+    "second": "If superintelligent machines don’t do a lot better than us, we'll be in deep trouble",
+    "reason": "作者指出人类自己也常伤害同类，若机器只复制人的做法就会放大缺陷。因此挑战是让机器比人更善待人，选 D。",
+    "trap": "B 所说如何确定价值标准在后面才展开，题目限定第四段。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q18",
+    "skill": "paraphrase",
+    "quote": "they'll be better than us at finding them, and steering us in the right direction",
+    "reason": "作者预测若有通向更高道德水平的道路，机器会更善于找到并引导我们。C 用某些方面胜过人类概括这种特定优势。",
+    "trap": "段首安全是提出伦理要求的动机，预测机器能力要看后面的比较级。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q19",
+    "skill": "gist",
+    "quote": "we need to tell the machines what they're looking for with sufficient clarity",
+    "second": "we are tribal creatures and conflicted about the ideals ourselves",
+    "reason": "人们必须清楚告知机器追求的目标，自身却有群体偏好且对理想存在分歧。两者合起来说明人的弱点会加大设计难度，选 D。",
+    "trap": "C 把困难归于懂编程的人少，原文主要讨论价值冲突。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q20",
+    "skill": "paraphrase",
+    "quote": "We might lose our freedom to discriminate in favour of our own communities",
+    "reason": "discriminate in favour of 表示优先照顾某一方。作者担心道德机器可能限制我们偏向自身社群的自由，符合题干 may prevent，选 YES。",
+    "trap": "in favour of 指偏袒本群体，别把 discriminate 理解成排斥本群体。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q21",
+    "skill": "absence",
+    "quote": "They might be so good at doing it that we won't notice them",
+    "reason": "作者设想机器监管可能高效到人们察觉不到，却没有谈需要多少机器才能奏效。数量与效果之间的条件无依据，判 NOT GIVEN。",
+    "trap": "so good 描述能力，不能据此推测规模必须很大。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q22",
+    "skill": "scope",
+    "quote": "few of us are likely to welcome such a future",
+    "reason": "such a future 指机器限制人的选择。作者说愿意欢迎这种未来的人很少，题干却说许多人能坦然接受，数量与态度冲突，选 NO。",
+    "trap": "前文认可部分行为限制有益，不等于人们愿意由机器来管。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q23",
+    "skill": "paraphrase",
+    "quote": "get them to act well for us",
+    "second": "it will require a cooperative spirit, and a willingness to set aside self-interest",
+    "reason": "作者说若要让机器为人类利益行事，就需要合作并愿意放下私利。题干用 work together 转述 cooperative spirit，选 YES。",
+    "trap": "作者不确定的是最终能否实现，对需要合作这一条件却有明确判断。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q24",
+    "skill": "paraphrase",
+    "quote": "AI already has some input into how resources are used in our National Health Service",
+    "reason": "英国医疗系统中，人工智能已在资源使用上发挥一定作用。摘要把 how resources are used 换成如何分配，宾语概念对应 C 的可用资源。",
+    "trap": "D 的疾病减少未在当前职责中出现，先按 currently 锁定现状。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q25",
+    "skill": "locate",
+    "quote": "we’d be depriving some humans (e.g. senior doctors) of the control they presently enjoy",
+    "reason": "先看 some humans 后括号中的具体例子，即资深医生。摘要用上位词表达一部分医务人员，certain 后应选 A。",
+    "trap": "这句谈谁会失去原有权力，不能把技术人员或病人当成受影响岗位。"
+  },
+  {
+    "id": "C18-T2-R-P2-Q26",
+    "skill": "paraphrase",
+    "quote": "of the control they presently enjoy",
+    "reason": "摘要中的 current level 对应 presently enjoy，失去的是现有的职业控制权。结合前面的医生身份，可将 control 换成 E 的专业职权。",
+    "trap": "上一空填人，这一空填人拥有的权力，别重复选择职业名称。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q27",
+    "skill": "absence",
+    "quote": "The word ‘genius’ is universally associated with the name of Leonardo da Vinci",
+    "second": "Five hundred years have passed since Leonardo died",
+    "reason": "开头说明天才一词与达·芬奇广泛关联，又说他已去世五百年。没有说人们最早何时这样称呼他，题干新增首次时间，选 NOT GIVEN。",
+    "trap": "把五百年接回 since 后的去世事件，别移接到称号的起源。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q28",
+    "skill": "absence",
+    "quote": "some 200 million deaths across Europe and Asia",
+    "second": "which is predicted to cause widespread displacement, extinctions and death",
+    "reason": "瘟疫有约两亿人的死亡数字，气候危机只列出可能产生的广泛后果，没有死亡人数或两者比较。不能判断哪方更多，选 NOT GIVEN。",
+    "trap": "widespread 表示范围广，不能直接量化为超过另一个数字。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q29",
+    "skill": "paraphrase",
+    "quote": "Then, as now, radical solutions were called for",
+    "reason": "过去面临瘟疫和今天面临气候危机，都需要彻底改变生活方式的方案。Then, as now 主动建立古今类比，支持 TRUE。",
+    "trap": "can be compared 只要求存在可比方面，不要求两场危机起因完全相同。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q30",
+    "skill": "logic",
+    "quote": "he began to work on an ‘ideal city’ project",
+    "second": "due to its excessive costs — would remain unfulfilled",
+    "reason": "达·芬奇在十五世纪开始构想理想城市，但费用太高使计划未能实现。题干把着手设计写成已经建成，与 unfulfilled 冲突，判 FALSE。",
+    "trap": "时间正确也要核对动词，began to work on 与 was constructed 完成度不同。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "unsustainable urban models are a key cause of global climate change today",
+    "reason": "原文将不可持续的城市模式称为当今全球气候变化的重要原因。题干用规划不善和 major contributor 转述这层因果，判 TRUE。",
+    "trap": "a key cause 允许其他因素并存，题干同样没说它是唯一原因。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q32",
+    "skill": "absence",
+    "quote": "the reconfiguration of the town of Pienza and the expansion of the city of Ferrara",
+    "reason": "文中仅列皮恩扎重整和费拉拉扩建的工程，还推测它们启发了达·芬奇。没有当地居民支持或反对的记录，故为 NOT GIVEN。",
+    "trap": "项目有人推动与居民是否抗议可以同时存在，不能互相代替。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q33",
+    "skill": "logic",
+    "quote": "because of his disordered way of working with notes and sketches",
+    "reason": "作者明确说笔记和草图处理杂乱，导致很难看清完整构想。题干却说设计记录整洁有序，disordered 与 organised 直接相反，选 FALSE。",
+    "trap": "后人能从文稿重建设计，不等于原稿原先就整理得很好。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q34",
+    "skill": "paraphrase",
+    "quote": "He designed the city for the easy transport of goods and clean urban spaces",
+    "reason": "原句列出运输方便和城市清洁两个目标。摘要中较少污染对应第二项，第一项把商品运输写成服务贸易的设施，中心词是 transport。",
+    "trap": "goods 表示运送的货物，better 后需要改善的交通运输条件。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q35",
+    "skill": "form",
+    "quote": "built on several levels, linked with vertical outdoor staircases",
+    "reason": "题干的 on the exterior 对应原文 outdoor。连接不同层的室外设施是楼梯，取 staircases 并保留原文复数。",
+    "trap": "levels 是被连接的楼层，空格要写位于建筑外部的连接设施。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q36",
+    "skill": "locate",
+    "quote": "the true originality of Leonardo’s vision was its fusion of architecture and engineering",
+    "second": "Leonardo designed extensive hydraulic plants to create artificial canals throughout the city",
+    "reason": "人工运河是建筑与工程结合的例证。摘要先说达·芬奇是建筑师，又问另一领域的专长，回到 and 后取 engineering。",
+    "trap": "hydraulic 是形容词，空格需能直接跟在 expertise in 后的学科名词。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q37",
+    "skill": "form",
+    "quote": "a rule still followed in many contemporary cities across Italy",
+    "reason": "街宽与相邻建筑平均高度相配的要求，后文用同位语 a rule 作概括。摘要用 this 回指这条规定，接单数名词 rule。",
+    "trap": "题中 follows 与原文 followed 只是主被动变化，找它们共同搭配的名词。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q38",
+    "skill": "paraphrase",
+    "quote": "Although some of these features existed in Roman cities",
+    "reason": "原文说一些设计元素曾见于罗马城市。摘要把城市的时代属性改成 from ... times，保留原文形容词 Roman。",
+    "trap": "不要自行换成城市名 Rome，times 前需要表示时代的修饰语。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q39",
+    "skill": "detail",
+    "quote": "Georges-Eugène Haussmann’s renovation of Paris under Emperor Napoleon III between 1853 and 1870",
+    "reason": "年份落在十九世纪，renovation 与 redesigned 对应。题干问改造的是哪座城市，取 of 后的地名 Paris。",
+    "trap": "Haussmann 是改造者，拿破仑三世是当时的统治者。"
+  },
+  {
+    "id": "C18-T2-R-P3-Q40",
+    "skill": "distractor",
+    "quote": "the compact city, built upwards instead of outwards",
+    "reason": "学者推荐紧凑城市向上发展，用 instead of 排除向外扩展。题干从不再理想的方向设空，所以应提取被排除的 outwards。",
+    "trap": "先把 no longer 圈出再选方向，否则容易填入作者支持的 upwards。"
+  }
+]

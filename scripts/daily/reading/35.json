@@ -1,0 +1,106 @@
+{
+  "title": "The museum display with no correct ending",
+  "format": "Academic Reading",
+  "intro": "The writer discusses the educational value of a hypothetical interactive exhibit about a damaged mosaic.",
+  "paragraphs": [
+    "What should happen when a visitor has spent ten minutes reconstructing a broken mosaic on a museum screen? Many designers would finish with a picture of the complete floor and a percentage indicating how many fragments the visitor had placed correctly. I can see the attraction of such a conclusion. It offers a clear reward for sustained attention. In the case of this particular floor, however, I would dispense with the score.",
+    "Suppose that a third of the original surface has been lost. The surviving pieces include half a bird, part of a patterned border and several stretches of blue background. One reconstruction might place the bird in the centre of a symmetrical arrangement. Another might make it one of a procession extending beyond the damaged area. Either could accommodate every surviving fragment.",
+    "A display that silently adopted the first reconstruction as its answer would teach an unfortunate lesson about historical knowledge. A visitor who had assembled the second version might leave with the impression that some overlooked piece of evidence had ruled it out. The apparent precision of a score would make that impression particularly hard to dislodge.",
+    "I would ask visitors to exchange reconstructions with someone at a neighbouring screen. Each would have to identify one feature of the other person’s design that was firmly supported by a surviving fragment and one that depended on an assumption. They might disagree about where the distinction should be drawn. An invitation to explain that disagreement would give the museum educator an excellent starting point for conversation.",
+    "There remains a place for automatic feedback. A system could flag a fragment placed upside down if the direction of an inscription made its orientation certain. Indeed, the contrast between such a warning and the freedom to arrange the birds in several ways would be central to the exercise. The visitor should leave with a sharper sense of which questions the evidence allows us to settle."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks that a numerical result is the most suitable reward for completing this particular display.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 0,
+      "why": "作者承认分数有吸引力，但明确说针对这块地板会取消评分。注意 this particular 的范围。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer considers it possible for two different designs to fit all the pieces that remain.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 1,
+      "why": "Either could accommodate every surviving fragment 说明不同复原方案都可能与全部残片相容。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that younger visitors are more likely than adults to trust a precise score.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "作者谈的是分数的精确感如何强化误解，没有比较不同年龄的参观者。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "What misunderstanding might the display encourage if it accepted only the symmetrical design?",
+      "answers": [
+        "D"
+      ],
+      "proof": 2,
+      "why": "选择另一方案的人可能误以为存在自己没有发现、足以排除该方案的证据。核心是把设计选择误当作历史定论。",
+      "options": [
+        {
+          "key": "A",
+          "text": "That the damaged section originally contained no birds"
+        },
+        {
+          "key": "B",
+          "text": "That the surviving pieces came from several different floors"
+        },
+        {
+          "key": "C",
+          "text": "That only professional historians can recognise a pattern"
+        },
+        {
+          "key": "D",
+          "text": "That decisive evidence exists against another plausible reconstruction"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What would the proposed exchange between visitors require them to do?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "交换作品后，要分别找出有实物依据和依赖假设的细节，辨别推断的证据强度。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Distinguish observations grounded in fragments from choices based on assumptions"
+        },
+        {
+          "key": "B",
+          "text": "Agree on a single arrangement before approaching the educator"
+        },
+        {
+          "key": "C",
+          "text": "Identify the fastest way to assemble the patterned border"
+        },
+        {
+          "key": "D",
+          "text": "Rank the designs according to their visual appeal"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "A fragment’s correct orientation could be established from the direction of an ____ on it.",
+      "answers": [
+        "inscription"
+      ],
+      "proof": 4,
+      "why": "题干问能确定碎片上下方向的依据。文字朝向可以提供这一信息，原文名词为 inscription。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

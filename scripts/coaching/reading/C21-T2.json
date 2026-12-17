@@ -1,0 +1,293 @@
+[
+  {
+    "id": "C21-T2-R-P1-Q01",
+    "skill": "locate",
+    "quote": "the brain patterns of rats running through a maze when awake",
+    "second": "They found the patterns were very similar",
+    "reason": "表格首列填动物。清醒时在迷宫里跑和睡眠中出现相似脑活动，对应原文对大鼠的比较研究，取 of 后的复数 rats。",
+    "trap": "maze 是活动场景，先看该列其他行都是哪一类词。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q02",
+    "skill": "form",
+    "quote": "REM sleep activity was high in brain regions involved in processing visual information",
+    "reason": "鸽子睡眠中活跃的是处理视觉信息的脑区。input 替换了原文的 information，空格仍需形容词 visual 来限定输入的类别。",
+    "trap": "flying 是可能梦见的内容，不能替代感觉通道。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q03",
+    "skill": "detail",
+    "quote": "do not shut down their entire brain when they sleep, but only half of it",
+    "reason": "鲸和海豚入睡时只关闭一半大脑，剩下的那一半仍清醒。题干从清醒部分设问，比例仍是 half，直接接 their brain。",
+    "trap": "空后已有物主代词，一词限制下不要多写 of。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q04",
+    "skill": "paraphrase",
+    "quote": "during REM sleep animals are more vulnerable to extremes of temperature",
+    "reason": "原文解释快速眼动睡眠会使动物更容易受极端温度影响。题干将这种脆弱性改写为敏感性，问受何因素影响，填 temperature。",
+    "trap": "extremes 表示程度，后面的名词才是变化的环境因素。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q05",
+    "skill": "form",
+    "quote": "they may only experience non-REM dreams, which are less vivid",
+    "reason": "鲸和海豚可能只有非快速眼动睡眠中的梦。原句用比较级 less 说这些梦不够鲜明，表格改用 not very，后面保留形容词 vivid。",
+    "trap": "题干已经提供否定含义，无须再把 less 写入空格。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q06",
+    "skill": "paraphrase",
+    "quote": "when events are replayed in dreams, this helps to integrate memories into longer-term storage",
+    "reason": "过去的事情在梦中重现，有助于记忆转入较长期储存。lasting memories 换写了 longer-term storage，这与题干一致，选 TRUE。",
+    "trap": "helps 只表示有帮助，不要求做梦一定能记住全部经历。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q07",
+    "skill": "logic",
+    "quote": "we don’t know if there is an internal experience of chasing rabbits that comes along with that",
+    "reason": "人们很快会解读睡狗的动作和叫声，但作者明确说无法确定它是否真梦见追兔子。题干声称已能判断梦的类型，选 FALSE。",
+    "trap": "把旁观者的猜测和可确认的梦境内容分开，重点读 but 后面。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q08",
+    "skill": "absence",
+    "quote": "In 2019, while making a documentary",
+    "second": "Similarly, a report recently emerged of a sleeping octopus apparently having a nightmare",
+    "reason": "文中先提 Scheel 拍纪录片，后介绍另一只章鱼的报告。两者观察相似，却没说后来的研究受纪录片影响，故为 NOT GIVEN。",
+    "trap": "Similarly 只表示相似，发表时间在后不能证明因果。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q09",
+    "skill": "distractor",
+    "quote": "Costello, as the octopus was called, thrashed around",
+    "second": "squirted ink as though he were being attacked by a predator",
+    "reason": "Costello 挣扎并喷墨，像是遭到捕食者攻击。题干把它改成主动捕猎，颠倒了猎手与猎物的角色，选 FALSE。",
+    "trap": "前一段似乎在追螃蟹的是 Heidi，核对两个名字再判断。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q10",
+    "skill": "paraphrase",
+    "quote": "as well as outward behaviour, brain imaging is needed",
+    "reason": "Scheel 说只观察外在行为还不够，还需要脑成像来验证是否重演清醒时的活动。这说明他认为应进一步研究章鱼的梦，选 TRUE。",
+    "trap": "intriguing 是对现有结果的评价，needed 才体现下一步主张。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q11",
+    "skill": "scope",
+    "quote": "we will never be able to experience any animal's dreams",
+    "second": "That goes for other humans’ dreams too",
+    "reason": "never 明确排除亲历其他动物梦境的可能，下一句又把这个判断延伸到其他人。题干的 soon 与之冲突，选 FALSE。",
+    "trap": "That goes for 表示前面的判断同样适用，imagining 不能等同于共享体验。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q12",
+    "skill": "absence",
+    "quote": "Dogs primarily navigate the world using smell while spiders rely much more on vibrations",
+    "reason": "作者以视觉、嗅觉和振动说明不同动物依赖的感觉，没有说听觉在某些动物的梦里是否重要。这项具体作用无法判断，选 NOT GIVEN。",
+    "trap": "狗发出叫声是旁人能观察的表现，不能证明狗在梦里听到了声音。"
+  },
+  {
+    "id": "C21-T2-R-P1-Q13",
+    "skill": "absence",
+    "quote": "better understanding of these purposes might shed light on the true purpose of our own dreams",
+    "reason": "结尾说深入了解动物做梦的用途也许有助于理解人类的梦，却没比较近期与过去的研究兴趣。缺少变化趋势，选 NOT GIVEN。",
+    "trap": "对未来价值的推测不能充当近期兴趣大增的事实证据。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q14",
+    "skill": "locate",
+    "quote": "The figures may have been used in ceremonies as offerings to ancestors, but their precise function is not known",
+    "reason": "E 段先猜测小雕像可能用于祭祖，but 后明确表示具体功能尚不清楚。题干找用途不确定的物件，两层意思都在这里。",
+    "trap": "F 段猜测某件物品可能是权杖，那里不确定的是物件身份。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q15",
+    "skill": "logic",
+    "quote": "a situation that may have been brought to a crisis point by a series of droughts",
+    "reason": "G 段先谈人口过多造成资源压力，再说连续干旱可能使局势达到危机程度。气候因素加重已有困难正对应这条因果链。",
+    "trap": "贸易路线北移是同段另一项推测，与气候线索无关。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "grander residences dotted around the outskirts of Babandyanalo",
+    "second": "these probably belonged to male relatives of the king",
+    "reason": "C 段把聚落外围的较大住宅与国王男性亲属联系起来，probably 对应 are thought to。地点、亲属和推测语气都吻合。",
+    "trap": "B 段山顶住户是国王和顾问，不能把顾问自动算作亲属。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q17",
+    "skill": "locate",
+    "quote": "traded with merchants travelling from India by sea",
+    "reason": "D 段从玻璃珠推断贸易往来，沿海各国与经海路从印度来的商人交易。by sea 对应 by ship，商人就是题干所找的人。",
+    "trap": "这是一条经沿海地区中转的路线，无须推定船只直达内陆王国。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q18",
+    "skill": "detail",
+    "quote": "The total population of Mapungubwe at its peak in the mid-13th century was around 5,000 people",
+    "reason": "题干的 community size 问人口规模。B 段用 at its peak 指鼎盛时期，用 around 给出约五千人的估计值，选 B。",
+    "trap": "同段还有住宅区公顷数和山丘尺寸，核对单位是 people。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "cattle herding and other types of farming brought plenty of food",
+    "second": "a surplus that could be traded for needed goods",
+    "reason": "A 段解释畜牧与其他农业生产带来食物盈余，剩余部分可换取所需物品。traded for 正是题干 exchanged for 的同义表达。",
+    "trap": "D 段主要谈象牙、金属和珠子的贸易，限定农产品即可区分。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q20",
+    "skill": "pairs",
+    "quote": "These objects were all found at the royal burial site",
+    "reason": "F 段列举犀牛像、金珠等金制品后，说这些物品都在王室墓地发现。把 royal burial site 展开成国王埋葬之处，对应 B。",
+    "trap": "C 把可能是权杖的推测当成定论，还加入了价值最高的排名。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q21",
+    "skill": "pairs",
+    "quote": "A type of decoration, found nowhere else except Great Zimbabwe",
+    "reason": "某种金饰工艺除当地外只在大津巴布韦见过。except 引入唯一例外，证明还有一个王国采用相同工艺，选 D。",
+    "trap": "E 评价工匠的社会声望，精美的制品本身无法证明这种评价。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q22",
+    "skill": "paraphrase",
+    "quote": "pottery was produced on a scale large enough to suggest the presence of professional potters",
+    "second": "another indicator of the prosperity of Mapungubwe society",
+    "reason": "大型制陶生产表明有专业陶工，作者进一步指出这种规模反映社会繁荣。题干问由陶器数量推断出的社会状态，填 prosperity。",
+    "trap": "potters 已被改写进 professionally made，空格要读到后半句。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q23",
+    "skill": "locate",
+    "quote": "There are also ceramic discs, and whistles",
+    "reason": "摘要把 ceramic discs 换成圆形陶制品，后面又列动物塑像。按原文出土物顺序夹在两者之间的是哨子，填 whistles。",
+    "trap": "陶杯和碗在上一句已经出现，顺着并列清单往下读。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q24",
+    "skill": "form",
+    "quote": "highly stylised humans with elongated bodies and short limbs",
+    "reason": "stretched 对应 elongated。人物小像被拉长的是身体，四肢却很短，因此填与前一个形容词直接搭配的复数 bodies。",
+    "trap": "把两个形容词分别连到所修饰名词，防止顺手抄最后的 limbs。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q25",
+    "skill": "paraphrase",
+    "quote": "used in ceremonies as offerings to ancestors",
+    "reason": "题干把作为供品献给谁改写为举行仪式纪念谁。原文 to 后面指出祭祀对象是祖先，保留复数 ancestors。",
+    "trap": "offerings 是祭品，空格指仪式所敬奉的对象。"
+  },
+  {
+    "id": "C21-T2-R-P2-Q26",
+    "skill": "form",
+    "quote": "small jewellery items made from locally sourced copper",
+    "reason": "当地金属对应本地产的铜。原文的 jewellery items 被换成 pieces of 加不可数名词，照抄 jewellery 即可。",
+    "trap": "copper 是制品所用材料，题库也接受美式拼法 jewelry。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q27",
+    "skill": "gist",
+    "quote": "Just looking at the media headlines, you might think",
+    "second": "we are already living in a future where AI has infiltrated every aspect of society",
+    "reason": "首段先举耸动新闻，再说单看标题人们可能产生怎样的印象。might think 标明这是对公众认知的描述，选 B。",
+    "trap": "C 所列好处来自新闻报道，作者引用它们是为说明这种印象如何形成。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q28",
+    "skill": "logic",
+    "quote": "this mindset actually jeopardises the value of machine intelligence",
+    "second": "disregarding important AI safety principles and setting unrealistic expectations",
+    "reason": "作者定义万能论后，用 jeopardises 明确指出它会损害机器智能的价值，原因包括忽略安全和抬高预期。因此段落重点是指出风险，选 A。",
+    "trap": "开头肯定的是人工智能的机会，不能当作对万能论本身的赞成票。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q29",
+    "skill": "paraphrase",
+    "quote": "they fail to realise the complexity around deploying advanced machine learning systems in the real world",
+    "reason": "they 回指许多政治人物。他们未意识到现实部署的复杂性，即不了解落实国家项目会遇到的挑战，选 C。",
+    "trap": "D 的过于热衷是附加评价，原文批评集中在忽略实施难度。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q30",
+    "skill": "paraphrase",
+    "quote": "adding a neural network to a system of government does not mean it will be instantaneously more inclusive or fair",
+    "reason": "原文否定加入神经网络即可让政府更包容、公平的想法。摘要换到政治人物的信念视角，fair 与 inclusive 共同指向 F 的平等。",
+    "trap": "先认清 believing 的主语，作者的否定与题干所述误信可以并存。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q31",
+    "skill": "scope",
+    "quote": "the public sector typically does not have the appropriate data infrastructure",
+    "reason": "空格概括支撑大规模数据处理的整体条件。data infrastructure 指数据基础设施，对应 G 的 framework，即组织和管理数据的框架。",
+    "trap": "E 的 computers 只是设备一种，涵盖不了存档、数字化和访问管理。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q32",
+    "skill": "paraphrase",
+    "quote": "spread across different government departments that each require special permissions to be accessed",
+    "reason": "数据分散在多个政府部门，访问时各需特别许可。题干把 permissions 转写为需要获得的批准，选 I。",
+    "trap": "H 的保密性是资料属性，不能替代个人访问之前要拿到的授权。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q33",
+    "skill": "locate",
+    "quote": "Above all, the public sector typically lacks the human talent with the right technological capabilities",
+    "reason": "Above all 对应 main problem。公共部门缺少具备适当技术能力的人才，摘要转为雇员缺少某种能力，选 C 的 skills。",
+    "trap": "这一空的主语是雇员，B 的经费不属于雇员个人的本领。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q34",
+    "skill": "logic",
+    "quote": "developed to deliver the best recommendations, human experts found it hard to trust the machine",
+    "reason": "医学专家不容易信任机器给出的建议，摘要把动词 trust 换成 have little faith in。被质疑的是建议是否可靠，选 A。",
+    "trap": "项目原本追求最佳推荐，这个开发目标不能证明专家实际相信结果。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "The system was found to amplify structural racial discrimination",
+    "reason": "amplify 对应 magnified，结构性种族歧视反映已有偏见。摘要用更概括的 prejudices 表达被算法放大的内容，选 D。",
+    "trap": "这里问负面影响，F 的平等与实际结果相反。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q36",
+    "skill": "logic",
+    "quote": "a more sensible and realistic approach that focuses on simple everyday applications of AI",
+    "reason": "作者用更明智、切合实际来描述 Russell 主张的日常应用。题干说这些建议不切实际，与 realistic 正面冲突，选 NO。",
+    "trap": "hypothetical 修饰他希望少关注的未来假设，不能套到他的建议上。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q37",
+    "skill": "absence",
+    "quote": "almost all innovations in robotics and AI take far, far, longer to be really widely deployed",
+    "reason": "文中给出 Brooks 对技术普及耗时的判断，却没交代支持者是否批评他的观点，更无从判定批评是否公正，选 NOT GIVEN。",
+    "trap": "段首 critics 指批评炒作的人，别把批评的发出者和承受者颠倒。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q38",
+    "skill": "scope",
+    "quote": "AI security remains an often overlooked topic when machine learning systems are installed",
+    "reason": "题干的 always 要求每次安装都考虑防护，作者却说系统安装时经常忽略安全。频率限定直接矛盾，故为 NO。",
+    "trap": "研究者发出提醒仅表明有人倡议，不能代表实际部署总能落实。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q39",
+    "skill": "logic",
+    "quote": "If we are to reap the benefits and minimise the potential harms of AI",
+    "second": "we need to have a discussion about AI ethics and the distrust that many people have towards machine learning",
+    "reason": "作者先提出获得好处、减轻危害的目标，再说明需要讨论伦理问题和公众的不信任。题干用 concerns 概括这些顾虑，选 YES。",
+    "trap": "先追溯 This means 所承接的目标，再看 need 后要求的行动。"
+  },
+  {
+    "id": "C21-T2-R-P3-Q40",
+    "skill": "gist",
+    "quote": "machine learning algorithms can solve all of humanity’s problems",
+    "second": "These examples demonstrate that there is no AI solution for everything",
+    "reason": "前文提出算法能解决所有问题的信念，结尾用医疗与司法案例否定它。B 用带保留的 may not 概括整篇对万能论的质疑。",
+    "trap": "C 把谨慎选择应用场景放大成全面反对投资，且只涵盖政府。"
+  }
+]

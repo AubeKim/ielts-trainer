@@ -1,0 +1,156 @@
+{
+  "title": "A desk for occasional use",
+  "format": "Part 1 · Conversation",
+  "intro": "A freelance illustrator asks the manager of a shared office about suitable workspace and membership.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "Hi. I work from my flat, and the building next door is being renovated. The noise is driving me mad."
+    },
+    {
+      "voice": "J",
+      "text": "Oh dear. Are you looking for a permanent desk or somewhere you can use occasionally?"
+    },
+    {
+      "voice": "M",
+      "text": "I'll still paint at home. It's mostly on Wednesdays that I need somewhere quiet for online meetings."
+    },
+    {
+      "voice": "J",
+      "text": "In that case, have a look at our credit scheme. One credit buys half a day here."
+    },
+    {
+      "voice": "M",
+      "text": "Could I use a credit for a whole afternoon, even if my meeting finishes late?"
+    },
+    {
+      "voice": "J",
+      "text": "Yes. Afternoon sessions run from one until seven, although reception closes at five."
+    },
+    {
+      "voice": "M",
+      "text": "Good. I saw some lovely desks by the windows in your pictures."
+    },
+    {
+      "voice": "J",
+      "text": "That's the studio. We keep it silent, so for calls I'd suggest a booth in the orange zone."
+    },
+    {
+      "voice": "M",
+      "text": "Does it have a screen I can connect my computer to?"
+    },
+    {
+      "voice": "J",
+      "text": "Yes, but no camera. You'll need to bring one if your computer hasn't got one built in."
+    },
+    {
+      "voice": "M",
+      "text": "Mine has. And is there anywhere I can leave a big folder of drawings between visits?"
+    },
+    {
+      "voice": "J",
+      "text": "The drawers are for permanent members. There's a cupboard at reception for everyone else."
+    },
+    {
+      "voice": "M",
+      "text": "That'll do nicely. How many credits do I have to buy at once?"
+    },
+    {
+      "voice": "J",
+      "text": "Usually six. Your first purchase can be as few as four, to see how you get on."
+    },
+    {
+      "voice": "M",
+      "text": "I'll try the minimum. Do I need to come in to register?"
+    },
+    {
+      "voice": "J",
+      "text": "You can do that online. We'll ask for a photo when you collect your pass."
+    },
+    {
+      "voice": "M",
+      "text": "Thanks. I'll book my first visit as soon as I get paid."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The caller usually needs a workspace on ____ for video meetings.",
+      "answers": [
+        "Wednesdays"
+      ],
+      "proof": 2,
+      "why": "说的是每周固定时间，录音用复数表示每逢周三。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What happens at five in the afternoon?",
+      "answers": [
+        "C"
+      ],
+      "proof": 5,
+      "why": "下午时段持续到七点。五点结束的是前台服务。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Visitors have to leave."
+        },
+        {
+          "key": "B",
+          "text": "An extra credit becomes due."
+        },
+        {
+          "key": "C",
+          "text": "Reception closes."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Booths suitable for calls are in the ____ zone.",
+      "answers": [
+        "orange"
+      ],
+      "proof": 7,
+      "why": "窗边工作室要求保持安静，通话需去橙色区域的隔间。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The illustrator may store drawings in a ____ at reception.",
+      "answers": [
+        "cupboard"
+      ],
+      "proof": 11,
+      "why": "抽屉只给长期会员，她可以使用前台的柜子。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Minimum number of credits for a new customer ____",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "proof": 13,
+      "why": "常规起购量是六点，首次购买只需四点。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ is required when the pass is collected.",
+      "answers": [
+        "photo"
+      ],
+      "proof": 15,
+      "why": "网上可办注册，领通行证时才需要交照片。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

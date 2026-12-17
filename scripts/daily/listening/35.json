@@ -1,0 +1,211 @@
+{
+  "title": "Testing the river gallery",
+  "format": "Part 3 · Discussion",
+  "intro": "Two design students evaluate an interactive museum display and decide how to improve their next visitor study.",
+  "segments": [
+    {
+      "voice": "J",
+      "text": "Do you remember how anxious we were about people ignoring the model river and going straight to the touchscreens?"
+    },
+    {
+      "voice": "N",
+      "text": "Well, the river attracted a crowd almost immediately. Nobody could resist turning that big brass wheel."
+    },
+    {
+      "voice": "J",
+      "text": "Even though hardly anyone stopped to read the instructions on the wall first."
+    },
+    {
+      "voice": "N",
+      "text": "Perhaps they didn't need to. It was fairly obvious that turning the wheel made water flow into the model town."
+    },
+    {
+      "voice": "J",
+      "text": "True, but did they realise that the trees on the hills could be moved as well?"
+    },
+    {
+      "voice": "N",
+      "text": "Only one family tried that, and they'd seen a member of staff putting the trees back in place."
+    },
+    {
+      "voice": "J",
+      "text": "Which means most people missed the chance to compare different arrangements on the slopes."
+    },
+    {
+      "voice": "N",
+      "text": "We could put a short animation on the wall showing someone's hand moving a tree."
+    },
+    {
+      "voice": "J",
+      "text": "Or just leave a couple of empty holes next to the trees. That might get people wondering what fits in them."
+    },
+    {
+      "voice": "N",
+      "text": "I prefer that. Visitors would still have the pleasure of figuring it out for themselves."
+    },
+    {
+      "voice": "J",
+      "text": "How shall we tell if it works? Counting how long people stay seems unreliable."
+    },
+    {
+      "voice": "N",
+      "text": "Especially when some people are waiting for someone else to finish. Let's record how many layouts each group actually tries."
+    },
+    {
+      "voice": "J",
+      "text": "Fine. Shall we ask them to fill in the questionnaire on their way out again?"
+    },
+    {
+      "voice": "N",
+      "text": "Last time it was nearly always a parent who answered. We learnt very little about what the children thought."
+    },
+    {
+      "voice": "J",
+      "text": "How about giving each child a picture of the model to draw on and asking them to show us what they changed?"
+    },
+    {
+      "voice": "N",
+      "text": "I like that. Even the youngest ones could manage it without needing to write anything."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What concern about the model proved unnecessary?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "学生担心触屏抢走注意力，实际模型上的黄铜轮立刻吸引了很多人。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It might be too fragile."
+        },
+        {
+          "key": "B",
+          "text": "It might be less appealing than nearby displays."
+        },
+        {
+          "key": "C",
+          "text": "It might take too long to operate."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "How did one family discover a second way to use the model?",
+      "answers": [
+        "C"
+      ],
+      "proof": 5,
+      "why": "这家人看见工作人员把树木放回原位，才意识到树也能移动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "by studying a diagram"
+        },
+        {
+          "key": "B",
+          "text": "by copying another family"
+        },
+        {
+          "key": "C",
+          "text": "by watching an employee"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why do the students favour leaving empty holes in the model?",
+      "answers": [
+        "A"
+      ],
+      "proof": 9,
+      "why": "空孔仅提供线索，仍让访客有自己发现玩法的乐趣。播放动画是前一个建议。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It preserves an element of discovery."
+        },
+        {
+          "key": "B",
+          "text": "It removes the need for loose parts."
+        },
+        {
+          "key": "C",
+          "text": "It makes the model look more realistic."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What will the students use as a measure of engagement?",
+      "answers": [
+        "B"
+      ],
+      "proof": 11,
+      "why": "停留时间包含排队等候，不能代表实际参与。两人改数每组尝试过多少种布局。",
+      "options": [
+        {
+          "key": "A",
+          "text": "time spent near the exhibit"
+        },
+        {
+          "key": "B",
+          "text": "number of configurations tested"
+        },
+        {
+          "key": "C",
+          "text": "frequency of visits to the gallery"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What was the main limitation of the previous questionnaire?",
+      "answers": [
+        "C"
+      ],
+      "proof": 13,
+      "why": "几乎总由家长作答，因而很少反映儿童自己的观点。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was handed out too early."
+        },
+        {
+          "key": "B",
+          "text": "It contained too many questions."
+        },
+        {
+          "key": "C",
+          "text": "It underrepresented younger visitors."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is an advantage of the suggested follow-up task?",
+      "answers": [
+        "A"
+      ],
+      "proof": 15,
+      "why": "请孩子在模型图上画出改动，即使还不会写字也能参与反馈。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It requires no writing skills."
+        },
+        {
+          "key": "B",
+          "text": "It tests children's knowledge of geography."
+        },
+        {
+          "key": "C",
+          "text": "It allows adults to compare their answers."
+        }
+      ]
+    }
+  ]
+}

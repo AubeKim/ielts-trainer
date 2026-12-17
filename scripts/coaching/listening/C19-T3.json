@@ -1,0 +1,304 @@
+[
+  {
+    "id": "C19-T3-L-S1-Q01",
+    "skill": "paraphrase",
+    "quote": "Kite Place - it's the area by the harbour.",
+    "reason": "Kite Place 后面紧跟地点补充说明，by the harbour 就是笔记中 near the 所指的参照物，填港口。",
+    "trap": "Kite Place 是整片购物区域，后面才介绍具体商铺。harbour 和 harbor 均可。"
+  },
+  {
+    "id": "C19-T3-L-S1-Q02",
+    "skill": "direction",
+    "quote": "you have to go over the bridge and then it's on the right",
+    "reason": "鱼市在购物区尽头，先过桥再往右。go over 和题面 cross 表示同一个动作，空格写路线中要跨过的地标。",
+    "trap": "按动作顺序记，far end 只描述大致位置，右转前经过的才是所问地点。"
+  },
+  {
+    "id": "C19-T3-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "It doesn't close until four",
+    "reason": "鱼市四点才关门，但有些货会提早卖光，所以建议三点半前到。题面特意强调早于打烊时间，应填 3.30。",
+    "trap": "十一点是对话当时的时间。若用英文写时间，记得把半小时信息也写全。",
+    "second": "As long as you get there by 3.30, you should be fine."
+  },
+  {
+    "id": "C19-T3-L-S1-Q04",
+    "skill": "detail",
+    "quote": "it's the name of a flower. I know, it's 'Rose'",
+    "reason": "讲者先回忆店名与一种花同名，随后用 I know 表示想起来了。题干 called 后面取具体花名 Rose。",
+    "trap": "flower 只是帮助记忆的类别词。不要为完整店名另添 shop。"
+  },
+  {
+    "id": "C19-T3-L-S1-Q05",
+    "skill": "locate",
+    "quote": "there's also a big sign on the pavement so you can look for that",
+    "reason": "商铺外的人行道上有块大招牌，可以据此辨认。big 对应 large，on the pavement 在题面概括为 outside。",
+    "trap": "灰色建筑可能曾是仓库，餐厅在楼上。题目要路边能直接寻找的标志物。"
+  },
+  {
+    "id": "C19-T3-L-S1-Q06",
+    "skill": "form",
+    "quote": "there's a minibus that goes to the supermarket",
+    "reason": "前往超市的小巴先报颜色再报编号。表格把颜色移到 minibus 前作定语，二八九已写在后面。",
+    "trap": "前一处 grey 修饰建筑，不能沿用到交通工具。确认代词 It 回指小巴。",
+    "second": "It's purple and the number is 289."
+  },
+  {
+    "id": "C19-T3-L-S1-Q07",
+    "skill": "detail",
+    "quote": "Have you ever tried samphire?",
+    "reason": "Leon 推荐一种可以买一小把的食材，Shannon 主动问拼法。按逐字拼读写成 samphire，与表格括号里的类别相符。",
+    "trap": "可分成 SAM 和 PHIRE 核对，尤其注意中间表示 f 音的 ph 两个字母。",
+    "second": "It's S-A-M-P-H-I-R-E."
+  },
+  {
+    "id": "C19-T3-L-S1-Q08",
+    "skill": "distractor",
+    "quote": "How about a mango?",
+    "reason": "Leon 首先推荐芒果，Shannon 担心不一定成熟，表示更想要个头较大的甜瓜。prefer 后是最终选择。",
+    "trap": "本行 To buy 记录购物者要买的东西。对方用 How about 提出的仍只是建议。",
+    "second": "I'd prefer a melon - it's bigger too."
+  },
+  {
+    "id": "C19-T3-L-S1-Q09",
+    "skill": "locate",
+    "quote": "a lot of spices there that you can put in a curry, and things like coconut",
+    "reason": "调料后面插入了可以加进咖喱的说明，and things like 才接回店里另一种可买的东西，即椰子。",
+    "trap": "curry 是使用调料做的菜，不能与 spices 并列当成建议采购的原料。"
+  },
+  {
+    "id": "C19-T3-L-S1-Q10",
+    "skill": "paraphrase",
+    "quote": "they have a whole range of tarts and the best are the strawberry ones",
+    "reason": "对方先否定巧克力蛋糕，再推荐多种水果挞中的草莓口味。ones 代替 tarts，表格将它还原为单数 tart。",
+    "trap": "空后已有食品名，只需口味词。检查 strawberry 中连续的两个 r。"
+  },
+  {
+    "id": "C19-T3-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "a chance for deaf children to share their reading experiences",
+    "reason": "这场活动让听障儿童与同样有听力障碍的作家交流阅读体验。C 将具体服务对象概括为有障碍的儿童。",
+    "trap": "主讲人是作家并不能说明她得过奖。要看活动为哪一群孩子设计。",
+    "second": "who is herself hearing impaired"
+  },
+  {
+    "id": "C19-T3-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "a practical workshop led by the well-known illustrator",
+    "reason": "虽然带领者是插画师，参与者实际做的是角色扮演。role play 属于戏剧活动，因此选 D。",
+    "trap": "先区分主讲人的职业和学员的任务，不能看到 illustrator 就推断要画画。",
+    "second": "an opportunity for aspiring actors to do some role play"
+  },
+  {
+    "id": "C19-T3-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "the issues of friendship for 13-14-year-olds",
+    "reason": "活动明确面向十三至十四岁的孩子，符合 F 的特定年龄组。参与者还会把书里的友谊与自己经历比较。",
+    "trap": "friendship 并未被限定为新建立的关系，不能因为出现交友话题就选 E。",
+    "second": "compare these with their own experiences"
+  },
+  {
+    "id": "C19-T3-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "encouraging children to describe situations where young people experience loneliness",
+    "reason": "写作活动让孩子描述年轻人感到孤独的处境。loneliness 是具体情绪，G 把它归为令人不快的感受。",
+    "trap": "即使在家人身边也可能感到孤独，这一例子说明情绪出现的情境，和学习建立关系不同。"
+  },
+  {
+    "id": "C19-T3-L-S2-Q15",
+    "skill": "pairs",
+    "quote": "It recently received the gold medal at the Waterford Awards.",
+    "reason": "作品刚获得金奖，作者 Nina 还会亲自带孩子写诗。把获奖信息和活动带领者联系起来，就符合 B。",
+    "trap": "印度是小说情节的旅行地点。工作坊直接安排是写诗，并未说要系统了解当地文化。",
+    "second": "Nina will get children to celebrate the word 'joy' by writing a poem."
+  },
+  {
+    "id": "C19-T3-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "help local children learn about their Jamaican roots",
+    "reason": "故事围绕节庆，目的是帮助孩子认识牙买加文化根源，活动又让他们体验钢鼓。对应 H 的增进文化认识。",
+    "trap": "书有精美插图只评价成书外观，不代表参加者要画画。",
+    "second": "children will have the chance to play steel drums"
+  },
+  {
+    "id": "C19-T3-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "this one actually made me cry with laughter",
+    "reason": "尽管同类故事常令人悲伤，这本书却让讲者笑出了眼泪，简笔画也很好笑。两处评价都支持 D 的幽默感。",
+    "trap": "cry 后的 with laughter 决定情绪。插画明确是黑白的，不能选彩色插图。",
+    "second": "simple but hilarious black and white stick drawings"
+  },
+  {
+    "id": "C19-T3-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "It deals with the serious issue of immigration",
+    "reason": "故事触及移民这一严肃议题，又展示主人公在学校和语言方面的困难，支持 E 所说的题材重要。",
+    "trap": "这是作者第一部作品，讲者预计听众没听过她，不能用作者知名度作推荐理由。",
+    "second": "all the challenges the boy has to face at school"
+  },
+  {
+    "id": "C19-T3-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "If you don't have time for this, then let them listen to audio books.",
+    "reason": "家长没时间共同阅读时，可以让孩子听有声书。讲者认为听过后还可能想亲自读文字版本，故选 B。",
+    "trap": "孩子能独立阅读就停止朗读被明确说成错误做法，不能把所批评的行为当建议。"
+  },
+  {
+    "id": "C19-T3-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "You can introduce new authors and genres to them.",
+    "reason": "为了让孩子接触不同作者和体裁，讲者建议向图书管理员求助。this 回指拓宽阅读选择，因此选 C。",
+    "trap": "make a mental note 是让家长留意阅读类型，和让孩子抄写生词不同。",
+    "second": "Librarians should be able to help you with this."
+  },
+  {
+    "id": "C19-T3-L-S3-Q21",
+    "skill": "logic",
+    "quote": "I don't have discipline problems as such.",
+    "reason": "学生听课也遵守纪律，测试成绩尚可。Clare 沮丧的是他们觉得科学与生活无关，没有真正投入，符合 C。",
+    "trap": "struggling 只说明她有困难。把课堂纪律和成绩两项排除后，再找 but 后的核心评价。",
+    "second": "the results weren't too bad, but there's no real engagement"
+  },
+  {
+    "id": "C19-T3-L-S3-Q22",
+    "skill": "logic",
+    "quote": "need to have access to the children's medical records",
+    "reason": "Jake 认为只记录饮食还不够，还要查阅儿童医疗记录。因保密要求，部分资料难以取得，选 B。",
+    "trap": "他反而说若得到合适数据，结论可能有意义，担心集中在获取资料这一环节。",
+    "second": "confidentiality would be an issue"
+  },
+  {
+    "id": "C19-T3-L-S3-Q23",
+    "skill": "scope",
+    "quote": "the same thing wouldn't necessarily be true for people",
+    "reason": "Clare 怀疑动物身上的结果未必适用于人，Jake 同意研究结论总有局限。两人同意 A 所说的结论未必适用于人类。",
+    "trap": "审批被形容为简单，学生是否难过只是先提出的顾虑。题干要双方认可的一项。",
+    "second": "No that's true, but the findings for any experiment are going to be limited."
+  },
+  {
+    "id": "C19-T3-L-S3-Q24",
+    "skill": "distractor",
+    "quote": "whether mice can control their own diet",
+    "reason": "问题先后从多种补充物、糖对健康的作用，收窄到小鼠面对额外食物是否选择吃。最终关注摄入的自我控制，选 A。",
+    "trap": "糖仍出现在后续对话里，但它所服务的研究问题已变化。注意 whether 后的动词。",
+    "second": "Do they eat it or do they decide to leave it?"
+  },
+  {
+    "id": "C19-T3-L-S3-Q25",
+    "skill": "distractor",
+    "quote": "adding another variable. Like, you could give some of the mice the chance to be more active",
+    "reason": "Jake 提到活动量差异，Clare 虽另外提出食物和遗传差异，最后却说更想考虑对方的主意。your idea 回指 C。",
+    "trap": "判断提议归属。紧挨着结论的遗传结构是 Clare 自己刚说的，不能作为 your 的先行内容。",
+    "second": "But I think your idea would be more interesting"
+  },
+  {
+    "id": "C19-T3-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "all young ones, not a mixture of old and young",
+    "reason": "流程图中 same 后面要填统一的属性。对话通过年轻与年老这一对相反概念说明所谈的是年龄，选 C。",
+    "trap": "后面出现 equal sizes 修饰组别人数，别把它提前理解为个体体型。"
+  },
+  {
+    "id": "C19-T3-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "I could put some sort of tag on one group.",
+    "reason": "谈怎样辨别组别时，先提出标签，后面通过 colouring 一词把区别落在颜色上。题面 different 后需要属性名词，选 H。",
+    "trap": "问句里的 tag 是最初猜想。听到 Perfect 再回看前一轮被接受的词。",
+    "second": "You could use food colouring, that wouldn't hurt them."
+  },
+  {
+    "id": "C19-T3-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "Would you just give them straight sugar?",
+    "reason": "题干的 contained in 问糖所在的食物。对是否直接用糖的提问，Clare 用 better 引出含糖的谷类食品，对应 E。",
+    "trap": "前文 dry pellets 指两个组共有的普通食物，不能当作此处特有的答案。",
+    "second": "It might be better to give them something like cereal with it."
+  },
+  {
+    "id": "C19-T3-L-S3-Q29",
+    "skill": "paraphrase",
+    "quote": "weighing chamber to stop the mice from running away",
+    "reason": "题面 prevent 与原文 stop 对应。running away 表示逃走，在备选词中转成名词 escape，匹配 B。",
+    "trap": "前面提到测量读数受影响，是解释为什么不能手持。此处看 to stop 后直接说出的目的。"
+  },
+  {
+    "id": "C19-T3-L-S3-Q30",
+    "skill": "gist",
+    "quote": "work out the average for each group, as well as the standard deviation",
+    "reason": "最后的动作包括求出平均值和标准差。两个具体任务同属数值计算，流程图用 calculations 一个上位词涵盖，选 F。",
+    "trap": "weight gain 是已测得的数据。题干 Do all necessary 要找后续要完成的工作。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q31",
+    "skill": "form",
+    "quote": "Threads and microfibres detach from synthetic clothing",
+    "reason": "洗衣时纤维从合成衣物脱落，题面 during washing 对应洗衣机这一线索。空格在 from 后，提取来源 clothing。",
+    "trap": "限一词，删去材质修饰词 synthetic，保留原文的集合名词。",
+    "second": "every time they're put in a washing machine"
+  },
+  {
+    "id": "C19-T3-L-S4-Q32",
+    "skill": "paraphrase",
+    "quote": "harm small creatures in a variety of ways, such as by damaging their mouths",
+    "reason": "原文列举两种影响，先说损伤动物口部，再说阻碍消化系统运作。题干 injuries to 与 damaging 对应，填复数 mouths。",
+    "trap": "注意第二个影响已经写出。填空只取第一处受伤的身体部位。",
+    "second": "microplastics get lodged in their digestive system"
+  },
+  {
+    "id": "C19-T3-L-S4-Q33",
+    "skill": "locate",
+    "quote": "salt and many kinds of seafood have also been found to contain microplastics",
+    "reason": "饮用水的例子说完后，What's more 再补充盐和多种海产品。题面保留 seafood，空格应取同一句前一个食品名。",
+    "trap": "bottled 和 tap 都修饰前面的 water。听到补充标志词再继续记下一项。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q34",
+    "skill": "scope",
+    "quote": "adding plastic microbeads to shower gels, facial cleansers and toothpaste",
+    "reason": "列举的几种用品中，沐浴露和洁面产品已合并成题目的皮肤清洁用品，and 后还剩单独一类牙膏。",
+    "trap": "先在题面标出已被概括的两项，避免将 facial cleansers 重复填进单词空。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q35",
+    "skill": "form",
+    "quote": "carried in the air and deposited in the soil by rain",
+    "reason": "空气和降雨之后，又补充农民和园丁使用的许多肥料也含微塑料。第三种来源沿用录音的复数名词。",
+    "trap": "英式 fertilisers 和美式 fertilizers 均可，注意两种拼法末尾都需要 s。",
+    "second": "many of the fertilisers used by both farmers and gardeners contain microplastics"
+  },
+  {
+    "id": "C19-T3-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "they mix nutrients into it, thereby making it more fertile",
+    "reason": "讲者说蚯蚓把养分混入土壤，it 回指土壤。题面用 add ... to 表示同一动作，提取复数 nutrients。",
+    "trap": "fertile 表示土壤变得肥沃，是加入养分后的结果，不能代替所加入的物质。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q37",
+    "skill": "scope",
+    "quote": "would impact soil quality and ultimately inhibit plant growth",
+    "reason": "研究目的先提土壤质量，最终关注是否抑制植物生长。题干用 of plants 固定所问对象，所以提取 growth。",
+    "trap": "quality 与 soil 搭配。别把两个研究层次中靠前出现的名词接到 plants 上。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "The result was that the worms lost weight rapidly.",
+    "reason": "研究结果是蚯蚓很快减重。笔记将 lost weight 这个动宾结构改成名词组合 weight loss，顺序也随之调整。",
+    "trap": "rapidly 强调变化速度，空格问减少的量。题面 loss 已经表达减少。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "there was an increase in the amount of acid found in the soil",
+    "reason": "土壤中酸的含量上升。increase in the amount 对应题干 rise in the level，of 后保留原文的物质名称 acid。",
+    "trap": "随后提到的塑料种类是对此变化的归因。不要凭常用搭配擅自替换为其他词形。"
+  },
+  {
+    "id": "C19-T3-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "not only ecosystems but also the whole of society are negatively impacted",
+    "reason": "研究结论用 not only ... but also 并列生态系统和整个社会。题面换成 both ... and，第二项去掉范围修饰后填 society。",
+    "trap": "前面小节一直在说植物和蚯蚓，结论已扩大范围。听到 to summarise 后重新抓并列项。"
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "title": "Who chose the mural?",
+  "format": "Part 3 · Discussion",
+  "intro": "Two planning students are preparing a seminar on three public art projects in a market town.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "I went back to the market yesterday to photograph that enormous painting on the side of the hall."
+    },
+    {
+      "voice": "J",
+      "text": "Did you get a clear view this time? Last week the delivery vans were in the way."
+    },
+    {
+      "voice": "R",
+      "text": "Yes, but I think we should open our seminar with the old photograph I found in the archives."
+    },
+    {
+      "voice": "J",
+      "text": "The one showing all the advertisements on the wall before it was painted?"
+    },
+    {
+      "voice": "R",
+      "text": "Exactly. It challenges the suggestion that the artists were working with a completely blank space."
+    },
+    {
+      "voice": "J",
+      "text": "Good point. Have you worked out how the subject of the painting was chosen?"
+    },
+    {
+      "voice": "R",
+      "text": "The council invited suggestions from schools, but none of those designs was used."
+    },
+    {
+      "voice": "R",
+      "text": "It was the traders who persuaded the artist to celebrate the people who'd worked there over the years."
+    },
+    {
+      "voice": "J",
+      "text": "And the portraits look convincing. I recognised the woman who used to sell my grandmother flowers."
+    },
+    {
+      "voice": "R",
+      "text": "What shall we say about the benches outside the theatre?"
+    },
+    {
+      "voice": "J",
+      "text": "They're beautiful, but notice where people actually sit. They prefer the low wall opposite."
+    },
+    {
+      "voice": "R",
+      "text": "Because it gets the sun? Those metal seats must be cold."
+    },
+    {
+      "voice": "J",
+      "text": "I asked a few people. From the wall they can see when their bus is coming."
+    },
+    {
+      "voice": "R",
+      "text": "That's a useful reminder to think about the setting. And the glass panels in the park?"
+    },
+    {
+      "voice": "J",
+      "text": "The designer took residents on a walk to decide exactly where each panel should go."
+    },
+    {
+      "voice": "R",
+      "text": "So we can compare that with the market, where residents helped shape the images instead."
+    },
+    {
+      "voice": "J",
+      "text": "Yes. Let's finish by getting everyone to suggest a way of measuring the success of each project."
+    },
+    {
+      "voice": "R",
+      "text": "Better than another vote on which one looks nicest. I'll prepare a slide for that."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why do the students want to show an archive photograph?",
+      "answers": [
+        "A"
+      ],
+      "proof": 4,
+      "why": "旧照片显示墙上本有广告，可质疑墙面原来一片空白的说法。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to question an assumption about the wall"
+        },
+        {
+          "key": "B",
+          "text": "to document damage to the building"
+        },
+        {
+          "key": "C",
+          "text": "to explain a problem with deliveries"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The idea of depicting former workers came from the market ____.",
+      "answers": [
+        "traders"
+      ],
+      "proof": 7,
+      "why": "学校提交过建议，画中人物的主题实际由市场商户提出。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What impresses the male student about the portraits?",
+      "answers": [
+        "C"
+      ],
+      "proof": 8,
+      "why": "他能认出过去卖花的人，说明人物画得像。",
+      "options": [
+        {
+          "key": "A",
+          "text": "the range of colours"
+        },
+        {
+          "key": "B",
+          "text": "the age of the materials"
+        },
+        {
+          "key": "C",
+          "text": "the likeness to real people"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did people choose the wall instead of the benches?",
+      "answers": [
+        "B"
+      ],
+      "proof": 12,
+      "why": "阳光和金属座椅的温度是同学的猜测。受访者看重的是能看到公交车驶来。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was warmer in the afternoon."
+        },
+        {
+          "key": "B",
+          "text": "It offered a view of approaching transport."
+        },
+        {
+          "key": "C",
+          "text": "It was closer to the theatre entrance."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What did residents help to decide about the glass panels?",
+      "answers": [
+        "A"
+      ],
+      "proof": 14,
+      "why": "公园项目请居民实地选位置。讨论画什么是前面市场壁画的内容。",
+      "options": [
+        {
+          "key": "A",
+          "text": "their precise locations"
+        },
+        {
+          "key": "B",
+          "text": "the pictures on them"
+        },
+        {
+          "key": "C",
+          "text": "the thickness of the glass"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The audience will suggest ways to measure the ____ of the projects.",
+      "answers": [
+        "success"
+      ],
+      "proof": 16,
+      "why": "结尾让听众提出衡量项目成效的办法，单纯评选外观已被否决。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

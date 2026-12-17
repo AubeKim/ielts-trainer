@@ -1,0 +1,135 @@
+{
+  "title": "Words from a fishing village",
+  "format": "Part 4 · Lecture",
+  "intro": "A linguistics lecturer describes how a research team documented the vocabulary of a small island community.",
+  "segments": [
+    {
+      "voice": "T",
+      "text": "A visitor to the island of Greyhaven might hear very little of the local language along the main street."
+    },
+    {
+      "voice": "T",
+      "text": "In the harbour workshops, however, it was still the normal way for people to discuss a repair."
+    },
+    {
+      "voice": "T",
+      "text": "When our team arrived, we expected to collect a list of words for the various parts of a boat."
+    },
+    {
+      "voice": "T",
+      "text": "Our oldest volunteer suggested we begin with the verbs that described what people did with those parts."
+    },
+    {
+      "voice": "T",
+      "text": "He pointed out that you could name a rope without knowing how to use it."
+    },
+    {
+      "voice": "T",
+      "text": "We took his advice and filmed pairs of neighbours as they carried out familiar tasks."
+    },
+    {
+      "voice": "T",
+      "text": "Working in pairs encouraged conversation without a researcher having to interrupt with questions."
+    },
+    {
+      "voice": "T",
+      "text": "The only instruction we gave was to leave the radio off while the camera was running."
+    },
+    {
+      "voice": "T",
+      "text": "In the evenings, volunteers watched the films and helped us produce a written version of the dialogue."
+    },
+    {
+      "voice": "T",
+      "text": "The spelling of a word could vary considerably, even within a single family."
+    },
+    {
+      "voice": "T",
+      "text": "We therefore gave each entry in our dictionary a number so that all the spellings led to the same entry."
+    },
+    {
+      "voice": "T",
+      "text": "At the school, teachers asked us for a shorter version suitable for use in class."
+    },
+    {
+      "voice": "T",
+      "text": "Pupils chose to organise it by activity, with separate chapters on painting, lifting and tying knots."
+    },
+    {
+      "voice": "T",
+      "text": "They also drew arrows on the photographs to show the direction in which a hand or tool moved."
+    },
+    {
+      "voice": "T",
+      "text": "Several grandparents have since borrowed the school edition to teach these skills to young relatives at home."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The language was still in everyday use in the harbour ____.",
+      "answers": [
+        "workshops"
+      ],
+      "proof": 1,
+      "why": "主街上很少听到地方语言，港口工坊里谈论维修时却仍常用。注意复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A volunteer recommended giving priority to ____ when collecting words.",
+      "answers": [
+        "verbs"
+      ],
+      "proof": 3,
+      "why": "团队原想收集船体各部位名称，志愿者建议先记录描述动作的动词。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Local residents worked in ____ during filming.",
+      "answers": [
+        "pairs"
+      ],
+      "proof": 5,
+      "why": "让两位邻居搭档干活，便能自然引出对话。这里是固定搭配 in pairs。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "During recording, the ____ had to be switched off.",
+      "answers": [
+        "radio"
+      ],
+      "proof": 7,
+      "why": "相机需要持续拍摄，唯一要求关闭的是收音机。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "To deal with variations in spelling, each dictionary entry was given a ____.",
+      "answers": [
+        "number"
+      ],
+      "proof": 10,
+      "why": "同一个词有多种拼法，给词条编号后，不同拼法都能指向同一条目。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Pupils added ____ to pictures to indicate movement.",
+      "answers": [
+        "arrows"
+      ],
+      "proof": 13,
+      "why": "学生在照片上画箭头表示手或工具的移动方向，注意复数。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

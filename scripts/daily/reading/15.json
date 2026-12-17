@@ -1,0 +1,92 @@
+{
+  "title": "Four minutes at Mill Bridge",
+  "format": "Academic Reading",
+  "intro": "A hypothetical transport review traces a disagreement about the quality of a bus and rail connection.",
+  "paragraphs": [
+    "At Mill Bridge station, passengers from the villages to the west arrive by bus and continue by train to the city. The morning bus is due at the station at 8.16. The train leaves at 8.20, and the next service runs half an hour later. There is only one train platform, clearly visible from the bus stop.",
+    "For the two companies operating these services, the connection appeared to work well. Under their separate contracts, a bus could be up to five minutes late and still be recorded as punctual. Trains were assessed on the time they reached the city. Both companies had met their targets for the past six months.",
+    "Passengers told a different story. A bus arriving three minutes behind schedule left them just a minute to reach the train. Although the platform looked close, a fence directed them through the station building and past a ticket barrier. A volunteer timed the walk on a quiet morning and took two minutes even without luggage.",
+    "One proposal was to ask the train driver to wait for the bus. The railway company pointed out that the line became single track beyond the station. A delayed departure could hold up a train travelling in the opposite direction. Instead, the bus company offered to start the village service four minutes earlier, provided the first passengers could still reach their stops in time.",
+    "Before accepting the change, the local transport panel requested a new measure of performance. For a month, observers would count how many people getting off the bus actually boarded the intended train. They would also ask those who remained behind whether they had planned to travel on it. Some passengers, after all, came to the station to work in the shops nearby."
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Passengers waiting at the bus stop can see the station’s only ____.",
+      "answers": [
+        "platform"
+      ],
+      "proof": 0,
+      "why": "clearly visible from the bus stop 说明从公交车站能看到的是唯一的火车站台。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ forces travellers to make their way through the station building.",
+      "answers": [
+        "fence"
+      ],
+      "proof": 2,
+      "why": "fence 改变了通行路线，之后经过的 ticket barrier 是沿途设施。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The volunteer took two minutes to walk to the train despite carrying no ____.",
+      "answers": [
+        "luggage"
+      ],
+      "proof": 2,
+      "why": "原文说即便没有行李，步行也要两分钟。without 和 carrying no 含义相同，luggage 是不可数名词。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "A bus running three minutes behind schedule could be classified as punctual under the contract.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 1,
+      "why": "合同允许最多晚五分钟，晚三分钟仍符合标准，尽管乘客可能因此错过火车。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The railway company calculated the financial cost of holding the train for the bus.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "公司指出单线区段可能影响对向列车，未提到是否计算过经济成本。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why would the observers question passengers who had stayed at the station?",
+      "answers": [
+        "A"
+      ],
+      "proof": 4,
+      "why": "有人在车站附近工作，本来就不打算乘火车。要准确衡量换乘失败，需先确认出行意图。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To distinguish a missed connection from a deliberate decision to finish the journey there"
+        },
+        {
+          "key": "B",
+          "text": "To determine whether passengers had bought their tickets in advance"
+        },
+        {
+          "key": "C",
+          "text": "To establish whether staff in nearby shops supported an earlier bus"
+        },
+        {
+          "key": "D",
+          "text": "To compare the cost of a rail journey with that of a bus journey"
+        }
+      ]
+    }
+  ]
+}

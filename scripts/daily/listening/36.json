@@ -1,0 +1,159 @@
+{
+  "title": "Imagining a working day",
+  "format": "Part 4 · Lecture",
+  "intro": "A lecturer in education discusses a project that examined how school leavers formed their impressions of different occupations.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "In a recent project, our team asked school leavers what they expected to do during a normal day in their chosen occupation."
+    },
+    {
+      "voice": "M",
+      "text": "We were less interested in their reasons for choosing a career than in the detail of the picture they could provide."
+    },
+    {
+      "voice": "M",
+      "text": "Each participant received a blank timetable, divided into blocks of half an hour."
+    },
+    {
+      "voice": "M",
+      "text": "We asked them to fill it in from the moment they arrived at work until they left."
+    },
+    {
+      "voice": "M",
+      "text": "Students interested in architecture, for example, often devoted almost the whole day to drawing."
+    },
+    {
+      "voice": "M",
+      "text": "When we compared these accounts with diaries kept by architects, one omission stood out."
+    },
+    {
+      "voice": "M",
+      "text": "Very few students had allowed any time for meetings, although these occupied much of the architects' working week."
+    },
+    {
+      "voice": "M",
+      "text": "We then paired each student with a professional and invited them to compare their accounts over lunch."
+    },
+    {
+      "voice": "M",
+      "text": "Initially, we thought the students might be discouraged by the amount of routine work involved."
+    },
+    {
+      "voice": "M",
+      "text": "In fact, several were relieved to discover how much time professionals spent working with colleagues."
+    },
+    {
+      "voice": "M",
+      "text": "They had pictured themselves sitting alone at a desk for hours on end."
+    },
+    {
+      "voice": "M",
+      "text": "Six months later, we contacted the students again and asked which part of the project they remembered most clearly."
+    },
+    {
+      "voice": "M",
+      "text": "Many recalled a particular story told over lunch about a mistake the professional had made early in their career."
+    },
+    {
+      "voice": "M",
+      "text": "Those stories helped students imagine how someone might grow into a role, even after a difficult start."
+    },
+    {
+      "voice": "M",
+      "text": "We've since added a question about early mistakes to the interview guide we give to visiting speakers."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Students recorded their expectations on a blank ____.",
+      "answers": [
+        "timetable"
+      ],
+      "proof": 2,
+      "why": "学生要在空白时间表上填写想象中的工作日。后面的 diaries 是在职者的记录。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Future architects expected to spend most of the day ____.",
+      "answers": [
+        "drawing"
+      ],
+      "proof": 4,
+      "why": "学建筑的意向者把几乎一整天留给画图。spend time 后接动词的 ing 形式。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Few students included time for ____ in their plans.",
+      "answers": [
+        "meetings"
+      ],
+      "proof": 6,
+      "why": "建筑师实际花很多时间开会，但很少有学生为会议预留时间。沿用录音中的复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Students compared their ideas with professionals' experiences over ____.",
+      "answers": [
+        "lunch"
+      ],
+      "proof": 7,
+      "why": "研究人员安排学生和从业者结对，在午餐时比较各自的记录。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What reassured several students during the project?",
+      "answers": [
+        "B"
+      ],
+      "proof": 9,
+      "why": "他们本以为工作时要长时间独处，发现有很多机会与同事合作后松了一口气。",
+      "options": [
+        {
+          "key": "A",
+          "text": "the small amount of routine work"
+        },
+        {
+          "key": "B",
+          "text": "the opportunities for teamwork"
+        },
+        {
+          "key": "C",
+          "text": "the freedom to set their own hours"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What made a lasting impression on many students?",
+      "answers": [
+        "C"
+      ],
+      "proof": 12,
+      "why": "半年后许多人仍记得从业者谈起刚入行时犯过的具体错误。",
+      "options": [
+        {
+          "key": "A",
+          "text": "advice on preparing for a job interview"
+        },
+        {
+          "key": "B",
+          "text": "a comparison of different career paths"
+        },
+        {
+          "key": "C",
+          "text": "a personal account of an early setback"
+        }
+      ]
+    }
+  ]
+}

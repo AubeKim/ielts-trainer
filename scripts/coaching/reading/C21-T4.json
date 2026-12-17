@@ -1,0 +1,296 @@
+[
+  {
+    "id": "C21-T4-R-P1-Q01",
+    "skill": "paraphrase",
+    "quote": "who liked the look of its glossy leaves and delicate purple flowers floating in their ponds",
+    "reason": "东非段落说引入这种植物的人喜欢池塘里油亮的叶子和精致的紫花，这一审美动机正对应 decorative 的观赏用途，选 TRUE。",
+    "trap": "先按 east Africa 锁定卢旺达，别把后来侵占河流的结果当初衷。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q02",
+    "skill": "logic",
+    "quote": "it had ‘escaped’ out of the country via the Kagera river and made its way downstream to Lake Victoria",
+    "reason": "原文描述水葫芦经河道逸出、顺流进入维多利亚湖。题干却把这段扩散过程写成渔民专程带入，传播途径不符，判 FALSE。",
+    "trap": "人把植物带到东非与植物后来进入湖泊是两个阶段。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q03",
+    "skill": "paraphrase",
+    "quote": "the boats that once brought the fish to shore by the hundreds struggle to navigate through the mass of plants",
+    "reason": "struggle to navigate 表示船只艰难通行，the mass of plants 对应题干厚密的水葫芦。困难及其对象都相符，选 TRUE。",
+    "trap": "difficult 只说难以通过，无须证明船只完全停止航行。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q04",
+    "skill": "absence",
+    "quote": "blocking fishing routes and providing a new habitat for disease-carrying mosquitoes",
+    "reason": "文中说水草堵塞捕鱼路线，还给蚊子提供栖息地，没有提植物分泌的化学物质，也没说它改变了鱼群数量，选 NOT GIVEN。",
+    "trap": "运上岸的鱼减少可能源于运输受阻，无法据此认定湖中鱼变少。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q05",
+    "skill": "absence",
+    "quote": "families in Kenya depend on wood or charcoal to cook their daily meals",
+    "second": "Using solid fuels like these for cooking increases indoor pollution",
+    "reason": "原文把木柴和木炭一起列作增加室内污染的固体燃料，却没有比较两者影响的严重程度。题干说木炭更糟，依据不足，选 NOT GIVEN。",
+    "trap": "家庭使用率与危害大小是两种指标，别把比例当作比较结果。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q06",
+    "skill": "logic",
+    "quote": "huge piles of water hyacinth that villagers had taken out of the water",
+    "reason": "村民从湖中清出的水葫芦在岸边堆成大堆，这一实际成果直接反驳了无法清出大量水草的说法，选 FALSE。",
+    "trap": "题干的 much 指大量，反驳它不需要证明能把全湖清空。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q07",
+    "skill": "detail",
+    "quote": "since as early as the 1980s when, across the world, they began to explore its potential as a biofuel",
+    "reason": "研究人员早在二十世纪八十年代就开始探索其作为生物燃料的潜力。题干问可能性的研究何时开始，该时间属于上世纪，选 TRUE。",
+    "trap": "2014 年公布的是后续成果，2018 年才是当地项目落地。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q08",
+    "skill": "locate",
+    "quote": "a mix of water hyacinth and cow dung",
+    "reason": "先按 Dunga 定位项目介绍，再找与 water hyacinth 并列的名词。and 后的 cow dung 是当地段落给出的完整两词答案。",
+    "trap": "前文尼日利亚研究举例不同，别把较早研究的用词移过来。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q09",
+    "skill": "form",
+    "quote": "it goes through a fermentation process",
+    "reason": "题干的 the 和 is completed 要求一个表示过程的单数名词或名词短语。原文中与 process 连用的 fermentation 可单独作答，也可保留两词。",
+    "trap": "不要把冠词 a 一并抄入，空前已经提供限定词。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q10",
+    "skill": "paraphrase",
+    "quote": "the clean-burning gas is passed through pipes to the point of use",
+    "reason": "题干把被动表达 passed through 转写成主动的 use 某物 to transport。介词 through 后面的复数名词 pipes 就是所问媒介。",
+    "trap": "homes 对应使用地点，空格在 use 后问所用设施。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q11",
+    "skill": "paraphrase",
+    "quote": "they don’t have to devote a lot of time every day to gathering firewood",
+    "reason": "devote 和 spend 都可以接投入的时间。题干把 a lot of 改成 so much，把 gathering firewood 改成 collecting fuel，保留 time。",
+    "trap": "这里衡量妇女投入多少，下一条才谈收入上的变化。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q12",
+    "skill": "paraphrase",
+    "quote": "they're able to make more money for their families from other enterprises",
+    "reason": "different tasks 对应 other enterprises，bring in 对应 make。节省时间后，妇女从其他工作中获得的收益是 money。",
+    "trap": "families 是收益的接受方，空格要填获得的东西。"
+  },
+  {
+    "id": "C21-T4-R-P1-Q13",
+    "skill": "logic",
+    "quote": "unless the price of the machines drops",
+    "second": "most communities will never be able to afford any",
+    "reason": "题干 beyond the reach of 指大多数村庄负担不起。原文用 unless 引出需要下降的因素，取 the 和 of 之间的 price。",
+    "trap": "后面的美元数额只是佐证，空格需要能接 of 的属性名词。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q14",
+    "skill": "paraphrase",
+    "quote": "The crowded and bustling streets of Delhi teem with life",
+    "second": "as more than 20 million people go about their daily lives",
+    "reason": "拥挤繁忙的街道和两千多万人口共同描绘德里人口密集的情形。摘要用名词短语 dense population 概括，选 I。",
+    "trap": "G 把热闹街景推成经济繁荣，原文没有给出经济表现。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q15",
+    "skill": "distractor",
+    "quote": "Many were born and raised here",
+    "second": "many millions more have recently made India’s capital their home",
+    "reason": "while 引出与本地长大的人相对的另一群人。recently 和 made ... their home 表明是新近迁来定居的人，对应 J。",
+    "trap": "C 的 visitors 只表示到访者，无法体现以此为家的含义。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "having moved from surrounding neighbourhoods, cities and states or across the country",
+    "reason": "Whether ... or 并列两种来源，后半已有印度另一端，前半应指附近。surrounding neighbourhoods 对应 H 的 nearby district。",
+    "trap": "D 的 distant country 越出印度国界，又与后半的远距离重复。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q17",
+    "skill": "paraphrase",
+    "quote": "often in the hope of gaining better jobs and a better life",
+    "reason": "移居者希望找到更好的工作和生活。摘要用 improved 代替 better，jobs 概括为 employment opportunities，选 B。",
+    "trap": "空格找个人希望改善的条件，不能填描述城市经济整体的 G。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q18",
+    "skill": "paraphrase",
+    "quote": "The overriding aim of the four-year project",
+    "reason": "第二段说明四年研究项目首要想弄清的问题。overriding 意为最重要的，aim 即研究目标，两词分别对应 primary objective，选 E。",
+    "trap": "of the research 后接 is to discover，提示主语应表示研究目的。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q19",
+    "skill": "logic",
+    "quote": "the many benefits of speaking more than one language, observed in schools in Europe for instance",
+    "second": "do not apply to many of India’s schoolchildren",
+    "reason": "研究要解释为什么欧洲学校观察到的多语优势未同样出现在很多印度学生身上。benefits 对应 advantages，比较关系补出 similar，选 F。",
+    "trap": "those 回指欧洲学生获得的益处，选词须能自然连接 to those。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q20",
+    "skill": "detail",
+    "quote": "over 50% of children in Standard 5 [ten-year-olds] cannot read a Standard 2 [seven-year-olds] task fluently",
+    "second": "just under 50% of them cannot solve a Standard 2 subtraction task",
+    "reason": "阅读未达标者超过一半，减法未达标者略低于一半。两项统计的都是失败率，阅读失败率较高，题干却说阅读表现更好，选 NO。",
+    "trap": "先把两个 cannot 圈起来，百分比越高在这里反而越不利。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q21",
+    "skill": "absence",
+    "quote": "many of these students dropping out of school — a problem disproportionately affecting female students",
+    "reason": "女生受低成绩导致辍学的影响更大，文中没有说研究者邀请女生参加项目时是否遇到困难。辍学与拒绝参研是不同事件，选 NOT GIVEN。",
+    "trap": "定位到 female students 后还要核对所搭配的动作。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q22",
+    "skill": "paraphrase",
+    "quote": "investigating whether these low learning outcomes could be caused by an Indian school system",
+    "second": "the language that children are taught in often differs from the language used at home",
+    "reason": "团队研究成绩不佳是否与学校用不同于家庭日常的语言授课有关。题干中的 wanted to know 和 connection 对应这一研究问题，选 YES。",
+    "trap": "题目只问是否想查明联系，无须等到最终因果结论公布。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q23",
+    "skill": "logic",
+    "quote": "They intend to look not only at test results",
+    "second": "but also at variables such as the standard of schooling, the environment and the teaching practices themselves",
+    "reason": "研究者明确打算把教学做法纳入调查，not only ... but also 把它和成绩并列。题干的 decided against 却表示放弃调查，判 NO。",
+    "trap": "not only 整体表示不止，别把 not 单独当成对后半句的否定。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q24",
+    "skill": "scope",
+    "quote": "the medium of instruction used in schools, especially English, may hold back those children",
+    "second": "English instruction for children from low socio-economic areas might not be the best way for them to learn",
+    "reason": "初步结果表明，缺乏英语接触的孩子可能因英语授课而受阻，尤其涉及贫困家庭学生。C 保留了受影响人群及 may 的可能性。",
+    "trap": "A 说课外接触英语用处有限，原文担忧的是缺少课外接触。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q25",
+    "skill": "paraphrase",
+    "quote": "We are not suggesting that English be withdrawn — that ship has sailed",
+    "reason": "短语紧跟彻底撤掉英语的提议，表示做这件事的时机已经过去。结合上文仍可把英语作为一门课，可知完全撤除已不现实，选 D。",
+    "trap": "B 涉及照顾学生需求，是后续建议，不能解释这个习语所指的机会。"
+  },
+  {
+    "id": "C21-T4-R-P2-Q26",
+    "skill": "distractor",
+    "quote": "an unanticipated finding has been that children from slum backgrounds do not seem to lag behind",
+    "second": "in some cases outperform them (e.g. in numeracy and literacy tasks)",
+    "reason": "unanticipated 直接标出意外发现，贫民窟儿童在读写和计算上不落后于其他城市贫困儿童，有时还领先。D 恰好概括该比较。",
+    "trap": "A 的一般智力相近出现在让步从句里，惊讶信号在主句。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q27",
+    "skill": "paraphrase",
+    "quote": "What seemed simple enough to start with triggered an almost obsessive, decade-long journey",
+    "reason": "原以为简单的送礼计划竟引出长达十年的追寻。unexpectedly 呼应预想与现实的反差，能描述这项艰巨任务的是 G。",
+    "trap": "空前 an 和副词要求后接形容词加单数名词，先排除复数短语。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q28",
+    "skill": "paraphrase",
+    "quote": "a series of obstacles that would have deterred anyone less determined",
+    "reason": "a series of obstacles 指接连出现的障碍。摘要改用动词 overcome 表示克服，后面适合填 J 的 numerous problems。",
+    "trap": "上一空概括整个任务，本空则概括途中遇到的多项困难。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q29",
+    "skill": "paraphrase",
+    "quote": "obtaining such a globe was not simply a matter of a quick online order",
+    "reason": "原句否定迅速网上下单就能买到理想的地球仪。摘要用 straightforward 表示简单直接，online order 转成 I 的 internet purchase。",
+    "trap": "运费是原句旁带的细节，文中没有发生退换货，排除 D。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q30",
+    "skill": "paraphrase",
+    "quote": "Bellerby came across shoddy commercial versions designed for school classrooms",
+    "reason": "题干的 Some 指他能找到的产品。shoddy 表示做工低劣，commercial versions 指市售款式，两者合起来对应 C。",
+    "trap": "古董的问题是价格过高，质量差说的是另一批市售产品。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q31",
+    "skill": "locate",
+    "quote": "commercial versions designed for school classrooms",
+    "reason": "that 引出的定语从句说明这些款式本来的用途。为学校课堂设计可以概括为用于教学，所以 intended for 后选 A。",
+    "trap": "for 后问用途，前空才是带有质量评价的产品名词。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q32",
+    "skill": "paraphrase",
+    "quote": "where surely the knowledge of artisan cartographers* had been preserved",
+    "reason": "他前往摩洛哥和印度，期待那里仍保留制图工匠的专门知识。摘要将这种知识换写为人们具备的必要手艺，选 E。",
+    "trap": "旅行地点虽在国外，目的却是寻找懂行的人，不能选国际市场 F。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q33",
+    "skill": "logic",
+    "quote": "contrary to stubbornly held popular views of our ancestors’ geographical ignorance",
+    "second": "we have known that the world is spherical since at least the 6th century BCE",
+    "reason": "contrary to 表明书评人反驳古人缺乏地理知识的流行看法，还举出人类早就知道地球是球体的证据。题干却说看法正确，选 NO。",
+    "trap": "流行看法确实存在，判断对象是作者是否认同它。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q34",
+    "skill": "absence",
+    "quote": "Plato in his work Phaedo likened it to a leather ball",
+    "reason": "文中记录柏拉图曾将地球比作皮球，却没提其他人如何回应，更没有他因此遭到批评的内容，判 NOT GIVEN。",
+    "trap": "contrary to 批驳的是今人对古人无知的误解，批评对象并非柏拉图。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q35",
+    "skill": "absence",
+    "quote": "the accolade of producing the first recorded globe goes to the ancient Greek philosopher Crates of Mallus",
+    "reason": "书评说明有记录的首个地球仪归于谁及其大致年代，未评价模型对当时已知世界的还原精度。准确与否无从判断，选 NOT GIVEN。",
+    "trap": "first recorded 只建立时间地位，不能推断技术质量。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "Surely, Bellerby reasoned, a good-quality globe wouldn't be difficult to find",
+    "reason": "reasoned 引出 Bellerby 最初的预料，认为优质地球仪不难找。题干中的 few problems 与 wouldn't be difficult 同义，选 YES。",
+    "trap": "后来屡屡碰壁是实际结果，题目用 assumed 问原先的想法。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q37",
+    "skill": "distractor",
+    "quote": "Right at the end of the process, he learnt that the paper had stretched slightly",
+    "second": "the final one overlapped the first by a centimetre",
+    "reason": "粘贴快结束时，他才发现纸张略微伸长，最后一片与第一片重叠了一厘米。意外问题在最后阶段暴露，选 B。",
+    "trap": "C 对应更早筛选纸张和墨水的阶段，本题专问贴片时的新发现。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q38",
+    "skill": "logic",
+    "quote": "Bellerby clearly found a kindred spirit in Martin Behaim",
+    "second": "Something of Bellerby’s unflinching ambition is reflected in the even more heroic efforts",
+    "reason": "kindred spirit 点出他与 Behaim 气质相投，接着又用 Coronelli 的努力映照他的坚定抱负。书评借两人突出共同点，选 C。",
+    "trap": "A 说前人直接启发了他，文中强调相似性，未建立创作因果。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q39",
+    "skill": "gist",
+    "quote": "Bellerby’s book is also a lament for the fading away of centuries-old traditions",
+    "second": "many of these have now retired or passed away",
+    "reason": "lament 表示惋惜。好不容易找到掌握精细工艺的匠人，许多人如今已退休或离世，具体说明他对传统技能流失的遗憾，选 D。",
+    "trap": "偶然遇到匠人体现寻找之难，不能推出 C 的周密规划。"
+  },
+  {
+    "id": "C21-T4-R-P3-Q40",
+    "skill": "paraphrase",
+    "quote": "is hardly a blueprint for commercial success",
+    "reason": "hardly 表示几乎不能算，blueprint 指可供照做的方案。书评人认为这本书不能教人怎样经营获利，A 正好对应。",
+    "trap": "公司一年生产六百多个地球仪是经营事实，题目问书能教给读者什么。"
+  }
+]

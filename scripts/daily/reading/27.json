@@ -1,0 +1,109 @@
+{
+  "title": "The catalogue that agreed with itself",
+  "format": "Academic Reading",
+  "intro": "An imaginary theatre archive evaluates software designed to classify photographs of stage productions.",
+  "paragraphs": [
+    "An archive holding several hundred thousand theatre photographs receives a demonstration of a new classification system. Given an image, the software proposes a production title and the names of the performers it recognises. A trial against a set of previously catalogued photographs produces a striking result. In ninety-four cases out of a hundred, the proposed title agrees with the one in the archive’s index.",
+    "The head archivist is particularly interested in the remaining six cases. In one photograph the painted scenery belongs unmistakably to a production staged in autumn, while the costumes are associated with a play that opened the following spring. A handwritten note on the back of the print reveals that the company was rehearsing the new play before dismantling the old set.",
+    "The original cataloguer, working from a box labelled with the autumn title, had assigned that title to every photograph inside. The software had selected the spring production. Both decisions were explicable, but a historian researching rehearsal practices would have good reason to search under either title.",
+    "A more troubling discovery concerns the apparent successes. The system had been trained on copies of the archive’s own catalogue entries. Although the photographs used in the trial had been withheld from training, other prints from the same boxes had been included. A recurring error in the original descriptions could thus be reproduced with impressive consistency.",
+    "The archive changes its evaluation procedure. Two researchers now inspect a sample of photographs without seeing either the index or the software’s recommendation. They have access to programmes, correspondence and diaries kept by stage managers. Wherever possible, they record the evidence that supports each proposed identification and mark cases in which more than one association is relevant.",
+    "Under the revised procedure, some confident matches require further investigation, while some disagreements become opportunities to enrich the catalogue. The software still provides a useful starting point for a search. The figure the archivist now watches most closely, however, is the proportion of entries for which a researcher can trace a description back to evidence independent of the catalogue itself."
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The initial test compared the suggested production titles with those in the archive’s ____.",
+      "answers": [
+        "index"
+      ],
+      "proof": 0,
+      "why": "比较基准是档案馆现有的 index。较高的一致率表示与旧记录相符，可靠性还需另行检验。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The scenery was linked to the autumn production, whereas the ____ pointed to the spring play.",
+      "answers": [
+        "costumes"
+      ],
+      "proof": 1,
+      "why": "两个视觉线索分属两场戏。布景对应秋季，服装 costumes 对应春季。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The photograph could be of interest to a researcher looking for either of two productions.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 2,
+      "why": "排练史研究者有理由在两个剧名下都检索这张照片，说明双重关联具有价值。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "All the photographs used for the trial had also been used to train the software.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 3,
+      "why": "withheld from training 明确排除了测试照片。进入训练的是同箱的其他照片。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why might a high level of agreement with the archive be misleading?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "训练资料沿用了既有目录。如果原描述中有反复出现的错误，系统也可能稳定地重复它。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only photographs with complete notes on the back were tested."
+        },
+        {
+          "key": "B",
+          "text": "The researchers supplied the correct production titles before each test."
+        },
+        {
+          "key": "C",
+          "text": "Every production in the trial took place on an identical stage set."
+        },
+        {
+          "key": "D",
+          "text": "The system could have learnt errors already present in related records."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What does the archivist’s preferred measure now emphasise?",
+      "answers": [
+        "A"
+      ],
+      "proof": 5,
+      "why": "最终指标衡量的是条目能否追溯到独立于目录的证据，而非两套标签彼此吻合的比例。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The extent to which descriptions have support from an independent source"
+        },
+        {
+          "key": "B",
+          "text": "The speed with which the system identifies the leading performers"
+        },
+        {
+          "key": "C",
+          "text": "The proportion of photographs that can be assigned a single title"
+        },
+        {
+          "key": "D",
+          "text": "The frequency with which two researchers reach the same conclusion"
+        }
+      ]
+    }
+  ]
+}

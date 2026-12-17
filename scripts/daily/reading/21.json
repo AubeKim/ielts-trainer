@@ -1,0 +1,104 @@
+{
+  "title": "The distracting half of a conversation",
+  "format": "Academic Reading",
+  "intro": "The writer considers how to investigate complaints about noise in a shared office.",
+  "paragraphs": [
+    "Given a choice between listening to a conversation at the next desk and hearing one side of it over a colleague’s telephone, I would choose the complete conversation. A remark from an unseen speaker can be oddly compelling when all that reaches me is a puzzled reply. Long after I have returned to my work, I may still be inventing possible explanations for that reply.",
+    "It would be easy to devise an experiment that appeared to confirm my preference. Ask one group of people to check a page of figures while listening to two actors in conversation. Give another group the same task and a recording from which one actor’s voice has been removed. Then compare the number of errors each group has overlooked.",
+    "A critic could reasonably object that the two recordings differ in several respects. The second contains long stretches of silence, for example. Perhaps it is the repeated onset of sound after a quiet interval that draws attention away from the figures. This possibility is particularly interesting because it suggests a quite different remedy for the office problem.",
+    "I would introduce a third recording. In this version the two actors would exchange complete remarks, but the conversation would be broken into short sections separated by intervals of silence matching those in the second recording. Each section would make sense on its own. If listeners still missed as many errors as those hearing a single voice, the gaps in the sound would deserve closer investigation.",
+    "Even then I would hesitate to issue advice about office design. Looking for a misplaced digit is a rather special activity. Drafting a letter requires the writer to hold a sentence in mind while considering how to continue it. Words from another conversation might interfere with that process in ways that a page of figures could never reveal."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer finds it easier to ignore a conversation when only one participant can be heard.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 0,
+      "why": "作者宁愿听到完整对话，因为只听见一方会让自己一直猜测另一方说了什么。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that paid volunteers would check the figures more carefully than unpaid volunteers.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "假设实验涉及两组参与者，却没有讨论报酬对检查表现的影响。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer accepts that the return of sound after a pause could itself be distracting.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 2,
+      "why": "作者认可一种替代解释，即安静后声音重新出现时可能拉走注意力。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that evidence from checking figures would be sufficient to guide office design.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 4,
+      "why": "作者明确表示仍会犹豫，因为写信等任务对语言加工的要求不同，数字检查的结论未必适用。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "What feature would the third recording share with the second?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "第三版保留两个人完整的对话片段，同时把静音间隔设成与第二版一致，以便检验停顿的作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A matching pattern of silent intervals"
+        },
+        {
+          "key": "B",
+          "text": "The removal of one actor’s voice"
+        },
+        {
+          "key": "C",
+          "text": "A sequence of replies without the original questions"
+        },
+        {
+          "key": "D",
+          "text": "An uninterrupted exchange between two speakers"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What does the example of drafting a letter illustrate?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "写信需要在脑中保持句子并考虑下文，外部话语可能干扰这个过程。关键在于任务性质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The difficulty of assessing the quality of office work"
+        },
+        {
+          "key": "B",
+          "text": "The effect of working in a language learned later in life"
+        },
+        {
+          "key": "C",
+          "text": "The advantages of completing written tasks in pairs"
+        },
+        {
+          "key": "D",
+          "text": "The possibility that different tasks are affected by speech in different ways"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "title": "The first ride to work",
+  "format": "Part 2 · Talk",
+  "intro": "A cycling coordinator outlines a trial scheme for staff who would like to travel to work by bicycle.",
+  "segments": [
+    {
+      "voice": "J",
+      "text": "Thanks for coming along before your shift. I want to explain how our new cycling scheme works."
+    },
+    {
+      "voice": "J",
+      "text": "We've always had plenty of bikes in the staff car park on sunny Fridays."
+    },
+    {
+      "voice": "J",
+      "text": "What surprised us in the travel survey was how many people owned a bike but only used it at weekends."
+    },
+    {
+      "voice": "J",
+      "text": "They were quite happy riding for pleasure. It was finding a quiet route into town that worried them."
+    },
+    {
+      "voice": "J",
+      "text": "So we've asked experienced commuters to lead small groups to work for a fortnight."
+    },
+    {
+      "voice": "J",
+      "text": "There's no fee, and although our office deals with enquiries, it can't take bookings."
+    },
+    {
+      "voice": "J",
+      "text": "Instead, use the link on your payslip. It'll take you straight to the list of rides."
+    },
+    {
+      "voice": "J",
+      "text": "Before choosing a group, check the arrival time rather than the distance."
+    },
+    {
+      "voice": "J",
+      "text": "Our longest ride actually gets here first because there are hardly any traffic lights on the way."
+    },
+    {
+      "voice": "J",
+      "text": "Now, the meeting points have little extras which might help you decide where to join."
+    },
+    {
+      "voice": "J",
+      "text": "At the orchard, the cafe will still be closed when we leave."
+    },
+    {
+      "voice": "J",
+      "text": "But its owner has agreed to let us fill our bottles from the outdoor tap."
+    },
+    {
+      "voice": "J",
+      "text": "The group leaving from the market can use lockers there to store wet clothes on the return journey."
+    },
+    {
+      "voice": "J",
+      "text": "Don't expect the same service at the theatre. Those lockers are for cast members."
+    },
+    {
+      "voice": "J",
+      "text": "What the theatre does offer is a covered space for anyone waiting for a ride to start."
+    },
+    {
+      "voice": "J",
+      "text": "You'll find photographs of all three places on the staff website."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What concern prompted the scheme?",
+      "answers": [
+        "B"
+      ],
+      "proof": 3,
+      "why": "通勤者平时会骑车，顾虑在于如何避开繁忙道路进入市区。",
+      "options": [
+        {
+          "key": "A",
+          "text": "the cost of buying a bicycle"
+        },
+        {
+          "key": "B",
+          "text": "choosing a route with little traffic"
+        },
+        {
+          "key": "C",
+          "text": "a lack of experience on a bicycle"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "How should staff reserve a place?",
+      "answers": [
+        "C"
+      ],
+      "proof": 6,
+      "why": "办公室只答疑，报名链接在工资单上。末尾提到的网站主要放照片。",
+      "options": [
+        {
+          "key": "A",
+          "text": "by contacting the office"
+        },
+        {
+          "key": "B",
+          "text": "by visiting a meeting point"
+        },
+        {
+          "key": "C",
+          "text": "by following a link on a pay statement"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What should staff compare first when selecting rides?",
+      "answers": [
+        "A"
+      ],
+      "proof": 7,
+      "why": "路线长短不能推断到达先后，负责人要求先看抵达时间。",
+      "options": [
+        {
+          "key": "A",
+          "text": "when each group reaches work"
+        },
+        {
+          "key": "B",
+          "text": "how far each group travels"
+        },
+        {
+          "key": "C",
+          "text": "how many riders each group takes"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which facility is available to riders at the orchard?",
+      "answers": [
+        "A"
+      ],
+      "proof": 11,
+      "why": "咖啡馆尚未营业，室外水龙头可供灌水。听到咖啡馆不代表有早餐。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a place to get drinking water"
+        },
+        {
+          "key": "B",
+          "text": "somewhere to shelter from rain"
+        },
+        {
+          "key": "C",
+          "text": "breakfast before departure"
+        },
+        {
+          "key": "D",
+          "text": "storage for damp clothing"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which facility is available to riders at the market?",
+      "answers": [
+        "D"
+      ],
+      "proof": 12,
+      "why": "返程可以把湿衣服放进这里的储物柜。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a place to get drinking water"
+        },
+        {
+          "key": "B",
+          "text": "somewhere to shelter from rain"
+        },
+        {
+          "key": "C",
+          "text": "breakfast before departure"
+        },
+        {
+          "key": "D",
+          "text": "storage for damp clothing"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which facility is available to riders at the theatre?",
+      "answers": [
+        "B"
+      ],
+      "proof": 14,
+      "why": "剧院的储物柜只供演员使用，骑车的人能在带顶棚的地方等候。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a place to get drinking water"
+        },
+        {
+          "key": "B",
+          "text": "somewhere to shelter from rain"
+        },
+        {
+          "key": "C",
+          "text": "breakfast before departure"
+        },
+        {
+          "key": "D",
+          "text": "storage for damp clothing"
+        }
+      ]
+    }
+  ]
+}

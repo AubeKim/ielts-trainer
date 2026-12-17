@@ -1,0 +1,134 @@
+{
+  "title": "A library of things to come",
+  "format": "Academic Reading",
+  "intro": "The writer explores the difficulties a public library might face when expanding its collection beyond books.",
+  "paragraphs": [
+    "A neighbour of mine once borrowed a cake tin in the shape of a castle. For the price of a walk to the library she obtained an object that delighted a child for one afternoon and would otherwise have occupied a kitchen cupboard for years. It is hard to imagine a more appealing argument for a public collection of occasionally useful objects.",
+    "Enthusiasm for the idea tends to centre on what libraries should acquire. I suspect that a less glamorous decision will have a greater influence on the success of such collections. How should the objects be described in the catalogue? A reader looking for a particular novel can usually supply the name of its author or at least a word from its title. Someone planning a party may have only a vague idea of what would make it memorable.",
+    "One solution would be to let borrowers add short accounts of the uses they found for an object. A small projector, listed under photographic equipment, might acquire a second identity as a means of casting patterns on the ceiling at a party. A parent searching for ideas could then find it without knowing the name of the device in advance.",
+    "Borrowers’ accounts would also reveal practical limitations. A projector that works beautifully in a dark room may produce a disappointing effect in a bright hall. Such details are easily lost when a catalogue entry is confined to the dimensions of the object and a list of the accessories supplied with it.",
+    "I would keep the official descriptions alongside the informal ones. A precise measurement is invaluable to someone wondering whether an object will fit in a bicycle basket. The borrower who supplied a charming account of a party is quite entitled to have forgotten how wide the projector was."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer considers the castle-shaped tin a convincing example of the benefits of lending objects.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 0,
+      "why": "作者称很难想象有更有吸引力的例子。只用一个下午的东西若买下来却要存放多年。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that choosing the objects deserves greater attention than deciding how to describe them.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 1,
+      "why": "作者认为目录如何描述物品对成功的影响更大，题干颠倒了两项工作的优先级。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks that borrowers would be more willing to contribute accounts if they could do so anonymously.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "作者提出让借用者分享使用经历，未提到匿名或实名对参与意愿的影响。"
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph identifies a transport constraint that makes technical information useful?",
+      "answers": [
+        "E"
+      ],
+      "proof": 4,
+      "why": "物件能否装进自行车篮取决于实际尺寸，体现了精确技术信息对运输的价值。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes an object being discovered through a use unrelated to its catalogue category?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "摄影器材中的投影仪可用于派对布置，借用者的描述让不知道设备名字的人也能搜到它。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph gives an example of a change in surroundings affecting the performance of an item?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "同一台投影仪在暗室和明亮大厅里的效果不同，周围环境的变化是关键信息。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    }
+  ]
+}

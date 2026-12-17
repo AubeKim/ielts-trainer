@@ -1,0 +1,90 @@
+{
+  "title": "A second life for the parcel hall",
+  "format": "Academic Reading",
+  "intro": "An imaginary town has to decide whether an experiment in sharing an old building deserves a permanent home.",
+  "paragraphs": [
+    "At the back of East Quay station stands a brick hall where parcels once waited for the evening train. For years after the last delivery, the railway company paid to keep rain out of an empty building. A proposal to turn it into artists’ studios came to nothing when the company ruled out any alterations to the internal walls.",
+    "A group of residents then suggested sharing the entire floor. A furniture repair club wanted it on Saturdays, a choir on Tuesday evenings and a textile group on weekday mornings. The company granted them a six-month trial. Each group agreed to clear its equipment away before the next arrived, using the old parcel lockers for storage.",
+    "The arrangement looked straightforward on paper. In practice, moving the heavy workbenches took up much of the repair club’s first hour. A member fitted wheels to the benches so that two people could move them into a narrow recess. This left the centre of the floor clear for the choir, whose singers preferred to stand in a circle.",
+    "When the trial ended, the town’s property committee asked for attendance figures. Two open days had drawn large crowds, yet the organisers knew almost nothing about these visitors. Fortunately, the caretaker had issued numbered cards to people attending ordinary sessions. The dates stamped on each card showed how often its holder came back.",
+    "Few of those who tried an activity in the first month were still attending that same activity in the sixth. The committee might have closed the hall on that evidence alone. However, the cards also revealed a pattern of people moving between groups. Several former singers, for instance, now spent their Saturdays repairing chairs. The committee extended the trial to find out whether such changes of interest could sustain the building over a full year."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The railway company was willing to let artists change the layout of the internal walls.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 0,
+      "why": "原文的 ruled out 表示明确排除改动内墙的可能，画室计划因此搁置。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The choir was the largest of the three groups when the trial began.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "本段列出三组的使用时段，没有给出各组人数，不能由活动类型推断规模。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Moving equipment initially reduced the time available for repairing furniture.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 2,
+      "why": "搬动工作台占了第一个小时的大部分时间，实际能用于修理的时间就缩短了。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "To make the workbenches easier to move, a club member added ____.",
+      "answers": [
+        "wheels"
+      ],
+      "proof": 2,
+      "why": "fitted wheels to the benches 对应题干中的 added，填的是装上去的部件。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The caretaker recorded repeat visits by stamping dates on numbered ____.",
+      "answers": [
+        "cards"
+      ],
+      "proof": 3,
+      "why": "编号和盖日期章这两个线索一起指向 cards。普通活动的回访记录与开放日客流分开统计。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What particularly interested the committee when it decided to continue the trial?",
+      "answers": [
+        "B"
+      ],
+      "proof": 4,
+      "why": "一些人离开原活动后仍以另一种方式使用大厅。委员会想了解这种转组能否维持场地运营。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The size of the crowds at public events"
+        },
+        {
+          "key": "B",
+          "text": "The movement of participants from one activity to another"
+        },
+        {
+          "key": "C",
+          "text": "The rapid growth in the number of people joining the choir"
+        },
+        {
+          "key": "D",
+          "text": "The savings made by reducing maintenance work"
+        }
+      ]
+    }
+  ]
+}

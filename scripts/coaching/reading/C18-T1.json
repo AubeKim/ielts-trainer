@@ -1,0 +1,290 @@
+[
+  {
+    "id": "C18-T1-R-P1-Q01",
+    "skill": "distractor",
+    "quote": "From identical vertical tubes nearby burst row upon row of lettuces",
+    "reason": "先用 vertical tubes 限定垂直种植管，再找介于草莓和香草之间的作物。倒装句把主语放在 burst 后，答案是复数 lettuces。",
+    "trap": "樱桃番茄等长在另一侧的水平托盘中，不能只按作物名称筛选。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q02",
+    "skill": "detail",
+    "quote": "20 staff will harvest up to 1,000 kg of perhaps 35 different varieties of fruit and vegetables, every day",
+    "reason": "will 和 every day 对应未来日产量，up to 对应 as much as。题干要重量上限，数字必须连单位一起写成 1,000 kg。",
+    "trap": "三千棵生菜是曾经单日采收的件数，三十五是品种数。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q03",
+    "skill": "paraphrase",
+    "quote": "eventually target maybe between 5% and 10% of consumption",
+    "reason": "Hardy 估计若开发足够闲置空间，将来可把目标定在消费量的百分之五至十。题干只取上限，of 后的名词是 consumption。",
+    "trap": "比例说的是全市消费量，别与尚未投入生产的屋顶面积比例混淆。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q04",
+    "skill": "paraphrase",
+    "quote": "treated with something like 17 different pesticides",
+    "reason": "表格第一行问集约农业生长环节大量使用的东西。约十七种对应 wide range of，保留具体物质名称的复数 pesticides。",
+    "trap": "温室气体是这种技术产生的排放物，题干此处问使用的投入品。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q05",
+    "skill": "form",
+    "quote": "the varieties are selected for their capacity to withstand such substantial journeys",
+    "reason": "挑选能耐长途运输的品种，survive 和 long 分别替换 withstand 与 substantial。空格接在形容词后，照抄复数 journeys。",
+    "trap": "两千公里说明路程远，不能用数字替代题干要求的名词。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q06",
+    "skill": "logic",
+    "quote": "80% of the price I pay goes to wholesalers and transport companies, not the producers",
+    "reason": "八成价款流向批发商和运输公司，题干从收入占比少的一方设问。原句最后排除在这八成之外的是生产者，填 producers。",
+    "trap": "先看 very little 再决定要取分到大头还是小头的群体。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q07",
+    "skill": "distractor",
+    "quote": "You can select crop varieties for their flavour, not their resistance to the transport and storage chain",
+    "reason": "本地销售使耐运输不再主导选种，真正看重的是风味。表格第二行选取肯定部分的 flavour，题库也接受美式 flavor。",
+    "trap": "与第一行横向对比，journeys 对应旧方法，不能沿用到气雾栽培。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q08",
+    "skill": "locate",
+    "quote": "the world’s largest urban rooftop farm has started to bear fruit",
+    "second": "Strawberries are being grown in disused shipping containers, mushrooms in underground carparks",
+    "reason": "开篇屋顶农场说明地上能种植，后文地下停车场种蘑菇说明地下也可以。题干用 can 概括两种实际地点，选 TRUE。",
+    "trap": "跨段各取一个例子即可，两个地点无须使用完全相同的栽培方式。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q09",
+    "skill": "absence",
+    "quote": "The equipment weighs little, can be installed on almost any flat surface and is cheap to buy",
+    "reason": "原文列出设备轻、容易安装、购买成本低，却没说明设备能否手工制作。制造方式这个信息点缺失，选 NOT GIVEN。",
+    "trap": "安装成品和制作设备是两个动作，看到 installed 要核实题干的 made。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q10",
+    "skill": "logic",
+    "quote": "consuming a tiny fraction of the electricity used by some techniques",
+    "reason": "气雾种植的用电量只占某些其他技术的一小部分。题干说依赖电力更多，正好把用电比较方向说反，判 FALSE。",
+    "trap": "前文的九成降幅指用水量，电力比较要在运行成本附近找。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q11",
+    "skill": "detail",
+    "quote": "while generally higher than those of classic intensive agriculture",
+    "second": "are lower than soil-based organic growers",
+    "reason": "这里有两个价格基准。气雾种植产品比传统集约种植贵，却比土壤有机种植便宜。题干比较的正是后者，判 TRUE。",
+    "trap": "先圈定 organic，遇到 higher 时继续读完让步结构。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q12",
+    "skill": "scope",
+    "quote": "much of the produce is suited to the summer months",
+    "reason": "作者强调许多作物适合夏季种植，表明存在季节限制。题干却说大多数产品在一年中任何时间都能种，时间范围过宽，选 FALSE。",
+    "trap": "at any time 是决定性限定词，别只核对两句都写了许多作物。"
+  },
+  {
+    "id": "C18-T1-R-P1-Q13",
+    "skill": "absence",
+    "quote": "beans tend to take up a lot of space for not much return",
+    "reason": "原文对豆类的评价是占用空间大而回报少，完全没有比较它与其他蔬菜的生长用时。缺少时间依据，选 NOT GIVEN。",
+    "trap": "take up space 与 take longer 表面相近，实际分别谈面积与时间。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q14",
+    "skill": "logic",
+    "quote": "landowners were solely interested in the value of their trees as high-quality timber",
+    "second": "decrease the health of a stand* leaving it more vulnerable to poor weather and disease",
+    "reason": "B 段从林主只重优质木材的价值讲到择优砍伐留下劣木，最终使林分更易受恶劣天气和疾病影响。动机与不良后果都对应。",
+    "trap": "A 段也谈树木价值，却没有追述单一逐利做法给森林造成的后果。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q15",
+    "skill": "locate",
+    "quote": "depends on several factors including its species, size, form, condition, quality, function, and accessibility",
+    "reason": "题干的 aspects 和 worth 分别对应因素清单和树的价值。A 段起句列出树种、大小、形态、用途等条件，后面再举例说明。",
+    "trap": "题干要一般评估因素，别因某一段出现高价木材就认定是答案。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "made into liquid fuels like ethanol and gasoline for lorries and cars",
+    "reason": "C 段说木材可以制成乙醇、汽油等燃料，供卡车和汽车使用。题干把这两种交通工具概括为 vehicles，故选 C。",
+    "trap": "学校供暖和发电也是能源用途，继续读到交通工具才算定位完整。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q17",
+    "skill": "locate",
+    "quote": "Asian longhorned beetle, emerald ash borer, and gypsy moth",
+    "reason": "E 段在概述森林虫害后，列出天牛、蛀虫、蛾类等具体例子。题干用复数 examples 要找一串攻击树木的昆虫名称。",
+    "trap": "G 段列举啄木鸟等捕食昆虫的动物，辨清谁伤树、谁控制虫害。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q18",
+    "skill": "paraphrase",
+    "quote": "Some people even call these ‘junk trees’",
+    "reason": "these 回指前文提到的低利用价值树木。B 段借 call 和引号给出另一种俗称，正对上 alternative name。",
+    "trap": "同段 high-grading 是砍伐做法的名称，不能当作树木别名。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "a high amount of low-use wood is a Salvage Cut",
+    "second": "These types of cut reduce the number of sick trees",
+    "reason": "题干中的 diseased 对应 sick。E 段说这种砍伐减少病树、留下幸存的健康树，回看段首的 Salvage Cut，选 B。",
+    "trap": "A 处理一般低质植物及入侵植物，专门强调病树的是 B。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q20",
+    "skill": "detail",
+    "quote": "there are two harvests and the money that comes in is spread out over a decade or more",
+    "reason": "F 段的 Shelterwood Cut 可以形成两次收获，使收入分布在十年或更长时间里。题干把这一时间跨度概括成多年，选 C。",
+    "trap": "two 对应收获次数，题干中的 years 对应后面的时间跨度。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q21",
+    "skill": "paraphrase",
+    "quote": "It leaves a young forest where all trees are at a similar point in their growth",
+    "reason": "F 段说 Shelterwood Cut 能保留一片幼林，树木处于相近生长阶段。题干以年龄相近转述这一特征，仍选 C。",
+    "trap": "下一句双层林是另一种用途，不能因此排除同一方法已有的作用。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q22",
+    "skill": "paraphrase",
+    "quote": "dense and dead wood removal for fire prevention",
+    "reason": "题干把原文 for ... prevention 拆成 to avoid the possibility of，语义是清走部分枯木来预防某种风险。取 fire 填空。",
+    "trap": "不用再带 prevention，题干已用 avoid 表达预防含义。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q23",
+    "skill": "logic",
+    "quote": "The tops of trees that have been cut down should be left on the site",
+    "second": "their nutrients cycle back into the soil",
+    "reason": "保留被砍树木的树梢，可以让其中的养分循环回到土壤。题目询问来自树梢、能改善土壤的物质，原文复数是 nutrients。",
+    "trap": "tops 是养分的来源，已在 from 后出现，不需重复。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q24",
+    "skill": "form",
+    "quote": "trees with many cavities are extremely important habitats",
+    "reason": "原文写有很多树洞的树构成重要栖息地。题干把 with many 改成所有格 their，空格接复数谓语 provide，填 cavities。",
+    "trap": "woodpeckers 等是栖息者，题干问能容纳它们的结构。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q25",
+    "skill": "locate",
+    "quote": "many species like hawthorn provide food for wildlife",
+    "reason": "小树也可能为野生动物提供食物，题干的 such as 对应 like。两个举例信号后所需的树种名是 hawthorn。",
+    "trap": "看清 food 的提供者是植物，前句里的小型哺乳动物不符合位置。"
+  },
+  {
+    "id": "C18-T1-R-P2-Q26",
+    "skill": "form",
+    "quote": "rare species of trees in a forest should also stay behind",
+    "reason": "句意是稀有树种也应保留，增加森林多样性。题干把原文名词前的形容词放到 that are 后作表语，填 rare。",
+    "trap": "small 是前一条的特征，最后一句谈保持多样性时已换了对象。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q27",
+    "skill": "paraphrase",
+    "quote": "companies, governments and other players in space are collaborating in new ways to avoid a shared threat",
+    "reason": "C 段把企业、政府和其他参与者列为合作方，collaborating 对应 cooperation，避免共同威胁对应降低风险，两个条件同时出现。",
+    "trap": "B 段提多组研究者各自开展工作，C 段才明确说明彼此协作。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q28",
+    "skill": "locate",
+    "quote": "I want to make space a place that is safe to operate",
+    "reason": "F 段末尾 Jah 自称太空环保人士，并用 I want 亲自说明目标，希望太空安全可用、造福后代。题目要个人目的，选 F。",
+    "trap": "先找第一人称愿望表达，别把其他段落的团队研究方向当个人宣言。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q29",
+    "skill": "detail",
+    "quote": "a US commercial Iridium satellite smashed into an inactive Russian communications satellite called Cosmos-2251",
+    "reason": "A 段交代两颗卫星的身份和相撞经过，后文还说明产生数千碎片的后果。过去时 smashed into 表明是已经发生的重大碰撞。",
+    "trap": "B 段使用 could 设想未来连锁事故，与题干 occurred 的时间要求不同。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q30",
+    "skill": "logic",
+    "quote": "Air-traffic controllers know the location of the planes down to one metre in accuracy",
+    "second": "The same can’t be said for space debris",
+    "reason": "E 段用航空管制能把飞机精确定位到一米，对比太空碎片难以持续追踪。The same can’t be said 明示两套系统的效率差异。",
+    "trap": "机场的例子是参照物，继续读到对空间追踪的回扣才完整。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "Others are developing taxonomies of space debris",
+    "second": "measuring properties such as the shape and size of an object",
+    "reason": "B 段先说收集位置数据，随后用 Others 切换到建立分类体系。taxonomies 就是分类法，形状、尺寸是分类依据。",
+    "trap": "F 段的 catalogue 侧重轨道记录，建立目录与按属性分类任务不同。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q32",
+    "skill": "form",
+    "quote": "the Inter-Agency Space Debris Coordination Committee have developed guidelines on space sustainability",
+    "reason": "按委员会全名定位，guidelines 对应 advice。摘要把 space sustainability 的前置修饰改为 the ... of space，保留中心名词 sustainability。",
+    "trap": "检查答案的 ability 词尾，不能把名词写成形容词 sustainable。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "pressurised materials or leftover fuel that might lead to explosions",
+    "reason": "原文并列加压材料和剩余燃料，摘要调换二者次序，并以 unused 替代 leftover。空格需形容词所修饰的名词 fuel。",
+    "trap": "看清 or 两侧，题干已经提供 pressurised material。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q34",
+    "skill": "logic",
+    "quote": "leftover fuel that might lead to explosions",
+    "reason": "题干将 might lead to 换成 could cause，两者都把后面的事物标为潜在后果。原文这个位置的复数名词是 explosions。",
+    "trap": "上一空问原因中的一种物质，这一空问其可能引发的事件。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q35",
+    "skill": "form",
+    "quote": "What happens to those that fail or go bankrupt?",
+    "second": "They are probably not going to spend money to remove their satellites from space",
+    "reason": "Krag 先问企业倒闭会怎样，再说它们大概不会花钱移走卫星。题干 become 后接形容词，正对应原文 go bankrupt 的后一个词。",
+    "trap": "fail 在原句作动词，不能直接接到 become 后面。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "If you knew precisely where everything was, you would almost never have a problem",
+    "reason": "Sorge 设想若知道每件物体的准确位置，几乎就不会出问题。precisely where 对应 exact location，条件与安全收益都吻合，选 C。",
+    "trap": "Jah 也谈位置数据，但重点是来源冲突，此题要的是精确定位的好处。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q37",
+    "skill": "scope",
+    "quote": "that is free and useful for generations to come",
+    "reason": "Jah 希望太空保持开放并能供后代使用。free 与 generations to come 分别对应人人可用和未来继续可用，选 D。",
+    "trap": "这里的 free 放在共享资源语境中，核心是开放性。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q38",
+    "skill": "detail",
+    "quote": "only about half of all missions have abided by this 25-year goal, says Holger Krag",
+    "reason": "Krag 指出仅约半数任务遵守二十五年目标。题干从另一半执行不足的角度概括为建议被广泛忽视，选 B。",
+    "trap": "widely ignored 仍允许有部分遵守者，别要求违背比例达到全部。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q39",
+    "skill": "locate",
+    "quote": "the US and Russian sources contain two completely different orbits for the same object",
+    "reason": "Jah 演示同一编号在美俄资料中出现两条完全不同的轨道，直接体现位置资料互相冲突，选 D。",
+    "trap": "关键是同一物体对应两条记录，不能误读成数据库收录两颗卫星。"
+  },
+  {
+    "id": "C18-T1-R-P3-Q40",
+    "skill": "paraphrase",
+    "quote": "If we go on like this, we will reach a point of no return",
+    "reason": "Frueh 所说 point of no return 指过了某个节点便无法挽回。题干用不能消除已造成的损害改写这一风险，选 A。",
+    "trap": "If 引出的警告是继续下去的危险，不能解读为现在已经不可逆。"
+  }
+]

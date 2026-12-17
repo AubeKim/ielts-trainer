@@ -1,0 +1,151 @@
+{
+  "title": "A path that moves with the season",
+  "format": "Academic Reading",
+  "intro": "The following fictional case concerns a dispute over public access to an area of wet grassland.",
+  "paragraphs": [
+    "On a wall in the visitor centre at Lower Fen hangs a map with two alternative walks marked in different colours. The shorter one crosses a meadow where small birds build nests close to the ground. The longer one follows the old boundary of a farm and adds nearly a kilometre to the journey.",
+    "For many years the meadow path closed on a fixed date in March and reopened in July. Local walkers knew exactly when they could use it, and the dates were printed in guidebooks. Then wardens began finding occupied nests beside the path several weeks after the scheduled reopening.",
+    "A proposal to close the route until August attracted objections from a walking group. Its members pointed out that in some years the birds had already left by the middle of June. A longer closure would deny people access for weeks when the route could safely be used.",
+    "The reserve adopted a different approach. Wardens visited a series of observation points twice a week, recording the presence of birds carrying food to their young. Only after two consecutive visits without evidence of this activity could the meadow path reopen. A sign at the entrance indicated which route was available that day.",
+    "The first summer revealed a problem some distance from the meadow. Visitors arriving by bus could read the sign only after walking down a lane to the entrance. Those with limited time occasionally had to turn straight round to catch the last service home. The following spring the reserve arranged for a copy of the sign to be displayed at the bus stop.",
+    "An unexpected benefit of the new system has been the interest walkers take in the wardens’ notes. Several people who previously visited only in summer now come in spring to follow the changing pattern of activity from a hide beside the visitor centre."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a difficulty caused by the location of information?",
+      "answers": [
+        "E"
+      ],
+      "proof": 4,
+      "why": "游客走到入口才看得到告示，若时间不足就得折返赶车。问题出在信息出现得太晚。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph explains an objection to a proposed extension of a restriction?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "一些年份鸟到六月中旬就已离开，步行团体因此反对一律将封闭期延长到八月。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph reports an unforeseen change in the time of year when some people visit?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "unexpected benefit 与 unforeseen 呼应。有些人过去只在夏天来，现在春天也会来观察。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The longer walk runs along what was once the boundary of a ____.",
+      "answers": [
+        "farm"
+      ],
+      "proof": 0,
+      "why": "注意 old boundary 指过去的边界，较长路线沿着原来的农场边界延伸。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Wardens looked for birds transporting ____ to their young.",
+      "answers": [
+        "food"
+      ],
+      "proof": 3,
+      "why": "transporting 对应 carrying，护林员关注的是鸟是否仍在给幼鸟送食物。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "One visit without evidence of feeding was enough for the wardens to reopen the path.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 3,
+      "why": "Only after two consecutive visits 要求连续两次都未观察到喂食迹象，一次不够。"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The lesson in the crooked bowl",
+  "format": "Academic Reading",
+  "intro": "An imaginary ceramics school reconsiders what its students learn from watching a skilled practitioner.",
+  "paragraphs": [
+    "On the first morning of a pottery course, the tutor makes a bowl in front of twelve beginners. The wet clay rises smoothly between her hands, the sides spread out and a fine rim takes shape. She repeats the performance at half speed. By the time the students sit down at their own wheels, everyone has a clear impression of what success looks like.",
+    "An hour later, a common problem has emerged. The bowls lean slightly to one side. A student asks the tutor how she keeps hers upright. She starts another demonstration, then stops. Years of practice have made the tiny adjustments in pressure so automatic that she finds it difficult to say when she makes them.",
+    "For the next class, the tutor brings a collection of unfinished bowls, each deliberately distorted in a different way. Pairs of students choose one and try to reproduce its particular fault. Between attempts they discuss what they have done with their hands. The exercise produces a great deal of laughter and a surprisingly precise vocabulary for describing the movement of clay.",
+    "To assess the value of the exercise, the school asks a visiting potter to inspect the work of both classes. He receives a set of finished bowls bearing code numbers, with no indication of which teaching method was used. He finds little difference in the symmetry of the two sets.",
+    "The school also has recordings of the students’ final practice sessions. A different picture emerges when these are examined. Students in the second class frequently notice a developing fault and correct it before the tutor reaches them. Members of the first class tend to wait for assistance.",
+    "The film becomes a useful resource for the tutors themselves. At their next meeting they select several brief sequences showing a beginner rescuing a bowl. Slowing these down makes it possible to describe some of the adjustments that an experienced potter performs almost unconsciously."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes how examples of learners’ work helped instructors understand their own expertise?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "教师把学生纠正歪碗的画面放慢，借此描述自己过去难以察觉的动作。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a precaution intended to prevent an assessor from knowing how students were taught?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "成品只标编号，不注明教学方式，避免评估者预先知道哪组采用了新方法。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph explains why an expert had difficulty answering a learner’s question?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "细小的压力调整已成为自动动作，老师很难说清自己何时做出调整。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Students began using their own wheels immediately after seeing the bowl made once.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 0,
+      "why": "老师又以一半速度示范了一次，学生看过两次才开始动手。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Students in the later class were asked to produce a specific kind of mistake on purpose.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 2,
+      "why": "reproduce its particular fault 指照着样品重现某种缺陷，出错本身就是这次练习的任务。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Students who corrected faults independently finished their practice sessions earlier.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 4,
+      "why": "录像显示他们能在老师过来之前纠错，却没有比较两组结束练习的时间。"
+    }
+  ]
+}

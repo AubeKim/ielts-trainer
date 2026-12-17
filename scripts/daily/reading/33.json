@@ -1,0 +1,108 @@
+{
+  "title": "A pause before the screen lights up",
+  "format": "Academic Reading",
+  "intro": "In a hypothetical study of attention, a research team tries to establish the order of events during an interruption.",
+  "paragraphs": [
+    "A student working on a difficult essay puts down her pen, glances at a phone and spends the next five minutes exchanging messages. Watching a film of the incident, most people would have little difficulty identifying the device that occupied her attention during those five minutes. Identifying the event that first interrupted her work is a more demanding task.",
+    "A university research team invited volunteers to compose short essays on a computer while keeping their own phones within reach. A programme recorded the timing of each keystroke, though the letters typed were deliberately excluded from the record. A separate device registered when the screen of each phone became active.",
+    "In the majority of cases a substantial pause in typing preceded the activation of the phone. The researchers initially wondered whether a notification, audible to the writer but absent from the electronic record, had prompted the pause. Repeating the exercise with all incoming alerts disabled produced much the same sequence of events.",
+    "An examination of the essays suggested another possibility. With the writers’ permission, the researchers matched the longest pauses to positions in the finished texts. Many occurred immediately after a paragraph presenting evidence against the writer’s position. Moving from an objection to a convincing reply appeared to be a particularly difficult transition.",
+    "In a final session, volunteers were given a sheet of possible openings for paragraphs responding to objections. They consulted their phones less frequently, despite having exactly the same access to them. However, the sheet also reduced the total time needed to finish an essay, so there were fewer minutes in which a phone could have been consulted.",
+    "The researchers therefore calculated the number of consultations per hour of writing. A difference between the sessions remained, although it was considerably smaller. They concluded that the nature of the writing task deserved a place in any account of why a student turned to a phone at a particular moment."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The keystroke log allowed the researchers to reconstruct the precise words typed by each volunteer.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 1,
+      "why": "日志记录的是敲击时间，字母本身被明确排除，所以无法仅凭日志还原具体文字。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The sequence observed in most cases persisted when incoming alerts were switched off.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 2,
+      "why": "关闭提醒后仍是先停笔、后亮屏。题干说的是先后顺序，并不要求两轮停顿时长相同。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Writers who had chosen their own essay topic found it easier to respond to objections.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "研究者定位了常见停顿位置，没有说明题目如何分配，更没有比较自选题和指定题。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "The support sheet suggested ____ for paragraphs dealing with opposing arguments.",
+      "answers": [
+        "possible openings",
+        "openings"
+      ],
+      "proof": 4,
+      "why": "responding to objections 对应 dealing with opposing arguments，纸上提供的是段落开头的写法 openings。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why might a simple count of phone consultations exaggerate the effect of the support sheet?",
+      "answers": [
+        "C"
+      ],
+      "proof": 4,
+      "why": "有提示时文章写得更快，总暴露时间缩短。若只比查看次数，就会把时间差异也算进去。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Some students were unable to see their phones during the final session."
+        },
+        {
+          "key": "B",
+          "text": "The researchers had changed their definition of a consultation."
+        },
+        {
+          "key": "C",
+          "text": "A shorter writing session created fewer opportunities to use the phone."
+        },
+        {
+          "key": "D",
+          "text": "The sheet encouraged students to exchange messages before writing."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What was the effect of adjusting the figures for time spent writing?",
+      "answers": [
+        "B"
+      ],
+      "proof": 5,
+      "why": "按每小时查看次数重新计算后，差异仍在但明显变小。注意 remained 与 smaller 两个限定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It reversed the direction of the original difference."
+        },
+        {
+          "key": "B",
+          "text": "It reduced the size of the difference without eliminating it."
+        },
+        {
+          "key": "C",
+          "text": "It revealed that the volunteers had written longer essays."
+        },
+        {
+          "key": "D",
+          "text": "It showed that both sessions produced an identical rate."
+        }
+      ]
+    }
+  ]
+}

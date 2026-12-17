@@ -1,0 +1,63 @@
+N|Part two.|0.6
+N|You will hear Ruth, the manager of a transport museum, briefing some volunteers about an open weekend.
+N|First, you have some time to look at questions eleven to fourteen.|30
+N|Now listen and answer questions eleven to fourteen.|1.5
+R|Morning, everyone, and thanks for giving up a Saturday to come and help us.
+R|Some of you have travelled quite a distance, I know.
+R|I'm Ruth, and it's my job to make sure that everyone who walks through that gate goes home with a story to tell.
+R|Let me start with a question that came up a lot at yesterday's press event.
+R|Why have a celebration this particular weekend?
+R|Well, people see the date carved into the stone above the entrance and assume it's the anniversary of the building going up.
+R|In fact, the depot stood empty for nearly a year before any trams arrived.
+R|And we've still got a few years to go before we can celebrate a quarter of a century as a museum.
+R|But sixty years ago tomorrow, an enormous crowd turned out to wave the very last tram off on its way round the city.
+R|One of our visitors tomorrow was actually among the passengers on that final journey.
+R|She's ninety now, and she'll be here to share her memories.|0.55
+R|Next, a word about getting here.
+R|We're expecting more people than usual to arrive by train.
+R|We did talk to the railway company about reduced fares, but we couldn't get an agreement in time.
+R|Fortunately, we've been able to arrange a bus to meet every train that gets in before three.
+R|All people have to do is show the driver their museum booking, on paper or on a phone, and there's nothing to pay for the ride.
+R|Anyone coming by car should use the car park across the bridge.
+R|It's a flat rate for the day, even for blue ticket holders.|0.5
+R|Those of you who've been with us before will notice that the talks are being run a bit differently.
+R|We're still using the same hall, with the same number of seats.
+R|And we haven't had any problems with people queuing since we brought in advance booking.
+R|What came through very clearly on last year's feedback forms was that people left with things they were still dying to ask.
+R|So, by limiting each session to twenty, we hope everyone will get the opportunity to put a question to the speaker.|0.5
+R|Of course, you may find yourselves being asked all sorts of things too.
+R|If somebody wants a detail you don't know, please resist the temptation to guess.
+R|The staff in the office will be busy dealing with ticket enquiries, so there's not much point sending people in there.
+R|Instead, jot down what the person wants to know on one of the cards in your pack.
+R|There's a space at the bottom for an email address.
+R|I'll collect the cards at the end of the day and pass them to our research team.
+R|Keep your radios free for urgent messages.|1.15
+N|Before you hear the rest of the talk, you have some time to look at questions fifteen to twenty.|30
+N|Now listen and answer questions fifteen to twenty.|1.5
+R|Right, let's go through the plan of the depot.
+R|The river runs along the northern edge of the site.
+R|We're just outside the main gate at the bottom of the plan, looking in towards that big iron circle in the middle of the yard.
+R|That's the turntable they used to swing the trams round on.
+R|As you come in through the gate, you'll see the office on your left.
+R|The room on the other side of the entrance, immediately on your right, is where we've set up the registration desk.
+R|You'll need to sign in there at the beginning of each shift.|0.5
+R|To collect your uniform, carry on into the yard until you're level with the turntable.
+R|There are two doorways facing each other across it.
+R|You want the one on your left, in the middle of the west side of the yard.
+R|We'll have the usual range of sizes available.|0.5
+R|Lost property has moved since last year.
+R|If you come out of the uniform room and turn left, it's round the corner, in the first of the three rooms that back onto the river.
+R|Please take anything you find there, however small it is.|0.5
+R|Now, a few visitors have already been asking where they can catch the films.
+R|We'd planned to use a room overlooking the water, but the windows let in far too much light.
+R|The screenings will take place directly opposite the uniform room, across the turntable.
+R|You can't miss the posters outside.|0.5
+R|And if you're asked about the model railway, go back to the main gate and picture yourself coming in again.
+R|It's on the same side as registration, but in the room beyond it, right in the corner.
+R|Do take a look if you get a chance, the station alone took someone three years to build.|0.45
+R|Finally, for your breaks, we've reserved the middle room along the river.
+R|It looks straight across the turntable towards the main gate.
+R|There's tea and coffee in there, and it's the one place that's strictly for staff.
+R|So, if everyone's happy, let's go in and get started.|1.25
+N|That is the end of part two.
+N|You have half a minute to check your answers.|30

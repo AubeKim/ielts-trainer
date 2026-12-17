@@ -1,0 +1,219 @@
+{
+  "title": "Caring for the dunes",
+  "format": "Part 2 · Talk",
+  "intro": "A reserve officer explains to new volunteers how visitors are being involved in the protection of a stretch of coastline.",
+  "segments": [
+    {
+      "voice": "T",
+      "text": "From where we're standing, you can see a series of low fences running across the sand."
+    },
+    {
+      "voice": "T",
+      "text": "Some visitors assume these mark the edge of an area where people aren't allowed to walk."
+    },
+    {
+      "voice": "T",
+      "text": "Their real purpose is to slow the wind and catch loose sand so the dunes can gradually build up again."
+    },
+    {
+      "voice": "T",
+      "text": "We put the first fences in place three years ago, with the help of a local sailing club."
+    },
+    {
+      "voice": "T",
+      "text": "The design came from a group of students who tested several shapes using a large fan and a tray of sand."
+    },
+    {
+      "voice": "T",
+      "text": "We now have three activities that visitors can join, each led by one of you."
+    },
+    {
+      "voice": "T",
+      "text": "On the morning walk, we give everyone a copy of an old postcard showing the beach in the nineteen sixties."
+    },
+    {
+      "voice": "T",
+      "text": "Their task is to find where the photographer stood and describe how the outline of the coast has altered."
+    },
+    {
+      "voice": "T",
+      "text": "At the afternoon workshop, families make small signs asking visitors to keep to the wooden paths."
+    },
+    {
+      "voice": "T",
+      "text": "The challenge is to get the message across with pictures alone, so that people can understand it in any language."
+    },
+    {
+      "voice": "T",
+      "text": "For the evening survey, groups sit near a path and count how many people take a shortcut across the dunes."
+    },
+    {
+      "voice": "T",
+      "text": "Please remind them to record every crossing, even if the same person comes back a few minutes later."
+    },
+    {
+      "voice": "T",
+      "text": "That information will help us decide where another length of wooden path would be most useful."
+    },
+    {
+      "voice": "T",
+      "text": "When your group finishes, please put the completed survey sheets in the drawer under the map in the visitor centre."
+    },
+    {
+      "voice": "T",
+      "text": "We lost a few last year when they were left on the counter beside the open window."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why were the low fences installed?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "游客容易把围栏理解为禁入边界。实际用途是减缓风速、拦住散沙，让沙丘重新堆积。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to indicate a restricted area"
+        },
+        {
+          "key": "B",
+          "text": "to separate walkers from sailors"
+        },
+        {
+          "key": "C",
+          "text": "to encourage sand to accumulate"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What did the students contribute to the project?",
+      "answers": [
+        "A"
+      ],
+      "proof": 4,
+      "why": "帆船俱乐部帮助安装围栏，学生则用风扇和沙盘测试不同形状，提供设计。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a design based on experiments"
+        },
+        {
+          "key": "B",
+          "text": "labour for the installation"
+        },
+        {
+          "key": "C",
+          "text": "funding for the equipment"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What do participants do on the morning walk?",
+      "answers": [
+        "D"
+      ],
+      "proof": 7,
+      "why": "先根据旧明信片找出拍摄位置，再对比海岸轮廓今昔的变化。",
+      "options": [
+        {
+          "key": "A",
+          "text": "communicate without words"
+        },
+        {
+          "key": "B",
+          "text": "identify different types of plants"
+        },
+        {
+          "key": "C",
+          "text": "observe people's behaviour"
+        },
+        {
+          "key": "D",
+          "text": "compare the present landscape with the past"
+        },
+        {
+          "key": "E",
+          "text": "repair an existing structure"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What do participants do at the afternoon workshop?",
+      "answers": [
+        "A"
+      ],
+      "proof": 9,
+      "why": "用纯图画制作提示牌，让说各种语言的游客都能读懂。",
+      "options": [
+        {
+          "key": "A",
+          "text": "communicate without words"
+        },
+        {
+          "key": "B",
+          "text": "identify different types of plants"
+        },
+        {
+          "key": "C",
+          "text": "observe people's behaviour"
+        },
+        {
+          "key": "D",
+          "text": "compare the present landscape with the past"
+        },
+        {
+          "key": "E",
+          "text": "repair an existing structure"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What do participants do during the evening survey?",
+      "answers": [
+        "C"
+      ],
+      "proof": 10,
+      "why": "晚间坐在步道旁，记录游客抄近路穿过沙丘的行为。",
+      "options": [
+        {
+          "key": "A",
+          "text": "communicate without words"
+        },
+        {
+          "key": "B",
+          "text": "identify different types of plants"
+        },
+        {
+          "key": "C",
+          "text": "observe people's behaviour"
+        },
+        {
+          "key": "D",
+          "text": "compare the present landscape with the past"
+        },
+        {
+          "key": "E",
+          "text": "repair an existing structure"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Completed survey forms should be placed in the ____ below the map.",
+      "answers": [
+        "drawer"
+      ],
+      "proof": 13,
+      "why": "收好的表格应放在地图下方的抽屉里，去年放在窗边柜台上曾丢失过。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "title": "Names that travel with the tide",
+  "format": "Academic Reading",
+  "intro": "This fictional account describes the making of a bilingual map of an island harbour.",
+  "paragraphs": [
+    "On the first draft of a new harbour map, an almost continuous band of grey represented the rocks exposed at low tide. The mapmakers had left this area largely empty of words. Their source was a chart intended for the crews of large vessels, whose chief concern was to keep well away from the rocks.",
+    "Island residents collecting material for a local language archive saw a different landscape. They supplied twenty-seven names for features within the grey band. Some referred to individual rocks, others to narrow channels through which people once carried baskets of shellfish. A few appeared to refer to exactly the same place.",
+    "The apparent duplicates caused considerable difficulty. The mapmakers proposed retaining whichever name occurred most often in recorded interviews. An elderly resident asked them to postpone the decision until she could take them out in a boat. She chose a morning when the tide was falling rapidly.",
+    "As the water withdrew, a single dark shape separated into two ridges divided by a strip of pale sand. The resident used one name for the entire formation while the ridges were still connected by water. Once the sand was visible, each ridge acquired a name of its own. The three expressions had been collected in separate interviews with people who pictured the harbour at different stages of the tide.",
+    "The printed map now includes a pair of small illustrations showing the formation at two water levels. Beside each local name is a brief description in the national language. The editors abandoned an early ambition to find a single equivalent word for every name, since several of the distinctions required a complete sentence to explain.",
+    "An online version allows residents to submit recordings of the names as they would occur in a longer account of a journey. The archive staff hope that future users will hear how the names fit into everyday speech, including the little words that indicate movement towards or away from a place."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a change of policy concerning the length of translations?",
+      "answers": [
+        "E"
+      ],
+      "proof": 4,
+      "why": "编辑放弃逐个寻找单词对应的目标，因为有些区别必须用完整句子解释。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph explains why an earlier document contained few details about a particular area?",
+      "answers": [
+        "A"
+      ],
+      "proof": 0,
+      "why": "原航图供大型船只的船员使用，他们关心的是避开岩石，因此不需要灰色区域内部的详细名称。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph refers to collecting examples of names being used in a grammatical context?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "收集完整行程叙述，可以听到地名如何与表示方向的小词共同使用，体现语法环境。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Initially, the mapmakers favoured the name most frequently mentioned in recorded ____.",
+      "answers": [
+        "interviews"
+      ],
+      "proof": 2,
+      "why": "最初打算根据录音访谈中的出现频率选择名称。recorded 后接原文复数 interviews。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The appearance of a strip of ____ marked the point at which the two ridges were named separately.",
+      "answers": [
+        "sand"
+      ],
+      "proof": 3,
+      "why": "当两道岩脊之间的沙带显露后才分别命名。题干限定填一个材料名。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why had some of the names appeared to be unnecessary repetitions?",
+      "answers": [
+        "C"
+      ],
+      "proof": 3,
+      "why": "不同访谈者想象的是不同潮位下的海港，原以为重复的名称实际对应不同状态。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The interviewers had copied the same responses into several files."
+        },
+        {
+          "key": "B",
+          "text": "Several residents had recently changed the names they used."
+        },
+        {
+          "key": "C",
+          "text": "The speakers had different water levels in mind when describing the site."
+        },
+        {
+          "key": "D",
+          "text": "The names had identical meanings in the national language."
+        }
+      ]
+    }
+  ]
+}

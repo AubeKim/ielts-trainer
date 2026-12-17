@@ -1,0 +1,308 @@
+[
+  {
+    "id": "C18-T2-L-S1-Q01",
+    "skill": "scope",
+    "quote": "all employees get training - even temporary staff",
+    "reason": "说到员工福利，讲者特别说明连临时员工也能接受培训。all employees 和 even temporary staff 共同对应题面的 all staff。",
+    "trap": "工作经验和推荐信是求职者可提供的材料。此栏要写公司提供的东西。"
+  },
+  {
+    "id": "C18-T2-L-S1-Q02",
+    "skill": "scope",
+    "quote": "you can get a discount at any of their restaurants",
+    "reason": "公司旗下任意餐厅都可享受折扣，追问周末时得到否定回答，因此笔记把优惠时段写为工作日。空格填优惠本身。",
+    "trap": "免费制服是求职者先提出的猜想，前面并没有获得确认。",
+    "second": "No, but you'll be working then anyway."
+  },
+  {
+    "id": "C18-T2-L-S1-Q03",
+    "skill": "scope",
+    "quote": "finish work after midnight, the company will pay for you to get a taxi home",
+    "reason": "午夜以后下班，公司会支付坐出租车回家的费用。题面把支付车费简写为提供相应交通工具，填 taxi。",
+    "trap": "巴士说明门店平日交通方便，自行车是求职者自己的选择。都不是公司福利。"
+  },
+  {
+    "id": "C18-T2-L-S1-Q04",
+    "skill": "pairs",
+    "quote": "we gave a really high level of service",
+    "reason": "男方介绍上份工作要求高水平服务，女方说这在新公司同等重要。that 回指前面的标准，level 与 standard 对应。",
+    "trap": "后面提到注重细节是补充要求。先在上一轮找出与 high 搭配的短语。",
+    "second": "that will be equally important at Milo's"
+  },
+  {
+    "id": "C18-T2-L-S1-Q05",
+    "skill": "paraphrase",
+    "quote": "you'll need to have a certificate in English",
+    "reason": "公司需要良好的沟通技能，具体要求是持有英语证书。题面把 certificate 换成 qualification，in 后科目不变。",
+    "trap": "communication skills 是要求证书的背景，限一词时取证书对应语言。"
+  },
+  {
+    "id": "C18-T2-L-S1-Q06",
+    "skill": "detail",
+    "quote": "The first one is in Wivenhoe Street.",
+    "reason": "早餐主管岗位地址由工作人员完整报出，又按八个字母复述。按 WIVEN 和 HOE 两段核对，题面已有 Street。",
+    "trap": "Cork Street 由 just off 引出，只是附近的街道，不是该分店地址。",
+    "second": "Wivenhoe. W-I-V-E-N-H-O-E. It's quite central"
+  },
+  {
+    "id": "C18-T2-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "checking all the procedures for cleaning the equipment are being followed",
+    "reason": "主管要核查设备清洁流程得到执行。笔记直接说确保某物干净，因此提取 cleaning 的宾语 equipment。",
+    "trap": "原文 procedures 是需要遵守的流程。空后 is 也提示填写不可数名词。"
+  },
+  {
+    "id": "C18-T2-L-S1-Q08",
+    "skill": "distractor",
+    "quote": "In my last job I was getting £9.50 per hour.",
+    "reason": "求职者上一份时薪九英镑五十便士，新岗位入职时为九英镑七十五便士，三个月后再涨。starting 对应 to begin with。",
+    "trap": "将三个金额分别记在旧职、入职和转阶段下方。空格只填 9.75。",
+    "second": "to begin with, you'd be getting £9.75 but that goes up to £11.25 after three months"
+  },
+  {
+    "id": "C18-T2-L-S1-Q09",
+    "skill": "paraphrase",
+    "quote": "making sure there's enough stock each week - and sorting out all the deliveries",
+    "reason": "初级厨师要保证库存充足并安排到货。sorting out 被换成 organising，后面复数 deliveries 是另一项职责。",
+    "trap": "看清 stock 已经印在前半句。delivery 变复数时要将 y 改成 ies。"
+  },
+  {
+    "id": "C18-T2-L-S1-Q10",
+    "skill": "scope",
+    "quote": "There's a lot of evening and weekend work, but they're closed on Mondays.",
+    "reason": "每周一闭店是固定安排，另外每四周可休一个周日。once a month 对应后者，题面 a 提示用单数 Sunday。",
+    "trap": "两个休息日都可能听到，真正区分它们的是每周还是每月一次。",
+    "second": "you do get one Sunday off every four weeks"
+  },
+  {
+    "id": "C18-T2-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "an excellent hospital just 15 kilometres away",
+    "reason": "开发方特别看重优质医院和中学距离都不远。选项 B 以当地配套设施概括医院和学校，体现出到达方便。",
+    "trap": "机场车程虽短，讲者却明确排除它是主要选址标准。不要只看距离数字。",
+    "second": "and a large secondary school even closer than that"
+  },
+  {
+    "id": "C18-T2-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "a lot of demand for housing for employees in the region",
+    "reason": "新工业中心带来员工住房需求，许多人现在不得不长途通勤。选址让这些人居住更方便，符合 E。",
+    "trap": "土地正在用于农业，不说明农业价值低。坡度较陡还被列为缺点。",
+    "second": "many employees are having to commute long distances at present"
+  },
+  {
+    "id": "C18-T2-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "blended in well with the natural features of the landscape",
+    "reason": "多数人赞赏规划能融入自然地貌，同时照顾树木和野生动物。B 的环境影响概括了这两处正面反馈。",
+    "trap": "骑行设施被要求增加，属于改进意见。题干限定的是 positive feedback。",
+    "second": "provision made for protecting trees and wildlife on the site"
+  },
+  {
+    "id": "C18-T2-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "a place where people of all ages can live together happily",
+    "reason": "居民普遍认为这里的设计和设施让不同年龄的人都能愉快相处，C 将这种效果概括为促进邻里关系。",
+    "trap": "价格多样不代表全部低价。开车很快到乡村，也不等于项目本身坐落在乡村。"
+  },
+  {
+    "id": "C18-T2-L-S2-Q15",
+    "skill": "direction",
+    "quote": "the South Entrance at the bottom of the map",
+    "reason": "从图下方南入口沿主路向上，只数左手支路。越过第一条后，在第二条左转路口的转角就能找到 G。",
+    "trap": "不要把对面的右转支路也算进去。school 的位置在主路转角，未深入住宅区。",
+    "second": "at the corner of the second turning to the left"
+  },
+  {
+    "id": "C18-T2-L-S2-Q16",
+    "skill": "direction",
+    "quote": "This will be on the western side of the development",
+    "reason": "伦敦路位于小区西侧，从这条路分出的支路就是西入口道路。紧贴支路下方的位置是 C，符合体育中心描述。",
+    "trap": "F 也在小区偏西，但中间隔着弯道。below 要贴近所说的那条支路。",
+    "second": "just below the road that branches off from London Road"
+  },
+  {
+    "id": "C18-T2-L-S2-Q17",
+    "skill": "direction",
+    "quote": "the lake towards the top of the map?",
+    "reason": "this 回指上方的湖。先在湖下方找位置，再看成排住宅的右端，两个条件重合处是 D。",
+    "trap": "先找参照物再看 below。A 也能看湖，却在湖上方的弯道。",
+    "second": "The clinic will be just below this, to the right of a street of houses."
+  },
+  {
+    "id": "C18-T2-L-S2-Q18",
+    "skill": "direction",
+    "quote": "a row of specially designed houses specifically for residents over 65",
+    "reason": "右上角弧形一排标有老年住宅，this 指整排房屋。adjoining 表示紧挨着，因此选直接接在其下端的 B。",
+    "trap": "E 同样在东北侧，却隔着一段道路。用是否紧邻这一条件排除。",
+    "second": "the community centre will be adjoining this"
+  },
+  {
+    "id": "C18-T2-L-S2-Q19",
+    "skill": "direction",
+    "quote": "a supermarket between the two entrances to the development",
+    "reason": "西入口和南入口之间先找到伦敦路旁三棵大树，超市就在树的正南一带。图中左下方 H 与这两个条件吻合。",
+    "trap": "右上方也画了三棵树。先用 near London Road 选对树群，再向下看。",
+    "second": "the three large trees near London Road, and it'll be just to the south of these"
+  },
+  {
+    "id": "C18-T2-L-S2-Q20",
+    "skill": "direction",
+    "quote": "it curves round to the left at the top",
+    "reason": "沿南入口主路一直向上，顶端左弯处内侧有一块能看见湖的区域，对应游乐场 A。",
+    "trap": "这里由道路转弯处定位，湖景用于复核。不要把游乐场放到湖下方的诊所。",
+    "second": "the playground will be in that curve, with nice views of the lake"
+  },
+  {
+    "id": "C18-T2-L-S3-Q21",
+    "skill": "gist",
+    "quote": "what I found more significant was how it impacted directly and indirectly on political events",
+    "reason": "Michelle 强调喷发对政治、社会和经济的深远影响，Adam 同意把它作为展示重点。C 是对多方面社会后果的归纳。",
+    "trap": "规模巨大不等于现代最严重。有人开始试图理解科学，也未必意味着正式学科由此建立。",
+    "second": "as well as having massive social and economic consequences"
+  },
+  {
+    "id": "C18-T2-L-S3-Q22",
+    "skill": "scope",
+    "quote": "I was surprised there were so many weather stations established by that time",
+    "reason": "Adam 用 surprised 直言自己没想到当时竟已有这么多气象站。选项 A 用提供观测记录的地点来指代气象站。",
+    "trap": "不同术语并未造成记载矛盾。有人甚至逐小时记录天气，也不符合缺少数据。"
+  },
+  {
+    "id": "C18-T2-L-S3-Q23",
+    "skill": "paraphrase",
+    "quote": "Reports from the period blamed the haze for an increase in headaches, respiratory issues and asthma attacks.",
+    "reason": "当时的报告把头痛和呼吸问题等增多归因于火山雾霾。B 用健康问题统一概括这些例子。",
+    "trap": "太阳看起来变红，说明仍然看得见。不能把 covered the sun 扩大成连续数周完全遮住。"
+  },
+  {
+    "id": "C18-T2-L-S3-Q24",
+    "skill": "distractor",
+    "quote": "It was Benjamin Franklin who realised that before anyone else.",
+    "reason": "Michelle 说富兰克林最先发现原因，Adam 用 beat him to it 指出一位法国博物学家抢先一步。纠正的是 B 中谁最先发现这一说法。",
+    "trap": "题目要求选被纠正的原说法，即 B。没有说富兰克林对原因本身判断错误。",
+    "second": "But a French naturalist beat him to it"
+  },
+  {
+    "id": "C18-T2-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "strange weather events were being reported as far away as North America and North Africa",
+    "reason": "连北美、北非这么远的地方也出现异常天气，Michelle 同样表示难以置信。as far away as 引出地理距离，对应 A 的影响范围。",
+    "trap": "火山灰飘移很快被列为可以预料的事。传播速度与影响距离分开判断。",
+    "second": "I found all that hard to believe too."
+  },
+  {
+    "id": "C18-T2-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "but not that the effects would go on for so long",
+    "reason": "Adam 没想到后果会延续这么久，两年以后仍有异常天气。go on for so long 对应 B 的持久影响。",
+    "trap": "听到 You'd expect 先标出可预料的人员死亡和迅速飘移，真正意外的是 but not 之后的内容。",
+    "second": "Or that two years after the eruption"
+  },
+  {
+    "id": "C18-T2-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "the effect on livestock as they grazed in the fields",
+    "reason": "谈冰岛时，讲者特别说明牲畜吃了受污染的草木后中毒。D 用动物患病概括牲畜受到的影响。",
+    "trap": "农业遭重创不等于讲者说后果可预见。要区分损害程度与可预测性。",
+    "second": "They were poisoned because they ate vegetation that had been contaminated"
+  },
+  {
+    "id": "C18-T2-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "In Egypt, the bizarre weather patterns led to a severe drought",
+    "reason": "埃及因旱灾歉收继而出现饥荒。more people dying than any other country 是跨国比较，对应 A 的死亡人数最多。",
+    "trap": "比较对象是死亡人数。作物失收并不能推出当地食品涨价幅度全球最高。",
+    "second": "the famine there led to more people dying than any other country"
+  },
+  {
+    "id": "C18-T2-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "in the UK the mortality rate went up a lot",
+    "reason": "英国死亡率明显上升，且其中二十五岁以下人群所占比例异常高。C 抓住了死亡增加和年轻人两个特点。",
+    "trap": "about double 是相对英国平常水平的比较。与其他国家相比的最高死亡人数属于前一题。",
+    "second": "an unusually high percentage of people under the age of 25"
+  },
+  {
+    "id": "C18-T2-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "they were snowbound until March in Virginia",
+    "reason": "弗吉尼亚被大雪困到三月，密西西比河甚至出现罕见浮冰。这两个美国例子共同指向格外严酷的冬季，选 F。",
+    "trap": "天气对美国有影响只是引题。用雪和冰两项具体表现判断季节及程度。",
+    "second": "there was ice floating down the Mississippi"
+  },
+  {
+    "id": "C18-T2-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "nothing is quite as convenient as being able to pop your phone or credit card into your pocket",
+    "reason": "把手机或卡随手放进口袋很方便，但口袋作为时装元素又常被忽视。题干保留转折，空格在 are 后填形容词 convenient。",
+    "trap": "手机和信用卡只是用途示例。nothing is quite as 在这里强调方便程度高。",
+    "second": "they're rather overlooked as a fashion item"
+  },
+  {
+    "id": "C18-T2-L-S4-Q32",
+    "skill": "locate",
+    "quote": "In the 18th century, fashions were quite different",
+    "reason": "男性服装部分先用世纪定位，再说当时西装开始流行。题干用 started to wear 改述 became popular，填复数 suits。",
+    "trap": "后面的短裤、背心和外套是分件说明。先抓住这些变化共同归属的服装类别。",
+    "second": "that was the time when suits became popular"
+  },
+  {
+    "id": "C18-T2-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "pockets were sewn into this cloth by whichever tailor the customer used",
+    "reason": "原句被动语态用 by 引出缝口袋的人，笔记把这个人提前作主动句主语。冠词 A 后填 tailor。",
+    "trap": "customer 是选择裁缝的顾客。找实际执行 sewed 这个动作的人。"
+  },
+  {
+    "id": "C18-T2-L-S4-Q34",
+    "skill": "gist",
+    "quote": "if the wearer was someone with a profession",
+    "reason": "从事需要携带医疗器械等特定职业的人，口袋会做得更大。医生是例子，题干 type of 后要求职业这一类别。",
+    "trap": "不要直接抄 doctor。题目已用 certain type of 提示填上位概念。",
+    "second": "needed to carry medical instruments - a doctor or physician, for example"
+  },
+  {
+    "id": "C18-T2-L-S4-Q35",
+    "skill": "form",
+    "quote": "they weren't nearly as visible or as easy to reach as men's",
+    "reason": "录音用否定的同级比较说明女装口袋远没有男装口袋显眼。题干改用 less ... than，保留原形 visible。",
+    "trap": "若选另一项特征，easy to reach 需要三个词才完整。visible 一词就能独立说明可见度。"
+  },
+  {
+    "id": "C18-T2-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "a pair of pockets made that were tied together with string",
+    "reason": "一对口袋用绳子系在一起。tied together 对应 link them together，with 后面的 string 是连接材料。",
+    "trap": "布和亚麻是制作口袋本体的材料。题干着重问怎样把两个口袋连起来。"
+  },
+  {
+    "id": "C18-T2-L-S4-Q37",
+    "skill": "direction",
+    "quote": "Women tied the pockets around their waist so that they hung beneath their clothes.",
+    "reason": "女装口袋系在腰部，从而悬在衣裙里面。around 提示系着的位置，题面 from 后要写这个身体部位。",
+    "trap": "膝盖只是某些长口袋末端所至的位置。题目问从哪里挂下来。"
+  },
+  {
+    "id": "C18-T2-L-S4-Q38",
+    "skill": "locate",
+    "quote": "through which they could reach whatever they needed, like their perfume",
+    "reason": "裙褶间有开口，可从中拿到随身物品。原文的 like 与题干 such as 都引出例子，随后具体提到香水。",
+    "trap": "开口与衬裙层次说明怎样取物。不要沿用男装段落的铅笔和硬币。"
+  },
+  {
+    "id": "C18-T2-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "they stood out too much and detracted from the woman's image",
+    "reason": "裙装变得贴身，暗袋因而凸显。detracted from 表示损害，题面换成 had a negative effect on，受影响的是女性形象。",
+    "trap": "shape 在题面描述裙子怎么变，空格要写这一变化导致的后果。"
+  },
+  {
+    "id": "C18-T2-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "small bags, or pouches as they were known, came into fashion",
+    "reason": "小袋先流行起来，后来又发展成现代手提包。题面用 before 重排先后，a 后应填较晚出现的单数物品。",
+    "trap": "pouches 已写在前半句，别把早期和后来两种包的顺序倒置。",
+    "second": "they inevitably led on to the handbag of more modern times"
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "title": "Wild visitors after dark",
+  "format": "Part 4 · Lecture",
+  "intro": "A lecturer explains how students investigated the routes taken by hedgehogs through a residential district.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "For a small animal, a street of adjoining gardens can look rather like a row of islands."
+    },
+    {
+      "voice": "R",
+      "text": "There may be plenty of food in each one, yet very little opportunity to move between them."
+    },
+    {
+      "voice": "R",
+      "text": "In a project last autumn, our students asked whether hedgehogs were crossing garden boundaries along one particular street."
+    },
+    {
+      "voice": "R",
+      "text": "First, residents marked every opening at ground level on a sketch of their property."
+    },
+    {
+      "voice": "R",
+      "text": "We had expected to find most of these gaps under gates. In fact, the majority were in fences."
+    },
+    {
+      "voice": "R",
+      "text": "The students then selected twelve pairs of gardens where the owners on both sides were willing to help."
+    },
+    {
+      "voice": "R",
+      "text": "At each opening they set down a small tunnel with a removable floor."
+    },
+    {
+      "voice": "R",
+      "text": "A sheet of paper on the floor collected footprints whenever an animal passed through."
+    },
+    {
+      "voice": "R",
+      "text": "Of course, cats used the tunnels too. Their prints were easy to recognise."
+    },
+    {
+      "voice": "R",
+      "text": "A bigger problem was rain, which sometimes destroyed all the marks before anyone could record them."
+    },
+    {
+      "voice": "R",
+      "text": "So we added a roof that extended well beyond the ends of the tunnel."
+    },
+    {
+      "voice": "R",
+      "text": "Even a perfect print, however, couldn't tell us whether the same animal had returned several times."
+    },
+    {
+      "voice": "R",
+      "text": "We borrowed cameras to check the timing of the visits at four of the busiest gaps."
+    },
+    {
+      "voice": "R",
+      "text": "Several visits occurred within minutes of each other and may have involved just one individual."
+    },
+    {
+      "voice": "R",
+      "text": "Our final map therefore shows the frequency of crossings rather than the size of the population."
+    },
+    {
+      "voice": "R",
+      "text": "Next autumn, we plan to extend the survey to a neighbouring street where the gardens are much smaller."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Most openings at ground level were found in ____.",
+      "answers": [
+        "fences"
+      ],
+      "proof": 4,
+      "why": "原先预计空隙多在门下，实地记录显示主要在围栏上。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Number of pairs of gardens chosen for the study ____",
+      "answers": [
+        "12",
+        "twelve"
+      ],
+      "proof": 5,
+      "why": "研究者选了十二对相邻的花园。题目已给出单位，不能改填花园的总数。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "Paper inside the tunnels was used to collect ____.",
+      "answers": [
+        "footprints"
+      ],
+      "proof": 7,
+      "why": "纸铺在通道底部，动物经过时会留下足迹。答案是复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The researchers lost some of their evidence because of ____.",
+      "answers": [
+        "rain"
+      ],
+      "proof": 9,
+      "why": "猫的印迹容易识别，真正使记录消失的是雨水。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The students borrowed ____ to establish when animals passed through.",
+      "answers": [
+        "cameras"
+      ],
+      "proof": 12,
+      "why": "借来的设备用于核对通过时间，位置在四处最繁忙的缺口。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The map indicates the ____ of crossings at different locations.",
+      "answers": [
+        "frequency"
+      ],
+      "proof": 14,
+      "why": "短期内可能是同一只动物反复经过，所以图中展示的是穿行频率。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

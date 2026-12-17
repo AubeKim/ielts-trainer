@@ -1,0 +1,89 @@
+{
+  "title": "What did the insulation save?",
+  "format": "Academic Reading",
+  "intro": "A housing association in a fictional town assesses the results of improving a row of older homes.",
+  "paragraphs": [
+    "When the tenants of sixteen terraced houses agreed to have their roofs insulated, the housing association offered to share the results with them. A consultant had estimated the likely reduction in energy demand by calculating how much heat each building would lose if all its rooms were kept at a steady temperature throughout the day.",
+    "The first winter’s bills appeared to cast doubt on the calculation. Although the weather was slightly milder than in the previous winter, the average amount of energy purchased for heating had fallen by barely half the predicted amount. In three houses it had actually risen.",
+    "An engineer sent to examine the work found one small section of roof where the insulation had been displaced during the installation of a television aerial. That house, however, had registered one of the largest reductions in energy use. There was little evidence of a widespread problem with the materials.",
+    "A better explanation emerged during interviews. Several families had previously heated only the kitchen and sitting room in the evening. Children did their homework at the kitchen table, and spare bedrooms were used chiefly for storage. Following the improvements, some families had begun heating an additional room, which could now be kept comfortable at a modest cost.",
+    "The association subsequently installed temperature sensors in a second row of houses scheduled for similar work. These recorded conditions in several rooms for a winter before any alterations were made. Residents were also asked to note the hours during which each room was occupied. The same information would be collected during the following winter.",
+    "This approach should enable the association to distinguish two benefits that an energy bill alone cannot separate. One is a reduction in the fuel needed to provide a given level of warmth. The other is an increase in the amount of living space a family can comfortably use. For a household previously crowded into a single room for much of the evening, the second benefit may be the more substantial."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The consultant’s estimate assumed a constant daytime temperature in every room.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 0,
+      "why": "if all its rooms were kept at a steady temperature 表明模型假设白天各房间维持稳定温度。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Energy purchases fell in every house during the first winter after the work.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 1,
+      "why": "平均值下降掩盖了个体差异。三个家庭用于取暖的能源购买量实际上有所上升。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The house with displaced insulation showed one of the smallest reductions in energy use.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "原文是 one of the largest reductions。材料移位这一事实不代表那户的实际节能幅度最小。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Most of the children moved their homework to a bedroom after the improvements.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "文中说孩子们以前在厨房做作业，改造后部分家庭多暖了一间房，没有说明多数孩子后来在哪里学习。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "In the second row of houses, temperature ____ were installed before the work began.",
+      "answers": [
+        "sensors"
+      ],
+      "proof": 4,
+      "why": "温度记录在改造前一个冬季就开始了，temperature 后接 devices 的原文名称 sensors。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What conclusion does the writer draw about measuring the benefits of insulation?",
+      "answers": [
+        "B"
+      ],
+      "proof": 5,
+      "why": "保温改造既可降低同等温度下的耗能，也可让更多空间舒适可用。能源账单无法单独衡量后一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The amount spent on fuel is the only reliable indicator."
+        },
+        {
+          "key": "B",
+          "text": "An increase in usable space may be a major gain for some households."
+        },
+        {
+          "key": "C",
+          "text": "The number of rooms in a house determines the quality of the work."
+        },
+        {
+          "key": "D",
+          "text": "A reduction in crowding is possible only if total energy use rises."
+        }
+      ]
+    }
+  ]
+}

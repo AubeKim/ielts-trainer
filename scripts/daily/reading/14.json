@@ -1,0 +1,122 @@
+{
+  "title": "Why a model needs a moment of failure",
+  "format": "Academic Reading",
+  "intro": "The writer considers how a simple demonstration might help a public audience understand a scientific model.",
+  "paragraphs": [
+    "When explaining a complicated idea to a theatre full of strangers, a speaker is understandably grateful for an everyday comparison. A queue of shoppers can stand for traffic approaching a junction. Coloured beads in a jar can represent the population of a city. The danger comes when the comparison works so smoothly that nobody thinks to ask where it breaks down.",
+    "Suppose a speaker wants to explain how estimates can be made from samples. She fills a transparent jar with equal numbers of red and white beads, covers it with a cloth and asks a volunteer to take a handful. A second volunteer repeats the exercise after the first handful has been returned and the jar shaken. The results are rarely identical. With very little technical vocabulary, the speaker has introduced the idea that different samples can produce different estimates.",
+    "I would like to see the demonstration go a stage further. The speaker could replace the white beads with much larger ones and invite a volunteer to select by touch the smallest objects in the jar. Every bead drawn might now be red. A larger handful taken in the same manner would offer little protection against this particular source of error.",
+    "At this point the speaker could introduce a survey of people who use a public park. Imagine conducting every interview beside the children’s playground. What sorts of users would be easy to overlook? The connection between the two situations becomes clearer if the audience itself is allowed to supply the answer.",
+    "A skilled presenter may worry that deliberately spoiling an elegant demonstration will undermine confidence in the science. My experience as a member of the audience suggests the reverse. Once I can see exactly how a method might mislead me, I am in a better position to judge when I can trust it."
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What concern does the writer raise about a particularly effective comparison?",
+      "answers": [
+        "C"
+      ],
+      "proof": 0,
+      "why": "比喻太顺畅时，听众容易忽略它在哪些情况下失效。作者关注的是类比的适用边界。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The speaker may have to explain unfamiliar vocabulary."
+        },
+        {
+          "key": "B",
+          "text": "The audience may become impatient with a familiar example."
+        },
+        {
+          "key": "C",
+          "text": "The audience may fail to consider the limits of the comparison."
+        },
+        {
+          "key": "D",
+          "text": "The speaker may take too long to introduce the main topic."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why does the speaker return the first handful of beads before the second selection?",
+      "answers": [
+        "D"
+      ],
+      "proof": 1,
+      "why": "把珠子放回并摇匀，使第二次取样仍来自原先那罐珠子。样本结果仍可能不同。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To ensure that both volunteers draw identical numbers of beads"
+        },
+        {
+          "key": "B",
+          "text": "To allow the audience to check the colours more easily"
+        },
+        {
+          "key": "C",
+          "text": "To make the red beads easier to reach on the second attempt"
+        },
+        {
+          "key": "D",
+          "text": "To restore the original contents of the jar for the next sample"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the intended lesson of asking a volunteer to choose the smallest beads?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "按大小挑选会系统性地偏向红珠子，用同样的方法多抓一些也难以消除偏差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Small objects are harder to count accurately."
+        },
+        {
+          "key": "B",
+          "text": "A bigger sample may still suffer from a biased selection method."
+        },
+        {
+          "key": "C",
+          "text": "A sample is useful only when the population is evenly divided."
+        },
+        {
+          "key": "D",
+          "text": "Repeating an experiment makes the results less predictable."
+        }
+      ]
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer favours inviting listeners to identify a weakness in the proposed park survey.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 3,
+      "why": "作者希望观众自己指出哪些公园使用者会被忽略，从而理解取样位置造成的偏差。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that park surveys are generally less expensive than household surveys.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "本段只讨论在游乐场边访谈会遗漏哪些人，没有比较两类调查的费用。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer feels that learning how a method can fail makes it harder to judge its reliability.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 4,
+      "why": "作者说看清误导机制后反而更能判断何时可以信任该方法，题干把影响方向说反了。"
+    }
+  ]
+}

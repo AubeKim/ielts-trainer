@@ -1,0 +1,151 @@
+{
+  "title": "A weekend in the valley",
+  "format": "Part 1 · Conversation",
+  "intro": "A visitor asks a village cooperative about a short stay with a local family and the activities available to guests.",
+  "segments": [
+    {
+      "voice": "L",
+      "text": "I'm looking at your weekend visits. There'd be three of us, arriving on the Friday evening."
+    },
+    {
+      "voice": "R",
+      "text": "We've got a family who can take three. Would you prefer to stay in the village or further up the valley?"
+    },
+    {
+      "voice": "L",
+      "text": "Somewhere we can walk to from the bus would be best. We won't be bringing a car."
+    },
+    {
+      "voice": "R",
+      "text": "Then I'd suggest the house beside the mill. It's only a short walk from the last stop."
+    },
+    {
+      "voice": "L",
+      "text": "That sounds lovely. Does the cost include all our meals?"
+    },
+    {
+      "voice": "R",
+      "text": "Breakfast, certainly. For lunch we encourage guests to try the stalls in the village square."
+    },
+    {
+      "voice": "L",
+      "text": "And in the evening? I noticed something about a shared supper on your website."
+    },
+    {
+      "voice": "R",
+      "text": "That's on Saturday. The hosts make the main course and ask each group to provide a dessert."
+    },
+    {
+      "voice": "L",
+      "text": "We could do that. Can we still go out with the shepherd in the morning?"
+    },
+    {
+      "voice": "R",
+      "text": "He'll be away at a show, but his sister's taking people into the orchard to help pick plums."
+    },
+    {
+      "voice": "L",
+      "text": "Count us in. Would we need to bring baskets or gloves?"
+    },
+    {
+      "voice": "R",
+      "text": "Baskets are supplied. Bring gloves if you have them, and please wear boots as the ground's rather muddy."
+    },
+    {
+      "voice": "L",
+      "text": "Right. I also saw a small charge on the booking form for a community project."
+    },
+    {
+      "voice": "R",
+      "text": "Last year it paid for repairs to the bridge. This year it's going towards a playground."
+    },
+    {
+      "voice": "L",
+      "text": "Great. Who do I pay for the weekend? Do I give the money to our hosts?"
+    },
+    {
+      "voice": "R",
+      "text": "Please pay the cooperative office when you arrive. We distribute the money among the families at the end of each month."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Accommodation beside the ____ near the bus stop",
+      "answers": [
+        "mill"
+      ],
+      "proof": 3,
+      "why": "没有开车，接待员推荐了离终点站很近、位于磨坊旁的房子。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Meal included every morning ____",
+      "answers": [
+        "breakfast"
+      ],
+      "proof": 5,
+      "why": "住宿包含早餐，午餐建议到村广场的摊位另购。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Guests' contribution to the shared supper, a ____",
+      "answers": [
+        "dessert"
+      ],
+      "proof": 7,
+      "why": "周六共同晚餐由主人准备主菜，每组客人提供一份甜点。注意与 desert 的拼写区别。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Fruit to be collected in the orchard ____",
+      "answers": [
+        "plums"
+      ],
+      "proof": 9,
+      "why": "牧羊人外出，改为跟他妹妹去果园摘李子。答案是水果名，录音中用复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The community fee will help fund a new ____.",
+      "answers": [
+        "playground"
+      ],
+      "proof": 13,
+      "why": "去年费用用于修桥，今年筹款的项目变成了儿童游乐场。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "How should the visitors pay for the stay?",
+      "answers": [
+        "B"
+      ],
+      "proof": 15,
+      "why": "抵达时把钱交给合作社办公室，月底向家庭分账是合作社的后续安排。",
+      "options": [
+        {
+          "key": "A",
+          "text": "directly to the host on departure"
+        },
+        {
+          "key": "B",
+          "text": "through the village organisation on arrival"
+        },
+        {
+          "key": "C",
+          "text": "by a transfer at the end of the month"
+        }
+      ]
+    }
+  ]
+}

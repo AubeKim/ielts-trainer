@@ -1,0 +1,302 @@
+[
+  {
+    "id": "C18-T3-R-P1-Q01",
+    "skill": "locate",
+    "quote": "Fly ash, a byproduct of coal-burning power plants",
+    "second": "Iron-ore slag, a byproduct of the iron-ore smelting process",
+    "reason": "题干找混凝土潜在原料来自哪些工业过程。G 段用两处 byproduct 分别把粉煤灰和矿渣连到燃煤发电与铁矿石冶炼，符合复数要求。",
+    "trap": "A 段也提化学过程，那里说明水泥生产的排放问题。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q02",
+    "skill": "detail",
+    "quote": "Vancouver, Vienna and Brumunddal in Norway are all home to constructed tall, wooden buildings",
+    "reason": "D 段连续列出三个已有高层木结构建筑的地点。are all home to 表明这些地方已建有实例，吻合 can be found。",
+    "trap": "F 段也列地区，强调的是木材需求增长，不能当作现有建筑清单。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q03",
+    "skill": "paraphrase",
+    "quote": "the ingredients of concrete relatively cheap and found in abundance in most places around the globe",
+    "reason": "题干的 raw materials 对应混凝土原料 ingredients。C 段同时用 abundance 和 most places 说明供应丰富且分布广，直接回答 how widely。",
+    "trap": "B 段的规模讲的是混凝土用量，题干指定要看原料可获得性。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q04",
+    "skill": "scope",
+    "quote": "only when a wider range of construction projects has been proven in practice",
+    "second": "see wood as a real alternative to concrete in constructing tall buildings",
+    "reason": "F 段用 only when 限定前提，需有更多类型的工程在实践中证明可行，木材才可被视为高楼混凝土的真正替代品。",
+    "trap": "D 的几座建成案例说明已经尝试过，F 才提出仍需更多验证。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q05",
+    "skill": "locate",
+    "quote": "climate change is driving architects to turn to treated timber as a possible resource",
+    "reason": "当前环境顾虑对应气候变化，encouraging 对应 driving。原文中受到推动、转向使用木材的是建筑师，填复数 architects。",
+    "trap": "空后已有 to use，前面要放执行这个动作的人群。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q06",
+    "skill": "logic",
+    "quote": "Wood expands as it absorbs moisture from the air",
+    "reason": "木材吸收空气中的水分后膨胀。摘要把吸收动作改成某物进入木材，原句 absorbs 的宾语 moisture 变成新句主语。",
+    "trap": "air 对应题干 atmosphere，空格要写空气中被吸收的成分。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q07",
+    "skill": "form",
+    "quote": "An adhesive is used to stick layers of solid-sawn timber together",
+    "reason": "原文说用黏合剂把一层层实木粘合，摘要改成被动的 are glued together。of solid wood 前应填作主语的复数 layers。",
+    "trap": "adhesive 表示粘合的媒介，不能充当被粘在一起的各层材料。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q08",
+    "skill": "paraphrase",
+    "quote": "wooden buildings can be constructed at a greater speed",
+    "reason": "题干把建造得更快改成在某个方面有优势，the ... with which 对应原文 at a greater 后的名词，填 speed。",
+    "trap": "更安静是后一项并列好处，题干已用 noise 表达。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q09",
+    "skill": "logic",
+    "quote": "these waste products can save carbon in the concrete mix",
+    "second": "might not make sense from an overall carbon reduction perspective",
+    "reason": "Surgenor 先承认混合材料可减碳，再指出长途运输可能抵消收益。比较局部与整体后，可知环保优势可能低于预期，选 C。",
+    "trap": "作者保留 might 的语气，不能推断替代品一定有害。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q10",
+    "skill": "paraphrase",
+    "quote": "all these factors together make concrete hard to beat",
+    "second": "Making anything with similar properties is going to be very difficult",
+    "reason": "Cheeseman 总结合适价格、易成型和强度等优点后，认为很难制出兼具相似性能的材料。题干把 properties 概括成多项优点，选 A。",
+    "trap": "这里的难点在于多种性能同时达到要求，别与新型水泥价格问题混淆。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q11",
+    "skill": "logic",
+    "quote": "the company is seeing increasing demand globally for building in wood, with climate change concerns the key driver",
+    "reason": "Mannström 报告全球木建筑需求上升，并用 key driver 指明气候担忧是首要推动因素。题干的原因与结果都吻合，选 B。",
+    "trap": "芬兰森林丰富是供应背景，不能取代他说的全球需求主因。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q12",
+    "skill": "paraphrase",
+    "quote": "these alternatives are rarely as cost-effective as conventional cement",
+    "second": "they face raw-material shortages and resistance from customers",
+    "reason": "Preston 和 Lehne 将新水泥的成本效益不如传统水泥与原料短缺、顾客抵触并列为障碍。题干只说费用是因素之一，对应 D。",
+    "trap": "核查发言人是一组共同署名的作者，另一个讨论运输成本的是单人。"
+  },
+  {
+    "id": "C18-T3-R-P1-Q13",
+    "skill": "scope",
+    "quote": "it is the scale on which it is used that makes it high carbon",
+    "second": "The sheer scale of manufacture is so huge, that is the issue",
+    "reason": "Cheeseman 特别强调巨大生产和使用规模才使整体碳排放突出。题干的 large quantities 直接转述 scale of manufacture，选 A。",
+    "trap": "他区分了单位混凝土与水泥的碳排放，不能漏掉总规模这一限定。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q14",
+    "skill": "gist",
+    "quote": "these early cars inherited steam’s weaknesses along with its strengths",
+    "reason": "A 段从铁路蒸汽技术转入早期汽车，先写等待和补水的不便，再写出行迅速。继承优缺点两面正是 iii 的主旨。",
+    "trap": "标题里的 passed on 与 inherited 是同一件事的两种表达。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q15",
+    "skill": "gist",
+    "quote": "A new technology called the Internal Combustion Engine soon appeared",
+    "second": "over the following few years steam power was gradually phased out",
+    "reason": "B 段按内燃机出现、启动装置改良、蒸汽车逐步退场的顺序推进，主旨是更有优势的选择出现，选 viii。",
+    "trap": "中间汽油车不受欢迎是早期障碍，要读到 But 后的新进展。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q16",
+    "skill": "gist",
+    "quote": "it drew the attention of automobile trade magazines",
+    "second": "a feat described as ‘remarkable acceleration’ by Automobile magazine",
+    "reason": "C 段写第三个原型在噪声、气味和加速上的优势，最后引用杂志的正面评价。改进后的车终于获得好评，对应 vi。",
+    "trap": "媒体关注与实际订购分属两段，C 还没有给出客户订单。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q17",
+    "skill": "gist",
+    "quote": "The brothers added features such as a key-based ignition in the cabin",
+    "second": "the General Engineering Company had received 5,390 deposits for Doble Detroits",
+    "reason": "D 段把新车型的点火等改进与五千多笔订金连在一起。技术优化带来商业订单，两个要点同时呼应 v。",
+    "trap": "deposits 是预付款，收到订金不代表已成功交车。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q18",
+    "skill": "gist",
+    "quote": "Those buyers who received the handful of completed cars complained that the vehicles were sluggish and erratic",
+    "reason": "E 段转到实际买车人的经历，交付少、性能迟缓且不稳定，都与先前承诺不符。购车者面对失望结果，选 vii。",
+    "trap": "故障引起投诉，文中没有把问题归于营销策略，排除 ii。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q19",
+    "skill": "detail",
+    "quote": "After sitting overnight in freezing temperatures",
+    "second": "left to sit for over an hour in the frosty morning air",
+    "reason": "F 段介绍道路测试，特意交代汽车在冰点环境过夜，次晨还在寒风中停了一小时以上。测试前的低温放置对应 i。",
+    "trap": "四十秒描述启动后的表现，标题问测试前经历的环境。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q20",
+    "skill": "gist",
+    "quote": "Under the current pressure to improve automotive performance and reduce emissions",
+    "second": "it is not unthinkable that the steam car may rise again",
+    "reason": "G 段虽先谈商业失败，却转向耐用和低排放的证据，结尾提出蒸汽车或可应对今天的性能与排放问题，选 iv。",
+    "trap": "ii 既漏掉现代应用前景，又把公司失败简单归为营销问题。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q21",
+    "skill": "paraphrase",
+    "quote": "But the glory days of steam cars were few",
+    "second": "over the following few years steam power was gradually phased out",
+    "reason": "开头说蒸汽车的辉煌日子不多，段末又写它在随后几年逐渐退出。前后共同表明成功持续很短，选 A。",
+    "trap": "D 的操作困难描述早期汽油车，核查 these noisy gasoline cars 的指代。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q22",
+    "skill": "logic",
+    "quote": "Though it did not run well, the Doble brothers went on to build a second and third prototype",
+    "second": "The Model B proved to be superior to gasoline automobiles in many ways",
+    "reason": "第一辆车运转不佳，兄弟俩又制作第二和第三个原型，到了第三个才展现多项竞争优势。多次尝试才取得突破，选 C。",
+    "trap": "A 说零件全由自己制造，原文明说部分来自报废车辆。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q23",
+    "skill": "logic",
+    "quote": "in order to seek investment in his automobile design",
+    "second": "He and his brothers immediately began working on the Model C",
+    "reason": "Abner 寻求投资并用这笔钱开设公司，随后才与兄弟开发 C 型车。题干问此前采取的行动，筹集资金对应 B。",
+    "trap": "开车去底特律是为了找投资，不能直接推出迁移生产线的 A。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q24",
+    "skill": "form",
+    "quote": "its maximum speed was pushed to over a hundred miles per hour",
+    "reason": "进一步开发后，最高时速提升到每小时一百英里以上。摘要把 was pushed to 改成 raised its，空格只需被提升的指标 speed。",
+    "trap": "后文每加仑行驶的里程是燃料效率，注意单位 miles per hour。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q25",
+    "skill": "detail",
+    "quote": "By the time the company folded in 1931, fewer than fifty",
+    "reason": "题干的 went out of business 对应 folded，Under 对应 fewer than。公司倒闭时产量不到五十辆，填 fifty 或阿拉伯数字 50。",
+    "trap": "1931 是倒闭年份，空格紧跟 Under 且后接 cars，要求车辆数。"
+  },
+  {
+    "id": "C18-T3-R-P2-Q26",
+    "skill": "paraphrase",
+    "quote": "pass the emissions laws in California today, and they are pretty strict",
+    "reason": "they 回指加州的排放法规，作者说规定相当严格。摘要把表语移到 emissions laws 前作定语，保留形容词 strict。",
+    "trap": "clean 评价车的排放表现，空格修饰的是法规。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q27",
+    "skill": "gist",
+    "quote": "He can ask most of the class about character development",
+    "second": "five of them might be able to support their statements with textual evidence",
+    "reason": "同一节课里，有人读简化本，有人讨论角色，还有人可用文本举证。教师为不同能力设计不同要求，开头场景是为展示这种应对，选 B。",
+    "trap": "几个学生需要帮助不代表干扰了别人，D 添加了原文未写的后果。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q28",
+    "skill": "paraphrase",
+    "quote": "The practice is intuitively appealing to almost every stakeholder",
+    "reason": "第三段解释按成绩分班后，作者说这种做法直观上吸引几乎所有相关方。almost every 对应范围广，appealing 对应吸引力，选 A。",
+    "trap": "直觉上受欢迎不等于已证明有利于优生，B 属于后文评估的话题。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q29",
+    "skill": "logic",
+    "quote": "The brightest ones will never summit Mount Qomolangma",
+    "second": "Individuals suffer at the demands of the collective, mediocrity prevails",
+    "reason": "登上珠峰比喻发挥最高能力。沿着反对混合班者的徒步类比，最强学生到不了顶峰表示潜力未能充分实现，选 C。",
+    "trap": "作者在复述反方类比，别把登山理解成学生实际选择的活动。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q30",
+    "skill": "paraphrase",
+    "quote": "what they can achieve only with support — teachers, textbooks, worked examples, parents and so on",
+    "second": "provide and then gradually remove this ‘scaffolding’ until they are autonomous",
+    "reason": "this 指前文列举的教师、教材、示例等帮助。教学先提供帮助再逐渐撤去，让学生独立，因此 scaffolding 指学习初期的支持，选 C。",
+    "trap": "D 的设定目标与提供帮助是两个动作，能逐步撤去的才是这里所指。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "limited empirical evidence to suggest that streaming results in better outcomes for students",
+    "reason": "little indication 对应实证有限，leads to 对应 results in。题干要填分班未必能带来的学习成效提升，better outcomes 对应 H。",
+    "trap": "限制词 little 是否定证据充足度，不能把空格本身也换成负面结果。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q32",
+    "skill": "detail",
+    "quote": "significantly — and negatively — affect those students assigned to the lowest sets",
+    "reason": "题干的 placed in 与 assigned to 同义。作者说显著负面影响落在最低层级班组，lowest sets 换成 bottom sets，选 D。",
+    "trap": "这里指学生被分入的班组，G 的 weaker students 描述人，放进空格不合搭配。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "These students tend to have much higher representation of low socioeconomic class",
+    "reason": "These students 回指最低组学生，其中社会经济地位偏低者占比较高。摘要将家庭处境概括为 disadvantaged backgrounds，选 F。",
+    "trap": "题目说较大比例，未把这类背景推广给组内每位学生。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q34",
+    "skill": "distractor",
+    "quote": "the small benefit for those lucky clever students in the higher sets",
+    "reason": "Meanwhile 引出与低组学生的对比，较高组聪明学生得到的好处很小。small benefit 对应 minimal advantage，受益者选 E。",
+    "trap": "C 的普通水平学生没有被点名，先找出作者实际比较的两端。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "Streaming students by diagnosed achievement automatically limits what the teacher feels the student is capable of",
+    "reason": "按照既有成绩分班，会限制教师对学生能力的判断。摘要以名词短语概括教师因此降低的期望，选 B 的 lower expectations。",
+    "trap": "这里谈教师认为学生能做到什么，别把主语换成学生对教师的印象。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q36",
+    "skill": "logic",
+    "quote": "If we accept this model, it follows that streaming students with similar ZPDs would be an efficient and effective solution",
+    "reason": "作者按最近发展区模型推演，把发展区相近者分在一起似乎更有效。题干说这一推演支持混合能力班，与段内明说的结果相反，选 NO。",
+    "trap": "文章后面支持同伴互助，答题时仍须回到介绍该模型的条件句。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q37",
+    "skill": "absence",
+    "quote": "While teachers are traditionally the MKOs in classrooms",
+    "second": "the value of knowledgeable student peers must not go unrecognised either",
+    "reason": "作者指出传统上教师担任知识更丰富者，也强调同伴可贡献知识，却没有说部分教师对此犹豫。教师本人的态度未交代，选 NOT GIVEN。",
+    "trap": "传统角色分工能说明通常谁在做，不能说明教师是否愿意放手。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q38",
+    "skill": "paraphrase",
+    "quote": "something exciting about passing on skills and knowledge that you yourself have just mastered",
+    "second": "a certain pride and zeal",
+    "reason": "把刚掌握的知识和技能传给别人会带来兴奋、自豪和热情。题干用 rewarding 总括这些积极感受，only recently 对应 just，选 YES。",
+    "trap": "注意这里体验满足的是教别人的学生，别只分析接受帮助的一方。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q39",
+    "skill": "scope",
+    "quote": "we need the many to flourish — not suffer at the expense of a few bright stars",
+    "reason": "作者强调应让多数人发展，避免为少数尖子生牺牲其他人。题干把最高成就者的目标放在首位，优先顺序颠倒，选 NO。",
+    "trap": "反对把尖子生放在首位，不等于否认他们也需要成长。"
+  },
+  {
+    "id": "C18-T3-R-P3-Q40",
+    "skill": "absence",
+    "quote": "Once a year, I go on a hike with my class",
+    "second": "The fittest students realise they need to encourage the reluctant",
+    "reason": "作者用共同徒步展示同学间的鼓励与分工，却没有追踪这类户外合作能否提升课堂成绩。跨场景效果缺少证据，判 NOT GIVEN。",
+    "trap": "徒步是说明互助的例子，课堂协作的优点也不能倒推成户外活动的成效。"
+  }
+]

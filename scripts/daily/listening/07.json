@@ -1,0 +1,215 @@
+{
+  "title": "Why people keep broken things",
+  "format": "Part 3 · Discussion",
+  "intro": "Two design students evaluate a small research project on the decisions people make when household objects break.",
+  "segments": [
+    {
+      "voice": "T",
+      "text": "Do you think we should explain why we dropped the online questionnaire from our project?"
+    },
+    {
+      "voice": "M",
+      "text": "Definitely. We got plenty of replies. It was what people meant by repair that caused trouble."
+    },
+    {
+      "voice": "T",
+      "text": "Yes, one person counted changing a battery. Another thought only work done by a professional qualified."
+    },
+    {
+      "voice": "M",
+      "text": "Having people bring a broken object to an interview gave us something concrete to talk about."
+    },
+    {
+      "voice": "T",
+      "text": "I was struck by how long some of them had kept things they couldn't use."
+    },
+    {
+      "voice": "M",
+      "text": "The woman with the radio, for instance. Was it a present from somebody special?"
+    },
+    {
+      "voice": "T",
+      "text": "No, she was saving it because she thought the wooden case would make an attractive box."
+    },
+    {
+      "voice": "M",
+      "text": "Oh, of course. And the man with the kettle had put it away for spare parts."
+    },
+    {
+      "voice": "T",
+      "text": "That's what I wrote down too, but listen again. He'd bought a spare part and couldn't fit it."
+    },
+    {
+      "voice": "M",
+      "text": "Ah, so the real barrier there was a lack of practical knowledge."
+    },
+    {
+      "voice": "T",
+      "text": "Exactly. Did the cost of the repairs matter as much as we'd predicted?"
+    },
+    {
+      "voice": "M",
+      "text": "Only for people who knew what a replacement would cost. Most hadn't even checked."
+    },
+    {
+      "voice": "T",
+      "text": "That makes me wonder about the chart we've drawn comparing prices."
+    },
+    {
+      "voice": "M",
+      "text": "I'd keep it, but put the number of people behind each figure underneath it."
+    },
+    {
+      "voice": "T",
+      "text": "Good idea. And to finish, shall we suggest better instructions on product labels?"
+    },
+    {
+      "voice": "M",
+      "text": "The print would have to be tiny. I'd prefer a link to a short video showing each step."
+    },
+    {
+      "voice": "T",
+      "text": "That might have helped the man with the kettle. Let's end with that example."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why did the students stop using a questionnaire?",
+      "answers": [
+        "A"
+      ],
+      "proof": 2,
+      "why": "换电池是否算修理，受访者看法不一。回收数量其实很充足。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Respondents interpreted a term differently."
+        },
+        {
+          "key": "B",
+          "text": "Too few people completed it."
+        },
+        {
+          "key": "C",
+          "text": "It excluded professional repairers."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What was the main advantage of using interviews?",
+      "answers": [
+        "C"
+      ],
+      "proof": 3,
+      "why": "实物为访谈提供了共同的具体话题，学生没有说这样能节省时间或扩大样本。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It reduced the time spent on each case."
+        },
+        {
+          "key": "B",
+          "text": "It attracted a wider range of people."
+        },
+        {
+          "key": "C",
+          "text": "It allowed discussion of a particular item."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why had the woman kept her radio?",
+      "answers": [
+        "B"
+      ],
+      "proof": 6,
+      "why": "学生先猜收音机与送礼人有关，随后解释她想把木外壳改作盒子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It had sentimental value."
+        },
+        {
+          "key": "B",
+          "text": "She had another use in mind for it."
+        },
+        {
+          "key": "C",
+          "text": "She hoped to sell the components."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What prevented the owner of the kettle from repairing it?",
+      "answers": [
+        "C"
+      ],
+      "proof": 9,
+      "why": "零件已经买到，困难在于不会安装。两人重新听过访谈才纠正记录。",
+      "options": [
+        {
+          "key": "A",
+          "text": "the price of the spare part"
+        },
+        {
+          "key": "B",
+          "text": "the difficulty of obtaining a part"
+        },
+        {
+          "key": "C",
+          "text": "uncertainty about how to install a part"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What change will the students make to the chart?",
+      "answers": [
+        "A"
+      ],
+      "proof": 13,
+      "why": "保留价格比较图，在各项数据下补充人数，让读者了解数字背后的样本量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "indicate the size of each sample"
+        },
+        {
+          "key": "B",
+          "text": "remove prices for new products"
+        },
+        {
+          "key": "C",
+          "text": "change the order of the categories"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What recommendation will end the presentation?",
+      "answers": [
+        "B"
+      ],
+      "proof": 15,
+      "why": "标签空间有限，因此最终建议通过链接观看分步演示。",
+      "options": [
+        {
+          "key": "A",
+          "text": "put larger diagrams on packaging"
+        },
+        {
+          "key": "B",
+          "text": "provide access to a filmed demonstration"
+        },
+        {
+          "key": "C",
+          "text": "give customers printed instructions"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source": "original",
+  "note": "独立创作的口语计时练习。如果当天教材口语已接触过，改用一套未见题。问题由人朗读或逐题显示，口头回答，勿提前看后续追问。允许根据上一答跳过重复问题。",
+  "timing": {"part1":"4–5 分钟，每次显示 1 题","part2":"准备 1 分钟，讲 1–2 分钟，随后简短追问。全段 3–4 分钟","part3":"讨论 4–5 分钟。可根据回答选问","total":"11–14 分钟"},
+  "sets": [
+    {
+      "id":"SP-01",
+      "part1":["What is the area where you live like?","Which place near your home do you use most often?","Has anything changed in your neighbourhood recently?","What do you usually do first in the morning?","Do you prefer having the same routine every day?","How do your mornings differ at weekends?","Do you often take photographs?","What kinds of photos do you keep for a long time?","Is there a photograph you would like to take in the future?"],
+      "part2":{"prompt":"Describe a place where you once spent longer than you expected.","clues":["where it was","why you went there","what you did there"],"explain":"Explain what made you stay so long.","wrap":"Would you take a friend there?"},
+      "part3":["What makes people want to spend time in a public place?","Do teenagers and older people want different things from these places?","How could a town find out why a popular place has become less busy?","Should public spaces be designed to encourage strangers to talk to each other?","How might free places to meet affect local businesses?","What would a town lose if most social activity moved online?"]
+    },
+    {
+      "id":"SP-02",
+      "part1":["What do you enjoy about your work or studies?","Where do you usually do your most difficult work?","Would you change anything about your working day?","Do you like receiving messages early in the morning?","Who do you usually send short messages to?","When would you make a phone call instead?","What did you use to collect when you were younger?","Are there any small things you find hard to throw away?","Would you like to visit a private collection?"],
+      "part2":{"prompt":"Describe something you borrowed that was particularly useful.","clues":["what it was","who lent it to you","what you used it for"],"explain":"Explain why borrowing it worked well for you.","wrap":"Did you ever use it again?"},
+      "part3":["Why do some people dislike lending their belongings?","Does the value of an object always affect how carefully people look after it?","Which items could be shared by an entire neighbourhood?","Who should take responsibility when a shared object stops working?","Would a business that rents out ordinary household items succeed in every city?","How might sharing expensive equipment affect small businesses?"]
+    },
+    {
+      "id":"SP-03",
+      "part1":["Which part of your home gets the most use?","Where do visitors usually sit when they come to your home?","What would you like to add to your home?","How often do you listen to the radio or a podcast?","Do you prefer hearing a single speaker or a conversation?","Have you ever recommended a programme to a friend?","How do you usually remember an important date?","Do you enjoy organising celebrations?","Which event do you look forward to each year?"],
+      "part2":{"prompt":"Describe a person who found a clever way to solve a practical problem.","clues":["who the person was","what the problem was","how the person dealt with it"],"explain":"Explain why you remember the solution.","wrap":"Would the same solution work today?"},
+      "part3":["What makes some people good at solving everyday problems?","When is following a set of instructions a disadvantage?","How can a team make more use of ideas from inexperienced members?","Are people more creative when they have limited resources?","Should organisations reward an unsuccessful experiment that taught them something important?","Can technology reduce a person's ability to deal with unfamiliar situations?"]
+    },
+    {
+      "id":"SP-04",
+      "part1":["Where did you grow up?","Which part of that area would you show to a visitor?","Do you expect to live there in the future?","Do you enjoy looking at maps?","How do you normally find a new address?","When did you last give somebody directions?","Do you like trying unfamiliar food?","Who usually chooses where you eat when you go out?","Has your taste in food changed over the years?"],
+      "part2":{"prompt":"Describe a journey that turned out differently from what you had planned.","clues":["where you intended to go","what changed during the journey","how you responded to the change"],"explain":"Explain how you felt about the experience afterwards.","wrap":"Have you travelled that route since then?"},
+      "part3":["Why do people differ in how carefully they plan a trip?","How do people decide which sources of travel information to trust?","What should a transport company do when a sudden change affects many passengers?","Why might providing accurate updates matter as much as offering compensation?","Should cities invest in extra capacity that is needed only a few days a year?","How could unreliable transport affect people's choice of work?"]
+    },
+    {
+      "id":"SP-05",
+      "part1":["What do you do on a typical weekday?","Which activity takes more time than you would like?","Would you enjoy a job with very different hours?","How often do you write things down by hand?","What did you use notebooks for at school?","Do you prefer receiving a handwritten note or an electronic message?","Which season do you enjoy most?","What do you do when bad weather changes your plans?","Do you check the forecast when you are staying at home?"],
+      "part2":{"prompt":"Describe a conversation that changed your opinion about something.","clues":["who you spoke to","what you originally thought","what the other person said"],"explain":"Explain why their words made a difference.","wrap":"Have you discussed the subject with anyone else?"},
+      "part3":["Why do people sometimes find it difficult to change their minds?","What is the difference between explaining an idea and persuading someone?","Does an expert always have more influence than a close friend?","How can a group give a fair hearing to an unpopular opinion?","How might short online messages affect the quality of public debate?","When should a public organisation admit that its original decision was wrong?"]
+    },
+    {
+      "id":"SP-06",
+      "part1":["What do you like about the street where you live?","Is there a good place nearby to sit outside?","How do you normally get around your local area?","What sounds do you notice first in the morning?","Do you enjoy working with music in the background?","Where do you go when you want some quiet?","Do you often make lists?","Do you usually finish everything on your list?","Are you better at remembering names or numbers?"],
+      "part2":{"prompt":"Describe a time when you taught another person how to do something.","clues":["what you showed them","where this happened","what they found difficult"],"explain":"Explain how you knew whether your explanation had worked.","wrap":"Did you enjoy teaching this person?"},
+      "part3":["Which skills are difficult to teach through written instructions?","Why do some experts find it difficult to teach beginners?","Can explaining a skill help the person who already knows it?","Who should organise training when a workplace introduces a new system?","What makes advice from a colleague useful years later?","How could a company keep practical knowledge when experienced staff leave?"]
+    },
+    {
+      "id":"SP-07",
+      "part1":["What kind of work or study fills most of your week?","How do you usually take breaks?","What would you like to do more often next year?","Do you often wear bright colours?","Is there a colour that reminds you of a place?","Would you change the colours in your room?","Do you enjoy watching live events?","How do you decide which events to attend?","Do you prefer going alone or with other people?"],
+      "part2":{"prompt":"Describe a small event that brought people together.","clues":["where the event took place","who took part","what happened during the event"],"explain":"Explain why it brought the people closer together.","wrap":"Would you like to help organise a similar event?"},
+      "part3":["What encourages people to take part in an event for the first time?","Why might a small event have a longer impact than a large one?","How can organisers include people who do not already know each other?","Should local governments fund events that appeal to only a small group of residents?","How could the success of an event be measured beyond the number of people present?","Could an online event bring a neighbourhood together as effectively as meeting in person?"]
+    }
+  ]
+}

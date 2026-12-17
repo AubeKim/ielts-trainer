@@ -1,0 +1,149 @@
+{
+  "title": "A birthday at the old station",
+  "format": "Part 1 · Conversation",
+  "intro": "A parent phones a community centre about a room in a former railway station. Listen for the arrangements they agree on.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Good morning. You're through to the bookings desk at Willow Junction."
+    },
+    {
+      "voice": "T",
+      "text": "Hello. I'm planning a birthday party for my daughter. She loves trains, so I thought of your station."
+    },
+    {
+      "voice": "R",
+      "text": "Lovely. Were you thinking of the waiting room? That's where we usually put children's parties."
+    },
+    {
+      "voice": "T",
+      "text": "Actually, the old ticket hall caught my eye. Is there room for a puppet show?"
+    },
+    {
+      "voice": "R",
+      "text": "Certainly. The counter makes a great stage. How many children are you expecting?"
+    },
+    {
+      "voice": "T",
+      "text": "I sent out twenty invitations. Two families are away, so there'll be eighteen children."
+    },
+    {
+      "voice": "R",
+      "text": "That's fine. Now, which day would suit you?"
+    },
+    {
+      "voice": "T",
+      "text": "Saturday afternoon if possible. I saw a free slot on your website."
+    },
+    {
+      "voice": "R",
+      "text": "I'm afraid somebody took that this morning. I can offer you Sunday at the same time."
+    },
+    {
+      "voice": "T",
+      "text": "Let's book that, then. Do we need to hire chairs?"
+    },
+    {
+      "voice": "R",
+      "text": "They're included, along with three long tables. You'll need to supply your own plates, though."
+    },
+    {
+      "voice": "T",
+      "text": "No problem. And could we put up a few paper decorations?"
+    },
+    {
+      "voice": "R",
+      "text": "Of course. Use the hooks above the windows. Tape tends to lift the paint."
+    },
+    {
+      "voice": "T",
+      "text": "Right. My brother's bringing the puppets in his van. Can he unload outside?"
+    },
+    {
+      "voice": "R",
+      "text": "The main entrance gets busy. Tell him to use the gate beside the bakery."
+    },
+    {
+      "voice": "T",
+      "text": "I know the one. How do I pay for the room?"
+    },
+    {
+      "voice": "R",
+      "text": "We'll send an invoice afterwards. For now, we just need a deposit of thirty pounds."
+    },
+    {
+      "voice": "T",
+      "text": "Great. I'll pay that today. Can I give you my email address?"
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The preferred room is the old ____.",
+      "answers": [
+        "ticket hall"
+      ],
+      "proof": 3,
+      "why": "接待员先推荐候车室，家长随后明确表示喜欢原来的售票大厅。填两个词。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Number of children expected at the party ____",
+      "answers": [
+        "18",
+        "eighteen"
+      ],
+      "proof": 5,
+      "why": "邀请了二十人，实际到场的孩子预计有十八人。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "The party is booked for ____ afternoon.",
+      "answers": [
+        "Sunday"
+      ],
+      "proof": 8,
+      "why": "周六的空档刚被订走，接待员改提周日，家长同意了。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The family must bring their own ____.",
+      "answers": [
+        "plates"
+      ],
+      "proof": 10,
+      "why": "桌椅包含在场地费里，盘子需自备。注意复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Equipment can be unloaded at the gate next to the ____.",
+      "answers": [
+        "bakery"
+      ],
+      "proof": 14,
+      "why": "人多的是正门，送木偶的人应走面包店旁边的门。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The booking deposit is £____.",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "proof": 16,
+      "why": "尾款等收到账单再付，现在要交三十英镑订金。空格前已有货币符号。",
+      "limit": 1,
+      "allowNumber": true
+    }
+  ]
+}

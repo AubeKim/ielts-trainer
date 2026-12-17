@@ -1,0 +1,148 @@
+{
+  "title": "A returnable lunch box",
+  "format": "Part 1 · Conversation",
+  "intro": "A customer asks a café assistant about a new scheme for people who regularly buy takeaway lunches.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Hi, I bought a salad from you yesterday and noticed a stack of metal boxes by the till."
+    },
+    {
+      "voice": "L",
+      "text": "Those are part of our new lunch scheme. You borrow a box and return it whenever you're next passing."
+    },
+    {
+      "voice": "R",
+      "text": "I usually bring my own container, but it's awkward carrying it round all morning. How do I join?"
+    },
+    {
+      "voice": "L",
+      "text": "Just give us a mobile number. We used to ask for an email address as well, but we've dropped that."
+    },
+    {
+      "voice": "R",
+      "text": "And how much do you charge for the box?"
+    },
+    {
+      "voice": "L",
+      "text": "We take a deposit of seven pounds. The smaller soup container is only five, but it won't fit a salad."
+    },
+    {
+      "voice": "R",
+      "text": "I'll stick with the larger one. How do you know which box I've got?"
+    },
+    {
+      "voice": "L",
+      "text": "Each one has a code on the base. We scan it when you collect your lunch and again on return."
+    },
+    {
+      "voice": "R",
+      "text": "I work across town some days. Do I have to come back to this particular branch?"
+    },
+    {
+      "voice": "L",
+      "text": "No, the bakery beside the station takes them too. The restaurant next door is joining us in September."
+    },
+    {
+      "voice": "R",
+      "text": "Oh, the bakery's on my way home. Do the boxes need to go through a dishwasher first?"
+    },
+    {
+      "voice": "L",
+      "text": "Just give yours a quick rinse. We wash everything here before it goes back on the shelf."
+    },
+    {
+      "voice": "R",
+      "text": "And what happens if I finish work late and can't drop the box off for several days?"
+    },
+    {
+      "voice": "L",
+      "text": "You've got a fortnight. After a week, we send a text as a reminder."
+    },
+    {
+      "voice": "R",
+      "text": "That's plenty of time. I'll try it today, then. Could I have the bean salad?"
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "To join, give a ____ number.",
+      "answers": [
+        "mobile"
+      ],
+      "proof": 3,
+      "why": "以前还要邮箱，现在只需提供手机号码。空格后已有 number。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Deposit for a box suitable for salad £____",
+      "answers": [
+        "7",
+        "seven"
+      ],
+      "proof": 5,
+      "why": "小号汤盒押金五英镑，但装不下沙拉。顾客要用押金七英镑的大盒。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "The identification code is printed on the ____ of each box.",
+      "answers": [
+        "base"
+      ],
+      "proof": 7,
+      "why": "每个盒子的底部印有编码，借出和归还时各扫描一次。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Boxes can also be returned to the ____ near the station.",
+      "answers": [
+        "bakery"
+      ],
+      "proof": 9,
+      "why": "目前车站旁的面包店可以回收。隔壁餐厅要等到九月才加入。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Before returning a box, give it a quick ____.",
+      "answers": [
+        "rinse"
+      ],
+      "proof": 11,
+      "why": "顾客简单冲洗即可，彻底清洗由店里负责。冠词 a 后填名词。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "When does the café contact a customer about an outstanding box?",
+      "answers": [
+        "A"
+      ],
+      "proof": 13,
+      "why": "归还期限是两周，短信提醒会在一周后发出。注意区分两个时间节点。",
+      "options": [
+        {
+          "key": "A",
+          "text": "halfway through the loan period"
+        },
+        {
+          "key": "B",
+          "text": "on the last day of the loan period"
+        },
+        {
+          "key": "C",
+          "text": "as soon as the return date is missed"
+        }
+      ]
+    }
+  ]
+}

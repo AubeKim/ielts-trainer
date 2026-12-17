@@ -1,0 +1,223 @@
+{
+  "title": "Opening the laboratory to families",
+  "format": "Part 2 · Talk",
+  "intro": "A science festival organiser gives presenters advice before an open day for visitors of different ages.",
+  "segments": [
+    {
+      "voice": "J",
+      "text": "Tomorrow morning some of you will be talking to families about your work for the first time."
+    },
+    {
+      "voice": "J",
+      "text": "Remember, people will be moving freely between stands. Few of them will catch the beginning of a talk."
+    },
+    {
+      "voice": "J",
+      "text": "For that reason we've asked you to repeat a short activity several times instead of giving one long demonstration."
+    },
+    {
+      "voice": "J",
+      "text": "We haven't fixed a limit on numbers. The space in front of each stand is quite generous."
+    },
+    {
+      "voice": "J",
+      "text": "If you're wondering how much detail to include, try this approach."
+    },
+    {
+      "voice": "J",
+      "text": "Before explaining anything, ask visitors what they think will happen next."
+    },
+    {
+      "voice": "J",
+      "text": "Their predictions will give you a much better idea of what they already understand than their ages will."
+    },
+    {
+      "voice": "J",
+      "text": "And whatever the outcome, give them a chance to explain it in their own words."
+    },
+    {
+      "voice": "J",
+      "text": "We've made a few changes to the displays since the rehearsal. Three of them illustrate points worth remembering."
+    },
+    {
+      "voice": "J",
+      "text": "At the sound stand, the original diagram of the ear had twelve labels in tiny print."
+    },
+    {
+      "voice": "J",
+      "text": "That's down to four now, each large enough to read from the back of the group."
+    },
+    {
+      "voice": "J",
+      "text": "Over at the weather stand, the presenter used to operate the fan that makes the model trees bend."
+    },
+    {
+      "voice": "J",
+      "text": "Now a visitor controls it and can try different speeds to see what happens."
+    },
+    {
+      "voice": "J",
+      "text": "Finally, at the light stand, people were forgetting which colour they'd seen through the first filter."
+    },
+    {
+      "voice": "J",
+      "text": "Two viewers have been placed side by side so that both colours can be examined together."
+    },
+    {
+      "voice": "J",
+      "text": "Do take a look before the doors open. You might find an idea you can borrow."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why should presenters repeat a short activity?",
+      "answers": [
+        "A"
+      ],
+      "proof": 2,
+      "why": "观众随时从别的展台过来，短活动循环进行能让后来者也看到完整过程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "People will arrive at different times."
+        },
+        {
+          "key": "B",
+          "text": "There is very little space at the stands."
+        },
+        {
+          "key": "C",
+          "text": "The presenters need extra practice."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the purpose of asking visitors to predict an outcome?",
+      "answers": [
+        "C"
+      ],
+      "proof": 6,
+      "why": "预测能反映观众已有的理解程度，比按年龄推断更可靠。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to identify the youngest members of a group"
+        },
+        {
+          "key": "B",
+          "text": "to find out which exhibit is most popular"
+        },
+        {
+          "key": "C",
+          "text": "to assess visitors' existing knowledge"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What should visitors be encouraged to do after a demonstration?",
+      "answers": [
+        "B"
+      ],
+      "proof": 7,
+      "why": "演示结束后应留出机会让观众用自己的话说明发生了什么。",
+      "options": [
+        {
+          "key": "A",
+          "text": "repeat the presenter's exact explanation"
+        },
+        {
+          "key": "B",
+          "text": "offer an explanation themselves"
+        },
+        {
+          "key": "C",
+          "text": "record the result in writing"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made at the sound stand?",
+      "answers": [
+        "D"
+      ],
+      "proof": 10,
+      "why": "耳朵示意图上的标签从十二个减为四个，字号也增大了。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two results can be compared directly."
+        },
+        {
+          "key": "B",
+          "text": "An expert has been added to the team."
+        },
+        {
+          "key": "C",
+          "text": "Visitors can adjust the equipment."
+        },
+        {
+          "key": "D",
+          "text": "Written information has been simplified."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made at the weather stand?",
+      "answers": [
+        "C"
+      ],
+      "proof": 12,
+      "why": "风扇原先由讲解员控制，现在参观者可以自己调节风速。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two results can be compared directly."
+        },
+        {
+          "key": "B",
+          "text": "An expert has been added to the team."
+        },
+        {
+          "key": "C",
+          "text": "Visitors can adjust the equipment."
+        },
+        {
+          "key": "D",
+          "text": "Written information has been simplified."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which change was made at the light stand?",
+      "answers": [
+        "A"
+      ],
+      "proof": 14,
+      "why": "两个观察器并排摆放，可同时对比颜色，无需凭记忆判断。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two results can be compared directly."
+        },
+        {
+          "key": "B",
+          "text": "An expert has been added to the team."
+        },
+        {
+          "key": "C",
+          "text": "Visitors can adjust the equipment."
+        },
+        {
+          "key": "D",
+          "text": "Written information has been simplified."
+        }
+      ]
+    }
+  ]
+}

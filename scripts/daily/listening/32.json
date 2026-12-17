@@ -1,0 +1,159 @@
+{
+  "title": "Learning an island dance tune",
+  "format": "Part 4 · Lecture",
+  "intro": "A music lecturer describes a project in which experienced musicians passed a local repertoire on to younger players.",
+  "segments": [
+    {
+      "voice": "L",
+      "text": "On the island of Bellwick, the same dance tune can sound remarkably different in two neighbouring villages."
+    },
+    {
+      "voice": "L",
+      "text": "That presented a problem when the island council commissioned a book of tunes for young musicians."
+    },
+    {
+      "voice": "L",
+      "text": "For each tune, the editor had selected just one performance to put into musical notation."
+    },
+    {
+      "voice": "L",
+      "text": "Local players feared that their own versions would gradually be dismissed as mistakes."
+    },
+    {
+      "voice": "L",
+      "text": "So the council funded a series of lessons to accompany the book, each taught by a different musician."
+    },
+    {
+      "voice": "L",
+      "text": "In the first lesson, everyone put their instrument aside and learnt to sing the tune."
+    },
+    {
+      "voice": "L",
+      "text": "The teacher deliberately left the words out so that attention stayed on the rhythm."
+    },
+    {
+      "voice": "L",
+      "text": "Only when the students could sing the whole piece did she ask them to pick up their instruments."
+    },
+    {
+      "voice": "L",
+      "text": "Another teacher invited a dancer into the room and asked the students to watch her feet."
+    },
+    {
+      "voice": "L",
+      "text": "A slight pause before each turn explained a curious gap in the music that the editor had removed."
+    },
+    {
+      "voice": "L",
+      "text": "The students recorded both versions of the tune and attached a brief explanation to each recording."
+    },
+    {
+      "voice": "L",
+      "text": "For their final assignment, they organised an evening dance in the old ferry terminal."
+    },
+    {
+      "voice": "L",
+      "text": "During the interval, members of the audience were encouraged to request tunes that had been left out of the book."
+    },
+    {
+      "voice": "L",
+      "text": "Several requests came from the youngest dancers, who knew the melodies from games played in the school playground."
+    },
+    {
+      "voice": "L",
+      "text": "Their contribution prompted the council to invite children to help choose material for a second volume."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What worried musicians about the first edition of the book?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "一本曲集只记一种演奏版本，当地乐手担心其他地方变体日后会被视为错误。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It might make legitimate variations seem incorrect."
+        },
+        {
+          "key": "B",
+          "text": "It might be too expensive for beginners."
+        },
+        {
+          "key": "C",
+          "text": "It might provide too little information about instruments."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Singing without words helped learners concentrate on the ____.",
+      "answers": [
+        "rhythm"
+      ],
+      "proof": 6,
+      "why": "省略歌词是为了让学生集中注意节奏，乐器也暂时放在一旁。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Students were asked to observe a dancer's ____.",
+      "answers": [
+        "feet"
+      ],
+      "proof": 8,
+      "why": "第二位老师让学生观察舞者的双脚。注意 foot 的不规则复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A break in the music corresponded to a pause before each ____.",
+      "answers": [
+        "turn"
+      ],
+      "proof": 9,
+      "why": "编辑删掉的音乐间隙对应舞者每次转身前的停顿。each 后用单数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Venue for the students' dance, the old ____",
+      "answers": [
+        "ferry terminal"
+      ],
+      "proof": 11,
+      "why": "结课舞会在旧渡轮码头举行。old 已经给出，填表示场所的两个词。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "How did the audience influence plans for the next book?",
+      "answers": [
+        "C"
+      ],
+      "proof": 14,
+      "why": "年轻舞者从操场游戏中认识一些遗漏的曲调，因此委员会邀请儿童参与下一册选曲。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dancers were invited to finance publication."
+        },
+        {
+          "key": "B",
+          "text": "Games were given a separate section."
+        },
+        {
+          "key": "C",
+          "text": "Children were given a role in selecting tunes."
+        }
+      ]
+    }
+  ]
+}

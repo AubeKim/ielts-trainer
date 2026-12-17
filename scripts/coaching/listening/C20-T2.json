@@ -1,0 +1,309 @@
+[
+  {
+    "id": "C20-T2-L-S1-Q01",
+    "skill": "locate",
+    "quote": "time for all the other responsibilities",
+    "reason": "开头说明支援能让照护者处理其他责任，这已写在第一行。and also 后还有另一种需要，即能暂时歇一歇。",
+    "trap": "先看到题目的冠词 a，便可排除上文表示时间的不可数名词 time。",
+    "second": "also that they sometimes need a break"
+  },
+  {
+    "id": "C20-T2-L-S1-Q02",
+    "skill": "paraphrase",
+    "quote": "the amount of time you spend looking after your mother every day",
+    "reason": "评估人员先问每天投入多少时间。原文 the amount of time 在题干换成 how much 加名词，动作变成了 caring。",
+    "trap": "every day 说明统计周期。空格问被衡量的量，别填 day。"
+  },
+  {
+    "id": "C20-T2-L-S1-Q03",
+    "skill": "paraphrase",
+    "quote": "I help her get into the shower in the morning.",
+    "reason": "在穿衣之后，照护者补充早晨还要帮母亲淋浴。记录将 get into the shower 改写为 have a shower。",
+    "trap": "the morning 说明何时帮忙。空格跟在 have a 后，应补日常活动。"
+  },
+  {
+    "id": "C20-T2-L-S1-Q04",
+    "skill": "paraphrase",
+    "quote": "help her at meal times and whether she can cope using money",
+    "reason": "就餐后接着问母亲能否应付用钱的事，cope using 与笔记 dealing with 对应，空格要补处理的对象。",
+    "trap": "看列表顺序，前一项已经写了 meals，听到 whether 后再记新任务。"
+  },
+  {
+    "id": "C20-T2-L-S1-Q05",
+    "skill": "logic",
+    "quote": "quite bad problems with her memory",
+    "reason": "母亲常忘记吃饭，连星期几也不确定。两个例子展开说明记忆方面出了问题，笔记归纳成记忆力减退。",
+    "trap": "空前是 loss of，要填写所失去的能力。eat 和 day 是具体表现。",
+    "second": "she'd forget to eat, for example"
+  },
+  {
+    "id": "C20-T2-L-S1-Q06",
+    "skill": "form",
+    "quote": "any physical difficulties you have caring for her? Lifting her, for example",
+    "reason": "话题转到体力上的困难，朋友直接举出了把母亲抱起来这个动作。空格后已有 her，用动名词 lifting 和下一行并列。",
+    "trap": "回答中的 back 是照护者担心受伤的部位，题干却要求一个能接 her 的动作。"
+  },
+  {
+    "id": "C20-T2-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "how to avoid the possibility of your mom having a fall",
+    "reason": "avoid the possibility 在笔记中浓缩成 preventing。朋友说可以提供建议以免母亲跌倒，a 后面填表示这一事件的名词。",
+    "trap": "前一个顾虑属于女儿，注意听到 your mom 后风险承担者已经换了。"
+  },
+  {
+    "id": "C20-T2-L-S1-Q08",
+    "skill": "scope",
+    "quote": "get a taxi to take your mother for an appointment",
+    "reason": "这一行问可获补助的交通开销举例。朋友提到带母亲赴约时若要乘出租车，费用可能得到支持。",
+    "trap": "女儿随后说平常自己开车，已转入下一行私家车开支。不要用后一个例子覆盖前一个。"
+  },
+  {
+    "id": "C20-T2-L-S1-Q09",
+    "skill": "distractor",
+    "quote": "could I claim for the petrol?",
+    "reason": "题干的 fuel 已包含女儿问的 petrol。朋友回答可以，又补充另一项可申报的开销，即汽车保险。",
+    "trap": "听到 too 回看并列关系。原题问费用类别，insurance 后面不必再加费率单位。",
+    "second": "you can claim for the insurance, too"
+  },
+  {
+    "id": "C20-T2-L-S1-Q10",
+    "skill": "paraphrase",
+    "quote": "you're under quite a bit of stress",
+    "reason": "朋友说照护者承受了很大压力，后面建议询问如何把它降到最低。minimize 对应 reduce，it 回指压力。",
+    "trap": "切换到 look after yourself 后讨论的是照护者本人，别再回填母亲的困难。",
+    "second": "some advice on how to minimize it"
+  },
+  {
+    "id": "C20-T2-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "Tourists often ask how to get to a particular shop",
+    "reason": "市中心巡走的志愿者给游客指路，也推荐值得游览的地方。两类服务都属于 D 的向访客提供建议。",
+    "trap": "shop 是游客要找的目的地，志愿者没有因此去联系商家。",
+    "second": "grateful for recommendations about what to visit"
+  },
+  {
+    "id": "C20-T2-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "get everyone in the audience to the right place",
+    "reason": "观众拿着票却容易走错区域。志愿者把他们顺利引导到应去的位置，具体任务是协助入座，选 I。",
+    "trap": "买票的动作由观众完成。只听见 tickets 就选售票会混淆动作主体。",
+    "second": "head for the wrong section of the hall"
+  },
+  {
+    "id": "C20-T2-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "the volunteers talk about how groups can help each other",
+    "reason": "写作小组想去外地听讲座，另一个俱乐部有车可借。志愿者促成团体间资源共享，对应 H 的机构合作。",
+    "trap": "讲座仅解释出行目的，志愿者并没有在现场介绍主讲人。",
+    "second": "another club has a coach they could travel in"
+  },
+  {
+    "id": "C20-T2-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "find out what people think of events they've attended",
+    "reason": "志愿者收集居民参加活动后的看法和建议，再汇总给编辑。此处需要的是搜集活动反馈，选 E。",
+    "trap": "杂志虽由企业出资，广告工作归市政广告部门，不能把联系公司算给志愿者。",
+    "second": "The volunteers then send a summary to the editors."
+  },
+  {
+    "id": "C20-T2-L-S2-Q15",
+    "skill": "pairs",
+    "quote": "some volunteers put on a show, usually around half an hour of songs and short plays",
+    "reason": "退休人员午餐后，志愿者用约半小时演唱歌曲、表演短剧。put on a show 被 A 概括为提供娱乐节目。",
+    "trap": "欢迎来宾和餐后聊天都是现场互动，没有出现介绍特邀讲者这一任务。"
+  },
+  {
+    "id": "C20-T2-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "volunteers are asked to help by making sure residents know about it",
+    "reason": "市政网站已存在，志愿者的责任是让居民知道这个服务、吸引更多人使用。因此选择 B 的宣传工作。",
+    "trap": "网站每天更新描述的是服务特点。要找 volunteers 后明确分配的工作。",
+    "second": "we want as many people as possible to use it"
+  },
+  {
+    "id": "C20-T2-L-S2-Q17",
+    "skill": "scope",
+    "quote": "More are needed for the music festival",
+    "reason": "先以图书节为起点，音乐节需要更多人，接着 even more 再提高一级，人数最多的是 B 所指的科学节。",
+    "trap": "科学节只有两天却分散在多个场地。题目比较志愿者人数，不按活动天数排序。",
+    "second": "even more help is required for the science festival"
+  },
+  {
+    "id": "C20-T2-L-S2-Q18",
+    "skill": "scope",
+    "quote": "What's essential though is being able to get on well with other people",
+    "reason": "essential 直接对应最重要的要求。能与人融洽相处，还能处理不礼貌的行为，两点合起来就是 A 的人际交往能力。",
+    "trap": "个人兴趣前是 good idea，灵活性是优先考虑的条件，注意措辞强弱不同。",
+    "second": "to deal with someone who's behaving badly"
+  },
+  {
+    "id": "C20-T2-L-S2-Q19",
+    "skill": "detail",
+    "quote": "after a week's training starting on the 2nd",
+    "reason": "题干要求正式开始工作的一周。二日开始培训一周，the following week 才安排值勤，因此选 B 的九月九日。",
+    "trap": "把三个日期分别配给培训、值勤、回访。二十三日对应交流感受。",
+    "second": "timetabling you for duties the following week from the 9th onward"
+  },
+  {
+    "id": "C20-T2-L-S2-Q20",
+    "skill": "distractor",
+    "quote": "last year a barbecue in Chamber Park",
+    "reason": "forthcoming 与题干 next 同义，引出沿运河往返的出游。A 的乘船游览与这次安排相符。",
+    "trap": "派对属于过往活动，烧烤更有明确的 last year 标记。先筛时间再看活动名。",
+    "second": "Our forthcoming event is a trip along the canal from here to Duehurst and back."
+  },
+  {
+    "id": "C20-T2-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "one aspect is population. That would be all about population density and migration and so on",
+    "reason": "现有稿只保留人口密度、迁移及资料很多等说法，缺少双方评价资料取得难易的完整对话。答案页列 D，不能仅凭数量推出容易找到。",
+    "trap": "把事实多与容易获取分开。见到 statistics 也不能选 C，该项说的是数量很少。",
+    "missing": true,
+    "second": "Lots of facts and statistics."
+  },
+  {
+    "id": "C20-T2-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "let's think about the different aspects of human geography",
+    "reason": "现有稿从列举人文地理方向跳到其他话题，缺少对健康主题的讨论。答案页列 G，即对提供的信息感兴趣，当前引文只能定位讨论起点。",
+    "trap": "人口段中的 boring 属于另一主题，不能挪作两人对健康资料的态度。",
+    "missing": true
+  },
+  {
+    "id": "C20-T2-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "I thought that had been taken off the syllabus for this year.",
+    "reason": "文字稿留有可能从教学大纲移除的说法，但省略了经济主题及明确指代。答案页列 B，现有文字不足以单独确认归属。",
+    "trap": "syllabus 是课程关联性的线索。缺少前文时，不能直接把 that 强行指向前面可见的人口主题。",
+    "missing": true,
+    "second": "I'm not sure, but it might be best to avoid it."
+  },
+  {
+    "id": "C20-T2-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "It was also general and the lecturer didn't give any useful examples.",
+    "reason": "文化地理讲座内容太笼统，缺少有用例子，另一人也没记下多少笔记。两人的评价对应 A 的信息不具体。",
+    "trap": "批评的是这次讲座给出的信息，不能扩大为整个领域没有有用研究。",
+    "second": "I hardly took any notes."
+  },
+  {
+    "id": "C20-T2-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "careful with some of the figures relating to poverty. They're sometimes deliberately manipulated",
+    "reason": "谈贫困时，学生转述老师的提醒，部分数字可能被人为操弄。问题在资料可信度，对应 E。",
+    "trap": "some 限定范围，deliberately 描述数据可能遭改动，不能推出相关研究全部无用。"
+  },
+  {
+    "id": "C20-T2-L-S3-Q26",
+    "skill": "scope",
+    "quote": "linked to another more serious issue, which is that a lot of people don't have jobs",
+    "reason": "Rosie 把盗窃等问题和一个更严重的问题联系起来，即很多人没有工作，并说情况还在恶化，因此选 C 的失业问题。",
+    "trap": "无家可归仍存在，但她说已有改善。把比较级和恶化趋势一起用于判断轻重。",
+    "second": "that's not quite so bad as it was"
+  },
+  {
+    "id": "C20-T2-L-S3-Q27",
+    "skill": "scope",
+    "quote": "the outskirts are ideal for buildings that need a lot of space, like for conferences",
+    "reason": "两人都说郊区已新增会议设施，并肯定郊区适合这类占地大的建筑。题干要求既已建成又得到认可，符合 A。",
+    "trap": "商业中心带来市中心店铺关门的顾虑，体育设施则只是尚未实现的愿望。",
+    "second": "Yes, we've got some, too."
+  },
+  {
+    "id": "C20-T2-L-S3-Q28",
+    "skill": "logic",
+    "quote": "chemicals and things which haven't been properly cleared away",
+    "reason": "旧工业用地可能残留有害物质，清理会增加开支，而且这笔钱可能没列进预算。not budgeted for 对应 A 的意外成本。",
+    "trap": "有建筑价值是疑问，随后得到否定回答。跟到讨论双方同意的实际后果。",
+    "second": "That can't be cheap. And I bet it's often not budgeted for."
+  },
+  {
+    "id": "C20-T2-L-S3-Q29",
+    "skill": "distractor",
+    "quote": "set out to depend entirely on renewable energy",
+    "reason": "马斯达尔城的目标之一是完全依靠可再生能源。两人最后决定只谈能源来源，因此这个例子要说明 B 的可持续用能。",
+    "trap": "还谈到地下交通和回收，但 stick to 限定了报告最终保留的话题。",
+    "second": "let's stick to talking about power sources"
+  },
+  {
+    "id": "C20-T2-L-S3-Q30",
+    "skill": "detail",
+    "quote": "They said the plans were unrealistic.",
+    "reason": "文字稿的说话人标注与题干不一致，但疑问内容清楚。how far they've got 问项目实际进度，故对应 C 的建成程度。",
+    "trap": "反对者认为计划不现实，理由已有说明。抓住 I'm not sure 后面真正待查的内容。",
+    "second": "I'm not sure how far they've got with it."
+  },
+  {
+    "id": "C20-T2-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "people first began taking photos of their food and instantly sharing them with their friends",
+    "reason": "题干把先拍再分享的连续动作换成被动形式。被分享的 them 指前面的食物照片，因此用复数 photos。",
+    "trap": "智能手机标记这股风潮兴起的时间和背景，空格要填分享的内容。"
+  },
+  {
+    "id": "C20-T2-L-S4-Q32",
+    "skill": "locate",
+    "quote": "Companies which sell vegan produce were pioneers in being able to increase sales really quickly in this way.",
+    "reason": "in this way 回指借助社交媒体推广。讲者点出率先快速提高销量的是销售纯素产品的企业，笔记保留品牌类别。",
+    "trap": "空格在 food brands 前，填限定饮食类别的词。别把付费方式或样品写进去。"
+  },
+  {
+    "id": "C20-T2-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "particularly interested in what well-known chefs are putting on their menus",
+    "reason": "超市特别关注知名厨师把什么列入菜单。well-known 改写为 Famous，后面的 are 提醒要填复数人物名词。",
+    "trap": "跟踪趋势的是超市团队，影响趋势的是他们所关注的菜单制订者。"
+  },
+  {
+    "id": "C20-T2-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "They paid for a group of journalists to travel out to South Africa to meet avocado farmers.",
+    "reason": "公司出资让一群记者到南非见种植者。题目改为被动语态，were invited 前需要写接受邀请的一群人。",
+    "trap": "把访问者和被访问者分开。farmers 已在题面被改写成 growers。"
+  },
+  {
+    "id": "C20-T2-L-S4-Q35",
+    "skill": "form",
+    "quote": "as a superfood rich in nutrients and therefore beneficial for health",
+    "reason": "广告把营养丰富进一步解释为有益健康。beneficial for health 在笔记里调整了词序，写成 health benefits。",
+    "trap": "营养成分是支持宣传的理由，空格应与 benefits 构成概括成效的词组。"
+  },
+  {
+    "id": "C20-T2-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "getting the product into coffee chains",
+    "reason": "在美国，品牌先把燕麦奶引入连锁咖啡店，从而省去大规模广告预算。chains 被改写为 shops，保留店铺种类。",
+    "trap": "超市试饮是后面用来比较的方式，讲者说它成效更低。",
+    "second": "removed the need for a big advertising budget"
+  },
+  {
+    "id": "C20-T2-L-S4-Q37",
+    "skill": "gist",
+    "quote": "it has less of an impact on the environment",
+    "reason": "耗水较少、碳足迹较低都用来解释消费者看重的同一方面，即环境影响。题干 concern about 后要填上位概念。",
+    "trap": "water 只是后举的一项资源，与下一项碳排放不能互相涵盖。",
+    "second": "it also has a relatively low carbon footprint"
+  },
+  {
+    "id": "C20-T2-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "to build the reputation of Norway's fisheries in general",
+    "reason": "讲者从一种季节性鱼的需求谈到整个挪威渔业的声誉。build 在题面换成 strengthen，被提升的仍是同一个名词。",
+    "trap": "接下来的调查说明顾客联想到优质海产，这是声誉增强的表现。"
+  },
+  {
+    "id": "C20-T2-L-S4-Q39",
+    "skill": "logic",
+    "quote": "when demand peaked some years ago, the price soared",
+    "reason": "需求见顶后，价格猛涨，以至当地人买不起。笔记用 an increase in 把 soared 所表达的变化名词化。",
+    "trap": "需求增长是前因，价格上涨才是题干要求的结果。留意 its 后用单数。",
+    "second": "making it unaffordable for local people"
+  },
+  {
+    "id": "C20-T2-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "the fertility of the soil decreased dramatically",
+    "reason": "为提高产量而全年耕作，随后土壤肥力大幅下降。题干用 poor quality 概括肥力变差，空格应写质量下降的对象。",
+    "trap": "desertification 前有 could potentially，只是未来可能出现的后果。"
+  }
+]

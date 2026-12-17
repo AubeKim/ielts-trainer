@@ -1,0 +1,293 @@
+[
+  {
+    "id": "ORIG-T1-R-P1-Q01",
+    "skill": "paraphrase",
+    "quote": "Even a small bruise, invisible from a distance, is enough for a wholesaler to reject a pear",
+    "reason": "远处都看不出的轻微碰伤就足以让批发商拒收。题干用 hard to see 转述损伤难察觉，用 refuse 转述拒收，含义一致。",
+    "trap": "may 只表示存在这种可能，没说所有批发商都会拒收。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q02",
+    "skill": "detail",
+    "quote": "They turned the pieces at intervals and carried the sheets indoors at night",
+    "reason": "白天农户把切好的水果铺在地面的布上，夜里却连布带果搬回室内。题干说在户外过夜，正好与夜间做法相反。",
+    "trap": "用 overnight 定位夜间动作，别凭前句 on the ground 就下结论。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q03",
+    "skill": "absence",
+    "quote": "The cupboard was designed by a group of local carpenters and a visiting engineer",
+    "second": "Rather than copying the powered dryers used in commercial factories",
+    "reason": "文章提到来访工程师参与这次设计，又提到工厂用的设备。没有交代这些设备是谁设计的，无法推断工程师以前的工作经历。",
+    "trap": "区分设计团队参照过什么和其成员曾为谁工作，题干多了 previously。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q04",
+    "skill": "logic",
+    "quote": "the fruit nearest the edges remained damp",
+    "reason": "题干说第一只玻璃箱内的水果干燥均匀，原文却特别指出靠近边缘的水果仍然潮湿，边缘区域的表现说明干燥效果有差异。",
+    "trap": "挡住灰尘是这个版本的优点，与各位置的干燥效果要分开判断。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q05",
+    "skill": "logic",
+    "quote": "the team obtained a lower temperature but a higher rate of drying",
+    "reason": "把顶部开口稍微加大后，温度降低，干燥速率反而提高。题干的 coincided with 只要求两种变化在同一试验中出现。",
+    "trap": "开口再加大会散失过多热量，不能把一次试验的结果推广到所有宽度。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q06",
+    "skill": "form",
+    "quote": "In practice, what mattered most was thickness",
+    "reason": "工程师原以为同一个梨的切片干燥速度类似，实际关键在厚度。空格前有 The、后有 of，需要名词 thickness。",
+    "trap": "不要把下文的切片工具填入此处，题干问每一片本身的属性。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q07",
+    "skill": "paraphrase",
+    "quote": "A carpenter made a simple wooden guide that could be placed beside the knife",
+    "reason": "木匠制作了放在刀旁的木制导板，它让切片厚度更一致。题干把改善产品一致性转述为让农户更均匀地备料。",
+    "trap": "knife 是农户本来就使用的器具，空格找木匠后来提供的东西。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q08",
+    "skill": "detail",
+    "quote": "immediately beneath the glass is a black metal plate",
+    "reason": "图中要补黑色金属部件的名称。玻璃下方用来吸收阳光热量的是金属板，沿用原文单数 plate。",
+    "trap": "先找图中的玻璃盖，再向下看一层。空气入口处的细网另有作用。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q09",
+    "skill": "form",
+    "quote": "it rises through a series of removable mesh trays on which the fruit is spread",
+    "reason": "空气进入柜体后向上穿过多层网盘，水果铺在上面。removable mesh 后需要中心名词，原文用复数 trays。",
+    "trap": "入口处的 screen 也像网，但只有能取出的多层托盘直接承载水果。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q10",
+    "skill": "locate",
+    "quote": "A short chimney in the roof allows the damp air to escape",
+    "reason": "图示短部件位于柜顶，作用是让湿空气排出去。把位置和气流方向合起来看，就能确定是 chimney。",
+    "trap": "区分部件与通道。后文 opening 谈开口宽度，此题标签要写实体部件名。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q11",
+    "skill": "distractor",
+    "quote": "Growers now use scales of the sort already found in most kitchens",
+    "reason": "题干同时限定日常器具和称重用途。农户现在使用的是厨房常见的秤 scales，技术员带来的是测含水量的专用仪器。",
+    "trap": "看到 expensive 还要继续读，合作社没有购买那件仪器。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q12",
+    "skill": "logic",
+    "quote": "If condensation is visible the next morning, the batch is returned to the cabinet",
+    "reason": "题干问提示还需烘干的可见迹象。密封过夜后，次晨若出现凝结水就把整批果片送回干燥柜，条件从句给出答案。",
+    "trap": "清楚区分观察容器 jar、观察时间 morning 和需要写出的现象。"
+  },
+  {
+    "id": "ORIG-T1-R-P1-Q13",
+    "skill": "locate",
+    "quote": "agreed to supply a bakery in a nearby town",
+    "second": "Its owner cares more about receiving a regular quantity each month",
+    "reason": "果农和邻镇面包店达成供货约定，店主看重每月稳定收货。两处信息一起锁定经常购买果干的企业类型。",
+    "trap": "合作社组织储备，买家则把果干加进冬季面包，别把供需双方颠倒。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q14",
+    "skill": "gist",
+    "quote": "The arrival dates in some villages had advanced dramatically",
+    "second": "while those in neighbouring ones had hardly changed at all",
+    "reason": "A 段从日记看似能反映季节变化写到一个谜团。相邻村庄的初见日期变化差别很大，因此标题应突出旧记录中的地理差异。",
+    "trap": "段首交代记录来历，转折后的发现才是下文研究要解释的问题。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q15",
+    "skill": "gist",
+    "quote": "the apparent change in the behaviour of birds coincided with a change in the behaviour of the person watching them",
+    "reason": "B 段以教师负责花园、观察者转到灯塔工作为例，说明人们看到燕子的机会改变了。两例共同支持标题 vii。",
+    "trap": "天气和昆虫只是起初的猜想，气象记录未能解释多数差异，排除谈食物减少的 vi。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q16",
+    "skill": "logic",
+    "quote": "You remove ten counters at random and I remove just one from an identical bag",
+    "second": "the likelihood of observing an extreme value generally rises with the number of observations",
+    "reason": "两个相同的袋子分别取十枚和一枚，发现红色筹码的机会不同。类比每天观鸟与每周观鸟，说明样本量会影响极端值被记录的概率。",
+    "trap": "日记即使准确也有这种差异。别把观察次数造成的偏差归咎于记错日期。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q17",
+    "skill": "gist",
+    "quote": "required staff to complete a standard form at noon every day",
+    "second": "including days when no birds were visible",
+    "reason": "D 段介绍沿海站点的例行任务。即使没看见鸟，工作人员也要每天按时填表，因而留下可供研究的规范记录。",
+    "trap": "拍照和录入是后续处理步骤，标题应概括这些有用证据从何而来。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q18",
+    "skill": "gist",
+    "quote": "Removing every other form, to imitate a less diligent observer, had little effect on that date",
+    "second": "the first reported sighting sometimes shifted by more than a week",
+    "reason": "抽掉一半表格，累计四分之一目击记录的日期几乎不变，第一次目击日却可能偏移一周以上，突出了新指标对抽样变化较不敏感。",
+    "trap": "less sensitive 在这里指指标更稳定，和观察者感官是否敏锐无关。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "the frequency of ferry entries provided a rough guide to time spent looking out to sea",
+    "reason": "固定航线上的渡轮每天醒目地离港。研究者用日记里提到它的频率间接估计望海时间，符合熟悉航程提供间接线索这一标题。",
+    "trap": "渡轮在这里帮助推测人的行为，别误读为鸟跟随渡轮迁徙。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q20",
+    "skill": "gist",
+    "quote": "Several visitors have supplied photographs of views that no longer exist",
+    "second": "giving the team an additional way to assess what the diarists could have seen",
+    "reason": "公开目录促成博物馆步行活动，参与者又提供消失景观的旧照片，意外帮助研究者还原当时视野。标题 ii 贯穿这条因果链。",
+    "trap": "段首说保留原始记录和日期范围，直接排除全面替换手写记录的 ix。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q21",
+    "skill": "detail",
+    "quote": "photographed each form, using a grey card to make faint marks easier to distinguish",
+    "reason": "流程起点是拍摄原表。研究者使用灰卡，让模糊痕迹更容易辨认。题干已给 grey，只需填它后面的名词 card。",
+    "trap": "表格是拍摄对象，灰卡是辅助工具，从 was used 判断空格需要后者。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q22",
+    "skill": "paraphrase",
+    "quote": "Two assistants independently put the entries into a database",
+    "reason": "题干的 separately 对应 independently。两名助手分别录入同一批表格里的信息，介词 into 后的 database 指数据录入的目的地。",
+    "trap": "数据库是单数，录入人员有两位并不意味着要填复数。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q23",
+    "skill": "locate",
+    "quote": "Whenever their readings differed, a third person examined the photograph",
+    "reason": "题干把两次辨读结果不同改写为出现分歧。遇到这种情况，第三人回看的是当时拍下的照片。",
+    "trap": "沿用原文 photograph，既别填拍摄对象 form，也别自行缩成 photo。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q24",
+    "skill": "paraphrase",
+    "quote": "each record was assigned to a square on a map",
+    "reason": "流程最后是把每条记录分配到合适的方格中。原文 square on a map 与题干的方格位置完全对应，填 map。",
+    "trap": "原站址决定选哪个方格，题目问的却是方格位于什么载体上。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q25",
+    "skill": "pairs",
+    "quote": "The method was of little use farther inland",
+    "reason": "渡轮线索依赖观察者能看见海上活动，深入内陆便几乎无用，说明方法只能用于某些地方。双选中的地点限制对应 B。",
+    "trap": "渡轮按固定时间表运营数十年，A 所说的出发时间不断改变与原文相反。"
+  },
+  {
+    "id": "ORIG-T1-R-P2-Q26",
+    "skill": "pairs",
+    "quote": "days on which the writer simply happened to be interested in boats",
+    "reason": "日记里多次提船，可能只反映作者对船特别感兴趣。方法无法将这种兴趣与实际观察时长分开，所以另一项限制是 D。",
+    "trap": "船身颜色醒目，文章没有讨论恶劣天气导致难以辨认，不能自行补出 C。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q27",
+    "skill": "gist",
+    "quote": "how little of the work involved in making a new object is visible in the finished exhibit",
+    "second": "the customer who discovered that the arms prevented the chair from being pushed under a table",
+    "reason": "椅子成品和标签很难展示谁指出制作困难、谁发现扶手妨碍收纳。作者举这个例子，是为了说明成品会掩盖多人贡献。",
+    "trap": "D 声称只有专业人士能发现问题，顾客发现扶手问题恰好构成反例。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q28",
+    "skill": "paraphrase",
+    "quote": "how successfully it elicits an informative response",
+    "reason": "作者把模型比作向特定受众提出的问题，因此评价时要看它引出的反馈是否有用。informative response 对应 useful reactions。",
+    "trap": "B 的相似度是前面介绍的惯常看法，留意作者用 But 引入的另一项功能。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q29",
+    "skill": "logic",
+    "quote": "The staff assumed that the positions of the rooms had already been agreed",
+    "reason": "诊所员工以为房间位置已经敲定，所以看到精细模型时只讨论墙色和前台外观。A 准确转述了这种认知对讨论的影响。",
+    "trap": "assumed 表示自行推断。文章没说有人明确指示员工不能移动家具。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q30",
+    "skill": "locate",
+    "quote": "whether a patient sitting in the waiting area could see confidential information displayed on a screen",
+    "second": "The relevant property was the line of sight",
+    "reason": "等候区病人坐下后能否看到机密信息，取决于视线。按实际高度放置屏幕并摆好椅子，是为核实特定位置能看到什么。",
+    "trap": "屏幕和椅子是布置试验的条件，不能把目的换成测试屏幕能否移动。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "how a supply cupboard could be reached without crossing a busy corridor",
+    "reason": "护士移动纸盒演示怎样不穿过繁忙走廊就能到达储物柜。without crossing 对应避开，busy corridor 对应拥挤路线。",
+    "trap": "演示的是空间路线能怎样改变，纸盒只充当模型，并没有让图纸更精确。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q32",
+    "skill": "scope",
+    "quote": "several described the heavier one as more trustworthy",
+    "reason": "举起箱子时，部分志愿者认为较重的那一个更值得信赖，说明使用者可能把重量与可靠性联系起来。题干用 might 保留了推测。",
+    "trap": "实验只测一次提起时的感受，不能推出增加产品重量就是最佳设计。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "whether they would still be able to buy a ticket from a member of staff",
+    "reason": "乘客关心新机器出现后能否继续找工作人员买票。still 是继续沿用熟悉购票方式的直接线索，故接 F。",
+    "trap": "按钮布局是组织者安排的话题，实际提问者的关切却是人工售票是否保留。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q34",
+    "skill": "logic",
+    "quote": "A future team can then judge whether an old conclusion is relevant to a new set of circumstances",
+    "reason": "简短记录让后来者能追溯原试验的目的，从而评估旧结论对新情境还有没有参考价值。题干问保留记录会带来什么能力。",
+    "trap": "旧记录里可附照片，但目的不是提高画图精度。找 then 后的结果。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q35",
+    "skill": "scope",
+    "quote": "That would be to mistake an effective response to one question for a universal technique",
+    "second": "A full-size construction, with the screen at the intended height and the chairs in their proposed positions",
+    "reason": "作者反对把粗糙模型的一次成功推广为普遍规律。判断隐私视线时，全尺寸模型就更有用，足以推翻题干的 always。",
+    "trap": "作者先摆出一种容易得出的结论，下一句才表态。注意 That 指代的正是前句。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q36",
+    "skill": "absence",
+    "quote": "The volunteers had lifted each case only once",
+    "reason": "文章说明志愿者对每只箱子只提了一次，未提供男女人数或性别比例。无法据此判断男女参加者是否一样多。",
+    "trap": "equal numbers 问样本构成，only once 限定每人的操作次数，两个数量不可互换。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q37",
+    "skill": "distractor",
+    "quote": "It was, of course, a perfectly sensible response to the prospect of a new machine",
+    "reason": "作者用 perfectly sensible 明确认可乘客担心人工购票渠道会消失，这与题干所说的合理关切一致。",
+    "trap": "会议记录称问题超出范围，这是组织者的处理方式，与作者评价分开看。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q38",
+    "skill": "scope",
+    "quote": "Museums cannot be expected to store every piece of cardboard that passes through a design office",
+    "second": "for preserving a few more of the exchanges that these objects provoke",
+    "reason": "作者明确认为不能要求博物馆保留所有模型，建议多保存一些模型引发的交流记录。题干把选择性留存扩大到了全部实物。",
+    "trap": "分别圈出 every 和 a few more，再对照两者后面指的是模型还是交流。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q39",
+    "skill": "form",
+    "quote": "A photograph of the model accompanied by a few sentences may be sufficient",
+    "reason": "摘要中的简短书面说明对应 a few sentences。与之配套、用于记录模型外观的是一张照片，空前的 A 也要求单数名词。",
+    "trap": "别填 model 本身。记录包括拍下的图像和文字，原型不必一直保留。"
+  },
+  {
+    "id": "ORIG-T1-R-P3-Q40",
+    "skill": "paraphrase",
+    "quote": "an account of a disagreement it helped to resolve",
+    "reason": "摘要把 an account of 改写成 describing，把 resolve 改成 settle。模型帮助解决的是一次分歧，原文名词为 disagreement。",
+    "trap": "空后 that 引导的定语从句修饰待填名词。问被解决的是什么，别填解决分歧的工具。"
+  }
+]

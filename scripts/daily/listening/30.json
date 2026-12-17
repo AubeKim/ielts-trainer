@@ -1,0 +1,239 @@
+{
+  "title": "The evening moth count",
+  "format": "Part 2 · Talk",
+  "intro": "A project coordinator briefs volunteers who will help record moths in gardens across a town.",
+  "segments": [
+    {
+      "voice": "J",
+      "text": "Welcome to our moth count. If you're worried about telling one species from another, you're in good company."
+    },
+    {
+      "voice": "J",
+      "text": "Even our most experienced volunteers sometimes need a second opinion, so we've made identification optional."
+    },
+    {
+      "voice": "J",
+      "text": "What we do need from everyone is a clear photograph of each different kind of moth that turns up."
+    },
+    {
+      "voice": "J",
+      "text": "We started this project after a school group asked whether street lighting affected the range of moths in town."
+    },
+    {
+      "voice": "J",
+      "text": "We've already got plenty of gardens close to lamps, but we're short of gardens well away from them."
+    },
+    {
+      "voice": "J",
+      "text": "If yours is dark, please sign up even if you rarely see a moth."
+    },
+    {
+      "voice": "J",
+      "text": "Now, inside your pack you'll find a piece of white cloth with a loop at each corner."
+    },
+    {
+      "voice": "J",
+      "text": "Hang it against a fence so that the insects stand out clearly in your pictures."
+    },
+    {
+      "voice": "J",
+      "text": "Use the small cardboard square with the black lines as a reference for size."
+    },
+    {
+      "voice": "J",
+      "text": "Put it beside the resting insect if you can do so without disturbing it."
+    },
+    {
+      "voice": "J",
+      "text": "The yellow card goes inside your window to let neighbours know why your garden light is on so late."
+    },
+    {
+      "voice": "J",
+      "text": "And that little paper wheel shows you the starting time for the count on each date."
+    },
+    {
+      "voice": "J",
+      "text": "Turn it until the right month appears and then find the day in the outer ring."
+    },
+    {
+      "voice": "J",
+      "text": "Please send in your results before breakfast, including a report if you saw nothing at all."
+    },
+    {
+      "voice": "J",
+      "text": "Otherwise, we won't know whether your garden was empty or you simply took the evening off."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What must every participant provide when moths appear?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "辨认物种可以选择做，每种飞来过的蛾都需要一张清晰照片。",
+      "options": [
+        {
+          "key": "A",
+          "text": "an expert's identification"
+        },
+        {
+          "key": "B",
+          "text": "a photographic record"
+        },
+        {
+          "key": "C",
+          "text": "a sample of each species"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which locations does the project particularly need?",
+      "answers": [
+        "A"
+      ],
+      "proof": 4,
+      "why": "靠近路灯的花园数量已足够，目前缺少远离路灯的花园。",
+      "options": [
+        {
+          "key": "A",
+          "text": "gardens some distance from street lights"
+        },
+        {
+          "key": "B",
+          "text": "gardens within school grounds"
+        },
+        {
+          "key": "C",
+          "text": "gardens known to attract many species"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What is the white cloth for?",
+      "answers": [
+        "D"
+      ],
+      "proof": 7,
+      "why": "把白布挂在篱笆上，昆虫在照片中会更醒目，作用是提高背景反差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to estimate an insect's dimensions"
+        },
+        {
+          "key": "B",
+          "text": "to notify other residents"
+        },
+        {
+          "key": "C",
+          "text": "to establish when to begin"
+        },
+        {
+          "key": "D",
+          "text": "to improve the contrast in a photograph"
+        },
+        {
+          "key": "E",
+          "text": "to keep a record of the weather"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What is the marked cardboard square for?",
+      "answers": [
+        "A"
+      ],
+      "proof": 8,
+      "why": "有黑线的小方片放在蛾旁边，为照片里的大小提供参照。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to estimate an insect's dimensions"
+        },
+        {
+          "key": "B",
+          "text": "to notify other residents"
+        },
+        {
+          "key": "C",
+          "text": "to establish when to begin"
+        },
+        {
+          "key": "D",
+          "text": "to improve the contrast in a photograph"
+        },
+        {
+          "key": "E",
+          "text": "to keep a record of the weather"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What is the yellow card for?",
+      "answers": [
+        "B"
+      ],
+      "proof": 10,
+      "why": "黄卡放在窗内，向邻居解释为何花园的灯亮到很晚。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to estimate an insect's dimensions"
+        },
+        {
+          "key": "B",
+          "text": "to notify other residents"
+        },
+        {
+          "key": "C",
+          "text": "to establish when to begin"
+        },
+        {
+          "key": "D",
+          "text": "to improve the contrast in a photograph"
+        },
+        {
+          "key": "E",
+          "text": "to keep a record of the weather"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What is the paper wheel for?",
+      "answers": [
+        "C"
+      ],
+      "proof": 11,
+      "why": "对准月份和日期，转盘就能显示当天开始计数的时间。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to estimate an insect's dimensions"
+        },
+        {
+          "key": "B",
+          "text": "to notify other residents"
+        },
+        {
+          "key": "C",
+          "text": "to establish when to begin"
+        },
+        {
+          "key": "D",
+          "text": "to improve the contrast in a photograph"
+        },
+        {
+          "key": "E",
+          "text": "to keep a record of the weather"
+        }
+      ]
+    }
+  ]
+}

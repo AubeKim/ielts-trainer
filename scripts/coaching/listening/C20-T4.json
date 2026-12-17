@@ -1,0 +1,307 @@
+[
+  {
+    "id": "C20-T4-L-S1-Q01",
+    "skill": "detail",
+    "quote": "I always recommend people stay at the King's Hotel.",
+    "reason": "问住宿推荐时，Sandra 直接给出酒店全名，再用乔治街确认位置。题面已带 Hotel，只需补专名部分。",
+    "trap": "Murray 是附近车站名。听到结尾的 s 要保留，答案接受有无撇号两种写法。",
+    "second": "It's actually on George Street."
+  },
+  {
+    "id": "C20-T4-L-S1-Q02",
+    "skill": "scope",
+    "quote": "If you book a family room, it's about £125 per night.",
+    "reason": "笔记限定家庭房每晚价格，about 对应大约，因此填一百二十五。另一个报价属于每间双人房。",
+    "trap": "对方家人后来订了两间双人房，也不必计算总价。先锁定房型。",
+    "second": "around £95 for each room"
+  },
+  {
+    "id": "C20-T4-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "Those bus tours are quite expensive.",
+    "reason": "男方原想乘巴士游市区，Sandra 认为贵，改为推荐从广场出发的步行游。题干要的是推荐后的方案。",
+    "trap": "听到 better 把原方案划去。tour 已给，保留前面的 walking。",
+    "second": "I think it's better to do a walking tour."
+  },
+  {
+    "id": "C20-T4-L-S1-Q04",
+    "skill": "locate",
+    "quote": "visit the old fort, but you could get there by boat",
+    "reason": "以老堡为目的地定位，get there 指前往老堡。紧随 by 的船是这次出行所用的交通工具。",
+    "trap": "好天气是出行条件，半天是全程时间。只提取方式，不写时长。"
+  },
+  {
+    "id": "C20-T4-L-S1-Q05",
+    "skill": "distractor",
+    "quote": "don't forget it's closed on Mondays",
+    "reason": "周一闭馆，男方据家人到访的时间提出周二最合适，Sandra 也说那天人少。best 与备忘录的筛选标准一致。",
+    "trap": "周六是抵达日，后来还说那天拥挤。把到访城市和参观博物馆分开。",
+    "second": "Tuesday would be best, I think."
+  },
+  {
+    "id": "C20-T4-L-S1-Q06",
+    "skill": "scope",
+    "quote": "I wanted to go back, but it's finished now.",
+    "reason": "题干要求即将开放的展览。旧电脑展已经结束，another one 引出新展览，介词 on 后是主题太空。",
+    "trap": "soon 和 finished 把两个展览区分开。不能因电脑展说得更详细就选它。",
+    "second": "There's another one starting soon on space"
+  },
+  {
+    "id": "C20-T4-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "My cousin's vegetarian. I know it's one of the best places for that kind of food.",
+    "reason": "男方先说亲戚吃素，that kind of food 接着回指这一饮食类别。填入 vegetarian 后恰好修饰题面中的 food。",
+    "trap": "孩子们也有很多选择只说明种类多，不能从中提取具体菜系。"
+  },
+  {
+    "id": "C20-T4-L-S1-Q08",
+    "skill": "detail",
+    "quote": "At the weekend, most of the stores stop serving lunch at 2:30.",
+    "reason": "周末大多数摊位两点半停止供应午饭。表格把停止供餐时间改写成应在什么时间之前吃午饭，仍然写两点半。",
+    "trap": "不用将时间人为提前。p.m. 已给出，填 2.30 即可。"
+  },
+  {
+    "id": "C20-T4-L-S1-Q09",
+    "skill": "detail",
+    "quote": "On some seats, there's a 75% discount.",
+    "reason": "部分座位给出百分之七十五的折扣。题干问节省的最高比例，discount 直接表示减掉的部分，填七十五。",
+    "trap": "不要换算成仍需支付的二十五。空格后已有百分号。"
+  },
+  {
+    "id": "C20-T4-L-S1-Q10",
+    "skill": "paraphrase",
+    "quote": "if you're in Blakewell Gardens, climb Telegraph Hill. You'll be able to look right down on the port",
+    "reason": "登山后能够从高处俯瞰港口。look right down on 在题干换成 see a view of，保留被俯瞰的景物。",
+    "trap": "山是观景点，花园是活动地点。问看到什么时要找视线的终点。"
+  },
+  {
+    "id": "C20-T4-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "children are invited to do a football themed drawing",
+    "reason": "孩子们可以画足球主题的画，下午会选出最佳作品并颁奖。即使没有直接说比赛，这两个动作也能推断出 B。",
+    "trap": "拍照的内容是孩子踢球，没说会有球员一起合影。",
+    "second": "We'll pick the best one at the end of the afternoon."
+  },
+  {
+    "id": "C20-T4-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "Please don't let your children wander off on their own, even for a minute.",
+    "reason": "讲者提醒家长哪怕一分钟也别让孩子独自走开。这一否定要求换成肯定说法，就是必须全程陪同，选 C。",
+    "trap": "提到炎热和儿童午餐盒，并没有要求自备遮阳帽或宣布餐费优惠。"
+  },
+  {
+    "id": "C20-T4-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "you might like to book one of our VIP tours",
+    "reason": "这里的 these 指前一句的贵宾参观。only just started 表明这项服务才开始提供，符合今年新增的条件，选 A。",
+    "trap": "可以下次来时预订不等于将来才会推出。把预订时间和推出时间分开。",
+    "second": "We've only just started offering these"
+  },
+  {
+    "id": "C20-T4-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "listen to the pre-recorded information at your own speed",
+    "reason": "领取耳机后可以按自己的进度听预录讲解，正是 C 所说的语音导览。this feature 回指这一安排，讲者明确说刚刚推出。",
+    "trap": "全景影院已受欢迎多年，多语种导览还在考虑中。听出过去、现在和未来三种状态。",
+    "second": "We've only just introduced this feature"
+  },
+  {
+    "id": "C20-T4-L-S2-Q15",
+    "skill": "paraphrase",
+    "quote": "1870 was also the year that football teams started to include a player whose role it was to guard the goal",
+    "reason": "一八七〇年球队开始设置专门守住球门的球员。原文解释职责，选项 D 把这一职责概括成守门员这个位置。",
+    "trap": "同一年还说俱乐部已在这里，但题目配的是全国足球史事件。"
+  },
+  {
+    "id": "C20-T4-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "in 1874, referees were allowed to send players off",
+    "reason": "第一项是裁判可以罚下犯规球员，第二项是中场必须交换场地。两项都属于比赛规则，合起来对应 F。",
+    "trap": "also in that year 沿用刚才的年份，别在第一项规则之后就跳到下一题。",
+    "second": "also in that year, teams started having to swap ends at half-time"
+  },
+  {
+    "id": "C20-T4-L-S2-Q17",
+    "skill": "paraphrase",
+    "quote": "In 1875, that tape was replaced with the solid crossbar",
+    "reason": "球门原先用带子连接两根柱子的顶部，一八七五年改成固定横梁。更换这些构件即改变球门设计，选 B。",
+    "trap": "guard the goal 说的是人员设置，crossbar 才是球门本身的结构。"
+  },
+  {
+    "id": "C20-T4-L-S2-Q18",
+    "skill": "paraphrase",
+    "quote": "all the clubs decided to set a limit of 90 minutes for each match",
+    "reason": "讲者在一八七七年的信息后用 in the same year 继续说明所有俱乐部商定九十分钟上限，即 H 的统一比赛时长。",
+    "trap": "后来提及争执是解释此前为何会发生纠纷，并非新增的处罚规定。"
+  },
+  {
+    "id": "C20-T4-L-S2-Q19",
+    "skill": "locate",
+    "quote": "By 1878, the number of teams in the football league increased again.",
+    "reason": "一八七八年还发生了另一变化，部分球场装上电灯，从此一年四季都可以在晚上踢球，对应 C。",
+    "trap": "同句还出现裁判用哨子。根据下文晚间比赛这一作用，锁定照明。",
+    "second": "electric lamps were installed on certain pitches"
+  },
+  {
+    "id": "C20-T4-L-S2-Q20",
+    "skill": "scope",
+    "quote": "In 1880, clubs began to charge fans for admission to games",
+    "reason": "俱乐部开始向观众收取入场费，付钱的是球迷。球员那时仍是业余的，所以应选观众付费的 G。",
+    "trap": "把 charge fans 与 pay players 区分开。后面高薪球员属于现代职业比赛。",
+    "second": "players were still amateurs and had other proper jobs"
+  },
+  {
+    "id": "C20-T4-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "What's less obvious is how it helps develop their concentration.",
+    "reason": "两人都表示未曾想到练字能提高专注力。需坐定并集中于一件事解释了这个意外收获，符合 C。",
+    "trap": "memory 被说成很容易想到。题干筛选的是双方都意外的好处，不能只找益处名词。",
+    "second": "that aspect of handwriting had never occurred to me before"
+  },
+  {
+    "id": "C20-T4-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "I'd never associated spatial awareness with handwriting either.",
+    "reason": "一人从前只将空间意识与身体位置相联系，另一人表示也这样想。后来才意识到词间距也需要 E 所说的空间意识。",
+    "trap": "精细动作技能是早就预想的。有关想象力的发现也有人说自己猜得到。",
+    "second": "I thought that too. But good spatial awareness is essential for writing"
+  },
+  {
+    "id": "C20-T4-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "One quite simple thing you can do is to use grid paper",
+    "reason": "方格纸让每个字母占一个格，直接训练字母之间的间隔。讲者称做法简单，解决的问题对应 A。",
+    "trap": "下一句把间距和写直线作比较。题干追问最容易纠正的具体问题，听清练习目标。",
+    "second": "that trains them to space the letters correctly"
+  },
+  {
+    "id": "C20-T4-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "pens that lights up if you press too hard",
+    "reason": "笔发亮时提示孩子下笔太用力，两人都认可这种反馈简单可行。press too hard 正是选项 C 的压力过大。",
+    "trap": "辨别字形要做许多游戏且需耐心。书写慢也被认为难以直接改善。",
+    "second": "That seems like a really simple solution."
+  },
+  {
+    "id": "C20-T4-L-S3-Q25",
+    "skill": "logic",
+    "quote": "it's not as frustrating for them if they get things wrong",
+    "reason": "女生说用键盘写错时挫败感较轻，因此孩子更愿意尝试。C 把这点概括成犯错后的反应更积极。",
+    "trap": "后面明确说熟练速度没变快，别把更愿意尝试等同于更快掌握。",
+    "second": "On a keyboard, they can be more willing to have a go."
+  },
+  {
+    "id": "C20-T4-L-S3-Q26",
+    "skill": "scope",
+    "quote": "cursive is more difficult to learn",
+    "reason": "连笔书写要求字母相连，女生特别指出这对有学习困难的孩子很有挑战。A 所说的特定群体指的就是他们。",
+    "trap": "过去人们认为连笔显得有教养，不能推断正体字会导致成绩较差。",
+    "second": "especially for children with learning difficulties who find joining up letters is really challenging"
+  },
+  {
+    "id": "C20-T4-L-S3-Q27",
+    "skill": "logic",
+    "quote": "my poor handwriting affected my exam results",
+    "reason": "一人说研究证实先前的担心，另一人指出阅卷人看不清答卷就会影响分数。两句话支持 A 的成绩可能受影响。",
+    "trap": "影响途径是辨认字迹困难。不要自行补入书写更慢、答案更短这条推论。",
+    "second": "Marks are definitely affected if examiners can't read the script."
+  },
+  {
+    "id": "C20-T4-L-S3-Q28",
+    "skill": "logic",
+    "quote": "I can't see that changing much.",
+    "reason": "男生预期手写的地位不会大变，因为教师认可它是基本生活技能，而且数字设备也可手写。因此他同意 B 所说的孩子还会学习手写。",
+    "trap": "大多数学校尚未教盲打是在描述现状，没有预测会先学盲打再学手写。",
+    "second": "teachers understand the value of handwriting. It's a basic life skill"
+  },
+  {
+    "id": "C20-T4-L-S3-Q29",
+    "skill": "scope",
+    "quote": "my awful spelling and the fact that my punctuation is really inconsistent",
+    "reason": "话题转到女生自己的困难时，她用母亲的评价说明拼写糟糕、标点使用不稳定，并归因于练习少。两项合起来对应 B。",
+    "trap": "做笔记由另一人提问引出，读历史文献也提到有应用可帮忙，别忽略题干的 her。",
+    "second": "put that down to lack of practice"
+  },
+  {
+    "id": "C20-T4-L-S3-Q30",
+    "skill": "logic",
+    "quote": "Personally, I miss writing by hand. I hardly ever write anything now.",
+    "reason": "一人怀念从前手写，另一人表示同感并说日记也改为电子版。双方都遗憾失去手写习惯，对应 C。",
+    "trap": "母亲的批评只涉及女生拼写和标点。题目用 students 要求两人共有的态度。",
+    "second": "I feel the same way. I used to write a diary by hand"
+  },
+  {
+    "id": "C20-T4-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "a lot of damage can be caused to farmers’ crops by rodents such as rats",
+    "reason": "原文先说啮齿动物这一大类，再举大鼠为例。题面把例子提前，与 other rodents 并列，因此填复数 rats。",
+    "trap": "such as 后是类别中的实例。rodents 已印出，不能再填一次。"
+  },
+  {
+    "id": "C20-T4-L-S4-Q32",
+    "skill": "form",
+    "quote": "a major danger to rural workers is snakes whose bite may be dangerous",
+    "reason": "讲者说农户面临蛇咬风险，猛禽能控制蛇的数量。笔记改成被咬的被动结构，by 后填造成咬伤的动物。",
+    "trap": "bite 在原文是名词，题目用 bitten 作分词。对应动物名保留复数。"
+  },
+  {
+    "id": "C20-T4-L-S4-Q33",
+    "skill": "logic",
+    "quote": "tourism has become an important source of revenue for them",
+    "reason": "听到经济方面的转折后，讲者解释旅游业已成为当地重要收入来源。因此鸟类促进经济的途径是带动旅游。",
+    "trap": "revenue 是经济收益，encouraging 后要填带来收益的活动或行业。"
+  },
+  {
+    "id": "C20-T4-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "birds alight on roads to catch and eat their prey and are hit by fast-moving traffic",
+    "reason": "捕食和睡觉都可能使鸟停在道路上，原文明确说它们被快速行驶的车辆撞到。被动结构 by 后保留集合名词 traffic。",
+    "trap": "roads 是事故地点。题干要找导致死亡的外在因素，省略 fast-moving。",
+    "second": "birds may regard the quieter roads as safe places to sleep"
+  },
+  {
+    "id": "C20-T4-L-S4-Q35",
+    "skill": "form",
+    "quote": "This is a particular danger in the heavy rain",
+    "reason": "This 回指接触电线导致的意外。讲者说大雨时危险尤其突出，笔记把 heavy 换成 a lot of，保留天气名词。",
+    "trap": "十二月到四月指这种天气出现的时段。不要把月份当成题目所问的条件。"
+  },
+  {
+    "id": "C20-T4-L-S4-Q36",
+    "skill": "form",
+    "quote": "Or they may poison the birds, which again is illegal",
+    "reason": "录音在第一种违法行为后用 Or 补充另一种，笔记将两个动作用同一个 may 统领，空格要写动词原形。",
+    "trap": "原文的 the birds 已在题面替换为 them，答题时只写它前面的动词。"
+  },
+  {
+    "id": "C20-T4-L-S4-Q37",
+    "skill": "distractor",
+    "quote": "keep them safe from predators inside a building",
+    "reason": "把鸡一直养在建筑物内可躲开捕食者，但开支太高。题面的 expensive 正好锁定这个被认为不实际的提议。",
+    "trap": "清除植被的后果是失去遮蔽，那一项对应 unhelpful。不要混用两条评价。",
+    "second": "this would cost far too much to be a practical solution"
+  },
+  {
+    "id": "C20-T4-L-S4-Q38",
+    "skill": "locate",
+    "quote": "Most of the farmers had at least one dog",
+    "reason": "原文 had at least one 对应题干 keeping a。农户说养狗有助于吓走捕食者，故填写单数动物名。",
+    "trap": "上一项是提供室内场所。看到 frightening 这一小标题，就转向利用动物驱赶的做法。",
+    "second": "this was a big help at scaring away the predators"
+  },
+  {
+    "id": "C20-T4-L-S4-Q39",
+    "skill": "logic",
+    "quote": "the resulting noise would succeed in driving away birds",
+    "reason": "金属物品发出的声响才是驱离鸟的原因。题干把制造这种声音写成 making a 加名词，填 noise。",
+    "trap": "金属物件只是 e.g. 后所举的工具，别把 pans 或 spoon 当作题目要的效果。"
+  },
+  {
+    "id": "C20-T4-L-S4-Q40",
+    "skill": "gist",
+    "quote": "None of these methods was 100% effective.",
+    "reason": "讲者总结没有一种办法完全有效，所以村民需要将多种方法合用。A 后填表示组合的单数名词，与 of methods 搭配。",
+    "trap": "即使合用仍存在损失。most effective 只作相对比较，没有保证完全消除威胁。",
+    "second": "they were forced to use a combination"
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "title": "The radius of a local lunch",
+  "format": "Academic Reading",
+  "intro": "A fictional procurement review asks how a cafeteria should describe the origins of the food it serves.",
+  "paragraphs": [
+    "The menu at a manufacturing company’s cafeteria carries a small green circle beside certain dishes. To qualify, all the principal ingredients must originate within a radius of forty kilometres of the kitchen. The circle was introduced after a staff survey revealed considerable enthusiasm for supporting nearby producers. Within a year, employees had begun referring to the marked dishes as the ones that travelled the shortest distance.",
+    "This interpretation might have gone unchallenged had the catering manager continued to make her own soup. A temporary shortage of kitchen staff led her to order it from a specialist supplier instead. The tomatoes came from the same farm as before, but on their way to the cafeteria they now passed through a processing plant on the far side of the regional capital. The farm remained comfortably inside the circle on the manager’s map.",
+    "A closer examination of the invoices disclosed a second complication. Three small farms located only a few kilometres apart sent vegetables in separate vans, each making a return journey with very little cargo. A more distant cooperative used the spare capacity of a vehicle that already delivered bread to the industrial estate. Calculating the extra travel attributable to an order would require knowing what the driver would have done in its absence.",
+    "The purchasing team considered replacing the circle with a figure representing the total distance covered by the ingredients of each meal. The proposal quickly ran into difficulties. If a truck carried onions for twenty customers, should every customer be credited with the full length of the trip? Dividing the distance equally would ignore differences in the size of the orders.",
+    "The company eventually retained its original geographical rule but added an explanation beside the menu. It also began publishing the proportion of its annual food budget paid directly to farms in the surrounding district. A staff committee is considering how to report transport separately. Its first request to suppliers was for details of delivery routes, including journeys made by vehicles after the company’s order had been dropped off."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "Employees came to attach a meaning to the green circle that went beyond the original geographical rule.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 0,
+      "why": "规则只限定主要原料产地的半径，员工后来把它理解成实际运输距离最短，扩大了标识的含义。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The specialist supplier charged less for the soup than it had previously cost the cafeteria to make it.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "改为外购的原因是暂时缺人。文中没有比较外购与自制的成本。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "The tomatoes took a longer route because they now went via a ____ beyond the regional capital.",
+      "answers": [
+        "processing plant"
+      ],
+      "proof": 1,
+      "why": "番茄仍来自原来的农场，但外购汤品后要经由首府另一侧的加工厂。processing plant 是这个新增的中转地点。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The cooperative made use of the ____ of a vehicle already serving the industrial estate.",
+      "answers": [
+        "spare capacity",
+        "capacity"
+      ],
+      "proof": 2,
+      "why": "车辆本来就去工业区送面包，合作社利用的是车上尚未用掉的运力 spare capacity。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What would the team need to establish to isolate the additional travel caused by one order?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "in its absence 指没有这笔订单的情况。要估计新增里程，需要把实际路线与原本会走的路线作比较。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The distance between the three farms supplying vegetables"
+        },
+        {
+          "key": "B",
+          "text": "The number of staff who chose each dish on the menu"
+        },
+        {
+          "key": "C",
+          "text": "The journey that would have taken place without the order"
+        },
+        {
+          "key": "D",
+          "text": "The proportion of the order collected by each customer"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "How did the company ultimately respond to the problem of interpreting the circle?",
+      "answers": [
+        "B"
+      ],
+      "proof": 4,
+      "why": "公司保留产地规则并补充说明，还另行公布给附近农场的直接支出占比。运输指标仍在研究中。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It replaced the circle with the distance covered by each delivery."
+        },
+        {
+          "key": "B",
+          "text": "It clarified the existing label and supplied a further measure of local purchasing."
+        },
+        {
+          "key": "C",
+          "text": "It limited the menu to food delivered by producers in their own vehicles."
+        },
+        {
+          "key": "D",
+          "text": "It increased the permitted radius to include the specialist supplier."
+        }
+      ]
+    }
+  ]
+}

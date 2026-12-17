@@ -1,0 +1,90 @@
+{
+  "title": "What the grocer wrote down",
+  "format": "Academic Reading",
+  "intro": "A local historian in an imagined market town examines the surviving business records of a small shop.",
+  "paragraphs": [
+    "An envelope containing a dozen exercise books turned up during the clearance of a flat above a former grocer’s shop. The books cover the period from 1931 to 1936. Each page carries a family name, followed by dated entries for goods ranging from tea and flour to candles and shoe polish. The final column records payments, often several weeks apart.",
+    "Here, it seemed, was a remarkably detailed picture of what the neighbourhood bought. A historian preparing an exhibition selected the entries for one winter and plotted the customers’ homes on a street plan. Most were clustered around the shop, although several lay on the other side of a steep hill. Curiously, none of the families in the terrace immediately opposite appeared in the books.",
+    "A small notice pasted inside the back cover of the earliest volume supplied a clue. It reminded customers that accounts were to be settled on the first Friday of each month. The books were a record of credit extended to regular customers. Anyone who paid in cash at the counter could have shopped there daily for years without leaving a trace in these particular records.",
+    "The historian next examined the books for evidence of how the shop operated. On Thursdays, purchases by families beyond the hill were almost invariably entered one after another in the same handwriting. A surviving advertisement in a local newspaper confirmed that a delivery cart made the journey across the hill once a week, on Thursday afternoons.",
+    "The centrepiece of the exhibition is now a reconstruction of the cart’s likely route. Beside it is a copy of the original street plan, with the houses opposite the shop left deliberately uncoloured. An explanatory note asks visitors to suggest what further evidence might establish where those households bought their groceries."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The person who discovered the exercise books was related to the shopkeeper.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 0,
+      "why": "文章交代了清理房屋时发现账本，未透露发现者的身份或亲属关系。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Some households recorded in the books lived beyond a steep hill.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 1,
+      "why": "账本里大多数家庭住得近，仍有几户在陡坡另一边。beyond 对应原文的 on the other side of。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The books included a record of every purchase made with cash at the counter.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "这些账本记录赊账。付现顾客即便天天光顾也可能没有一笔记录。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "Customers were expected to settle their accounts on the first ____ of each month.",
+      "answers": [
+        "Friday"
+      ],
+      "proof": 2,
+      "why": "通知规定的是每月第一个星期五。实际付款间隔常有数周，和规定的星期几是不同信息。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "An ____ provided independent confirmation of the weekly delivery service.",
+      "answers": [
+        "advertisement"
+      ],
+      "proof": 3,
+      "why": "独立证据来自报纸上的 advertisement，和账本中连续出现的相同笔迹相互印证。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the purpose of leaving certain houses uncoloured on the plan?",
+      "answers": [
+        "C"
+      ],
+      "proof": 4,
+      "why": "说明请参观者思考还需要哪些证据，留白显示这些家庭的购物去向仍不确定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To mark properties built after the shop had closed"
+        },
+        {
+          "key": "B",
+          "text": "To identify the homes of customers who owed money"
+        },
+        {
+          "key": "C",
+          "text": "To draw attention to a question the records leave unresolved"
+        },
+        {
+          "key": "D",
+          "text": "To show where the delivery cart was unable to travel"
+        }
+      ]
+    }
+  ]
+}

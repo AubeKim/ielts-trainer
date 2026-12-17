@@ -1,0 +1,160 @@
+{
+  "title": "The neighbourhood news experiment",
+  "format": "Part 4 · Lecture",
+  "intro": "A media lecturer presents the results of a trial in which residents helped produce a weekly news bulletin.",
+  "segments": [
+    {
+      "voice": "N",
+      "text": "When the newspaper in East Mere closed, a group of residents set up a weekly news bulletin on the internet."
+    },
+    {
+      "voice": "N",
+      "text": "The editors wanted to know which parts of the district were receiving the least attention."
+    },
+    {
+      "voice": "N",
+      "text": "They began by asking readers to stick a coloured pin into a map wherever a recent story had taken place."
+    },
+    {
+      "voice": "N",
+      "text": "There was a dense cluster of pins around the town hall and almost none near the railway station."
+    },
+    {
+      "voice": "N",
+      "text": "That came as a surprise, since the station was close to several busy shopping streets."
+    },
+    {
+      "voice": "N",
+      "text": "The explanation lay partly in the editors' habit of collecting stories from the agendas of council meetings."
+    },
+    {
+      "voice": "N",
+      "text": "For the trial, they placed a temporary news desk in the station café on Thursday mornings."
+    },
+    {
+      "voice": "N",
+      "text": "Commuters rarely stopped, but shopkeepers on their way to work often had a few minutes to spare."
+    },
+    {
+      "voice": "N",
+      "text": "One conversation led to a report about a proposed change to the route of a delivery van."
+    },
+    {
+      "voice": "N",
+      "text": "Although the article attracted relatively few readers, it generated more comments than any other story that month."
+    },
+    {
+      "voice": "N",
+      "text": "Most came from residents suggesting alternative routes, several of which the driver agreed to try."
+    },
+    {
+      "voice": "N",
+      "text": "The editors then added a box beneath each story asking readers what they thought should happen next."
+    },
+    {
+      "voice": "N",
+      "text": "The number of responses rose, but the same small group of people wrote most of them."
+    },
+    {
+      "voice": "N",
+      "text": "This led the team to distinguish between the volume of participation and the range of people taking part."
+    },
+    {
+      "voice": "N",
+      "text": "They now count individual contributors as well as messages when assessing the bulletin's success."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Readers marked each location on a map with a coloured ____.",
+      "answers": [
+        "pin"
+      ],
+      "proof": 2,
+      "why": "定位新闻发生地用的是彩色图钉。冠词 a 后填单数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "There was very little coverage of the area near the ____.",
+      "answers": [
+        "railway station",
+        "station"
+      ],
+      "proof": 3,
+      "why": "图钉集中在市政厅周围，火车站附近几乎空白。题干问报道很少的区域。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Editors frequently found material in the ____ of council meetings.",
+      "answers": [
+        "agendas"
+      ],
+      "proof": 5,
+      "why": "报道集中在市政厅，与编辑经常从议会议程中选题有关。留意复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The news desk attracted more ____ than commuters.",
+      "answers": [
+        "shopkeepers"
+      ],
+      "proof": 7,
+      "why": "赶车的人很少停留，反而是上班途中的店主常有几分钟交谈。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What was unusual about the delivery van story?",
+      "answers": [
+        "A"
+      ],
+      "proof": 9,
+      "why": "尽管读者较少，这篇报道的评论数却是当月最高。要区分阅读量和留言量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It prompted a strong response despite limited readership."
+        },
+        {
+          "key": "B",
+          "text": "It reached a larger audience than any other report."
+        },
+        {
+          "key": "C",
+          "text": "It received no response from local residents."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "How have the editors changed the way they assess the bulletin?",
+      "answers": [
+        "C"
+      ],
+      "proof": 14,
+      "why": "大量回复可能来自少数人，因此编辑在统计消息条数之外，也统计不同的参与者人数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "They ignore messages from regular readers."
+        },
+        {
+          "key": "B",
+          "text": "They compare responses with official figures."
+        },
+        {
+          "key": "C",
+          "text": "They measure how many different people contribute."
+        }
+      ]
+    }
+  ]
+}

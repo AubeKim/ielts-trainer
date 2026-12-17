@@ -1,0 +1,159 @@
+{
+  "title": "Keeping a hillside path open",
+  "format": "Part 4 · Lecture",
+  "intro": "A lecturer in recreation management examines an experiment to reduce damage beside a popular walking trail.",
+  "segments": [
+    {
+      "voice": "L",
+      "text": "Closing a path can protect sensitive ground, but it can also shift the pressure to another part of a hillside."
+    },
+    {
+      "voice": "L",
+      "text": "At Bracken Edge, the management team wanted to keep a route open without allowing it to grow any wider."
+    },
+    {
+      "voice": "L",
+      "text": "Their first step was to establish exactly where walkers were leaving the path."
+    },
+    {
+      "voice": "L",
+      "text": "They placed numbered posts along the route and photographed the ground between each pair every month."
+    },
+    {
+      "voice": "L",
+      "text": "The widest sections occurred on gentle slopes rather than on the steepest parts of the hill."
+    },
+    {
+      "voice": "L",
+      "text": "Here, shallow pools formed after rain, and walkers stepped onto the vegetation to keep their boots dry."
+    },
+    {
+      "voice": "L",
+      "text": "One proposal was to put gravel over the entire surface, including sections that drained perfectly well."
+    },
+    {
+      "voice": "L",
+      "text": "The team rejected this because transporting the material would take up almost the entire annual budget."
+    },
+    {
+      "voice": "L",
+      "text": "Instead, they fitted short wooden bridges across the wettest patches and left the rest of the route alone."
+    },
+    {
+      "voice": "L",
+      "text": "They then repeated the photographs, this time including a ruler to give the images a consistent scale."
+    },
+    {
+      "voice": "L",
+      "text": "Within months the path had narrowed at most of the sites, with one striking exception."
+    },
+    {
+      "voice": "L",
+      "text": "Close to a waterfall, a new track had appeared beside one of the bridges."
+    },
+    {
+      "voice": "L",
+      "text": "Interviews revealed that walkers were stepping off to take photographs from a better angle."
+    },
+    {
+      "voice": "L",
+      "text": "A small viewing platform was added there, and the unofficial track gradually disappeared."
+    },
+    {
+      "voice": "L",
+      "text": "The lesson for managers is that an apparently identical pattern of damage can have quite different causes."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Numbered ____ marked the sections photographed each month.",
+      "answers": [
+        "posts"
+      ],
+      "proof": 3,
+      "why": "工作人员用带编号的标杆划分路段，每次拍摄相邻标杆之间的地面。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The trail was widest on ____ slopes.",
+      "answers": [
+        "gentle"
+      ],
+      "proof": 4,
+      "why": "实际最宽处在缓坡。听到陡坡要注意比较关系。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why was the plan to use gravel abandoned?",
+      "answers": [
+        "C"
+      ],
+      "proof": 7,
+      "why": "碎石运输几乎会耗尽全年预算，否决理由与材料运输成本有关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gravel would reduce drainage."
+        },
+        {
+          "key": "B",
+          "text": "Walkers disliked the appearance of gravel."
+        },
+        {
+          "key": "C",
+          "text": "Moving the material was too expensive."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Short wooden ____ were installed over the wet areas.",
+      "answers": [
+        "bridges"
+      ],
+      "proof": 8,
+      "why": "只在最潮湿的几段架木桥，其他路面保持原样。注意复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The second set of photographs included a ____ to indicate scale.",
+      "answers": [
+        "ruler"
+      ],
+      "proof": 9,
+      "why": "第二轮照片放入尺子，提供统一比例参照。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did walkers create a new track near the waterfall?",
+      "answers": [
+        "B"
+      ],
+      "proof": 12,
+      "why": "访谈发现游客离开小路是为了找更好的拍摄角度，与先前为避水绕行的动机不同。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to avoid a slippery bridge"
+        },
+        {
+          "key": "B",
+          "text": "to improve the view for a picture"
+        },
+        {
+          "key": "C",
+          "text": "to reach the water more quickly"
+        }
+      ]
+    }
+  ]
+}

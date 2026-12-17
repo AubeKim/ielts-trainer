@@ -1,0 +1,130 @@
+{
+  "title": "The empty place on the steps",
+  "format": "Academic Reading",
+  "intro": "The writer reflects on the changing meaning of a temporary artwork in an imagined civic square.",
+  "paragraphs": [
+    "For three summers a stone figure sat halfway up the steps of a town hall, reading a book. Its knees were polished by the hands of children climbing past. Commuters occasionally tucked a newspaper under its arm. When the sculptor took the figure away at the end of the agreed loan period, an outline of clean stone remained on the steps.",
+    "Within a week, a campaign had begun to buy the sculpture. Its supporters collected photographs of people sitting beside the reader and presented them to the council. I find these pictures persuasive evidence that people enjoyed the figure. I am less convinced that they answer the separate question of whether the town should keep it permanently.",
+    "The most interesting photographs, in my view, were taken after the removal. In one, a boy has adopted the pose of the missing figure, holding a book open at exactly the right angle. In another, a group of office workers has filled the pale rectangle with paperbacks, leaving a handwritten invitation to take one home.",
+    "An artwork can acquire a second existence in the habits it leaves behind. Buying the figure would make it possible for future visitors to see what inspired the boy. It would also occupy the very patch of ground on which he gave his performance. There is a genuine choice here between two quite different kinds of public pleasure.",
+    "I would keep the steps empty for another season and invite the public library to document what happens there. If the exchange of books takes root, the town might eventually decide to commission a new work for the square. A shelf designed by the original sculptor would be a particularly fitting response to the way residents have interpreted the first piece."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes members of the public imitating a work of art and creating a way to share possessions?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "男孩模仿雕像的读书姿势，办公室职员摆放平装书供人取走。两个线索同时指向 C 段。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph gives a physical indication that a sculpture had been touched frequently?",
+      "answers": [
+        "A"
+      ],
+      "proof": 0,
+      "why": "儿童反复触摸使雕像膝盖变得光滑，polished 是留下的物理痕迹。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer accepts that the campaign photographs demonstrate affection for the sculpture.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 1,
+      "why": "作者认为照片足以说明人们喜爱雕像，但对永久购买的结论保留意见。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that replacing the figure would allow both forms of public enjoyment to continue unchanged.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 3,
+      "why": "雕像回归会占住男孩表演的位置，作者认为两种公共乐趣之间存在取舍。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer expects the sculptor to design a shelf without charging a fee.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 4,
+      "why": "作者提议请原雕塑家设计书架，没有说明报酬安排或艺术家是否愿意免费工作。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "What immediate action does the writer favour?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "当下的建议是再空出一季，由图书馆记录现场活动。委托新作品取决于以后的观察。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Commissioning a shelf for a permanent book exchange"
+        },
+        {
+          "key": "B",
+          "text": "Extending the original loan of the stone figure"
+        },
+        {
+          "key": "C",
+          "text": "Moving the campaign photographs into the town hall"
+        },
+        {
+          "key": "D",
+          "text": "Observing how residents use the space over a further period"
+        }
+      ]
+    }
+  ]
+}

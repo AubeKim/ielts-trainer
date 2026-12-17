@@ -1,0 +1,170 @@
+{
+  "title": "A doorstep of one’s own",
+  "format": "Academic Reading",
+  "intro": "A housing designer revisits a courtyard development in this fictional case history.",
+  "paragraphs": [
+    "A pencil drawing in the entrance hall of Willow Court shows the architect’s original vision. Children play around a central tree while their parents chat on the broad walkway running past the ground-floor flats. All the front doors open directly on to this walkway, which leads to a communal laundry at the end of the block.",
+    "When the architect returned after a year, the courtyard was busy enough, but most of the ground-floor curtains were drawn. Residents explained that anyone taking washing to the laundry could see straight across their sitting rooms. A brief conversation at the front door often gave passers-by a clear view of the family meal.",
+    "One household had put a wooden planter beside its door, leaving a narrow gap between the planter and the wall. A folding chair fitted neatly into the gap. From here a resident could watch the courtyard from a slight angle, with the door closed behind her. Neighbours sometimes stopped to discuss the plants.",
+    "Intrigued by this arrangement, the architect invited four households to try different versions of it. One couple chose a low bench facing the tree. Another preferred a screen of thin wooden strips, through which it was possible to see someone approaching without being fully visible from the path.",
+    "A researcher recorded the conversations that took place outside these four flats before and after the additions. The total rose only slightly. What changed considerably was the number of exchanges begun by the residents themselves. Previously, it had usually been the person walking past who spoke first.",
+    "For the next phase of the development, the architect has drawn a shallow recess outside each flat. The drawings leave its contents unspecified. The main lesson of the first courtyard, she says, is that people differ in how much contact they welcome and in the arrangements that enable them to initiate it."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph distinguishes the frequency of conversations from the identity of the person who started them?",
+      "answers": [
+        "E"
+      ],
+      "proof": 4,
+      "why": "对话总数仅略有上升，主动开口的住户却明显增多。段落同时比较频率和发起者。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph gives a reason for residents blocking the view into their homes?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "去洗衣房的路人能直接看进客厅，甚至看到家人吃饭，解释了住户为什么拉上窗帘。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a design decision that leaves future occupants free to personalise a space?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "新设计预留门口凹入的空间，但图纸未指定摆放物品，给未来住户留下选择。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The shared walkway connected the ground-floor homes to a communal ____.",
+      "answers": [
+        "laundry"
+      ],
+      "proof": 0,
+      "why": "沿走道走到住宅楼尽头就是 communal laundry，题干已经提供 communal。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ was placed in the space beside the planter.",
+      "answers": [
+        "folding chair",
+        "chair"
+      ],
+      "proof": 2,
+      "why": "能刚好放入花槽与墙之间的是 a folding chair。原文中的 chair 也是可接受的简写。",
+      "limit": 2,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What advantage did the wooden screen offer?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "木条屏风让住户能看到来人，同时从小路上看不到住户全貌，保留了部分隐私。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It allowed a resident to see an approaching neighbour while remaining partly concealed."
+        },
+        {
+          "key": "B",
+          "text": "It gave two households a place to sit together beside the tree."
+        },
+        {
+          "key": "C",
+          "text": "It prevented people on the walkway from hearing conversations indoors."
+        },
+        {
+          "key": "D",
+          "text": "It provided a sheltered area where residents could keep plants."
+        }
+      ]
+    }
+  ]
+}

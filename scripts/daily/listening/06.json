@@ -1,0 +1,223 @@
+{
+  "title": "A morning in the old quarter",
+  "format": "Part 2 · Talk",
+  "intro": "A guide briefs a group before a walking tour through the oldest part of a riverside town.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Welcome to Lantern Quay. You've probably noticed how narrow the streets are behind this square."
+    },
+    {
+      "voice": "R",
+      "text": "The stone houses look close together now, but those gaps were once wide enough for a cart."
+    },
+    {
+      "voice": "R",
+      "text": "It was the addition of front steps to almost every house that gradually reduced the space."
+    },
+    {
+      "voice": "R",
+      "text": "We'll walk in pairs today. If someone wants to pass, just stand to one side."
+    },
+    {
+      "voice": "R",
+      "text": "I usually begin at the clock tower. This morning the bells are being tested there."
+    },
+    {
+      "voice": "R",
+      "text": "We'd struggle to hear each other, so we'll start at the foot of the bridge instead."
+    },
+    {
+      "voice": "R",
+      "text": "We can still climb the tower after lunch, provided you have a ticket."
+    },
+    {
+      "voice": "R",
+      "text": "The ticket desk will be busy, but your blue tour badge gets you straight in."
+    },
+    {
+      "voice": "R",
+      "text": "Please keep it somewhere safe. The map in your welcome pack won't admit you."
+    },
+    {
+      "voice": "R",
+      "text": "A word about shopping. Nearly every business on our route is independently owned."
+    },
+    {
+      "voice": "R",
+      "text": "The old printers still sell postcards, but the main attraction there is a working press."
+    },
+    {
+      "voice": "R",
+      "text": "You can make a page of your own on it under the owner's supervision."
+    },
+    {
+      "voice": "R",
+      "text": "At the cloth exchange, a short film shows how the river once carried goods to sea."
+    },
+    {
+      "voice": "R",
+      "text": "There are no seats, so you might prefer to pause at the former customs office."
+    },
+    {
+      "voice": "R",
+      "text": "It's now a cafe where our group gets a reduction on hot drinks."
+    },
+    {
+      "voice": "R",
+      "text": "We'll meet back here at noon. If you get lost, look for the green flags above the square."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why is there less space between the houses than there used to be?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "原本能容一辆车通过，后来各家在门前增建台阶，通道才逐渐变窄。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buildings were moved closer together."
+        },
+        {
+          "key": "B",
+          "text": "Steps were built outside the homes."
+        },
+        {
+          "key": "C",
+          "text": "More carts began to use the streets."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why has the guide changed the starting point?",
+      "answers": [
+        "A"
+      ],
+      "proof": 5,
+      "why": "钟楼试钟会让大家听不清讲解，所以从桥头开始。下午仍能登楼。",
+      "options": [
+        {
+          "key": "A",
+          "text": "There will be too much noise."
+        },
+        {
+          "key": "B",
+          "text": "A building is closed for the day."
+        },
+        {
+          "key": "C",
+          "text": "The group needs to avoid a queue."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What should members of the group show for direct entry to the tower?",
+      "answers": [
+        "C"
+      ],
+      "proof": 7,
+      "why": "一般游客需购票，团员出示蓝色徽章即可直接进入。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a map"
+        },
+        {
+          "key": "B",
+          "text": "a receipt"
+        },
+        {
+          "key": "C",
+          "text": "a badge"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do at the old printers?",
+      "answers": [
+        "C"
+      ],
+      "proof": 11,
+      "why": "明信片需要购买，真正的体验是亲自在印刷机上印一页纸。",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch a film about trade"
+        },
+        {
+          "key": "B",
+          "text": "obtain a discount on refreshments"
+        },
+        {
+          "key": "C",
+          "text": "try a traditional technique"
+        },
+        {
+          "key": "D",
+          "text": "get a free souvenir"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do at the cloth exchange?",
+      "answers": [
+        "A"
+      ],
+      "proof": 12,
+      "why": "短片介绍河流如何把货物运往海边，对应商业运输的历史。",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch a film about trade"
+        },
+        {
+          "key": "B",
+          "text": "obtain a discount on refreshments"
+        },
+        {
+          "key": "C",
+          "text": "try a traditional technique"
+        },
+        {
+          "key": "D",
+          "text": "get a free souvenir"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can visitors do at the former customs office?",
+      "answers": [
+        "B"
+      ],
+      "proof": 14,
+      "why": "旧海关现为咖啡馆，团员点热饮能享受折扣。",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch a film about trade"
+        },
+        {
+          "key": "B",
+          "text": "obtain a discount on refreshments"
+        },
+        {
+          "key": "C",
+          "text": "try a traditional technique"
+        },
+        {
+          "key": "D",
+          "text": "get a free souvenir"
+        }
+      ]
+    }
+  ]
+}

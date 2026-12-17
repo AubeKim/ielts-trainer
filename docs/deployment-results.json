@@ -1,0 +1,71 @@
+{
+  "build": "aac82158449396a7",
+  "started": "2026-12-17T20:55:53.716Z",
+  "suites": [],
+  "checks": [
+    {
+      "name": "USB helper rejects empty, offline, unauthorized, ambiguous, emulator and network-only ADB lists",
+      "details": ""
+    },
+    {
+      "name": "Mock ADB command sequence verifies reverse mapping, protects existing routes, and requests Chrome localhost",
+      "details": ""
+    },
+    {
+      "name": "Localhost and current Wi-Fi serve the same official build",
+      "details": "http://192.168.1.27:4173/"
+    },
+    {
+      "name": "LAN rejects private pack and project paths. Direct navigation cannot download the loopback bank.",
+      "details": [
+        "local-bank.zip",
+        "package.json",
+        "src/main.tsx",
+        "docs/LAN.txt",
+        "references/reading-start.png",
+        "scripts/serve.mjs",
+        "outputs/",
+        "bank.json",
+        "materials/"
+      ]
+    },
+    {
+      "name": "HTTP byte range is exact",
+      "details": ""
+    },
+    {
+      "name": "LAN HTTP is correctly labeled online-only and no secure-context claim is made",
+      "details": ""
+    },
+    {
+      "name": "LAN auto-installs original data only",
+      "details": ""
+    },
+    {
+      "name": "Wi-Fi host supports real reading, touch and grading",
+      "details": ""
+    },
+    {
+      "name": "Wi-Fi host plays local audio",
+      "details": ""
+    },
+    {
+      "name": "Real port 4173 on localhost installs all private papers and controls page",
+      "details": {
+        "count": 17,
+        "secure": true,
+        "sw": "activated"
+      }
+    }
+  ],
+  "metrics": {},
+  "errors": [],
+  "screenshots": [
+    "lan-experience.png"
+  ],
+  "network": {
+    "requests": 17,
+    "offlineResponses": 1
+  },
+  "finished": "2026-12-17T20:55:59.929Z"
+}

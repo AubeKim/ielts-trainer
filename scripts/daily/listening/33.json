@@ -1,0 +1,164 @@
+{
+  "title": "A week of phone diaries",
+  "format": "Part 1 · Conversation",
+  "intro": "A volunteer contacts a university team about taking part in a project on interruptions during everyday activities.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "Hello, I'm ringing about the phone diary study. Do I need to be a student to take part?"
+    },
+    {
+      "voice": "T",
+      "text": "No, we're particularly keen to hear from people who work from home. Is that your situation?"
+    },
+    {
+      "voice": "M",
+      "text": "It is, apart from Fridays. I'm a translator, so most days it's just me and my laptop."
+    },
+    {
+      "voice": "T",
+      "text": "Great. Our first group will start on Monday. We ask you to keep the diary for seven days, including the weekend."
+    },
+    {
+      "voice": "M",
+      "text": "That's fine. I've already got an app that tells me how much time I spend looking at my phone."
+    },
+    {
+      "voice": "T",
+      "text": "That's useful background, but what we're interested in is why you pick it up."
+    },
+    {
+      "voice": "M",
+      "text": "Do you mean whether I've had a message or the phone's actually rung?"
+    },
+    {
+      "voice": "T",
+      "text": "Those are two possibilities. You might also check it out of habit while you're waiting for something to load."
+    },
+    {
+      "voice": "M",
+      "text": "I certainly do that. Do I have to type an entry into the phone every time?"
+    },
+    {
+      "voice": "T",
+      "text": "No, that might encourage you to stay on it. We'll send you a notebook in the post."
+    },
+    {
+      "voice": "M",
+      "text": "Right. I sometimes use the phone as a dictionary. Does that count as an interruption?"
+    },
+    {
+      "voice": "T",
+      "text": "If it's part of your current task, leave it out. We're looking at switches to a different activity."
+    },
+    {
+      "voice": "M",
+      "text": "Understood. And the interview at the end, is that on campus?"
+    },
+    {
+      "voice": "T",
+      "text": "You can come here or join a video call. We've stopped offering interviews by phone."
+    },
+    {
+      "voice": "M",
+      "text": "I'll do the video call, please. It's an hour on the bus to the university from here."
+    },
+    {
+      "voice": "T",
+      "text": "Fine. You'll get a link when we receive your diary."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Volunteer’s occupation ____",
+      "answers": [
+        "translator"
+      ],
+      "proof": 2,
+      "why": "问题问职业。居家办公是工作方式，来电者的职业是翻译。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Length of diary study ____ days",
+      "answers": [
+        "7",
+        "seven"
+      ],
+      "proof": 3,
+      "why": "项目从周一开始并包含周末，共记录七天，不能只算工作日。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "choice",
+      "prompt": "What does the team most want to find out?",
+      "answers": [
+        "B"
+      ],
+      "proof": 5,
+      "why": "手机已有的使用时长数据只能作为背景，研究重点是每次拿起手机的原因。",
+      "options": [
+        {
+          "key": "A",
+          "text": "the total amount of screen time"
+        },
+        {
+          "key": "B",
+          "text": "the reasons people reach for their phones"
+        },
+        {
+          "key": "C",
+          "text": "the applications people use most"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The team will post a ____ for recording interruptions.",
+      "answers": [
+        "notebook"
+      ],
+      "proof": 9,
+      "why": "手机上填写可能延长使用时间，因此研究组会邮寄一本笔记本。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which use of the phone should the volunteer exclude?",
+      "answers": [
+        "A"
+      ],
+      "proof": 11,
+      "why": "与正在进行的翻译任务直接相关的查词不用记录。另两种情况都可能引起任务切换。",
+      "options": [
+        {
+          "key": "A",
+          "text": "checking a word for work"
+        },
+        {
+          "key": "B",
+          "text": "opening a personal message"
+        },
+        {
+          "key": "C",
+          "text": "looking at the screen out of habit"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The volunteer opts for a ____ call for the final interview.",
+      "answers": [
+        "video"
+      ],
+      "proof": 14,
+      "why": "到校和视频均可，电话访谈已取消。由于路途远，来电者选择视频通话。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+[
+  {
+    "id": "C19-T1-L-S1-Q01",
+    "skill": "detail",
+    "quote": "Altogether the park covers 170 acres, that's 69 hectares.",
+    "reason": "公园面积连续用两套单位表达。题面指定 hectares，须取紧靠该单位的六十九，先报的一百七十配的是英亩。",
+    "trap": "在听数字前先圈好单位。同一面积的两种表达无需自行换算。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q02",
+    "skill": "locate",
+    "quote": "There are also several smaller ones, ponds and a stream that flows through the park.",
+    "reason": "湿地介绍从大型湖泊转到较小水体，池塘之后用 and a 引出穿过公园的小溪。题面同样保留了单数冠词。",
+    "trap": "ones 回指前面说过的湖，不能把 smaller 当作新的一种湿地。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q03",
+    "skill": "paraphrase",
+    "quote": "They also collect and analyse data about the things they see.",
+    "reason": "孩子先观察动植物，再收集、分析有关它们的数据。题目用 look at 概括分析动作，空格写动作针对的资料。",
+    "trap": "plants 在 about 后说明资料主题，空格要写所研究的信息本身。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q04",
+    "skill": "paraphrase",
+    "quote": "practise reading a map and using a compass to navigate around the park",
+    "reason": "地理课的两项技能是读地图和用指南针。题干用 use 同时支配两件工具，因此把 reading 后面的地图补在前面。",
+    "trap": "听到 compass 时回查与它并列的完整名词短语。题面已有 a，只取名词。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q05",
+    "skill": "pairs",
+    "quote": "That focuses on your visitors, I would imagine.",
+    "reason": "John 猜休闲与旅游主要研究访客，Sally 用 Yes, mostly 确认。后面 them 指这些人，还会研究他们的需求和影响。",
+    "trap": "题面 park’s 已说明归属。注意 visitors 指一类人，末尾有复数音。",
+    "second": "Yes, mostly. The children find out about them"
+  },
+  {
+    "id": "C19-T1-L-S1-Q06",
+    "skill": "form",
+    "quote": "children experiment with natural materials to create sounds and explore rhythm and tempo",
+    "reason": "音乐课先利用天然材料制造声音，再探索节奏与速度。题面的 make 对应 create，保留其后的复数 sounds。",
+    "trap": "rhythm 和 tempo 是随后实验的内容，后者在题干被换成了 speed。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "get a sense of freedom that might not be a normal part of their lives",
+    "reason": "John 认为孩子在户外有日常生活中未必能体验到的自由感。sense of 与题干 feeling of 对应，后接同一抽象名词。",
+    "trap": "前面提到创造和探索，题目用 may not have elsewhere 指向下一轮的感受。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q08",
+    "skill": "logic",
+    "quote": "they develop new skills. This gives them greater self-confidence",
+    "reason": "发现自己能做过去没想到的事，进而掌握新技能，这又增强自信。题面用 learn 换掉 develop，保留复数宾语。",
+    "trap": "self-confidence 已写在结果一侧。顺着 This 往前追，找带来这种结果的收获。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q09",
+    "skill": "detail",
+    "quote": "If there are over 30, it costs £4.95 for each child who attends on the day.",
+    "reason": "预计有三十至四十名儿童，园方随后报出超过三十人时每个实际到场孩子的单价。每人收费四英镑九十五便士。",
+    "trap": "Cost per child 问单价，无需乘总人数。英镑符号已给，填 4.95。"
+  },
+  {
+    "id": "C19-T1-L-S1-Q10",
+    "skill": "paraphrase",
+    "quote": "There's no charge for leaders and other adults",
+    "reason": "园方把领队与其他成年人并列，笔记把成年人提到前面，再用 such as 举例。空格需保留 leaders 的复数。",
+    "trap": "开头来电者的职业是助教，题目则要找免票说明中特别列出的一类成人。"
+  },
+  {
+    "id": "C19-T1-L-S2-Q11",
+    "skill": "scope",
+    "quote": "we all had a great time on the final boat trip down the river",
+    "reason": "题干 especially 要求最受欢迎的环节。讲者说沿河乘船是整趟访问真正的亮点，直接支持 B。",
+    "trap": "参观奶酪生产只是已安排活动，主题公园行程已取消。不要只按活动是否出现判断。",
+    "second": "that was the real highlight"
+  },
+  {
+    "id": "C19-T1-L-S2-Q12",
+    "skill": "scope",
+    "quote": "In Malatte, they're planning to mark this by building a footbridge",
+    "reason": "题目限定英国的 Stanthorpe。说话人用 here 切回本地，并宣布将在博物馆花园种一棵白杨，选 A。",
+    "trap": "人行桥属法国姐妹城的安排。买长椅只是考虑过，主管方并不赞成。",
+    "second": "we've decided to plant a poplar tree in the museum gardens"
+  },
+  {
+    "id": "C19-T1-L-S2-Q13",
+    "skill": "scope",
+    "quote": "Our pancake evening was well attended and made record profits.",
+    "reason": "煎饼晚会利润创纪录，法式烹饪展示只是接近它的成功程度。因此募得最多资金的是 B。",
+    "trap": "nearly as 表示接近但未达到。放映活动则因场地受限不能容纳更多人。",
+    "second": "the demonstration of French cookery, which was nearly as successful"
+  },
+  {
+    "id": "C19-T1-L-S2-Q14",
+    "skill": "scope",
+    "quote": "Don't try to do too much that first evening",
+    "reason": "客人周五傍晚抵达会很累，所以建议在屋里或自家花园用餐。两个地点都属于在家吃饭，匹配 C。",
+    "trap": "花园烧烤仍属于在家。逛市场在次日上午，不能提前到第一晚。",
+    "second": "have dinner in the house or garden rather than eating out"
+  },
+  {
+    "id": "C19-T1-L-S2-Q15",
+    "skill": "distractor",
+    "quote": "On Saturday evening, we'll all meet up at the football club",
+    "reason": "周六晚的集合地点虽是足球俱乐部，真正安排却是乐队演唱乡村歌曲，所以选听现场音乐的 A。",
+    "trap": "俱乐部是场地，不代表看比赛。答题竞赛发生在去年。",
+    "second": "his band performing English and Scottish country songs"
+  },
+  {
+    "id": "C19-T1-L-S2-Q16",
+    "skill": "direction",
+    "quote": "it's in the old stables, which is the first building you come to",
+    "reason": "从图下方停车场进入，第一座建筑是旧马厩。面向庭院往里看，左手最远角就是左上方的 G。",
+    "trap": "入口右侧 H 是咖啡馆。将 far 和 left 两个条件叠加，别选靠近入口的一间。",
+    "second": "the shop's in the far corner on the left"
+  },
+  {
+    "id": "C19-T1-L-S2-Q17",
+    "skill": "direction",
+    "quote": "you might want to use the disabled entry",
+    "reason": "停车场在主屋南面。以停车场为视点，主屋背向停车场的另一侧就是北侧，那里标出的入口为 C。",
+    "trap": "不是在整幅图上寻找最远的字母。far side of the house 只限定房屋另一面。",
+    "second": "This is on the far side of the house from the car park."
+  },
+  {
+    "id": "C19-T1-L-S2-Q18",
+    "skill": "direction",
+    "quote": "at the northern end of the larger lake",
+    "reason": "先确定左边面积更大的湖，再沿湖面找到北端。通往湖边的小路在此拐弯，转弯内侧的 B 是游乐场。",
+    "trap": "右边也有一片湖，但不符合 larger。方位在选定正确地标之后才有意义。",
+    "second": "in a bend on the path that leads to the lake"
+  },
+  {
+    "id": "C19-T1-L-S2-Q19",
+    "skill": "direction",
+    "quote": "The kitchen gardens are rectangular and surrounded by a wall.",
+    "reason": "主屋东北方、靠近小湖的位置有一处带围墙的长方形区域。方位、形状和小湖三条线索共同指向 D。",
+    "trap": "F 虽也靠近小湖，但在主屋偏东南方向，又没有长方形围墙。",
+    "second": "to the north-east of the house, quite near the smaller lake"
+  },
+  {
+    "id": "C19-T1-L-S2-Q20",
+    "skill": "direction",
+    "quote": "when the path forks, take the right-hand path",
+    "reason": "沿马厩和主屋西侧向北，到分叉处取右支。树林一直在左边，路径尽头就是图上方的 A。",
+    "trap": "到岔路才右转。左支通向大湖和游乐场，不能一看到分叉就追左边的小路。",
+    "second": "with the woods on your left and the temple is right at the end"
+  },
+  {
+    "id": "C19-T1-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "make something appetising out of bits of old bread that would've been thrown away otherwise",
+    "reason": "Marie 说把本要扔掉的旧面包做成诱人食品一定很有成就感，Colin 立即肯定。B 把这一成果概括为找到了减少浪费的好办法。",
+    "trap": "他只希望餐馆感兴趣，还打算寄样品。不能误判为已经获得餐馆支持。",
+    "second": "It was. And I'm hoping that some of the restaurants in town will be interested"
+  },
+  {
+    "id": "C19-T1-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "play around with different patterns for the biscuits",
+    "reason": "Colin 有时间尝试不同饼干图案，还用果蔬调整颜色，并对成品很满意。D 准确结合了两类外观试验。",
+    "trap": "基本加工很直接，三维打印他以前也用过。分清原有技能和本项目的新尝试。",
+    "second": "add fruit and vegetables to make them a more appetising colour"
+  },
+  {
+    "id": "C19-T1-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "I thought it might be really good for drug storage in hospitals and pharmacies.",
+    "reason": "Marie 设想把触感标签用于医院和药房的药品储存，Colin 表示认可。选项 A 用医疗产品概括这一跨领域用途。",
+    "trap": "帮助视障人士判断食品状态是最初设计目的，题目要未来可能拓展的功能。"
+  },
+  {
+    "id": "C19-T1-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "maybe it'd be possible to use it for other things besides freshness",
+    "reason": "Colin 在新鲜度之外又提出显示一块肉有多少千克，Marie 同意还有多种可能。E 用 weight 概括具体的千克数。",
+    "trap": "牛奶和果汁已能使用这种标签。注意 has developed 和 maybe it'd be possible 的时间差别。",
+    "second": "how many kilograms a joint of meat is, for example"
+  },
+  {
+    "id": "C19-T1-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "the shops are still full of imported foods",
+    "reason": "虽提倡本地产品，商店仍摆满进口食品。they 承接商店，双方希望零售商更主动引导消费者改变，符合 D。",
+    "trap": "回答里的 they 就近回指 shops，不能把行动主体换成需要拨款的政府。",
+    "second": "they need to be more proactive to address that"
+  },
+  {
+    "id": "C19-T1-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "just about everything you buy in supermarkets is still covered in plastic",
+    "reason": "超市商品仍几乎都裹着塑料，学生希望政府出面改变现状。G 所说的加强规范，最符合他们要求政府介入的立场。",
+    "trap": "超市是现象出现的地方，提出要求时却特意换成 government。不要沿用上一题的零售商方案。",
+    "second": "The government needs to do something about it."
+  },
+  {
+    "id": "C19-T1-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "Lots of people I know have been buying that type of food for years now.",
+    "reason": "许多人已经连续多年购买无麸质或无乳糖食品，甚至并未确诊过敏。两人由此判断这一趋势已相当普遍，符合 C。",
+    "trap": "问题以未来是否增长开头，实际回答转向早已发生的情况。留意 for years now。",
+    "second": "even if they haven't been diagnosed with an allergy"
+  },
+  {
+    "id": "C19-T1-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "I bought something like that once, but I won't again.",
+    "reason": "Marie 只试过一次就不愿再买，Colin 买的名厨调味料也几乎没有味道。两例共同支持 B 的实际体验可能令人失望。",
+    "trap": "电视上的名厨带来预期，评价却以买回去后的味道为依据。不要只听宣传渠道。",
+    "second": "it didn't actually taste of anything"
+  },
+  {
+    "id": "C19-T1-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "the public don't ever go there",
+    "reason": "幽灵厨房只为外送生产食物，公众不去现场，也常不知道餐食实际来自那里。F 的了解很少概括了这种信息缺失。",
+    "trap": "不开放堂食是运作方式，kept very quiet 才说明相关信息为何不为人知。",
+    "second": "people aren't aware of that - it's all kept very quiet"
+  },
+  {
+    "id": "C19-T1-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "They might be taking a big risk there.",
+    "reason": "一人说这样做可能冒很大风险，另一人补充不同品种是否安全很难判断。两人的态度最接近 H 的潜在危险。",
+    "trap": "more and more 只说明使用趋势上升，不能替代说话人随后表达的风险判断。",
+    "second": "it's hard to know which varieties are safe to eat"
+  },
+  {
+    "id": "C19-T1-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "what seemed to be rows of stones",
+    "reason": "当地人挖泥炭地时反复碰到成排石头，老师据此推断原来是墙体。these 回指石头，空格写推断出的建筑结构。",
+    "trap": "were once 询问从前是什么。stones 已给出，注意 walls 的复数词尾。",
+    "second": "He realised that these must be walls"
+  },
+  {
+    "id": "C19-T1-L-S4-Q32",
+    "skill": "scope",
+    "quote": "Patrick Caulfield's son Seamus, who had become an archaeologist by then",
+    "reason": "最初发现遗址的是老师。四十年后继续调查的考古学家是他的儿子，题干 His 要填两人的亲属关系。",
+    "trap": "Seamus 是这位考古学家的名字。用所有格后的句法位置判断应填身份名词。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "a traditional method which local people had always used for finding fuel buried in the bog",
+    "reason": "铁探针被用来绘出石头分布，但这个传统方法原本用于寻找地下燃料。题面 dig for 问的是当地人原来的目标。",
+    "trap": "把过去找什么和考古学家后来找什么对照，别将 stones 写进旧用途。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "because of the acidity of the peat and the deficiency of oxygen",
+    "reason": "泥炭酸性和缺氧共同解释保存良好。题面限定 a lack of，对应第二项的 deficiency of，后接氧气。",
+    "trap": "水分含量很高，与缺乏相反。acidity 描述酸性，也不受 deficiency 支配。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q35",
+    "skill": "distractor",
+    "quote": "These weren't round as people often assume, but rectangular with a small hole in the roof",
+    "reason": "人们常猜房屋是圆的，但讲者先否定这个猜想，再提出长方形，屋顶还留小孔。in shape 前要用形容词。",
+    "trap": "先给 round 标上 weren't，听到 but 后改记实际形状。不要写名词 rectangle。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q36",
+    "skill": "logic",
+    "quote": "pots were filled with a small amount of fat",
+    "reason": "陶罐除了储存食物，还能盛少量油脂，点燃后用作灯具。题干 make 后要填最终做成的物品，用复数 lamps。",
+    "trap": "fat 是加入罐内的材料，并非陶罐最后的用途。",
+    "second": "when this was set alight, they served as lamps"
+  },
+  {
+    "id": "C19-T1-L-S4-Q37",
+    "skill": "paraphrase",
+    "quote": "each plot of land was of a suitable size to sustain an extended family",
+    "reason": "each plot 与 each field 对应，sustain 表示供养，extended 在题面简化为 big。因此这里问每块地能养活的家庭。",
+    "trap": "题干已有 a big，填单数 family。前面谈放牧不等于这处问能容纳多少牲畜。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q38",
+    "skill": "logic",
+    "quote": "no structures have been found which would have been used to shelter animals in the winter",
+    "reason": "讲者根据未发现冬季供牲畜避寒的建筑，推测放牧可能全年进行。题面 during 后只需具体季节。",
+    "trap": "year-round 是由证据得出的推论。题目所在行要补的是证据里出现的时间。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "The soil would have become less productive and led to the abandonment of farming.",
+    "reason": "讲者推测土地生产能力下降，促成农耕废弃。题面把 less productive 压缩成质量下降，空格要写质量变差的对象。",
+    "trap": "作物轮作过度是后面给出的部分原因。区分受影响的对象与耕作方式。"
+  },
+  {
+    "id": "C19-T1-L-S4-Q40",
+    "skill": "logic",
+    "quote": "the conditions became wetter as there was a lot more rain",
+    "reason": "最后转向气候压力，环境变湿是因为雨水增多。a lot more 与 an increase in 相对应，填不可数名词 rain。",
+    "trap": "前面说过的干燥时期是变化之前的背景，泥炭地形成是变化之后的结果。"
+  }
+]

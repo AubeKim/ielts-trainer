@@ -1,0 +1,298 @@
+[
+  {
+    "id": "C18-T4-R-P1-Q01",
+    "skill": "locate",
+    "quote": "Other considerations include installing drainage paths, meeting health and safety requirements",
+    "second": "planning restrictions and disruption from regular activities in and around the buildings during installation",
+    "reason": "D 段集中列出排水路径、安全要求、规划限制以及施工期间的干扰。题干要找安装前需处理的多项难题，这组并列事项正合适。",
+    "trap": "E 段虽有 barriers 这个近义词，却未在那里逐项说明施工难题。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q02",
+    "skill": "detail",
+    "quote": "Toronto, Canada, has policies dating from the 1990s, encouraging the development of urban farms on rooftops",
+    "reason": "题目要求城市和多年推广两条线索。C 段说多伦多从二十世纪九十年代就有鼓励屋顶农场的政策，时间依据明确。",
+    "trap": "同段旧金山的政策带有 only recently，不能满足多年这一限定。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q03",
+    "skill": "paraphrase",
+    "quote": "The success stories need to be studied and replicated elsewhere",
+    "reason": "题干的 model 表示供仿效的范例。E 段结尾主张研究现有成功案例并在其他地方复制，replicated 直接对应这一做法。",
+    "trap": "找到 need to 识别作者建议，已有多少屋顶属于现状描述。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q04",
+    "skill": "locate",
+    "quote": "green roofs in cities can integrate with ‘living walls’",
+    "second": "green roofs can be integrated with drainage systems on the ground",
+    "reason": "B 段两次出现 integrate，分别介绍屋顶绿化结合植物墙与地面排水系统。两项都是和其他城市绿色设施配合的例子。",
+    "trap": "E 段讨论屋顶本身的新变体，题干中的 other urban initiatives 指向跨设施配合。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q05",
+    "skill": "logic",
+    "quote": "To convince investors and developers that installing green roofs is worthwhile, economic arguments are still the most important",
+    "reason": "D 段明确说要让投资者和开发商觉得值得，最重要的是经济论据。convince 对应说服，economic 对应财务效益，两个信号同时出现。",
+    "trap": "A 仅列节省费用的好处，D 还说明为什么要用这项好处说服别人。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q06",
+    "skill": "paraphrase",
+    "quote": "saving on energy costs, mitigating the risk of floods",
+    "reason": "节约某项开支对应摘要 reducing how much money is spent on。costs 的意思已被整段改写，真正花钱购买的对象填 energy。",
+    "trap": "原文与摘要把洪水风险和节约费用的次序调换，按意思定位。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q07",
+    "skill": "paraphrase",
+    "quote": "making habitats for urban wildlife, tackling air pollution and even growing food",
+    "reason": "在提供野生动物栖息地等优点后，原文还提到能种出食物。摘要用 producing 替换 growing，保留其宾语 food。",
+    "trap": "空格要写产出物，屋顶的 grass 或 gardens 属于表面景观描述。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q08",
+    "skill": "form",
+    "quote": "Doctors are increasingly prescribing time spent gardening outdoors for patients dealing with anxiety and depression",
+    "reason": "题干的 medical profession 指医生，心理健康问题对应焦虑和抑郁。空格问被推荐的活动，取表示园艺劳动的动名词 gardening。",
+    "trap": "outdoors 是活动地点，放进 as an activity 的位置不能表示具体活动。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q09",
+    "skill": "paraphrase",
+    "quote": "for dementia sufferers and help people avoid obesity",
+    "reason": "摘要用 prevent 表达避免某种身体问题。B 段末尾与 avoid 连用的名词是 obesity，正好对应这里问的可预防问题。",
+    "trap": "同句 dementia 对应改善生活质量，文中没有说能预防这种状况。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q10",
+    "skill": "pairs",
+    "quote": "Being able to keep enough water at roof height",
+    "second": "it’s much easier to do this in newer buildings, which can typically hold greater weight",
+    "reason": "新楼通常能承担更大重量，因此更容易在屋顶保有足够水量。把 do this 回指前一句，就能对应 C 的更大蓄水能力。",
+    "trap": "B 说用水更节约，能够多储水不能证明实际耗水量变少。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q11",
+    "skill": "pairs",
+    "quote": "Having a stronger roof also makes it easier to grow a greater variety of plants",
+    "reason": "更强的屋顶允许铺更深的土层，从而更易种植多种植物。greater variety 对应 more plant types，选 D。",
+    "trap": "E 的可种植面积大与土层可以更深不同，别混淆面积和深度。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q12",
+    "skill": "pairs",
+    "quote": "‘brown roofs’ which are wilder in nature and maximise biodiversity",
+    "reason": "E 段写棕色屋顶更接近野生环境，目标是尽可能提高生物多样性。A 用为多种生物提供栖息地表达这一目标。",
+    "trap": "B 把蓝色屋顶在强降雨时蓄水扩大为保证最湿气候也能种植。"
+  },
+  {
+    "id": "C18-T4-R-P1-Q13",
+    "skill": "pairs",
+    "quote": "combinations of green roofs with solar panels",
+    "reason": "新方案之一是屋顶绿化和太阳能板相结合。太阳能板对应利用可持续能源发电的用途，因此 D 与该变体吻合。",
+    "trap": "E 所说给其他楼供水没有依据，原文只写让本楼更长时间留住水。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q14",
+    "skill": "detail",
+    "quote": "Then, in the early 20th century, progressive thinkers revolted against the notion that inherent ability is destiny",
+    "reason": "第一段由十九世纪的智力观过渡到二十世纪初对天生能力决定命运的反对。明确的时间节点回答何时开始转向，选 B。",
+    "trap": "D 问为何发生转变，作者列出了不同观点，却没有分析转变动因。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q15",
+    "skill": "logic",
+    "quote": "away from seeing failure as an indication of their ability",
+    "second": "towards seeing it as a chance to improve that ability",
+    "reason": "学校引导学生把失败看成提升能力的机会，这种重新理解让学生相信自己仍有成功潜力。C 最贴合从失败中看到进步可能的意思。",
+    "trap": "D 强调专注现有长处，文中鼓励相信能力可以继续发展。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "the former took on only those tasks that would not risk their sense of worth",
+    "second": "this ‘fixed mindset’ had led them to fear of failure and lack of effort",
+    "reason": "固定型思维组害怕失败，只接不危及自我价值感的任务。由此可知他们不敢挑战自认的能力边界，选 D。",
+    "trap": "B 说自尊通常低，害怕损害自尊并不能证明原本自尊就低。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q17",
+    "skill": "paraphrase",
+    "quote": "their research designs have enough degrees of freedom",
+    "second": "they could take their data to support just about any theory at all",
+    "reason": "Gelman 批评设计留给分析者太多自由，以致数据几乎能支持任何理论。题干概括为研究方法不够严谨，选 C。",
+    "trap": "Bates 说的是重复研究无显著结果，方法批评和复现实验要分清。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q18",
+    "skill": "paraphrase",
+    "quote": "she argues that her work has been misunderstood and misapplied in a range of ways",
+    "reason": "受批评后 Dweck 说自己的研究在多处遭到误解和误用。题干的 incorrectly interpreted 对应其中 misunderstood，选 B。",
+    "trap": "she 回指前句 Dweck，别延续上一段两位批评者的身份。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q19",
+    "skill": "locate",
+    "quote": "The concept of intelligence as something innate",
+    "second": "one of many 19th-century scientists who held that earlier view",
+    "reason": "第一段先后介绍天赋固定和能力可发展的两种观点。Binet 持 that earlier view，即前一个天生固定的看法，选 A。",
+    "trap": "earlier 的指代要回到段首，反对先天决定论的是后来的进步思想家。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q20",
+    "skill": "logic",
+    "quote": "interventions should be delivered in a subtle way to maximise their effectiveness",
+    "second": "if adolescents perceive a teacher’s intervention as conveying that they are in need of help",
+    "reason": "Yeager 与 Walton 主张干预要含蓄，学生若察觉教师把自己视为需要帮助的人，可能适得其反。因此题干强调不明显地推广，选 E。",
+    "trap": "这两人仍支持成长型思维，要求低调实施不表示反对这一理念。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q21",
+    "skill": "paraphrase",
+    "quote": "For me the growth mindset is a tool for learning and improvement",
+    "second": "It’s not just a vehicle for making children feel good",
+    "reason": "Dweck 区分促进学习进步与单纯让孩子感觉良好。not just 对应题干 not simply，boosting morale 概括后一层作用，选 B。",
+    "trap": "保留 just 的限定，她没有否认进步可能让孩子更有信心。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q22",
+    "skill": "locate",
+    "quote": "Kids with the growth mindset aren’t getting better grades, either before or after our intervention study",
+    "reason": "Bates 在重复研究中说，干预前后成长型思维组都未获得更好分数。题干的 academic achievement 对应 grades，选 D。",
+    "trap": "前一句还谈应对失败，本题指向学业成绩，要读到引语后半。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q23",
+    "skill": "paraphrase",
+    "quote": "she deserves great credit for responding to it and adapting her work accordingly",
+    "reason": "作者认为 Dweck 对批评作出回应并据此调整研究，值得充分肯定。deserves great credit 直接体现赞赏，与 admirable 相符，选 YES。",
+    "trap": "作者可以质疑干预效果，同时肯定研究者回应批评的态度。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q24",
+    "skill": "logic",
+    "quote": "the actual effect of achievement on self-perception is stronger than the other way round",
+    "reason": "作者强调实际成就对自我认知的推动更强，后面成功演讲的例子也强调真实成果的激励力。题干却让自我认知占优，选 NO。",
+    "trap": "先按 effect of A on B 标出作用方向，再读 stronger，别只记二者相关。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q25",
+    "skill": "absence",
+    "quote": "Recent evidence would suggest that growth mindset interventions are not the elixir of student learning",
+    "reason": "近期证据质疑干预的实际效果，但文章没有介绍媒体如何报道这些证据，更没评判报道是否公正，故为 NOT GIVEN。",
+    "trap": "学者对原研究的尖锐批评不等于媒体对近期证据的报道。"
+  },
+  {
+    "id": "C18-T4-R-P2-Q26",
+    "skill": "logic",
+    "quote": "Motivational posters and talks are often a waste of time",
+    "second": "might well give students a deluded notion of what success actually means",
+    "reason": "作者指出励志海报和演讲可能使学生误解成功的含义。题干只说刻意鼓励有时会带来负面影响，正对应 might，判 YES。",
+    "trap": "末段仍肯定传授具体技能后表扬努力，不能扩大为一切鼓励都有害。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q27",
+    "skill": "paraphrase",
+    "quote": "the focus of an international controversy in his lifetime and for some years after his death",
+    "reason": "他的书在生前及身后数年都是国际争议焦点。international controversy 支持广泛争议，in his lifetime 覆盖题干的在世期间，选 YES。",
+    "trap": "身后仍有争论并不排斥生前就有争论，时间区间可以重叠。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q28",
+    "skill": "absence",
+    "quote": "rather than supposing that they remained fixed in place",
+    "reason": "作者提到大陆固定不动的假设，是为了与水平移动说对照。没有说明哪些权威科学刊物为固定说辩护，刊物数量也未知，选 NOT GIVEN。",
+    "trap": "开头提到多版著作，出版者讨论的是大陆漂移，不能移给反方。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q29",
+    "skill": "scope",
+    "quote": "using evidence from a large number of sciences including geology, geophysics, paleontology, and climatology",
+    "reason": "作者明确说证据来自许多学科，并列出地质学、地球物理学等例子。题干却把证据来源说成领域有限，与 large number 相反，选 NO。",
+    "trap": "including 引出的清单仅为举例，不能按列出几项就断定范围窄。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q30",
+    "skill": "logic",
+    "quote": "Plate tectonics is in many respects quite different from Wegener’s proposal",
+    "reason": "作者明确强调板块构造学说与魏格纳原提案在许多方面颇为不同。题干却突出相似程度极大，与作者的比较重心相反，判 NO。",
+    "trap": "descendant 表示理论上的承继关系，不能据此认定内容高度一致。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q31",
+    "skill": "locate",
+    "quote": "When I started writing about Wegener’s life and work",
+    "second": "one of the most intriguing things about him for me",
+    "reason": "引言作者说起自己着手撰写魏格纳生平时最感兴趣的反差。第一人称 for me 揭示这是传记作者的视角，选 I。",
+    "trap": "from a 后找观察立场，别把被写的人物与写书者混为一人。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q32",
+    "skill": "paraphrase",
+    "quote": "He trained as an astronomer and pursued a career in atmospheric physics",
+    "reason": "摘要把 pursued a career in 换写成职业重心所在。紧跟的大气物理是他从事的专业领域，与之匹配的复数主语是 F。",
+    "trap": "别把此处职业方向扩成一生只研究一个学科，后文还介绍其他研究。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "However, he was not an ‘unknown’",
+    "second": "He had also made a name for himself amongst a small circle",
+    "reason": "双重否定说明他当时已有一定名声，而学界影响范围仍较小。综合两句，A 的 modest fame 准确体现知名程度。",
+    "trap": "此时尚未因大陆漂移学说广为人知，别把后来的声誉提前。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q34",
+    "skill": "detail",
+    "quote": "In 1906 he had set a world record",
+    "second": "for time aloft in a hot-air balloon: 52 hours",
+    "reason": "从 1912 年往前六年是 1906 年，五十二小时正是当年热气球滞空的世界纪录。摘要把 set a world record 转为名词短语，选 C。",
+    "trap": "先把时间、持续小时数和活动配成一组，别与之后的探险混淆。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "a highly publicized and extremely dangerous expedition to the coast of northeast Greenland",
+    "reason": "well-publicised 已对应广受报道，空格还需表达危险的探险。dangerous 与 expedition 分别换成 hazardous 与 exploration，选 H。",
+    "trap": "格陵兰海岸是地点线索，另一项热气球纪录已在前空使用。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "amongst a small circle of meteorologists and atmospheric physicists in Germany",
+    "reason": "以热力学教材等作品为线索，原文说他在德国一小群气象学家和大气物理学家中有了名气。small circle 对应 E 的 select group。",
+    "trap": "空后 of German scientists 要求表示人群集合的名词短语。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q37",
+    "skill": "gist",
+    "quote": "the parts do not make as much sense on their own as do all of his activities taken together",
+    "second": "I urge readers to try to experience Wegener’s life as he lived it",
+    "reason": "作者承认索引能帮人挑读，但认为合起来看才能理解反复中断与重启的工作。因此第五段在说明为何最好通读全书，选 B。",
+    "trap": "列举多次转换研究方向是提出阅读建议的依据，C 却问转行原因。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q38",
+    "skill": "logic",
+    "quote": "did not seek to find influence or advance his ideas through professional contacts and politics",
+    "reason": "魏格纳很少活跃于学会，也不靠人脉或圈内政治扩大影响。作者由这些行为刻画他不热衷追求地位的一面，A 最贴近。",
+    "trap": "这里的抱负指追逐职业影响力，不能扩大为他对科学研究没有热情。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q39",
+    "skill": "logic",
+    "quote": "Some famous scientists, such as Newton, Darwin, and Einstein, left mountains of written material behind",
+    "second": "the better chance a biographer has of forming an accurate picture",
+    "reason": "其他名人留下大量记录，传记作者便更容易重建思想演变过程。与魏格纳资料稀少相对照，可推出他们更便于立传，选 D。",
+    "trap": "材料数量不是作品影响力或争议程度，排除 A 和 C。"
+  },
+  {
+    "id": "C18-T4-R-P3-Q40",
+    "skill": "gist",
+    "quote": "most of the time our lives ‘happen to us’",
+    "second": "These are, as I think you will soon see, not always the same thing",
+    "reason": "作者将主动计划的人生与实际发生的经历分开，强调很多事情超出个人掌控，事后才被整理成连贯故事。C 概括了这一主旨。",
+    "trap": "B 把对计划局限的描述误改成成功所需的规划建议。"
+  }
+]

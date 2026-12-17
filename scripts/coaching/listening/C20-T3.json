@@ -1,0 +1,308 @@
+[
+  {
+    "id": "C20-T3-L-S1-Q01",
+    "skill": "detail",
+    "quote": "the monthly price per room starts at $105 and goes up to $239",
+    "reason": "表格已写每间房每月的起价一百零五美元。goes up to 报出同一计费单位下的上限，因此补二百三十九。",
+    "trap": "把 from 和 to 分别连向低价与高价，数字前的美元符号题面已给。"
+  },
+  {
+    "id": "C20-T3-L-S1-Q02",
+    "skill": "form",
+    "quote": "the furniture from Peak Rentals is more modern than any of the other companies",
+    "reason": "录音用比较级说明这家公司的家具比其他公司的更现代。表格改用 very 表程度，取比较结构中的形容词原形。",
+    "trap": "别把表示比较的 more 一并抄入。下一句的一两天说的是配送速度。"
+  },
+  {
+    "id": "C20-T3-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "that's a set of chairs and a TV table",
+    "reason": "椅子和电视桌属于客厅家具套装。听到 also 后出现额外赠品，at no extra cost 正好对应表格里的 free。",
+    "trap": "用套装包含什么、另外赠送什么分两栏记录。赠品前的 a 提示单数。",
+    "second": "You'll also get a lamp at no extra cost."
+  },
+  {
+    "id": "C20-T3-L-S1-Q04",
+    "skill": "detail",
+    "quote": "you could try Aaron and Oliver",
+    "reason": "租客只听清了 Oliver，于是房东重复另一个名字并逐字拼读。最前面连续两个 A，接着依次是 R、O、N。",
+    "trap": "不要凭常见读音省掉第二个 a。题目已给连词和后半个名字。",
+    "second": "Aaron. A A R O N."
+  },
+  {
+    "id": "C20-T3-L-S1-Q05",
+    "skill": "scope",
+    "quote": "they charge an extra 12% every month in case of damage",
+    "reason": "用百分之十二和每月收费定位，in case of 引出加收费用所防范的情况，即家具受损。按原话填不可数名词。",
+    "trap": "下一家要求自行投保。别把后面保险安排挪到本行的费用用途里。"
+  },
+  {
+    "id": "C20-T3-L-S1-Q06",
+    "skill": "form",
+    "quote": "it has the lowest prices in town",
+    "reason": "最低价格同时适用于家具和电子设备。表格用 items 替换了 equipment，空格只保留修饰这一类物品的形容词。",
+    "trap": "下文说到 Larch 的合同条件，说明已进入这一行。别写名词复数 electronics。",
+    "second": "That's for both furniture and also electronic equipment."
+  },
+  {
+    "id": "C20-T3-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "you have to take out insurance on the furniture",
+    "reason": "公司要求为家具投保，还强调要租客本人办理。题干 own 压缩了 organize that yourself，空格填所需的保障。",
+    "trap": "六个月的最低期限属于下一条合同条件，不能代替这项个人责任。",
+    "second": "you need to organize that yourself"
+  },
+  {
+    "id": "C20-T3-L-S1-Q08",
+    "skill": "detail",
+    "quote": "I just thought of another furniture rental company.",
+    "reason": "对方打断并提到又想起一家公司，It's called 后就是全名。已印出的 Rentals 帮助截取前面的 Space。",
+    "trap": "后半句说公司离房子很近，切换到位置说明后就不再是名称的一部分。",
+    "second": "It's called Space Rentals, and it's located very near to the house."
+  },
+  {
+    "id": "C20-T3-L-S1-Q09",
+    "skill": "locate",
+    "quote": "it's best to use their app to find out what it would cost you",
+    "reason": "房东手边没有该公司的收费资料，建议通过公司应用查费用。find out what it would cost 与题面的获取最新价格对应。",
+    "trap": "第一家使用纸质宣传册。换到最后一家后，重新听清查价渠道。"
+  },
+  {
+    "id": "C20-T3-L-S1-Q10",
+    "skill": "form",
+    "quote": "you can request exchanges as long as you do that within a week of receiving it",
+    "reason": "收到家具后一周内可以申请调换，within a week 被改写为七天内。题干把申请的对象变成被动句主语，需用复数。",
+    "trap": "看空格后面的 are，写完 exchange 还要检查末尾的 s。"
+  },
+  {
+    "id": "C20-T3-L-S2-Q11",
+    "skill": "scope",
+    "quote": "I was asked to join the project by NHA",
+    "reason": "讲者受一个在全国多地发起同类项目的慈善机构邀请加入。题干问发起方，机构的职责和全国范围共同指向 B。",
+    "trap": "地方议会是讲者的雇主，城堡主人提供设施。三方参与方式不同。",
+    "second": "a charity which sets up projects like this up and down the country"
+  },
+  {
+    "id": "C20-T3-L-S2-Q12",
+    "skill": "distractor",
+    "quote": "Here, a walker found it on the ground after a rainstorm washed away some of the earth and sand.",
+    "reason": "Here 把话题从常见发现方式切回本站。暴雨冲走部分泥沙后，散步的人在地上看到了金币，符合 A。",
+    "trap": "探测器和兔子掘洞前面讲的是通常情形。先听地点切换再决定。"
+  },
+  {
+    "id": "C20-T3-L-S2-Q13",
+    "skill": "logic",
+    "quote": "Just by chance, the team found some old maps and documents in our library",
+    "reason": "团队偶然在图书馆找到旧地图和文献，里面画有建筑废墟，才有了支持古村落推测的记录证据，对应 A。",
+    "trap": "草地是图中标示废墟所在的位置，不能据此说当时已在草地看见地基。",
+    "second": "which showed 500-year-old drawings of ruined buildings"
+  },
+  {
+    "id": "C20-T3-L-S2-Q14",
+    "skill": "scope",
+    "quote": "you'd expect to find brooches and other jewelry",
+    "reason": "still waiting 对应题干 still hoping，such items 回指胸针和其他首饰。这类东西符合预期却还没出土，选 C。",
+    "trap": "大量碎陶片已发现，骨制工具还可以在展览中看到。先按是否出土分组。",
+    "second": "we're still waiting to uncover any such items"
+  },
+  {
+    "id": "C20-T3-L-S2-Q15",
+    "skill": "distractor",
+    "quote": "No other houses or huts so far",
+    "reason": "换到河对岸之后，讲者明确说没找到房屋或小屋，但能看见古代田地的边界。borders 对应 B 中的 outline。",
+    "trap": "长墙一度被当成宫殿，最终认定为现代建筑。要听到 turned out 的修正。",
+    "second": "we can see the borders of an ancient field system"
+  },
+  {
+    "id": "C20-T3-L-S2-Q16",
+    "skill": "scope",
+    "quote": "This summer's work will end soon",
+    "reason": "夏季工作结束后紧接的是秋季学校团体参观。为学生安排系列导览，对应 C 所说的开始组织学校参观。",
+    "trap": "电视纪录片已经播过，文物是否送往博物馆还没有定论。",
+    "second": "we're putting on a series of guided tours for school groups this autumn"
+  },
+  {
+    "id": "C20-T3-L-S2-Q17",
+    "skill": "direction",
+    "quote": "Go straight on and keep going till the path bends to the left.",
+    "reason": "从下方起点沿主路一直向前，走到主路向左弯时才取右侧小径。沿小径到河边，桥基位于图上方的 B。",
+    "trap": "别在入口的第一块信息牌就右转，那条路通往树林。注意转弯前的 till。",
+    "second": "You'll see a smaller track leading off to the right."
+  },
+  {
+    "id": "C20-T3-L-S2-Q18",
+    "skill": "direction",
+    "quote": "You might be interested to see the rubbish pit.",
+    "reason": "垃圾坑同时满足靠近城墙和位于西北角两点。按图中指北针，西北是左上方，靠近城墙的 A 符合。",
+    "trap": "F 也挨着城墙，但在西南方向。把方位词作为第二重筛选。",
+    "second": "very near the castle walls in the northwest corner of the site"
+  },
+  {
+    "id": "C20-T3-L-S2-Q19",
+    "skill": "direction",
+    "quote": "It's the largest structure in a central area of the site next to the current excavation area.",
+    "reason": "先找到图中的当前发掘区，会议厅与它相邻，还是中央区域最大的建筑。从候选图形大小判断应选左邻的 G。",
+    "trap": "D 虽在发掘区上方，却小得多。不要只凭 next to 忽略最高级。"
+  },
+  {
+    "id": "C20-T3-L-S2-Q20",
+    "skill": "direction",
+    "quote": "turn right at the first information board you come to and follow the path into the trees",
+    "reason": "回到起点，在第一块信息牌右转，沿弯路进入树林。还没走出树林时，路右手边的 E 就是鱼塘。",
+    "trap": "抵达河边说明已走过头，因此排除尽头靠近河岸的点。",
+    "second": "Before you come out of the trees, you'll see it on your right."
+  },
+  {
+    "id": "C20-T3-L-S3-Q21",
+    "skill": "logic",
+    "quote": "Even though I struggled to find many useful websites",
+    "reason": "Finn 虽难找到有用网站，却很高兴班上没人选同样的题目。因此令他满意的是 B 所说的题目没有与同学重复。",
+    "trap": "负责人本来就研究这个方向。把“其他同学”和“课程负责人”分成两种人。",
+    "second": "No one else on the course is doing the same as us."
+  },
+  {
+    "id": "C20-T3-L-S3-Q22",
+    "skill": "distractor",
+    "quote": "Contrary to what many people think, theaters don't hire people to do the programs.",
+    "reason": "题面与文字稿的说话人标注有出入。内容上，A 正是常见误解，即剧院花钱雇公司制作节目单，实际是出版公司购买发行权。",
+    "trap": "题干要选被纠正的误解。先画清付款方向，再选被否定的 A。",
+    "second": "companies buy the rights to publish programs"
+  },
+  {
+    "id": "C20-T3-L-S3-Q23",
+    "skill": "paraphrase",
+    "quote": "if the program named a famous actor, that's who the public expected to perform",
+    "reason": "节目单列出明星，观众就认定本人会出演，否则便指责剧院违约。agreement 正是 C 所说的类似合同的承诺。",
+    "trap": "后面索要退款说明观众如何看待承诺，不能推断节目单免费发放。",
+    "second": "people accused the theater of breaking their agreement with the audience"
+  },
+  {
+    "id": "C20-T3-L-S3-Q24",
+    "skill": "logic",
+    "quote": "lots of ordinary people at that time were illiterate",
+    "reason": "许多普通人不识字，书面节目单的宣传作用有限，所以演员穿戏服上街敲鼓预告演出。A 追问的正是剧团自行宣传的原因。",
+    "trap": "在街上走动宣传与露天表演有别。听清 announcing 的宾语是未来的演出。",
+    "second": "theater programs were of limited value in advertising plays"
+  },
+  {
+    "id": "C20-T3-L-S3-Q25",
+    "skill": "scope",
+    "quote": "18th century programs were superior because they told the theatergoers so many things",
+    "reason": "Maya 提到十八世纪节目单有演员资料，Finn 又补充作者、情节和剧史。双方都肯定内容更丰富，对应 C。",
+    "trap": "颜色和设计多样性归属十九世纪。先标明题目比较方向，避免把后者特点移给前者。",
+    "second": "about the writer, the plot, and sometimes the history of the play"
+  },
+  {
+    "id": "C20-T3-L-S3-Q26",
+    "skill": "logic",
+    "quote": "they didn't go back to being more than one sheet or change in any way for over 25 years",
+    "reason": "英国战后纸张短缺只持续五到十年，节目单却二十五年多没改变。这种停滞为何持续那么久才是 Maya 的疑问，选 B。",
+    "trap": "美国沿用自己的版式只作对照。抓住 What I don't really get 后的时间落差。",
+    "second": "there were paper shortages after the war, but only for 5 or 10 years"
+  },
+  {
+    "id": "C20-T3-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "the program looks very decorative",
+    "reason": "节目单装饰性强，图片漂亮到可以装裱挂墙。把具体评价归纳成外观像一件艺术品，就能配到 F。",
+    "trap": "没听说过这部剧只说明说话人的了解程度，不代表作品来源有争议。",
+    "second": "Good enough to put in a frame on the wall."
+  },
+  {
+    "id": "C20-T3-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "it contains articles written by members of the theater company",
+    "reason": "剧团成员撰文谈制作过程和演员感受，读者借此了解演出背后的情况，对应 E 所说的深入认识。",
+    "trap": "前面有 not because of the pictures，这一张不再按图像的艺术性匹配。",
+    "second": "how the production was created and the thoughts and feelings of the cast"
+  },
+  {
+    "id": "C20-T3-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "the earliest surviving document to have been printed on Australia's first printing press",
+    "reason": "这张节目单据称是澳大利亚首台印刷机印制且现存最早的文件。这使它在该国的印刷史上具有重要地位，符合 B。",
+    "trap": "在博物馆只说明现藏地点。判断 B 要抓住 earliest、first 和国家名。"
+  },
+  {
+    "id": "C20-T3-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "It comes from the British Library's digitized collection of programs that was started a few years ago.",
+    "reason": "这份节目单属于英国图书馆几年前启动的数字馆藏计划。a few years ago 对应 D 中的近期项目。",
+    "trap": "年代说的是馆藏工程的启动时间。不要把它理解成剧目刚刚上演。"
+  },
+  {
+    "id": "C20-T3-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "as many different types of people as possible can use them",
+    "reason": "包容性设计让多样人群可以直接使用产品。without the need for 对应原文无需对原有设计作改变，填名词 adaptation。",
+    "trap": "只写改变这一概念，舍去 any type of。题目限定一个词。",
+    "second": "without any type of adaptation having to be made to the original design"
+  },
+  {
+    "id": "C20-T3-L-S4-Q32",
+    "skill": "paraphrase",
+    "quote": "considering the needs of people who have cognitive difficulties",
+    "reason": "切换到通用设计的定义时，讲者提到有认知困难的人。题干用 problems 代替 difficulties，需保留前面的形容词。",
+    "trap": "后面才出现行动和操作困难。先按定义与实例划清段落。"
+  },
+  {
+    "id": "C20-T3-L-S4-Q33",
+    "skill": "form",
+    "quote": "desks which can be adjusted to suit people of different heights",
+    "reason": "工作场景里，可为不同身高使用者调整的是办公桌。which can be adjusted 改写为 which are adjustable，主语仍用复数。",
+    "trap": "轮椅使用者是受益人，空格要写能调节的物品。别按常识另猜椅子。",
+    "second": "office workers often suffer from back or neck problems"
+  },
+  {
+    "id": "C20-T3-L-S4-Q34",
+    "skill": "locate",
+    "quote": "Taps that you activate by sensor require no pressing or twisting movements.",
+    "reason": "公共洗手间的例子说感应启动后无需按压或旋拧，方便操作。整句主语是水龙头，使用复数 taps。",
+    "trap": "sensor 是启动方式。题干要填更容易使用的器具本身。"
+  },
+  {
+    "id": "C20-T3-L-S4-Q35",
+    "skill": "paraphrase",
+    "quote": "in particular shades of blue",
+    "reason": "讲者特别指出老人较难区分不同深浅的蓝色。this color 回指蓝色，题面 avoid 对应实际很少在界面使用。",
+    "trap": "空格在 using 后，写具体颜色即可。shades 只表示同种颜色的深浅。",
+    "second": "software designers rarely create interfaces with this color"
+  },
+  {
+    "id": "C20-T3-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "affect their ability to use a mouse or keyboard",
+    "reason": "鼠标和键盘之后给出另一种下达指令的方式。voice access 在题面换成用自己的声音发出指令，their 后接 voice。",
+    "trap": "commands 已是指令内容，空格要和鼠标、键盘并列表示输入方式。",
+    "second": "voice access is now a routine way of making commands"
+  },
+  {
+    "id": "C20-T3-L-S4-Q37",
+    "skill": "scope",
+    "quote": "safety implications for all women, particularly those who are pregnant",
+    "reason": "题干 especially 对应 particularly，把所有女性缩小到尤其受影响的一群。原文表语 pregnant 在题面移到 women 前。",
+    "trap": "average-sized male 说明测试所用模型，别把参照对象当成题目询问的人群。"
+  },
+  {
+    "id": "C20-T3-L-S4-Q38",
+    "skill": "form",
+    "quote": "women can be tall and still have much smaller shoulders than the average man",
+    "reason": "讲者说即使个子高，女性肩部仍可能比普通男性小，因而简单购买小号男款并不能解决问题。size of 后填身体部位复数。",
+    "trap": "tall 是为强调身高与肩宽并不等同。听到 smaller 后再记录比较的对象。"
+  },
+  {
+    "id": "C20-T3-L-S4-Q39",
+    "skill": "scope",
+    "quote": "this problem was worst in the emergency services, particularly the police",
+    "reason": "题干中的 worst 与录音一致。讲者先说应急部门，再以 particularly 缩小到警方，和题面 officers 搭配成警员。",
+    "trap": "emergency 已被改写到 dealing with emergencies 中。空格需填写职业类别。"
+  },
+  {
+    "id": "C20-T3-L-S4-Q40",
+    "skill": "distractor",
+    "quote": "women wrapped in blankets or wearing sweaters while the air conditioning is on high",
+    "reason": "空调开得很强，女性却要裹毯子。题干说数值过低，指的是办公环境的温度，而空调制冷强度在原文中恰好很高。",
+    "trap": "数字二十一说明具体设定，题目要求一个英文词，写被测量的量。",
+    "second": "air conditioning to be at a temperature of 21° designed to suit men"
+  }
+]

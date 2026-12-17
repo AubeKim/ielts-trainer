@@ -1,0 +1,89 @@
+{
+  "title": "A walk with a purpose",
+  "format": "Academic Reading",
+  "intro": "This account of a workplace experiment examines how ordinary errands can become opportunities for movement.",
+  "paragraphs": [
+    "Once a fortnight, employees of a large insurance office had the opportunity to join a guided lunchtime walk. The route through a riverside park took thirty minutes, and regular walkers spoke warmly of the company they enjoyed along the way. Attendance records nevertheless showed that the same small group accounted for almost all the places taken. The organisers decided to interview people who had signed up once and never returned.",
+    "The most common explanation concerned the unpredictability of lunch breaks. A call from a customer might end at twelve or continue until nearly one. Some former participants had enough time for a walk on most days, yet they could seldom promise to be at the starting point at a particular minute. A suggestion that the group set off a quarter of an hour later received little support.",
+    "An alternative emerged from a conversation with the staff who distributed internal mail. Their rounds linked six office buildings by a series of covered paths. A designer drew a pocket map showing how long it took to walk each section. Next to a destination such as the staff canteen, the map offered several routes of different lengths. Employees could select one according to the time available and collect lunch on the way back. The guided walks continued as before.",
+    "A month later, volunteers carried small electronic counters to record their steps for five working days. The organisers compared these figures with readings taken from the same people before the maps were issued. The largest increases occurred among staff whose jobs required frequent trips between buildings. Interviews suggested that these employees were now choosing longer routes for journeys they would have made anyway. For colleagues who spent the entire day in one building, the map offered fewer occasions to change an established routine."
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Regular members particularly valued the ____ of other walkers.",
+      "answers": [
+        "company"
+      ],
+      "proof": 0,
+      "why": "常来的人很喜欢一路上有人相伴。这里 company 取陪伴的意思，结合后面的 of other walkers 判断。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The length of a conversation with a ____ could affect the start of an employee’s lunch break.",
+      "answers": [
+        "customer"
+      ],
+      "proof": 1,
+      "why": "原文说与 customer 的电话可能拖到接近一点，因此无法确定午休何时开始。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Most of the people consulted supported delaying the start of the group walk.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 1,
+      "why": "推迟一刻钟的建议 received little support，说明赞成的人很少。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The organisers discontinued the guided walks once the map became available.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "本段最后一句 continued as before 明确说明原来的集体步行继续进行。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The organisers compared step counts for the same individuals at two different times.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 3,
+      "why": "same people 表明前后测量的是同一批人，时间点在发放地图之前和之后。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Who appeared to make the greatest use of the opportunities provided by the map?",
+      "answers": [
+        "B"
+      ],
+      "proof": 3,
+      "why": "步数增幅最大的是工作中常常往返楼宇的人，他们在原有行程中改走较长路线。",
+      "options": [
+        {
+          "key": "A",
+          "text": "People who took their lunch break at a fixed time"
+        },
+        {
+          "key": "B",
+          "text": "People who frequently moved between office buildings"
+        },
+        {
+          "key": "C",
+          "text": "People who had recently joined the guided walks"
+        },
+        {
+          "key": "D",
+          "text": "People who spent their working day in a single building"
+        }
+      ]
+    }
+  ]
+}

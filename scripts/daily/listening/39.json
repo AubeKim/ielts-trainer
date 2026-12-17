@@ -1,0 +1,187 @@
+{
+  "title": "A shorter week at the print works",
+  "format": "Part 3 · Discussion",
+  "intro": "Two business students review evidence from a printing firm that experimented with a four-day working week.",
+  "segments": [
+    {
+      "voice": "H",
+      "text": "I've found two accounts of the trial at the print works. One says the staff worked longer days to get Friday off."
+    },
+    {
+      "voice": "J",
+      "text": "That was the original proposal. According to the agreement they signed, the daily hours stayed the same."
+    },
+    {
+      "voice": "H",
+      "text": "So they really did cut the total hours. Was everyone off on Friday, then?"
+    },
+    {
+      "voice": "J",
+      "text": "Only the people in the office. The printing teams took different days off so that orders could still go out every weekday."
+    },
+    {
+      "voice": "H",
+      "text": "Right. The director says they produced just as many books as before. That's quite impressive."
+    },
+    {
+      "voice": "J",
+      "text": "Until you look at what they printed. During the trial, most orders were for books they'd produced in the past."
+    },
+    {
+      "voice": "H",
+      "text": "Ah, so the designs were ready. They could have saved hours of preparation on each order."
+    },
+    {
+      "voice": "J",
+      "text": "Exactly. I'd like to know whether customers noticed any difference in the service."
+    },
+    {
+      "voice": "H",
+      "text": "There's a chart of complaints here. They dropped sharply, but the firm also introduced a new online form."
+    },
+    {
+      "voice": "J",
+      "text": "And you had to create an account to use it. That could have put people off complaining."
+    },
+    {
+      "voice": "H",
+      "text": "Let's flag that in our presentation. What did you think of the interviews with staff?"
+    },
+    {
+      "voice": "J",
+      "text": "They told us a lot about family life, but they were all conducted in the first fortnight."
+    },
+    {
+      "voice": "H",
+      "text": "Yes, when everyone was still excited by the extra day at home. They might feel differently now."
+    },
+    {
+      "voice": "J",
+      "text": "Our tutor suggested interviewing the same people again, but we've only got a week before the deadline."
+    },
+    {
+      "voice": "H",
+      "text": "Why don't we ask for the minutes of the staff meetings held towards the end of the trial?"
+    },
+    {
+      "voice": "J",
+      "text": "Good idea. Those should give us a sense of how attitudes developed over time."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What arrangement did the staff finally accept?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "延长每天工时只是初步提议。最终协议规定每天时长不变，每周少上一天班。",
+      "options": [
+        {
+          "key": "A",
+          "text": "working longer shifts on fewer days"
+        },
+        {
+          "key": "B",
+          "text": "keeping the normal length of each shift"
+        },
+        {
+          "key": "C",
+          "text": "working extra hours from home"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did the printing teams have different days off?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "轮流休息是为了保证每个工作日仍能发货，只有办公室人员统一休周五。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to maintain deliveries throughout the week"
+        },
+        {
+          "key": "B",
+          "text": "to share office equipment"
+        },
+        {
+          "key": "C",
+          "text": "to satisfy requests for flexible start times"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why might the output figures give a misleading impression?",
+      "answers": [
+        "C"
+      ],
+      "proof": 6,
+      "why": "试行期间多为再版书，设计方案已经现成，单笔订单所需准备时间可能减少。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The figures left out some orders."
+        },
+        {
+          "key": "B",
+          "text": "The books contained fewer pages."
+        },
+        {
+          "key": "C",
+          "text": "The type of work had changed."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What could explain the fall in recorded complaints?",
+      "answers": [
+        "B"
+      ],
+      "proof": 9,
+      "why": "投诉前新增注册环节，可能让部分客户放弃投诉，因此数量下降不一定表示服务改善。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Customers could contact staff more easily."
+        },
+        {
+          "key": "B",
+          "text": "The reporting process became less convenient."
+        },
+        {
+          "key": "C",
+          "text": "The firm offered quicker refunds."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "All staff interviews took place during the first ____.",
+      "answers": [
+        "fortnight"
+      ],
+      "proof": 11,
+      "why": "访谈集中在试行的最初两周。题目限一词，使用表示两周的 fortnight。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "To investigate later opinions, the students will request the ____ of staff meetings.",
+      "answers": [
+        "minutes"
+      ],
+      "proof": 14,
+      "why": "时间不够重新访谈，因此两人决定索取后期会议记录。minutes 在这里表示会议纪要。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

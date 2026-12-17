@@ -1,0 +1,227 @@
+{
+  "title": "A classroom kit for new teachers",
+  "format": "Part 2 · Talk",
+  "intro": "A school coordinator introduces the digital equipment available to teachers during a trial term.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "If you've taught here before, you'll remember having to wheel a heavy trolley of computers between classrooms."
+    },
+    {
+      "voice": "M",
+      "text": "This year we're lending each teacher a small case of equipment for the whole term."
+    },
+    {
+      "voice": "M",
+      "text": "It's part of a trial to see whether easier access changes the kinds of lessons you plan."
+    },
+    {
+      "voice": "M",
+      "text": "We already know the equipment works, and we're happy with the price we've been offered."
+    },
+    {
+      "voice": "M",
+      "text": "Now, inside each case you'll find four tools. Let me suggest a first activity for each."
+    },
+    {
+      "voice": "M",
+      "text": "The pocket camera takes excellent pictures, although its microphone is rather weak."
+    },
+    {
+      "voice": "M",
+      "text": "Try using it to record the stages of a drawing, so pupils can look back at the changes they've made."
+    },
+    {
+      "voice": "M",
+      "text": "There's also a pen which reads printed labels aloud when you touch them with its tip."
+    },
+    {
+      "voice": "M",
+      "text": "That's especially useful for pupils who want to check how to say a new word without asking for help."
+    },
+    {
+      "voice": "M",
+      "text": "The little white buttons let the class answer a question at the same time."
+    },
+    {
+      "voice": "M",
+      "text": "No names appear on the screen, so you can test an idea without embarrassing anyone who gets it wrong."
+    },
+    {
+      "voice": "M",
+      "text": "Finally, place the flat silver board beneath a plant pot. It measures the weight of the pot throughout the day."
+    },
+    {
+      "voice": "M",
+      "text": "Pupils can study the graph to work out how quickly the soil loses water."
+    },
+    {
+      "voice": "M",
+      "text": "You don't need to write a report on every lesson. A brief weekly note is enough."
+    },
+    {
+      "voice": "M",
+      "text": "Please put those notes in our shared folder by Friday. I'll use them when we review the trial in June."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What does the school hope to find out?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "设备性能和价格都已确定，试点关注随手能用设备会怎样影响备课。",
+      "options": [
+        {
+          "key": "A",
+          "text": "which device lasts longest"
+        },
+        {
+          "key": "B",
+          "text": "whether availability affects lesson design"
+        },
+        {
+          "key": "C",
+          "text": "how much the school can save"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which use does the coordinator suggest for the pocket camera?",
+      "answers": [
+        "D"
+      ],
+      "proof": 6,
+      "why": "拍下绘画的各个阶段，便于回看作品如何变化。话筒只是顺带提到。",
+      "options": [
+        {
+          "key": "A",
+          "text": "collect anonymous responses"
+        },
+        {
+          "key": "B",
+          "text": "observe water loss"
+        },
+        {
+          "key": "C",
+          "text": "practise pronunciation independently"
+        },
+        {
+          "key": "D",
+          "text": "review the development of an artwork"
+        },
+        {
+          "key": "E",
+          "text": "compare the quality of two recordings"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which use does the coordinator suggest for the reading pen?",
+      "answers": [
+        "C"
+      ],
+      "proof": 8,
+      "why": "触碰文字标签就能听到读音，无需向别人求助。",
+      "options": [
+        {
+          "key": "A",
+          "text": "collect anonymous responses"
+        },
+        {
+          "key": "B",
+          "text": "observe water loss"
+        },
+        {
+          "key": "C",
+          "text": "practise pronunciation independently"
+        },
+        {
+          "key": "D",
+          "text": "review the development of an artwork"
+        },
+        {
+          "key": "E",
+          "text": "compare the quality of two recordings"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which use does the coordinator suggest for the white buttons?",
+      "answers": [
+        "A"
+      ],
+      "proof": 10,
+      "why": "全班可同时答题，屏幕不显示姓名，关键是匿名反馈。",
+      "options": [
+        {
+          "key": "A",
+          "text": "collect anonymous responses"
+        },
+        {
+          "key": "B",
+          "text": "observe water loss"
+        },
+        {
+          "key": "C",
+          "text": "practise pronunciation independently"
+        },
+        {
+          "key": "D",
+          "text": "review the development of an artwork"
+        },
+        {
+          "key": "E",
+          "text": "compare the quality of two recordings"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which use does the coordinator suggest for the silver board?",
+      "answers": [
+        "B"
+      ],
+      "proof": 12,
+      "why": "仪器直接测量花盆重量，学生利用重量曲线推断水分流失速度。",
+      "options": [
+        {
+          "key": "A",
+          "text": "collect anonymous responses"
+        },
+        {
+          "key": "B",
+          "text": "observe water loss"
+        },
+        {
+          "key": "C",
+          "text": "practise pronunciation independently"
+        },
+        {
+          "key": "D",
+          "text": "review the development of an artwork"
+        },
+        {
+          "key": "E",
+          "text": "compare the quality of two recordings"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Weekly notes must be placed in the shared folder by ____.",
+      "answers": [
+        "Friday"
+      ],
+      "proof": 14,
+      "why": "每周记录的截止日是周五。六月是整个试点的评估时间。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

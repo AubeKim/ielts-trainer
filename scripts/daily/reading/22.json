@@ -1,0 +1,107 @@
+{
+  "title": "Who calls for the ball?",
+  "format": "Academic Reading",
+  "intro": "A community basketball club in this hypothetical study tries to understand why some players have so little involvement in matches.",
+  "paragraphs": [
+    "A coach watching a recording of a junior basketball match notices that three players account for most of the passes. All nine members of the squad have spent roughly equal amounts of time on court. The coach had introduced a system of regular substitutions precisely to give everyone a chance to participate, yet the ball keeps finding its way back to the same few hands.",
+    "The following week, each player watches a short extract from the recording with an assistant. The assistant pauses the film whenever a player is about to pass and asks the viewer to suggest a possible recipient. The younger members of the squad are particularly good at spotting teammates standing in open space.",
+    "Why, then, do these same players so rarely receive the ball? One girl points out that she often moves into a good position behind the teammate holding it. By the time he turns round, the opportunity has passed. Asked why she does not call out, she explains that everyone else seems to be shouting at once.",
+    "At the next practice the coach introduces a game in which players signal that they are available by raising a hand. Voices are still allowed. To encourage players to look around, the coach awards an additional point for a successful pass to someone who has just moved into view.",
+    "The number of different combinations of players exchanging passes rises sharply. In the first match under ordinary rules, however, the increase is much smaller. An analysis of the recording shows that players tend to fall back on familiar partnerships whenever the opposing side puts them under pressure.",
+    "The coach decides to preserve the new practice game but introduces a further variation. Towards the end of each session the defending team is given an extra player. This arrangement deliberately makes the conditions in which the attackers must identify a free teammate more demanding."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "The coach had allowed the three most active players considerably more time on court than the others.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 0,
+      "why": "九名队员的上场时间大致相同。三人集中参与传球，不能由此推出他们上场更久。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "Younger players showed an ability to recognise suitable passing opportunities when watching the film.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 1,
+      "why": "他们能发现处在空位的队友，这就是从录像中识别合适的传球对象。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The girl had previously played for a team that relied on visual signals.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "她解释了自己为什么不喊，但没有提到之前效力的球队或当时的沟通方式。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "A player could now indicate readiness to receive a pass by raising a ____.",
+      "answers": [
+        "hand"
+      ],
+      "proof": 3,
+      "why": "队员可以举手示意自己能接球，indicate readiness 对应原文表示准备就绪的说法。冠词 a 后填单数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What limited the transfer of the improvement from practice to a normal match?",
+      "answers": [
+        "B"
+      ],
+      "proof": 4,
+      "why": "面对对方压力时，队员又倾向于找熟悉的搭档，训练中多样化的传球组合没有充分延续。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The opposing team had learnt to recognise the players’ signals."
+        },
+        {
+          "key": "B",
+          "text": "Players reverted to established partnerships in difficult situations."
+        },
+        {
+          "key": "C",
+          "text": "The coach changed the timing of the substitutions."
+        },
+        {
+          "key": "D",
+          "text": "Younger players were unable to see the other end of the court."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the purpose of the final change to the practice game?",
+      "answers": [
+        "D"
+      ],
+      "proof": 5,
+      "why": "增加一名防守队员是为了让进攻方在压力更大的条件下寻找空位队友。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To give the defenders more time to recover"
+        },
+        {
+          "key": "B",
+          "text": "To ensure that each attacker scores a point"
+        },
+        {
+          "key": "C",
+          "text": "To reduce the number of people calling for the ball"
+        },
+        {
+          "key": "D",
+          "text": "To make the task of identifying an available teammate harder"
+        }
+      ]
+    }
+  ]
+}

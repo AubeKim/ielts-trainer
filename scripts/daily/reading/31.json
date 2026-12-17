@@ -1,0 +1,121 @@
+{
+  "title": "A budget with an inconvenient calendar",
+  "format": "Academic Reading",
+  "intro": "The writer examines a common assumption in a hypothetical lesson on household budgeting.",
+  "paragraphs": [
+    "Give a class a list of expenses and a monthly income that comfortably exceeds their total, and most pupils will conclude that the household in question can meet its commitments. As an exercise in addition and subtraction this is perfectly serviceable. As an introduction to the experience of managing money, it omits a difficulty that an imaginative teacher could reveal simply by handing out a calendar.",
+    "Imagine two fictional households with identical starting balances, bills and earnings. One receives all its income on the first working day of the month. The other receives half on that date and half on the last working day. A large bill falls due midway through the month. Without changing a single figure in the original exercise, the teacher can arrange matters so that only one household has enough money available on the day the bill must be paid.",
+    "I would resist the temptation to end the lesson by asking which household had planned more wisely. The dates on which wages are paid may be entirely beyond the control of the people receiving them. A more illuminating task would be to ask pupils which additional piece of information would help them decide whether the difficulty was temporary. A list of scheduled payments for the following month, for example, might disclose a pattern that would recur indefinitely.",
+    "A calendar can introduce a further complication without requiring any new arithmetic. Ask pupils to imagine that a payment marked on a Friday actually arrives the following Monday. For a household whose bills fall due on Tuesday, the delay may pass almost unnoticed. For one expecting to pay a bill on Saturday, the same delay could be critical. What I find valuable about such variations is the opportunity they give pupils to explain why an apparently minor alteration has consequences in one case and scarcely any in another. The explanation is a much better indication of understanding than the final balance alone."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer accepts that the original budgeting exercise can serve a useful mathematical purpose.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 0,
+      "why": "作者称它作为加减法练习 perfectly serviceable，说明认可其数学训练价值。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer would encourage pupils to treat the payment difficulty as evidence of poor household planning.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 2,
+      "why": "工资到账日期可能超出家庭控制范围，作者不赞成用这个困难评判哪个家庭计划得更好。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that pupils should study household budgeting before learning about business accounts.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "作者讨论课堂上如何追问信息，没有说明家庭预算课和商业账目课的先后次序。"
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph illustrates how an identical delay could be insignificant for one household and serious for another?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "同样从周五延迟到周一，对周二和周六付款的家庭影响不同。题目强调的是同一种延误。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a change that creates a contrast between two households while leaving all the original monetary amounts intact?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "两家总收入、账单与初始余额相同。把其中一家的工资拆到月初和月底到账，就能改变月中付款能力。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What would the writer regard as the strongest sign that a pupil had understood the lesson?",
+      "answers": [
+        "C"
+      ],
+      "proof": 3,
+      "why": "作者把解释差异的能力看得比算出期末余额更重要，尤其要说清时间改变为何在两种情况下影响不同。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Producing a calendar with no delays in any payment"
+        },
+        {
+          "key": "B",
+          "text": "Identifying the household with the highest monthly earnings"
+        },
+        {
+          "key": "C",
+          "text": "Accounting for different effects of the same shift in timing"
+        },
+        {
+          "key": "D",
+          "text": "Completing the subtraction exercise without using a calculator"
+        }
+      ]
+    }
+  ]
+}

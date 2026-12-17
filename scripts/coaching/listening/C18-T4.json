@@ -1,0 +1,308 @@
+[
+  {
+    "id": "C18-T4-L-S1-Q01",
+    "skill": "locate",
+    "quote": "this is a position for a receptionist",
+    "reason": "Greg 用 a position for 引出岗位名称，表格 Role 要填担任该职务的人，因此写 receptionist。",
+    "trap": "office work 是求职大方向。检查结尾 ist，不能只写表示接待处的 reception。"
+  },
+  {
+    "id": "C18-T4-L-S1-Q02",
+    "skill": "distractor",
+    "quote": "I worked in a sports centre for a couple of years",
+    "reason": "Julie 过去在体育中心工作，新职位却位于 Fordham 的医疗中心。Greg 用 this job 切回正在介绍的单位。",
+    "trap": "题面 Centre 已印，提取区分新旧工作地点的修饰词 Medical。",
+    "second": "this job's in Fordham, so not too far away for you, and it's at the medical centre there"
+  },
+  {
+    "id": "C18-T4-L-S1-Q03",
+    "skill": "detail",
+    "quote": "It's quite near the station, on Chastons Road.",
+    "reason": "地点先说在车站附近，追问后工作人员复述路名并拼成八个字母。按 CHAS、TONS 连写，保留最后的 s。",
+    "trap": "车站只是地标。题面已有 Road 和城镇名，答案只需路名的专名部分。",
+    "second": "Chastons Road - that's C-H-A-S-T-O-N-S."
+  },
+  {
+    "id": "C18-T4-L-S1-Q04",
+    "skill": "paraphrase",
+    "quote": "you'd also be involved in making appointments",
+    "reason": "回答咨询后的一项职责是安排预约，需要时再改期。题干 reorganising 对应 rescheduling，them 回指复数 appointments。",
+    "trap": "当面和电话是办理方式。拼写检查开头双 p 和作复数标志的 s。",
+    "second": "And rescheduling them if necessary."
+  },
+  {
+    "id": "C18-T4-L-S1-Q05",
+    "skill": "paraphrase",
+    "quote": "another of your duties would be keeping the centre's database up-to-date",
+    "reason": "保持中心数据库最新，就是笔记中的维护内部数据库。keeping ... up-to-date 对应 maintaining，取这两个表达之间的名词。",
+    "trap": "general administrative duties 属于下一项。留意 database 连写成一词。"
+  },
+  {
+    "id": "C18-T4-L-S1-Q06",
+    "skill": "scope",
+    "quote": "one thing they do require is someone with experience",
+    "reason": "工作人员强调雇主确实要求有经验，随即以 Julie 的旧工作印证。do require 与题面的 essential 相呼应。",
+    "trap": "CV 和推荐信在通话结尾才谈到，属于申请材料。这里问雇主要求的资历。",
+    "second": "you did mention your work at the sports centre"
+  },
+  {
+    "id": "C18-T4-L-S1-Q07",
+    "skill": "form",
+    "quote": "stay calm, and at the same time be confident when interacting with the public",
+    "reason": "既要保持镇静，面对公众时又要自信。题面将两个表语提前并列修饰 manner，因此填与 calm 同词性的 confident。",
+    "trap": "名词 confidence 不能和形容词 calm 平行修饰 manner，留意词尾变化。"
+  },
+  {
+    "id": "C18-T4-L-S1-Q08",
+    "skill": "distractor",
+    "quote": "this isn't a permanent job, it's temporary",
+    "reason": "Greg 先否定永久岗位，再明确这是临时工作，合同只到九月底。a 和 job 之间应填描述期限的 temporary。",
+    "trap": "后续也许还有机会，只表示将来可能性，不能因此把当前合同写成长期。",
+    "second": "the contract would be just to the end of September"
+  },
+  {
+    "id": "C18-T4-L-S1-Q09",
+    "skill": "detail",
+    "quote": "What time would I finish?",
+    "reason": "Julie 问下班时间，Greg 简短回答一点十五分。题面已给 p.m.，只需把口头时间换成 1.15。",
+    "trap": "前面 a quarter to eight 是早上开工时间。听到 finish 才开始记本空。",
+    "second": "One fifteen."
+  },
+  {
+    "id": "C18-T4-L-S1-Q10",
+    "skill": "pairs",
+    "quote": "is there parking available for staff at the centre?",
+    "reason": "Julie 主动确认中心是否给员工提供停车条件，Greg 直接肯定。at the centre 被题面改成 onsite，填 parking。",
+    "trap": "巴士线路是肯定回答之后附加的交通信息。空格对应问句中已出现的设施。",
+    "second": "Yes, there is, and it's also on a bus route."
+  },
+  {
+    "id": "C18-T4-L-S2-Q11",
+    "skill": "scope",
+    "quote": "constructed in 1880 as the home of a local businessman",
+    "reason": "originally 把时间锁在一八八〇年建成时，当时这里是本地商人的私宅，对应 B。学生宿舍是出售之后才有的用途。",
+    "trap": "饼干厂用来介绍房主身份，不能把房主经营的工厂误当建筑最初功能。",
+    "second": "became a hall of residence for students in 1911"
+  },
+  {
+    "id": "C18-T4-L-S2-Q12",
+    "skill": "scope",
+    "quote": "the university uses the main part of the building",
+    "reason": "题目限定大学目前的用途。学生进楼上课这一动作直接指向教学用房，选 A。",
+    "trap": "两间办公室归博物馆，图书馆前有 used to be。分别排除使用主体和时间不符的选项。",
+    "second": "students going into the building for lessons"
+  },
+  {
+    "id": "C18-T4-L-S2-Q13",
+    "skill": "paraphrase",
+    "quote": "we've managed to keep entry to the museum free",
+    "reason": "博物馆入场免费，同时设置自愿捐款箱，金额由参观者自己决定。因此是否付钱取决于个人，选 A。",
+    "trap": "免费范围已包括特别展览，少儿活动也免费。不能据此推断只有学生儿童享受票价减免。",
+    "second": "feel free to give whatever amount you consider appropriate"
+  },
+  {
+    "id": "C18-T4-L-S2-Q14",
+    "skill": "distractor",
+    "quote": "more comfortable not carrying around heavy rucksacks",
+    "reason": "寄存处可以放外套和包，但导游具体建议不必背沉重的双肩包，花园冷所以外套仍穿着。推荐寄存的是 C 中的包。",
+    "trap": "区分可以寄存和建议寄存。这里允许摄影，还建议带着相机。",
+    "second": "keep your coats and jackets on"
+  },
+  {
+    "id": "C18-T4-L-S2-Q15",
+    "skill": "pairs",
+    "quote": "watch a four-minute animation of a woodland scene",
+    "reason": "四季区展示林地动画，专为博物馆制作它的是一群学习电影课程的年轻人。F 说学生参与创作，正好对应。",
+    "trap": "儿童和成人都喜欢看描述的是观众，题目匹配的特征在创作者身份。",
+    "second": "designed especially for the museum by a group of young people on a film studies course"
+  },
+  {
+    "id": "C18-T4-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "this morning, a specialist cheesemaker will be giving demonstrations",
+    "reason": "农舍厨房今早有专业奶酪制作师现场演示。specialist 对应专家，this morning 对应今天，故选 G。",
+    "trap": "设备收藏年代久远只交代展品历史。这里特色是有专业人士到场。"
+  },
+  {
+    "id": "C18-T4-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "you can take our memory test",
+    "reason": "参观者可参加记忆测试，回答在博物馆看到了什么。这项互动属于 E 所说的小测验。",
+    "trap": "房间有时供学校团体使用，sometimes 与只让学校进入的 only 范围不同。",
+    "second": "you answer questions about things you've seen in the museum"
+  },
+  {
+    "id": "C18-T4-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "keep your children close to you and ensure they don't climb on the carts",
+    "reason": "旧农用车很脆弱，讲者请家长让孩子留在身边并防止攀爬。A 的 supervise 概括了这两项照看要求。",
+    "trap": "离开此区可回接待处、去花园或回其他展厅，不能从 Walk 这个名称推断单行游览。"
+  },
+  {
+    "id": "C18-T4-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "we're redeveloping this area so you can't visit that at the moment",
+    "reason": "蜜蜂展区正在改造，目前不能参观。题目把 at the moment 具体落到今天的参观安排，匹配 C 的暂停开放。",
+    "trap": "商店仍出售蜂蜜与展区是否开放是两件事。不要让后面的 still buy 抵消前面的限制。"
+  },
+  {
+    "id": "C18-T4-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "There are baby ducks that are only a few days old, as well as tiny frogs.",
+    "reason": "池塘里有才出生几天的小鸭，讲者用幼小动物说明有新鲜事物可看。因此 B 的 new things 指新出现的动物。",
+    "trap": "浅水和围栏用来解释儿童游览环境，此处没有再次要求家长紧跟孩子。"
+  },
+  {
+    "id": "C18-T4-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "listening hard to make sure they did all the steps in the right order",
+    "reason": "录像里孩子们认真听讲，确保按正确顺序完成每一个步骤。选项 B 把这一可见行为概括为遵循指示。",
+    "trap": "独立想出折法和团队合作是学生设想的另一种活动，录像中孩子各自按指导操作。"
+  },
+  {
+    "id": "C18-T4-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "the children were all having fun while being taught something new",
+    "reason": "孩子们在获得新知识的同时感到有趣。while 把玩得开心和学习联系起来，正好对应 D 的在玩中学。",
+    "trap": "锻炼更小孩子的精细动作只是可设想的用途。题目要求录像中实际呈现的能力。"
+  },
+  {
+    "id": "C18-T4-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "before they started doing the origami, he was being quite disruptive",
+    "reason": "Sid 原先有些扰乱课堂，开始动手后安静下来并集中注意力。前后行为变化支持 D 的平静作用。",
+    "trap": "settle down 体现情绪和行为改变，不能由专注推断他觉得任务很容易。",
+    "second": "it helped him to settle down and start concentrating"
+  },
+  {
+    "id": "C18-T4-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "he seemed to want to work things out for himself",
+    "reason": "Jack 想自己弄明白，尝试不同方法，主动探索而未向老师求助。这体现 A 的独立性。",
+    "trap": "asking the teacher 出现在 rather than 后，正是被排除的行为。",
+    "second": "trying out different things rather than asking the teacher for help"
+  },
+  {
+    "id": "C18-T4-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "she wanted her mouse to be the best and that motivated her to try harder",
+    "reason": "Naomi 一度失去兴趣，后来想让自己的小老鼠成为最好的，于是更加努力。想胜过其他人的态度对应 C。",
+    "trap": "她最后似乎并不满意作品。区分竞争动机与对成品的感受。"
+  },
+  {
+    "id": "C18-T4-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "produced the perfect bird with very little effort",
+    "reason": "Anya 没费多少力就折出了很好的鸟，另一人甚至认为可提高难度。两条评价说明任务对她很容易，选 G。",
+    "trap": "完成得好不代表录音明确表达了她对结果很高兴。用 effort 判断难度。",
+    "second": "the teacher could have increased the level of difficulty for her"
+  },
+  {
+    "id": "C18-T4-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "she didn't really get what was going on",
+    "reason": "双方都说 Zara 似乎不明白正在发生什么，也不确定自己该怎么做。F 的 confused 概括这两种观察。",
+    "trap": "最后作品还不错是转折后的结果，不能据此否定过程中曾经迷惑。",
+    "second": "She seemed unsure about what she was supposed to do"
+  },
+  {
+    "id": "C18-T4-L-S3-Q28",
+    "skill": "paraphrase",
+    "quote": "prepare examples, showing each of the steps involved in making the bird",
+    "reason": "老师事先为每一步都做了可拿在手里的实物例子，能帮助孩子理解口头讲解。A 对应分阶段准备模型。",
+    "trap": "口头讲解得到辅助不等于课前检查术语理解。核心在 physical examples。",
+    "second": "those physical examples supported her verbal explanations really well"
+  },
+  {
+    "id": "C18-T4-L-S3-Q29",
+    "skill": "logic",
+    "quote": "it's because so many teachers are clumsy like me",
+    "reason": "Seb 猜很多教师手不灵巧，Lia 同意手工技能不足会让折纸格外费力。双方认可的顾虑是 B 所说的技能不足。",
+    "trap": "前面说准备例子要很久，讲的是个人体验。此题问双方对教师不愿使用的解释。",
+    "second": "too much effort required if you're not good with your hands"
+  },
+  {
+    "id": "C18-T4-L-S3-Q30",
+    "skill": "scope",
+    "quote": "it would also work really well for presenting fractions, which is coming up soon",
+    "reason": "学生计划借折纸讲授即将学习的分数，为新概念引入提供直观方式，因此选 C。录像中的几何图形用于巩固旧知。",
+    "trap": "对称是上学期已学内容。预计分数难学是采用折纸的理由，目的并非刻意设置挑战。",
+    "second": "Origami would also be good practice for using symmetry"
+  },
+  {
+    "id": "C18-T4-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "a pretty general idea of the plot",
+    "reason": "听众对小说情节有大致了解，却较少了解作者。题干把 general 换成 overall，并将比较句改成对前者知道得更多。",
+    "trap": "音乐剧和电影说明作品为何广为人知。空格要写听众了解的小说内容。",
+    "second": "we know much less about the author"
+  },
+  {
+    "id": "C18-T4-L-S4-Q32",
+    "skill": "locate",
+    "quote": "gave many speeches about issues like the level of poverty in his society",
+    "reason": "讲者从文学成就转到公开演讲，先举社会贫困程度，再举教育。题干只保留并列议题，第一项取 poverty。",
+    "trap": "level 说明程度，单独不能作为社会问题与教育并列。要提取 of 后的核心议题。",
+    "second": "other areas where change was needed, like education"
+  },
+  {
+    "id": "C18-T4-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "Victor Hugo was forced to reside in other parts of Europe.",
+    "reason": "被迫在欧洲其他地方居住，题面将 forced to reside 换成 had to live，other parts 则压缩为 elsewhere。空格填欧洲。",
+    "trap": "Guernsey 是后面具体介绍的第三个流亡地点，问题先问较大的地理范围。"
+  },
+  {
+    "id": "C18-T4-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "using the money he'd made in France from the publication of a collection of his poetry",
+    "reason": "买房的钱来自出版诗集所得。出版物类型由 collection of 后的 poetry 给出，与题干 some 后的位置相符。",
+    "trap": "不要因开头谈名著就填小说。poetry 表示诗歌作品的集合，不必加 s。"
+  },
+  {
+    "id": "C18-T4-L-S4-Q35",
+    "skill": "form",
+    "quote": "portraits of its members still hang in rooms on the ground floor",
+    "reason": "底层先有家人的肖像，along with 再引出旅行期间画的图画，之后才说挂毯。空格取中间的复数 drawings。",
+    "trap": "亲属是肖像画里的人，travels 是创作背景。核对并列项都应是室内陈设。",
+    "second": "along with drawings that he did during his travels"
+  },
+  {
+    "id": "C18-T4-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "using wooden furniture that he bought in the market",
+    "reason": "他用市场上买来的木家具制作雕刻。题面把 wooden 改成 made of wood，把 inexpensive 换成 cheap，中心词仍是 furniture。",
+    "trap": "雕刻是加工结果，空格要写买入的原材料。furniture 是不可数名词。",
+    "second": "The items were relatively inexpensive"
+  },
+  {
+    "id": "C18-T4-L-S4-Q37",
+    "skill": "form",
+    "quote": "a strong Chinese influence in these areas in things like the wallpaper pattern and the lamps",
+    "reason": "讲者说中式风格体现在壁纸图案和灯具上。题面已保留 wallpaper，and 后只需写第二件陈设的复数 lamps。",
+    "trap": "红蓝两色用于区分两个会客室。这里问同受中国风格影响的另一类物件。"
+  },
+  {
+    "id": "C18-T4-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "at the very top of the house, there's a room called the Lookout",
+    "reason": "最高层的房间因可以俯瞰港口而得名。looks out over 与题面 had a view of 同义，填 harbour 或 harbor。",
+    "trap": "Lookout 是房间名，空格要写房间外能看到的对象，别误用房名。",
+    "second": "because it looks out over the harbour"
+  },
+  {
+    "id": "C18-T4-L-S4-Q39",
+    "skill": "scope",
+    "quote": "he also invited a large group of local children from the deprived areas of the island",
+    "reason": "除了作家，雨果每周还请岛上贫困地区的许多孩子来吃晚饭。deprived areas 在笔记中简化为 poor，保留儿童这一群体。",
+    "trap": "题面写的是招待谁。children 本身已是复数，不要再加 s。"
+  },
+  {
+    "id": "C18-T4-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "In 1927, the house was owned by his relatives",
+    "reason": "一九二七年房主是雨果的亲属，下一句主语 they 仍指亲属。题面将捐赠改写为转让所有权，填复数 relatives。",
+    "trap": "巴黎市是接受方。用 donate 后的 to 判断转让方向，别把受赠者填到主语位置。",
+    "second": "they decided to donate it to the city of Paris"
+  }
+]

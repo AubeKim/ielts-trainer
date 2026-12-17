@@ -1,0 +1,88 @@
+N|Part three.|0.6
+N|You will hear two university students, Maya and James, talking about a research project on food waste in student accommodation.
+N|First, you have some time to look at questions twenty-one to twenty-four.|35
+N|Now listen and answer questions twenty-one to twenty-four.|1.5
+M|James, did you see the email from our tutor?
+J|The one about sending her a draft of the report by Friday?
+J|Yes, but I thought we'd more or less finished it.
+M|Well, the results are all there, but there's nothing in the report to say why we picked this particular topic.
+J|Wasn't it her idea in the first place?
+M|She suggested looking at some aspect of student life.
+M|We were the ones who narrowed it down to food waste.
+J|Oh, that's right.
+J|I'd just seen that survey they did in the halls of residence.
+J|Nearly everyone reckoned they threw away practically nothing.
+M|Which seemed a bit unlikely to anyone who'd actually opened a bin in a shared kitchen.
+J|Exactly.
+J|I wanted to know how far people's estimates were from the amount they really got rid of.
+M|So did I.
+M|And then there was that appeal from the housing office.
+M|They had some money to spend on improving the kitchens, but no evidence to help them decide what to buy.
+J|I liked the fact that someone could make practical use of what we found.
+J|I'm glad we didn't go down the route of working out how much money we could save on our own shopping.
+M|Much too personal.
+M|Anyway, it was only after we'd decided on the project that the food charity got in touch.
+J|Yes, so we can't really give them the credit.|0.5
+M|What should we say about the pilot study?
+J|Well, testing the diary with our flatmates saved us from a couple of disastrous decisions.
+M|The kitchen scales, for a start.
+J|We thought we'd get beautifully precise figures if everyone weighed every scrap they threw out.
+M|But even the most enthusiastic people got fed up by the second day.
+M|And having them take pictures as well would hardly have helped.
+J|So we gave them a choice of three sizes for each portion instead.
+J|A spoonful, a handful, or more than that.
+M|It wasn't ideal, but at least they carried on doing it.
+J|We did talk about cutting the study from two weeks to one, didn't we?
+M|Yes, but we needed both weekends, because so many people spend alternate weekends at home.
+J|The other problem was the midnight deadline.
+J|Some people didn't get in from work until the early hours.
+M|That's why, in the main study, we let them send in the previous day's entry any time before lunch.
+J|And we were right to leave drinks out of it from the outset.
+M|Absolutely.|1.2
+N|Before you hear the rest of the discussion, take a look at questions twenty-five to thirty.|35
+N|Now listen and answer questions twenty-five to thirty.|1.5
+J|Shall we go through the draft from the beginning?
+M|Yes, I've got it open here.
+M|In the introduction, that figure for the whole country looks a bit old.
+M|Can we get a more recent one?
+J|I checked this morning and that's still the latest available.
+J|It's the expression in the next sentence that worries me.
+J|We keep talking about avoidable waste, but would a reader know what that covers?
+M|Good point.
+M|I'll spell out the distinction between things you could have eaten, like bread, and things like eggshells.|0.45
+J|Then, in the methods section, you've got a nice clear account of how we converted portions into numbers.
+M|Is it worth working through an example?
+J|I don't think so.
+J|What I couldn't find was anything about how we got people to take part.
+M|Oh, the invitation we put on the student website?
+M|I'll put in a couple of lines about that and how we followed it up.|0.5
+J|Now, the results.
+M|I'm rather proud of the chart on page six.
+M|You can see every single household on it.
+J|You can if you print it out on an enormous sheet of paper.
+J|On my screen all those different shades of blue are practically identical.
+M|I see what you mean.
+M|How about just showing an average for each building?
+J|Much clearer, and the details are all in the appendix anyway.|0.5
+M|In the discussion, I've tried to account for the difference between the buildings.
+J|I noticed.
+J|You've got this sentence about larger fridges leading to less waste.
+M|Well, the kitchens with the biggest fridges did have the lowest figures.
+J|True, but the people living there were mostly older students.
+J|They might just be better at planning their meals.
+M|Fair enough, we can't be sure what caused it.
+M|I'll take that sentence out.|0.5
+J|I liked the recommendations, especially the idea of a shelf for food that anyone in the flat can use.
+M|Remember what that student said about finding six identical jars of mustard on the day she moved out?
+J|Yes, that was brilliant.
+J|You've summed it up nicely, but why not let her tell it in her own words?
+M|Luckily she gave us permission to do that.
+M|I'll find the exact wording in the recording.|0.5
+J|Which just leaves the conclusion.
+M|Is it too short?
+J|If anything, I'd make it shorter.
+J|You've already taken us through all three suggestions on the previous page, almost word for word.
+M|Right, I'll cut that bit and go straight to what we'd do differently next time.
+J|Great, we might even get this in before Friday.|1.25
+N|That is the end of part three.
+N|You have half a minute to check your answers.|30

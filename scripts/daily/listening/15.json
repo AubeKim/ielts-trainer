@@ -1,0 +1,227 @@
+{
+  "title": "When a bus misses a train",
+  "format": "Part 3 · Discussion",
+  "intro": "Two transport students discuss evidence for a report about a bus service that connects with a railway station.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "I've worked out why our figures for missed connections are so different from the bus company's."
+    },
+    {
+      "voice": "T",
+      "text": "Did they leave out the evening departures? Those were the ones with the longest delays."
+    },
+    {
+      "voice": "M",
+      "text": "No, we counted the same journeys. They assumed passengers could get to the platform in two minutes."
+    },
+    {
+      "voice": "T",
+      "text": "But we allowed five. That's how long it took us to walk through the subway and up the ramp."
+    },
+    {
+      "voice": "M",
+      "text": "Exactly. Now, should we use the average waiting time in our introduction?"
+    },
+    {
+      "voice": "T",
+      "text": "I'm not convinced. A few people waited nearly an hour because the next train was cancelled."
+    },
+    {
+      "voice": "M",
+      "text": "And that makes an ordinary journey look worse than it is. Shall we give the figure for the middle observation instead?"
+    },
+    {
+      "voice": "T",
+      "text": "Yes. Let's also include the comments from the interviews. A few really changed my thinking."
+    },
+    {
+      "voice": "M",
+      "text": "You mean the nurse? I'd expected her to ask for a later service after her night shift."
+    },
+    {
+      "voice": "T",
+      "text": "Actually, she wanted somewhere to sit while she waited. The benches were removed last winter."
+    },
+    {
+      "voice": "M",
+      "text": "And the shop assistant could see the trains from the bus stop, but had no idea which one was his."
+    },
+    {
+      "voice": "T",
+      "text": "He suggested a display showing the destination of the next departure."
+    },
+    {
+      "voice": "M",
+      "text": "The college student was happy with the information. It was paying twice that bothered her."
+    },
+    {
+      "voice": "T",
+      "text": "Right. A single ticket covering both parts of the trip would make a difference to her."
+    },
+    {
+      "voice": "M",
+      "text": "Which proposal should we cost in detail?"
+    },
+    {
+      "voice": "T",
+      "text": "The display. There's already an estimate for the benches, and changing the fares would involve both operators."
+    },
+    {
+      "voice": "M",
+      "text": "Agreed. I'll get in touch with a supplier this afternoon."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why did the two studies produce different figures for missed trains?",
+      "answers": [
+        "B"
+      ],
+      "proof": 3,
+      "why": "双方统计了相同车次，但预留的步行换乘时间分别为两分钟和五分钟。",
+      "options": [
+        {
+          "key": "A",
+          "text": "They covered different times of day."
+        },
+        {
+          "key": "B",
+          "text": "They allowed different amounts of transfer time."
+        },
+        {
+          "key": "C",
+          "text": "They used different railway stations."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why do the students decide against reporting the average wait?",
+      "answers": [
+        "A"
+      ],
+      "proof": 6,
+      "why": "少数因取消班次而等候近一小时的人会拉高平均值，影响对典型行程的判断。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A few very long waits distort the result."
+        },
+        {
+          "key": "B",
+          "text": "Passengers could not recall their waiting times."
+        },
+        {
+          "key": "C",
+          "text": "The number of journeys was too small."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What improvement did the nurse request?",
+      "answers": [
+        "C"
+      ],
+      "proof": 9,
+      "why": "晚班车是学生先前的猜测。护士真正想要的是等车时有地方坐。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a later bus service"
+        },
+        {
+          "key": "B",
+          "text": "a joint bus and rail ticket"
+        },
+        {
+          "key": "C",
+          "text": "seating at the stop"
+        },
+        {
+          "key": "D",
+          "text": "information about train destinations"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What improvement did the shop assistant request?",
+      "answers": [
+        "D"
+      ],
+      "proof": 11,
+      "why": "能看到火车却分不清该坐哪一班，因此希望显示下一班车的目的地。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a later bus service"
+        },
+        {
+          "key": "B",
+          "text": "a joint bus and rail ticket"
+        },
+        {
+          "key": "C",
+          "text": "seating at the stop"
+        },
+        {
+          "key": "D",
+          "text": "information about train destinations"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What improvement did the college student request?",
+      "answers": [
+        "B"
+      ],
+      "proof": 13,
+      "why": "她对信息没有意见，困扰她的是两段路分开付费，希望一票通用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a later bus service"
+        },
+        {
+          "key": "B",
+          "text": "a joint bus and rail ticket"
+        },
+        {
+          "key": "C",
+          "text": "seating at the stop"
+        },
+        {
+          "key": "D",
+          "text": "information about train destinations"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which proposal will the students investigate financially?",
+      "answers": [
+        "C"
+      ],
+      "proof": 15,
+      "why": "座椅已有报价，票制调整涉及两家公司，所以他们决定具体核算显示屏的费用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "installing benches"
+        },
+        {
+          "key": "B",
+          "text": "revising the fares"
+        },
+        {
+          "key": "C",
+          "text": "providing a display"
+        }
+      ]
+    }
+  ]
+}

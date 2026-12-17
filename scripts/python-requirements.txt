@@ -1,0 +1,8 @@
+# The PDF rebuild and the macOS Vision / cached OCR routes.
+# Tested with CPython 3.14.3 and libwebp 1.6.0 on Apple Silicon.
+PyMuPDF==2.2
+Pillow==13.0.0
+
+# Only for new Tesseract or dual-engine recognition.
+# Install separately with: python3 -m pip install tesserocr==2.13.0
+# A local eng.traineddata model is also required. See REBUILD.md.

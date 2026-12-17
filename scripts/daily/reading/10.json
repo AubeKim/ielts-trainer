@@ -1,0 +1,106 @@
+{
+  "title": "When the hint disappears",
+  "format": "Academic Reading",
+  "intro": "Two versions of an online geometry exercise are compared in this classroom scenario.",
+  "paragraphs": [
+    "On the screen is a drawing of a field in the shape of an irregular letter L. The pupil’s task is to calculate its area. After a few seconds a dotted line appears across the field, dividing it into two rectangles. Most pupils recognise what to do next. Their teacher, however, wonders how many would have thought of drawing the line for themselves.",
+    "To explore the question, she prepares two versions of a set of problems about area. In one version, a helpful line appears automatically on every diagram. In the other, pupils can reveal the line by pressing a button. The software records when they use it. Both versions provide the same explanation after an answer has been submitted.",
+    "The teacher distributes the versions at random within one class. Pupils who receive automatic assistance finish sooner, and their answers are generally more accurate. At first sight the case for retaining this feature seems strong. A week later, though, the teacher brings in a set of paper exercises involving unfamiliar shapes. This time the pupils who had been able to request a hint obtain the higher average score.",
+    "The software records offer a possible explanation. Among pupils with access to the button, those who had waited longest before pressing it are particularly successful on paper. Reviewing drawings in their exercise books, the teacher finds several unsuccessful attempts to divide up a shape. Even a line that produces an awkward triangle may have helped its author understand why a different line works better.",
+    "There is a limit to what these observations can establish. The teacher allocated the two software versions by chance, but she allowed pupils to decide how long to struggle with a problem. It is quite possible that those already confident in geometry were both more willing to wait and better equipped to deal with unfamiliar shapes."
+  ],
+  "items": [
+    {
+      "kind": "tfng",
+      "prompt": "Pupils received identical explanations of the solutions in the two versions.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 1,
+      "why": "两种版本提交答案后都显示 same explanation。有差别的是辅助线出现的方式。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The group that finished the computer exercises faster also achieved the higher average mark on paper.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "自动提示组在电脑上完成较快，一周后纸笔测验中得分较高的是自主求助组。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The paper exercises contained more questions than the computer exercises.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "原文说明纸笔题使用陌生图形，没有比较两次练习的题量。"
+    },
+    {
+      "kind": "gap",
+      "prompt": "An attempt to divide up a shape could, for instance, produce an awkward ____.",
+      "answers": [
+        "triangle"
+      ],
+      "proof": 3,
+      "why": "作者举出画出难处理的三角形这一例子，说明失败尝试也能提供思考材料。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "What did the teacher learn from the pupils’ exercise books?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "练习本中有多次未成功的分割尝试，补充了软件只能记录按键时间的局限。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Some pupils had explored alternative ways of solving the problems."
+        },
+        {
+          "key": "B",
+          "text": "Most pupils had copied the explanations from the screen."
+        },
+        {
+          "key": "C",
+          "text": "Pupils had been practising the paper exercises at home."
+        },
+        {
+          "key": "D",
+          "text": "Several pupils had misunderstood the purpose of the button."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why is the teacher cautious about the relationship between waiting time and later success?",
+      "answers": [
+        "C"
+      ],
+      "proof": 4,
+      "why": "软件版本随机分配，等待时长却由学生自选。原有信心可能同时影响等待意愿和测验表现。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The computer clocks may have recorded the wrong times."
+        },
+        {
+          "key": "B",
+          "text": "Pupils were allowed different amounts of time in the paper test."
+        },
+        {
+          "key": "C",
+          "text": "A characteristic of the pupils may have influenced both results."
+        },
+        {
+          "key": "D",
+          "text": "The pupils chose which software version they would receive."
+        }
+      ]
+    }
+  ]
+}

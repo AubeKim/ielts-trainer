@@ -1,0 +1,2338 @@
+{
+  "startedUTC": "2026-12-17T20:42:46.505Z",
+  "build": "4ddf15d865343b33",
+  "zipSHA256": {
+    "personal": "65b82826f5a4a2ba899ea6d29192bdd5068b8883c8f50aceda8ed4ebcf57517b",
+    "original": "e0ef9abc28087f3ad82248d7b2a7f73173833c994368e5357360e2bd0ccc7a44"
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "browser": "159.0.8154.59",
+  "input": "Playwright click, fill and selectOption in a single fresh browser context",
+  "audio": "Personal papers use text-only practice. Original paper uses synthesised practice audio.",
+  "totals": {
+    "papers": 17,
+    "correct": 1360,
+    "attempted": 1360,
+    "reviewed": 1360,
+    "writingTasks": 34,
+    "writingSaved": 34,
+    "passages": 51,
+    "transcripts": 68,
+    "images": 22,
+    "writingImages": 16,
+    "writingTables": 5,
+    "sharedGroupsReversed": 55,
+    "audioPartsSampled": 4
+  },
+  "controls": {
+    "radio": 356,
+    "text": 532,
+    "select": 79,
+    "match": 283,
+    "multiple": 110
+  },
+  "kinds": {
+    "tfng": 106,
+    "note": 332,
+    "information": 65,
+    "features": 55,
+    "summary": 112,
+    "choice": 176,
+    "endings": 20,
+    "ynng": 74,
+    "table": 73,
+    "multiple": 110,
+    "matching": 111,
+    "headings": 20,
+    "sentence": 27,
+    "map": 27,
+    "flow": 21,
+    "form": 25,
+    "diagram": 3,
+    "short": 3
+  },
+  "papers": [
+    {
+      "id": "C20-T1",
+      "reading": {
+        "id": "C20-T1-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "radio": 15,
+          "text": 10,
+          "select": 5,
+          "match": 10
+        },
+        "kinds": {
+          "tfng": 6,
+          "note": 7,
+          "information": 5,
+          "features": 5,
+          "summary": 3,
+          "choice": 4,
+          "endings": 5,
+          "ynng": 5
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C20-T1-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 10,
+          "multiple": 10
+        },
+        "kinds": {
+          "table": 10,
+          "choice": 10,
+          "multiple": 10,
+          "note": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C20-T1-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [],
+            "tables": 3
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C20-T2",
+      "reading": {
+        "id": "C20-T2-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 12,
+          "radio": 16,
+          "select": 3,
+          "multiple": 4,
+          "match": 5
+        },
+        "kinds": {
+          "note": 6,
+          "tfng": 7,
+          "information": 3,
+          "summary": 11,
+          "multiple": 4,
+          "ynng": 6,
+          "choice": 3
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C20-T2-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "match": 11,
+          "radio": 9
+        },
+        "kinds": {
+          "note": 20,
+          "matching": 11,
+          "choice": 9
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C20-T2-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x1218",
+              "1501x1228"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C20-T3",
+      "reading": {
+        "id": "C20-T3-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 10,
+          "radio": 10,
+          "match": 16,
+          "multiple": 4
+        },
+        "kinds": {
+          "note": 7,
+          "tfng": 6,
+          "headings": 6,
+          "multiple": 4,
+          "sentence": 3,
+          "features": 7,
+          "endings": 3,
+          "choice": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C20-T3-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 2,
+            "images": [
+              "1251x1244"
+            ],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 12,
+          "match": 8
+        },
+        "kinds": {
+          "table": 10,
+          "choice": 12,
+          "map": 4,
+          "matching": 4,
+          "note": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C20-T3-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x1565"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C20-T4",
+      "reading": {
+        "id": "C20-T4-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 16,
+          "radio": 6,
+          "select": 9,
+          "match": 9
+        },
+        "kinds": {
+          "note": 7,
+          "tfng": 6,
+          "information": 9,
+          "sentence": 5,
+          "features": 9,
+          "summary": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C20-T4-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 8,
+          "match": 6,
+          "radio": 6
+        },
+        "kinds": {
+          "note": 20,
+          "multiple": 8,
+          "matching": 6,
+          "choice": 6
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C20-T4-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x1494"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C21-T1",
+      "reading": {
+        "id": "C21-T1-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 11,
+          "radio": 14,
+          "select": 4,
+          "match": 11
+        },
+        "kinds": {
+          "note": 7,
+          "tfng": 6,
+          "information": 4,
+          "summary": 10,
+          "features": 5,
+          "choice": 4,
+          "ynng": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C21-T1-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 6,
+          "select": 4,
+          "multiple": 4,
+          "match": 6
+        },
+        "kinds": {
+          "table": 6,
+          "note": 14,
+          "choice": 6,
+          "matching": 10,
+          "multiple": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C21-T1-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x884"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C21-T2",
+      "reading": {
+        "id": "C21-T2-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 10,
+          "radio": 16,
+          "select": 6,
+          "multiple": 2,
+          "match": 6
+        },
+        "kinds": {
+          "table": 5,
+          "tfng": 8,
+          "information": 6,
+          "multiple": 2,
+          "summary": 11,
+          "choice": 4,
+          "ynng": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C21-T2-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [
+              "1187x1053"
+            ],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 10,
+          "match": 10
+        },
+        "kinds": {
+          "table": 10,
+          "multiple": 10,
+          "map": 6,
+          "flow": 4,
+          "note": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C21-T2-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "968x1312"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C21-T3",
+      "reading": {
+        "id": "C21-T3-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 15,
+          "radio": 21,
+          "match": 4
+        },
+        "kinds": {
+          "note": 15,
+          "tfng": 11,
+          "choice": 4,
+          "endings": 4,
+          "ynng": 6
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C21-T3-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 8,
+          "radio": 2,
+          "match": 10
+        },
+        "kinds": {
+          "note": 20,
+          "multiple": 8,
+          "choice": 2,
+          "matching": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C21-T3-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x1140"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C21-T4",
+      "reading": {
+        "id": "C21-T4-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "radio": 22,
+          "text": 6,
+          "match": 12
+        },
+        "kinds": {
+          "tfng": 7,
+          "flow": 3,
+          "note": 3,
+          "summary": 12,
+          "ynng": 8,
+          "choice": 7
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C21-T4-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 4,
+          "match": 13,
+          "radio": 3
+        },
+        "kinds": {
+          "form": 10,
+          "multiple": 4,
+          "matching": 13,
+          "choice": 3,
+          "note": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C21-T4-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1226x1298"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C19-T1",
+      "reading": {
+        "id": "C19-T1-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "radio": 15,
+          "text": 9,
+          "select": 6,
+          "multiple": 4,
+          "match": 6
+        },
+        "kinds": {
+          "tfng": 7,
+          "note": 6,
+          "information": 6,
+          "multiple": 4,
+          "summary": 9,
+          "choice": 4,
+          "ynng": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C19-T1-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 2,
+            "images": [
+              "1271x1111"
+            ],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 5,
+          "match": 11,
+          "multiple": 4
+        },
+        "kinds": {
+          "note": 20,
+          "choice": 5,
+          "map": 5,
+          "multiple": 4,
+          "matching": 6
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C19-T1-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x952"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C19-T2",
+      "reading": {
+        "id": "C19-T2-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 11,
+          "radio": 14,
+          "select": 5,
+          "multiple": 4,
+          "match": 6
+        },
+        "kinds": {
+          "note": 7,
+          "tfng": 6,
+          "information": 5,
+          "sentence": 4,
+          "multiple": 4,
+          "summary": 6,
+          "ynng": 5,
+          "choice": 3
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C19-T2-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 12,
+          "multiple": 4,
+          "match": 4
+        },
+        "kinds": {
+          "form": 6,
+          "table": 4,
+          "choice": 12,
+          "multiple": 4,
+          "matching": 4,
+          "note": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C19-T2-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1096x1522"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C19-T3",
+      "reading": {
+        "id": "C19-T3-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "radio": 17,
+          "text": 11,
+          "select": 4,
+          "match": 8
+        },
+        "kinds": {
+          "tfng": 7,
+          "note": 6,
+          "information": 4,
+          "sentence": 5,
+          "features": 4,
+          "choice": 4,
+          "endings": 4,
+          "ynng": 6
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C19-T3-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "match": 11,
+          "multiple": 4,
+          "radio": 5
+        },
+        "kinds": {
+          "note": 16,
+          "table": 4,
+          "matching": 6,
+          "multiple": 4,
+          "choice": 5,
+          "flow": 5
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C19-T3-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1379x1539"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C19-T4",
+      "reading": {
+        "id": "C19-T4-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "radio": 15,
+          "text": 15,
+          "select": 4,
+          "match": 6
+        },
+        "kinds": {
+          "tfng": 6,
+          "note": 7,
+          "information": 4,
+          "features": 6,
+          "summary": 8,
+          "choice": 4,
+          "ynng": 5
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C19-T4-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 4,
+          "select": 4,
+          "radio": 7,
+          "match": 5
+        },
+        "kinds": {
+          "note": 16,
+          "table": 4,
+          "multiple": 4,
+          "matching": 9,
+          "choice": 7
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C19-T4-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1285x1485"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C18-T1",
+      "reading": {
+        "id": "C18-T1-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 1,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 16,
+          "radio": 6,
+          "select": 10,
+          "match": 8
+        },
+        "kinds": {
+          "sentence": 8,
+          "table": 4,
+          "tfng": 6,
+          "information": 10,
+          "features": 8,
+          "summary": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C18-T1-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 9,
+          "multiple": 6,
+          "match": 5
+        },
+        "kinds": {
+          "note": 20,
+          "choice": 9,
+          "multiple": 6,
+          "matching": 5
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C18-T1-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1500x1130"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C18-T2",
+      "reading": {
+        "id": "C18-T2-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "text": 15,
+          "radio": 22,
+          "match": 3
+        },
+        "kinds": {
+          "note": 8,
+          "tfng": 12,
+          "choice": 6,
+          "ynng": 4,
+          "summary": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C18-T2-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [
+              "1289x956"
+            ],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 6,
+          "match": 10,
+          "radio": 4
+        },
+        "kinds": {
+          "note": 15,
+          "table": 5,
+          "multiple": 6,
+          "map": 6,
+          "choice": 4,
+          "matching": 4
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C18-T2-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1501x950"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C18-T3",
+      "reading": {
+        "id": "C18-T3-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "select": 4,
+          "text": 7,
+          "match": 17,
+          "radio": 12
+        },
+        "kinds": {
+          "information": 4,
+          "summary": 12,
+          "features": 5,
+          "headings": 7,
+          "choice": 7,
+          "ynng": 5
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C18-T3-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 1,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "multiple": 8,
+          "radio": 6,
+          "match": 6
+        },
+        "kinds": {
+          "form": 4,
+          "table": 6,
+          "multiple": 8,
+          "choice": 6,
+          "matching": 6,
+          "note": 10
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C18-T3-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1313x1512"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "C18-T4",
+      "reading": {
+        "id": "C18-T4-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "select": 5,
+          "text": 4,
+          "multiple": 4,
+          "radio": 15,
+          "match": 12
+        },
+        "kinds": {
+          "information": 5,
+          "summary": 10,
+          "multiple": 4,
+          "choice": 7,
+          "features": 6,
+          "ynng": 8
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "C18-T4-L",
+        "mode": "text-only",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 1,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 7,
+          "match": 11,
+          "multiple": 2
+        },
+        "kinds": {
+          "note": 20,
+          "choice": 7,
+          "matching": 11,
+          "multiple": 2
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "C18-T4-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [
+              "1169x973"
+            ],
+            "tables": 0
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    },
+    {
+      "id": "ORIG-T1",
+      "reading": {
+        "id": "ORIG-T1-R",
+        "mode": "mock",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 13,
+            "groups": 4,
+            "images": [
+              "1400x600"
+            ],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 2,
+            "questions": 13,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 13
+          },
+          {
+            "part": 3,
+            "questions": 14,
+            "groups": 4,
+            "images": [],
+            "tables": 0,
+            "answered": 14
+          }
+        ],
+        "controls": {
+          "radio": 13,
+          "text": 14,
+          "match": 11,
+          "multiple": 2
+        },
+        "kinds": {
+          "tfng": 5,
+          "sentence": 2,
+          "diagram": 3,
+          "short": 3,
+          "headings": 7,
+          "flow": 4,
+          "multiple": 2,
+          "choice": 4,
+          "endings": 4,
+          "ynng": 4,
+          "summary": 2
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40"
+      },
+      "listening": {
+        "id": "ORIG-T1-L",
+        "mode": "audio-practice",
+        "parts": [
+          {
+            "part": 1,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 2,
+            "answered": 10
+          },
+          {
+            "part": 2,
+            "questions": 10,
+            "groups": 2,
+            "images": [
+              "1300x734"
+            ],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 3,
+            "questions": 10,
+            "groups": 3,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          },
+          {
+            "part": 4,
+            "questions": 10,
+            "groups": 2,
+            "images": [],
+            "tables": 0,
+            "answered": 10
+          }
+        ],
+        "controls": {
+          "text": 20,
+          "radio": 4,
+          "select": 6,
+          "multiple": 4,
+          "match": 6
+        },
+        "kinds": {
+          "form": 5,
+          "table": 5,
+          "choice": 4,
+          "map": 6,
+          "multiple": 4,
+          "matching": 6,
+          "note": 5,
+          "flow": 5
+        },
+        "incorrect": [],
+        "inputMismatches": [],
+        "attempted": 40,
+        "correct": 40,
+        "score": "40 / 40",
+        "transcripts": 4
+      },
+      "writing": {
+        "id": "ORIG-T1-W",
+        "tasks": [
+          {
+            "task": 1,
+            "prompt": true,
+            "words": 14,
+            "images": [],
+            "tables": 2
+          },
+          {
+            "task": 2,
+            "prompt": true,
+            "words": 18,
+            "images": [],
+            "tables": 0
+          }
+        ],
+        "attempted": 2,
+        "saved": 2
+      }
+    }
+  ],
+  "issues": [],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "warnings": [],
+  "passed": true,
+  "script": "./assets/index-NOtboX5X.js",
+  "import": "loopback auto-import",
+  "durationSeconds": 78.1
+}

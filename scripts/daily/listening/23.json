@@ -1,0 +1,187 @@
+{
+  "title": "What counts as play?",
+  "format": "Part 3 · Discussion",
+  "intro": "Two education students are preparing a seminar on an observational study of children in a nursery playground.",
+  "segments": [
+    {
+      "voice": "N",
+      "text": "I've been looking at our notes on the sandpit. We seem to disagree about when the game began."
+    },
+    {
+      "voice": "L",
+      "text": "I started the clock as soon as the teacher handed out the plastic spades."
+    },
+    {
+      "voice": "N",
+      "text": "I waited until the children decided the sand was flour and started selling imaginary cakes."
+    },
+    {
+      "voice": "L",
+      "text": "That makes more sense. It's their decision about what to do that matters for our definition of free play."
+    },
+    {
+      "voice": "N",
+      "text": "Good. Let's use that rule throughout. Did you notice what happened when the teacher came back?"
+    },
+    {
+      "voice": "L",
+      "text": "Yes, I thought the children would stop and wait for instructions."
+    },
+    {
+      "voice": "N",
+      "text": "In fact, they made her stand in the queue and told her she'd need some money."
+    },
+    {
+      "voice": "L",
+      "text": "Exactly. They were quite happy to give an adult a part in the game on their own terms."
+    },
+    {
+      "voice": "N",
+      "text": "The trouble is, you can hardly hear what the teacher says on the recording."
+    },
+    {
+      "voice": "L",
+      "text": "I know. We put the microphone near the gate, and every passing bus drowned her out."
+    },
+    {
+      "voice": "N",
+      "text": "Luckily, our written notes agree on that conversation. Now, shall we include the scene by the climbing frame?"
+    },
+    {
+      "voice": "L",
+      "text": "You mean the one where a boy sits watching for ages? It looks as if he's being left out."
+    },
+    {
+      "voice": "N",
+      "text": "Until the other children ask him whether they've broken a rule. Apparently he's the referee."
+    },
+    {
+      "voice": "L",
+      "text": "Perfect. Let's open the seminar with that clip and ask everyone what they think before we play the ending."
+    },
+    {
+      "voice": "N",
+      "text": "Then they'll see why a short observation can give a misleading impression."
+    },
+    {
+      "voice": "L",
+      "text": "After that, we can introduce the sandpit example and explain how we defined play."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What do the students decide should mark the start of free play?",
+      "answers": [
+        "A"
+      ],
+      "proof": 3,
+      "why": "男生接受女生的判定，关键是孩子自主决定如何玩。老师分发工具只是准备阶段。",
+      "options": [
+        {
+          "key": "A",
+          "text": "the children choosing an activity"
+        },
+        {
+          "key": "B",
+          "text": "the teacher supplying materials"
+        },
+        {
+          "key": "C",
+          "text": "the children leaving adult supervision"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What surprised the students when the teacher returned?",
+      "answers": [
+        "C"
+      ],
+      "proof": 7,
+      "why": "原以为孩子会等待指示，实际孩子给老师分配了排队买东西的角色。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The children abandoned the activity."
+        },
+        {
+          "key": "B",
+          "text": "The teacher suggested a different game."
+        },
+        {
+          "key": "C",
+          "text": "The children directed the adult's behaviour."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The recording was affected by the noise of each passing ____.",
+      "answers": [
+        "bus"
+      ],
+      "proof": 9,
+      "why": "麦克风靠近大门，每辆经过的公交车都会盖过老师的声音。each 后接单数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The boy beside the climbing frame was acting as a ____.",
+      "answers": [
+        "referee"
+      ],
+      "proof": 12,
+      "why": "男孩看似独坐旁观，其他孩子却来请他判定是否犯规，说明他担任裁判。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "How will the students involve the seminar audience?",
+      "answers": [
+        "B"
+      ],
+      "proof": 13,
+      "why": "先播放攀爬架片段并让听众作判断，再放结尾揭示男孩的角色。",
+      "options": [
+        {
+          "key": "A",
+          "text": "by asking them to invent a game"
+        },
+        {
+          "key": "B",
+          "text": "by inviting them to interpret part of a video"
+        },
+        {
+          "key": "C",
+          "text": "by having them compare written accounts"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which research problem will the opening example illustrate?",
+      "answers": [
+        "A"
+      ],
+      "proof": 14,
+      "why": "片段过短容易造成误解。观察到后面，才会知道孩子一直参与游戏。",
+      "options": [
+        {
+          "key": "A",
+          "text": "drawing conclusions too early"
+        },
+        {
+          "key": "B",
+          "text": "placing equipment too far away"
+        },
+        {
+          "key": "C",
+          "text": "using inconsistent definitions"
+        }
+      ]
+    }
+  ]
+}

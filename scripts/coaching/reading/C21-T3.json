@@ -1,0 +1,297 @@
+[
+  {
+    "id": "C21-T3-R-P1-Q01",
+    "skill": "paraphrase",
+    "quote": "they filter out dust and cool the blood during hot, dry summers",
+    "reason": "they 回指膨大的鼻孔。题干 keep 后留空再接 out，对应原文 filter out 的过滤作用，被挡在外面的是灰尘 dust。",
+    "trap": "原文与笔记的 out 位置不同，抄被过滤的物质即可。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q02",
+    "skill": "paraphrase",
+    "quote": "cool the blood during hot, dry summers",
+    "reason": "题干将动词 cool 拆成 lower the temperature of，问夏季鼻孔让什么降温。保留该动词的宾语 blood。",
+    "trap": "冬天被加热的是吸入的空气，按季节和升降温方向区分。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q03",
+    "skill": "form",
+    "quote": "a heavy winter coat that the saiga sheds when the weather warms up",
+    "reason": "heavy winter 表示冬季厚实的，sheds 对应转暖后脱去。空前 a thick 已提供限定与修饰，只取单数名词 coat。",
+    "trap": "coat 在此指动物冬毛，别受日常义外套干扰。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q04",
+    "skill": "locate",
+    "quote": "Male saiga are a particular target, because their horns are highly prized",
+    "reason": "题目限定雄性个体，原文 because 后解释为何它们尤其容易成为目标。受到追捧的是角，取 their 后的复数 horns。",
+    "trap": "male 已经在题干修饰动物，空格要填其身体部位。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q05",
+    "skill": "logic",
+    "quote": "loss of habitat, as a result of agricultural expansion and human settlement",
+    "reason": "摘要先列农场和居民点扩张，再写结果。原句将结果放在 as a result of 前面，受损而缩小的是栖息地，填 habitat。",
+    "trap": "按因果关系倒读，不能把 expansion 后的原因名词搬到结果处。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q06",
+    "skill": "form",
+    "quote": "Physical barriers such as railways, pipelines and fences can block the seasonal migration routes",
+    "reason": "铁路等障碍会阻断季节性迁徙路线。题干把 migration 从前置修饰语移到 which 从句中，主名词保留复数 routes。",
+    "trap": "fences 是挡路的东西，题干问动物无法继续使用什么。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q07",
+    "skill": "paraphrase",
+    "quote": "many of the smaller streams that the species normally depended on have dried up and vanished",
+    "reason": "relied on 对应 depended on，disappearance 对应干涸并消失。两条线索共同指向高鼻羚羊曾依靠的小溪，填 streams。",
+    "trap": "that 从句修饰水源，暂时去掉从句即可看清 vanished 的主语。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q08",
+    "skill": "scope",
+    "quote": "well over 90% of the global saiga population, with Russia, Mongolia and Uzbekistan accounting for the rest",
+    "reason": "一个国家就拥有全球远超九成的种群，另外三国合计只占余下部分，显然与四国平均分布相冲突，选 FALSE。",
+    "trap": "四个国家名称都对，判断关键是 evenly 这个分布限定词。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q09",
+    "skill": "detail",
+    "quote": "numbers steadily recovered throughout most of the 20th century",
+    "reason": "原文和题干的时间范围都是二十世纪大部分时期，原文说数量稳步恢复，题干却说持续下降，趋势相反，故为 FALSE。",
+    "trap": "后文的急剧下降发生在 1991 年后的十年，不能覆盖整个世纪。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q10",
+    "skill": "logic",
+    "quote": "conservationists tried to relieve the pressure on threatened African rhinos",
+    "second": "Male saiga were almost wiped out, leading to a population crash",
+    "reason": "原文把保护非洲犀牛的替代方案与随后雄性高鼻羚羊锐减、种群崩溃联系起来。题干只说影响显著，负面影响也符合，选 TRUE。",
+    "trap": "significant 不含有利之意，保护初衷和实际结果可以方向相反。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q11",
+    "skill": "absence",
+    "quote": "saiga struggle to cope with temperature extremes and unpredictable fluctuations in climate",
+    "reason": "文中说高鼻羚羊难以适应气候波动，没有比较中亚与世界其他地区野生动物受威胁的程度。题干增加跨地区排名，故为 NOT GIVEN。",
+    "trap": "沿 more than 向后核实比较对象，只谈一个地区的困境并不够。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q12",
+    "skill": "scope",
+    "quote": "the many species they support, including the critically endangered saiga",
+    "reason": "该计划要保护和恢复生态系统以及其中众多物种，高鼻羚羊是 including 引出的一个例子。范围超过一种动物，支持 TRUE。",
+    "trap": "文章以高鼻羚羊为主题，不代表保护项目也只针对它。"
+  },
+  {
+    "id": "C21-T3-R-P1-Q13",
+    "skill": "absence",
+    "quote": "the United Nations recognised the initiative as a World Restoration Flagship project",
+    "second": "an accolade reserved for the ten best examples of large-scale ecosystem restoration around the globe",
+    "reason": "原文给出联合国认可的称号及其评选范围，却没写获评后有无增加国际经费。题干新增资金结果，选 NOT GIVEN。",
+    "trap": "国际合作伙伴出现在项目介绍里，不能据此推断授奖后追加拨款。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q14",
+    "skill": "absence",
+    "quote": "Its population has increased eightfold since 1980 and swells by half a million people every year",
+    "second": "United Nations projections anticipate it will become a megacity within seven years",
+    "reason": "开篇有迄今的增长数字，也有未来人口预测，但没有早先针对当前增速的预测值，无法判断实际是否比预计更快，选 NOT GIVEN。",
+    "trap": "比较预测与实绩必须对应同一时期，不能拿两个未来年份互比。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q15",
+    "skill": "detail",
+    "quote": "four out of five of its people live in single-storey informal settlements on the spreading edges of the city",
+    "reason": "五分之四居民确实住在城市边缘，但 single-storey 指单层住房，和题干 high-rise 高层楼房直接相反，故为 FALSE。",
+    "trap": "多数和地点都吻合时，继续核对住房类型这一剩余信息。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q16",
+    "skill": "absence",
+    "quote": "A single suburban rail line serves residents in a few areas to the south",
+    "reason": "原文只写郊区铁路有几条、服务哪些地区，并未交代是否征询过居民对铁路的看法。题干中的咨询行为无从判断，选 NOT GIVEN。",
+    "trap": "后文通勤者接受采访谈的是新公交车，交通方式不同。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q17",
+    "skill": "paraphrase",
+    "quote": "nearly all takes place informally without any agreed strategy",
+    "reason": "城市扩建几乎都以非正式方式推进，缺少统一策略。nearly all 足以支持 majority，without any agreed strategy 对应未规划，选 TRUE。",
+    "trap": "旧城曾有殖民时期的规划，本题限定当前新增建设。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q18",
+    "skill": "logic",
+    "quote": "Unlike many cities on the continent, Dar es Salaam isn’t trying to build a metro",
+    "second": "It has chosen a less exciting but cheaper and more achievable method: the bus",
+    "reason": "Unlike 明确标出与许多非洲城市做法不同，它选择成本更低、更容易实现的公交车方案。题干说跟随其他城市，方向相反，选 FALSE。",
+    "trap": "后文内罗毕有类似计划，一个城市的例子推不翻总体对比。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q19",
+    "skill": "form",
+    "quote": "runs on bus lanes separated from other traffic",
+    "second": "mostly in the middle of the road to reduce stoppages",
+    "reason": "专用且与其他车流隔开的车道用来减少停滞，正合 designated 和 cut down on delays。原文 bus lanes 取一词中心名词 lanes。",
+    "trap": "middle 说明车道位置，题目问公交车使用哪种设施。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q20",
+    "skill": "paraphrase",
+    "quote": "Ticket purchase and control takes place at stations prior to boarding",
+    "reason": "题干的 pay fares 对应购票，before 替换 prior to。购票发生在上车之前，沿用介词后的动名词 boarding。",
+    "trap": "stations 回答购票地点，before 后要补时间参照动作。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q21",
+    "skill": "locate",
+    "quote": "the entire route is accessible to people using wheelchairs",
+    "reason": "every part 对应 entire route。没有台阶使轮椅使用者可走完全程，题干把 using 换成 in，填原文复数 wheelchairs。",
+    "trap": "baby buggies 在原文由 with 引出，且是两个词。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q22",
+    "skill": "logic",
+    "quote": "drivers often refuse to turn on the air conditioning to save fuel",
+    "reason": "题干温度调节未开启指司机不开空调，目的状语 to save fuel 被改写为减少某物的使用量。取节省的资源 fuel。",
+    "trap": "air conditioning 是被关闭的设备，空格要找关闭的目的。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q23",
+    "skill": "detail",
+    "quote": "A shortage of buses after a serious flood at the main depot",
+    "reason": "车辆不足对应 shortage of buses，severe 换写 serious。文中造成短缺的具体事件是总站发生的严重洪水，填 flood。",
+    "trap": "rainy season 只是发生时段，不能替代灾害名称。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q24",
+    "skill": "logic",
+    "quote": "Smartcards can’t be used as the mechanical readers aren't working either",
+    "reason": "原句先说智能卡无法使用，再用 as 给出读卡器故障的原因。题干问乘客用不了什么，主句主语 smartcards 正是答案。",
+    "trap": "readers 属于出故障的设备，paper tickets 是故障后改用的票。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q25",
+    "skill": "locate",
+    "quote": "Staff stand by the gates and tear tickets as people enter",
+    "reason": "没有扫描设备后，工作人员在入口处人工撕票。题干 manually 概括这一动作，at station 后填他们所在的位置 gates。",
+    "trap": "QR code 印在票上却无法扫描，问地点时优先找 by 后的名词。"
+  },
+  {
+    "id": "C21-T3-R-P2-Q26",
+    "skill": "paraphrase",
+    "quote": "As a result, queues are considerable at peak times",
+    "reason": "rush hours 对应 peak times。人工检票让高峰期很容易排起长队，摘要把队伍很长改为队伍不断积起，填 queues。",
+    "trap": "空后谓语 build 没有第三人称单数词尾，复核主语复数和拼写。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q27",
+    "skill": "gist",
+    "quote": "Two things stand out to me",
+    "second": "we have badly misunderstood gender roles in prehistoric societies",
+    "reason": "第二段从大量发现中提炼两点，复杂行为的起源比原以为的早，史前性别角色也与旧看法不同。两项都属于认识上的修正，选 A。",
+    "trap": "作者在给出自己的归纳，D 所说的学者间分歧要到后文才详谈。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q28",
+    "skill": "logic",
+    "quote": "Evolution usually works by incremental steps and so does technology",
+    "second": "the first mobile phones weren’t great at, well, anything really",
+    "reason": "最初的手机功能并不出色，正如早期鸟类也不善飞行。两个例子共同解释 incremental steps，即多数进步是逐步实现的，选 A。",
+    "trap": "C 把早期产品不完善偷换成技术进步带来负面影响。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q29",
+    "skill": "paraphrase",
+    "quote": "Archaeology was invented by individuals with now unfashionably patriarchal views about gender",
+    "second": "those notions fed into their research",
+    "reason": "this stuff 要回指前文，过时的父权观念渗入早期考古研究。今天学者试图梳理并重估受其影响的结论，因此对应 D。",
+    "trap": "B 质疑的是证据真伪，作者关注的是研究者带入的先入之见。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q30",
+    "skill": "logic",
+    "quote": "Inequality, authoritarianism and patriarchy aren’t inevitable",
+    "second": "prehistory shows us that we can choose differently",
+    "reason": "作者认为不平等和父权等并非必然，史前社会让今天的人看到其他选择。由此可推知研究过去有助于建设更公平的社会，选 A。",
+    "trap": "最后的 we 和 choose 把论点推到当下，不能只概括成如何评价古人。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q31",
+    "skill": "logic",
+    "quote": "buried logs that had been shaped with stone tools so that they interlocked",
+    "second": "That’s almost 200,000 years before our species, Homo sapiens, evolved",
+    "reason": "木头经加工后能够彼此嵌合，年代又早于智人出现近二十万年。联合工艺和年代可推出其他物种也能完成复杂加工，接 E。",
+    "trap": "A 说智人出现得更早，古木年代不能直接改写智人起源时间。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q32",
+    "skill": "detail",
+    "quote": "the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago",
+    "second": "such environments were only settled by modern humans around 3,600 years ago",
+    "reason": "丹尼索瓦人二十万年前已生活在严寒高地，远早于旧说中现代人进驻此类地区的时间。这表明其他物种更早适应了恶劣环境，接 F。",
+    "trap": "比较的是进入高海拔地区的先后，无须讨论智人作为物种的诞生时间。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q33",
+    "skill": "logic",
+    "quote": "a meta-analysis published in June 2023 compiled data on several dozen foraging societies",
+    "second": "found women hunted in 80 per cent of them",
+    "reason": "六月发表的综合研究发现八成受查采集社会有女性参加狩猎，冲击了男性外出觅食、女性顾家的旧说。关于谁获取食物的判断需修正，接 D。",
+    "trap": "八成指社会样本的比例，别误读为每个社会有八成女性参加。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q34",
+    "skill": "detail",
+    "quote": "an Iberian leader from around 4000 years ago turned out to be female",
+    "second": "not male as many had assumed",
+    "reason": "伊比利亚遗骸的牙齿蛋白质分析显示，原先被当成男性的领袖其实是女性。这推翻了对掌权者身份的既有推测，接 B。",
+    "trap": "leader 关乎权力归属，别把上一例中的觅食分工带入此题。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q35",
+    "skill": "logic",
+    "quote": "Even earlier species, such as Homo erectus, may also have made art",
+    "reason": "作者在提到尼安德特人洞画后，特意把艺术创作的可能起点继续推到更早的直立人等物种。题干却把最早创作倾向归给尼安德特人，选 NO。",
+    "trap": "长久以来已有洞画证据，说明发现已久，不能据此认定作品最早。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q36",
+    "skill": "absence",
+    "quote": "for example by engraving patterns on shells",
+    "reason": "贝壳上的刻纹被列作更早物种可能创作艺术的例子。原文没有给出发现数量、频率或罕见程度，故无法判断 very rare，选 NOT GIVEN。",
+    "trap": "may 表示对创作行为的推测，和发现频率不是同一维度。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q37",
+    "skill": "absence",
+    "quote": "researchers have found what seem to be etchings",
+    "second": "in a non-traditional journal that publishes peer reviews publicly alongside the paper",
+    "reason": "作者说非常规的是公布结果的期刊，没有形容研究人员在洞穴中考察的方法是否特殊。题干把评价移到现场研究，选 NOT GIVEN。",
+    "trap": "先给 unconventional 找被修饰对象，期刊与考察方法要分开。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q38",
+    "skill": "paraphrase",
+    "quote": "rudimentary artwork — on the cave walls, though these have yet to be firmly dated",
+    "reason": "these 回指墙上的刻痕，have yet to 表示尚未完成可靠测年。题干说其年代不明，正与作者的保留意见一致，选 YES。",
+    "trap": "物种约二十五万年前生活的时间不能直接当作刻痕年代。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q39",
+    "skill": "logic",
+    "quote": "The dispute has only been heightened by the way the results were released",
+    "reason": "dispute 和 controversy 都指争议。被动结构把公布方式放到 by 后，说明这种方式使争议加剧，对应 added to，选 YES。",
+    "trap": "留意 added to 只要求加剧，原文不必说公布方式是唯一原因。"
+  },
+  {
+    "id": "C21-T3-R-P3-Q40",
+    "skill": "logic",
+    "quote": "I think the species’ small brains are a distraction",
+    "second": "other properties, such as the brain’s internal wiring, are surely equally important",
+    "reason": "作者明确把小脑容量视作转移注意力的因素，并提出内部连接等特征同样重要。题干却说大小是评估创作能力的关键，选 NO。",
+    "trap": "先区分传统学说和作者本人意见，用 I think 定位后者。"
+  }
+]

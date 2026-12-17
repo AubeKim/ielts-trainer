@@ -1,0 +1,103 @@
+{
+  "title": "The game that began before the whistle",
+  "format": "Academic Reading",
+  "intro": "The writer considers how an observer might recognise the start of children’s self-directed play.",
+  "paragraphs": [
+    "Every afternoon, a group of children gathers beside a low wall at the edge of a playground. A visitor equipped with a stopwatch might begin timing their game when the first child jumps from the wall on to a chalk square. I would be inclined to start the watch several minutes earlier, when two children begin arguing over the colour of the chalk.",
+    "To see why, imagine listening to the dispute. One child proposes that every blue square should represent water. Another insists that a player landing on blue must go back to the beginning. A third suggests that anyone carrying a particular stone should be allowed to cross the water. By the time the squares have been drawn, the children have invented a landscape, a penalty and a means of escaping it. Much of the imaginative work is already complete.",
+    "Adults concerned about the limited time available for free play might be tempted to paint a permanent grid on the playground, complete with instructions. This would undoubtedly remove delays. It would also transfer several important decisions from the players to the person who designed the grid. A painted surface need present no difficulty if the children feel at liberty to treat its markings as the starting point for quite different inventions. What matters is who has the authority to change a rule.",
+    "An observer who shares this view faces a practical problem. Decisions about a game can be made in separate conversations, sometimes on the journey to school. I would therefore supplement any timing exercise by asking the players to tell the story of one rule. Who suggested it, what happened when it was first tried and why was it altered? An account of a disagreement that lasted barely a minute might tell us more about the freedom children experienced that afternoon than an hour of apparently uninterrupted activity."
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "How does the writer’s proposed starting time differ from the visitor’s?",
+      "answers": [
+        "C"
+      ],
+      "proof": 0,
+      "why": "访客可能从孩子跳进方格开始计时，作者把之前讨论粉笔颜色的争论也算作游戏的一部分。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It begins as soon as the children reach the school gate."
+        },
+        {
+          "key": "B",
+          "text": "It excludes the time spent drawing on the playground."
+        },
+        {
+          "key": "C",
+          "text": "It includes a discussion before the first physical move."
+        },
+        {
+          "key": "D",
+          "text": "It begins when the last player joins the activity."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the significance of the stone in the imagined game?",
+      "answers": [
+        "A"
+      ],
+      "proof": 1,
+      "why": "带着特定石头的孩子可以过水，因此它为一般惩罚规则设置了例外。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It provides an exception to a consequence agreed by the players."
+        },
+        {
+          "key": "B",
+          "text": "It marks the spot from which the players must start."
+        },
+        {
+          "key": "C",
+          "text": "It identifies the player responsible for drawing the squares."
+        },
+        {
+          "key": "D",
+          "text": "It settles the argument about which colour should represent water."
+        }
+      ]
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer regards a permanent painted grid as incompatible with free play in every circumstance.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 2,
+      "why": "作者明确给出例外。只要孩子能自由改用标线，固定方格也可以容纳自主游戏。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer attaches importance to whether the children are entitled to revise the rules.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 2,
+      "why": "who has the authority to change a rule 直接说明作者看重谁拥有修改规则的权利。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks that children give more accurate accounts when interviewed individually.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "作者建议让孩子讲述一条规则的来历，没有比较单独访谈与集体访谈的准确性。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer recommends abandoning the measurement of time when investigating freedom in play.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 3,
+      "why": "supplement 表示补充。作者主张把规则的故事加入计时研究，仍然保留计时。"
+    }
+  ]
+}

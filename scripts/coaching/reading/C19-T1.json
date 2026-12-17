@@ -1,0 +1,291 @@
+[
+  {
+    "id": "C19-T1-R-P1-Q01",
+    "skill": "logic",
+    "quote": "five years previously, he had been regarded as a talented outsider who entered but never won the major tournaments",
+    "reason": "以 2016 年为基准倒推五年，当时人们仍把穆雷看成虽有天赋却不被看好的参赛者。这与至少五年前就看好他登顶冲突，选 FALSE。",
+    "trap": "talented 肯定天赋，outsider 在赛事语境里强调胜算不大。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q02",
+    "skill": "distractor",
+    "quote": "one was visible and widely publicised",
+    "second": "Another change was so subtle as to pass more or less unnoticed",
+    "reason": "广受关注的是教练团队变化，Another 引出的球拍调整却几乎无人察觉。题干把第一件事的关注度移到了第二件，选 FALSE。",
+    "trap": "按教练与球线分两栏，再分别标出 visible 和 unnoticed。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q03",
+    "skill": "absence",
+    "quote": "Touring professionals have their rackets customised to their specific needs",
+    "reason": "穿线师说巡回赛球员会按需定制球拍，但没说穿线师是否随队出行，更没给出这样做的顶尖球员比例，选 NOT GIVEN。",
+    "trap": "Touring 修饰职业球员，不能把这个动作自动分配给说话人。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q04",
+    "skill": "detail",
+    "quote": "The rackets they use now weigh more than the average model",
+    "reason": "兄弟俩现在的球拍比一般型号更重。题干用 light 把重量比较的方向反过来，事实相抵，判 FALSE。",
+    "trap": "后文说球线更密，判断重量已有直接比较，无须根据密度推测。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q05",
+    "skill": "absence",
+    "quote": "Werner Fischer started playing with the so-called spaghetti-strung racket",
+    "reason": "作者交代 Fischer 开始用这种特殊穿线球拍比赛，却没有说明设计者是谁。使用者是否也是设计者无法确定，选 NOT GIVEN。",
+    "trap": "started playing with 仅表示开始使用，别误读为发明或设计。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q06",
+    "skill": "paraphrase",
+    "quote": "They will continually change it depending on various factors including the court surface, climatic conditions, and game styles",
+    "reason": "上文谈球线选择和张力，调整因素中明确列出气候条件。climatic conditions 对应题干 weather，因此天气可以影响球线调整，选 TRUE。",
+    "trap": "can affect 只要求存在影响，场地和打法等其他因素也可同时起作用。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q07",
+    "skill": "paraphrase",
+    "quote": "much of the serving power of US professional player Pete Sampras was attributed to the addition",
+    "reason": "原文把 Sampras 的大部分发球力量归因于给球拍加配重。was attributed to 体现人们认为存在贡献，符合题干，选 TRUE。",
+    "trap": "contributed to 没有说这是唯一原因，别擅自加强因果程度。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q08",
+    "skill": "locate",
+    "quote": "adjusted not only racket length, but even experimented with different kinds of paint",
+    "reason": "题干的 types of 对应 different kinds of，答案藏在 but even 后的第二种尝试。兄弟俩还试过不同油漆，填 paint。",
+    "trap": "length 是第一项调整，无法自然组成不同种类的长度。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q09",
+    "skill": "logic",
+    "quote": "generated so much topspin that it was quickly banned",
+    "reason": "so much ... that 串起数量与禁用的原因。题干的 amount of 对应 much，球拍产生了过强的上旋，填 topspin。",
+    "trap": "string bed 是产生这种效果的结构，题干要填效果本身。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q10",
+    "skill": "paraphrase",
+    "quote": "equal in significance to nutrition or training",
+    "reason": "题干把同等重要写成 as important as，把 nutrition 换成运动员的饮食。与之并列且可在 they do 前出现的是 training。",
+    "trap": "前一个并列项已改写为 diets，后项仍须使用原文名词。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q11",
+    "skill": "form",
+    "quote": "natural gut made from the outer layer of sheep or cow intestines",
+    "reason": "原文说天然肠线取自动物肠道外层，sheep or cow 被题干概括为 animals。紧扣来源可抄 intestines，答案也接受 gut。",
+    "trap": "outer layer 超出一词限制，注意 intestines 的复数词尾。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q12",
+    "skill": "paraphrase",
+    "quote": "the addition of four to five lead weights onto his rackets",
+    "reason": "题干的 metal 是对铅这种材料的上位概括。lead 已由 metal 代替，四至五个配重块的中心名词 weights 才是空格。",
+    "trap": "球拍的总体重量是 weight，这里指加上的几件物品，用复数。"
+  },
+  {
+    "id": "C19-T1-R-P1-Q13",
+    "skill": "detail",
+    "quote": "replaced the original grips of his rackets with something thinner",
+    "reason": "Oliveira 因握持不适而更换原来的握把包覆物。题干 changed 对应 replaced，空格取其直接宾语的中心词 grips。",
+    "trap": "handles 已在题干说明位置，thinner 只是新材料的特征。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q14",
+    "skill": "locate",
+    "quote": "the king of Alashiya (modern Cyprus) rejected Akhenaten’s claims of a connection with the Lukka",
+    "reason": "题干的 denial 对应 rejected ... claims。D 段信件里，一位国王驳斥自己与 Lukka 海盗团有关的指控，这就是所找的否认。",
+    "trap": "后句愿意惩罚涉事臣民，与前句否认自身牵连可以同时成立。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q15",
+    "skill": "locate",
+    "quote": "Pompey divided the entire Mediterranean into 13 districts, assigning a fleet and commander to each",
+    "reason": "G 段用十三个区域及各自分配的舰队、指挥者交代行动如何组织，继而描述进展。题干要的是实施细节，故锁定 G。",
+    "trap": "A 段提到同一位将军和行动结果，只有 G 展开了过程。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q16",
+    "skill": "paraphrase",
+    "quote": "for governments to resort to pirates’ services, especially during wartime",
+    "reason": "states 对应 governments，make use of 对应 resort to ... services。C 段还用 especially during wartime 点出在何种情况下会这样做。",
+    "trap": "F 段讲罗马间接受益，本题要找国家主动借助海盗的情形。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q17",
+    "skill": "locate",
+    "quote": "an image springs to most people’s minds of a crew of misfits, daredevils and adventurers",
+    "reason": "A 段开头用现在时描述一提海盗多数人就联想到的群像。most people’s minds 对应当下常见印象，正合题干。",
+    "trap": "E 段同样有对海盗的评价，时间却限定在古希腊。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q18",
+    "skill": "logic",
+    "quote": "many more were offered land in fertile areas located far from the sea",
+    "second": "Rome got productive farmers that further boosted its economy",
+    "reason": "G 段末尾解释长期解决办法，向原先的海盗提供内陆良田，让他们转为农民。这种生计替代说明如何鼓励他们不再重操旧业。",
+    "trap": "区分一次行动的过程与后续安置，两条信息都能出现在 G。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "most were restricted to a few well-known navigable routes that followed the coastline",
+    "reason": "B 段先说古船难以远距离横渡开阔水面，随后用 restricted 和 followed the coastline 表示航程多被限制在沿岸，正对应靠近陆地。",
+    "trap": "题干问船只为何有这种航行限制，别转去找港口提供庇护的段落。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q20",
+    "skill": "pairs",
+    "quote": "knowledge of the local area helped the pirates to avoid retaliation once a state fleet arrived",
+    "reason": "原文把熟悉当地情况与躲过国家舰队的追究联系在一起。B 的 because 保留了这一因果方向，knew the area 对应 knowledge。",
+    "trap": "C 额外添加了花钱购买情报的情节，文中只说居民熟悉当地。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q21",
+    "skill": "pairs",
+    "quote": "some parts are rugged and hilly, even mountainous",
+    "second": "the inhabitants of these areas relied heavily on marine resources, including fish and salt",
+    "reason": "部分地区多山崎岖，当地人高度依赖鱼、盐等海产维生。地形与生计信息结合，支持这些居民更仰赖海洋资源的 D。",
+    "trap": "E 把海湾中存放的东西换成赃物，和原文所指对象不一致。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q22",
+    "skill": "pairs",
+    "quote": "Even high-ranking members of the state were not beyond engaging in such activities",
+    "second": "Athenian ambassadors made a detour from their official travel",
+    "reason": "古希腊段说连高级官员也会参与，随后以雅典使节为例。high-ranking members 对应 important officials，选 C。",
+    "trap": "A 所谓参与者极少与该段末尾的 large number 相冲突。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q23",
+    "skill": "pairs",
+    "quote": "Homer not only condones, but praises the lifestyle and actions of pirates",
+    "second": "The ancient Greek historian Thucydides, for instance, glorified pirates’ daring attacks",
+    "reason": "荷马在作品中赞扬海盗，历史学家也美化其举动。这证明某些古希腊文本确实持正面看法，选 E。",
+    "trap": "B 声称态度很快改变，原文明说接下来数世纪意见仍未变。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q24",
+    "skill": "paraphrase",
+    "quote": "Pirate attacks on grain ships, which were essential to Roman citizens",
+    "reason": "摘要把原文的名词组合 grain ships 拆成运输某物的船。ships 已被改成 vessels，空格要填其运载的粮食 grain。",
+    "trap": "slaves 是上一句提到的获益来源，转折后要换到受袭船只。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q25",
+    "skill": "form",
+    "quote": "led to angry voices in the Senate, demanding punishment of the culprits",
+    "reason": "calls for 表达要求，与 demanding 同义。责任人由 culprits 换成 the pirates responsible，所要求施加的惩罚填名词 punishment。",
+    "trap": "参议院表达的是诉求，后文说罗马当时并未采取行动。"
+  },
+  {
+    "id": "C19-T1-R-P2-Q26",
+    "skill": "locate",
+    "quote": "pirates kidnapped prominent Roman dignitaries, asking for a large ransom to be paid",
+    "reason": "Roman officials 对应被扣押的 dignitaries。换回人质所索取的钱在 asking for 后，去掉已有的冠词和程度修饰，填 ransom。",
+    "trap": "不要照抄 large ransom 两词，题干只需一个单数名词。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q27",
+    "skill": "gist",
+    "quote": "to gain strategic advantage, to motivate others to action, or even to protect interpersonal bonds",
+    "second": "people inadvertently have been sharing inaccurate information with one another for thousands of years",
+    "reason": "首段既列出获取优势、推动行动、维护关系等主动动机，又补充无意传播。D 用多种原因概括有意和无意两方面，最完整。",
+    "trap": "A 的新近现象与数千年历史直接冲突，别把现代媒介当成问题起点。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q28",
+    "skill": "logic",
+    "quote": "the means to correct misinformation might, over time, be found in those same patterns of mass communication",
+    "reason": "转折后作者提出，造成信息高速传播的同一机制将来也可能帮助纠错。might 和 over time 分别对应 A 中的可能性与未来时间。",
+    "trap": "D 把未来的可能办法改成现在已经更容易核查，时态和确定性都变了。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q29",
+    "skill": "gist",
+    "quote": "At least three observations related to misinformation in the contemporary mass-media environment warrant the attention of researchers",
+    "reason": "第四段用三个顺序词列出初期相信、发布前阻拦不足和纠错耗费资源。段落功能是概述当下值得重视的问题，选 C。",
+    "trap": "政策制定者是应关注这些问题的人，文中没有描述他们的态度，排除 D。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q30",
+    "skill": "logic",
+    "quote": "regulatory agencies here tend to focus on post hoc detection of broadcast information",
+    "second": "Such programs, although laudable and useful, do not keep false advertising off the airwaves",
+    "reason": "美国监管主要在播出后检测，举报机制虽有用却不能让虚假广告免于播出。D 抓住了监管无法事先阻止错误信息的局限。",
+    "trap": "post hoc 意为事后，先校准发生顺序再排除涉及药物看法的 B。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "it is fairly routine for individuals to come across information that is false",
+    "reason": "routine 表示常见，come across 表示接触。摘要把两者压缩为 have frequent exposure to，即经常遇到错误信息，选 G。",
+    "trap": "although 后的转折在于经常遇到却仍有理论争议，并非经常冲突。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q32",
+    "skill": "paraphrase",
+    "quote": "a contrast between how the 17th-century philosophers René Descartes and Baruch Spinoza described human information engagement",
+    "reason": "两位哲学家对先判断还是先接受有不同预测。原文的 contrast 提示观点相异，题干用 had different ideas about 表达，选 J。",
+    "trap": "A 的 constant conflict 暗示不断发生冲突，比一次理论对照强得多。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q33",
+    "skill": "paraphrase",
+    "quote": "subsequently verify or reject it through a separate cognitive process",
+    "reason": "Spinoza 认为先默认接收，之后通过另一认知过程核实或排除。distinct 对应 separate，cognitive process 对应 H 的 mental operation。",
+    "trap": "这里描述大脑执行的过程，位置差异要等到本段末尾才出现。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q34",
+    "skill": "locate",
+    "quote": "empirical evidence from the research teams of Erik Asp",
+    "second": "has supported Spinoza’s account",
+    "reason": "研究团队以实证资料支持 Spinoza 的解释。摘要把证据作主语改成研究提供证据，provided 和 for 之间应选 B。",
+    "trap": "D 的实验对象是研究参与者，题干问能支持理论的产出。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "people appear to encode all new information as if it were true, even if only momentarily",
+    "reason": "momentarily 指极短时间内。题干把副词拆成 for an extremely 加表示时长的短语，选 E，说明最初接受可能十分短暂。",
+    "trap": "later 标示之后才标记真伪，空格限定最初当真的持续时间。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q36",
+    "skill": "paraphrase",
+    "quote": "mental resources for skepticism physically reside in a different part of the brain",
+    "reason": "两种心理资源分处不同脑区。原文用单数的不同部位与另一部位比较，摘要把双方并作主语，改用复数 different locations，选 C。",
+    "trap": "此处 physically 和 in the brain 都指实体位置，别再选认知过程。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q37",
+    "skill": "logic",
+    "quote": "For corrective campaigns to be persuasive, audiences need to be able to comprehend them",
+    "reason": "要说服受众，理解纠错信息是必要条件。题干从反面说无法理解就不能达到目的，与 need 给出的逻辑一致，选 YES。",
+    "trap": "必要条件不能反推成只要听懂就一定会被说服。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q38",
+    "skill": "absence",
+    "quote": "the utility of media literacy efforts as early as elementary school",
+    "reason": "作者说小学阶段开展媒介素养教育可能有用，却没说明是否有人反对这样的尝试。题干问社会反应，原文未交代，选 NOT GIVEN。",
+    "trap": "作者本人支持早期教育，不代表知道其他人的立场。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q39",
+    "skill": "scope",
+    "quote": "The journey forward undoubtedly will be a long and arduous one",
+    "second": "we will need coordinated efforts over time",
+    "reason": "作者断言未来过程漫长艰辛，还需要长期协作。题干说可能在较短时间内克服问题，与明确的时间判断相反，选 NO。",
+    "trap": "首句提到许多人积极研发对策，热情高不等于耗时短。"
+  },
+  {
+    "id": "C19-T1-R-P3-Q40",
+    "skill": "absence",
+    "quote": "Misinformation arises as a result of human fallibility and human information needs",
+    "reason": "文中把人对信息的需要列为错误信息产生的原因，却未评价今天跟进新信息的必要性是否被夸大。题干加入价值判断，选 NOT GIVEN。",
+    "trap": "承认需求存在与评价需求被夸大到何种程度可以分别判断。"
+  }
+]

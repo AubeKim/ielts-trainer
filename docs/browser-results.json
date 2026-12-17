@@ -1,0 +1,4271 @@
+{
+  "build": "f815dc6e38153d50",
+  "started": "2026-12-17T20:57:56.186Z",
+  "suites": [
+    {
+      "name": "reading",
+      "pass": true,
+      "ms": 15877
+    },
+    {
+      "name": "matching",
+      "pass": true,
+      "ms": 8344
+    },
+    {
+      "name": "writing",
+      "pass": true,
+      "ms": 4395
+    },
+    {
+      "name": "timer",
+      "pass": true,
+      "ms": 2388
+    },
+    {
+      "name": "practice-audio",
+      "pass": true,
+      "ms": 7312
+    },
+    {
+      "name": "strict-audio",
+      "pass": true,
+      "ms": 5718
+    },
+    {
+      "name": "media-import",
+      "pass": true,
+      "ms": 11076
+    },
+    {
+      "name": "import-export",
+      "pass": true,
+      "ms": 10683
+    },
+    {
+      "name": "cold-offline",
+      "pass": true,
+      "ms": 9924
+    },
+    {
+      "name": "upgrade",
+      "pass": true,
+      "ms": 3097
+    },
+    {
+      "name": "tablet-sizes",
+      "pass": true,
+      "ms": 8361
+    },
+    {
+      "name": "touch",
+      "pass": true,
+      "ms": 6617
+    }
+  ],
+  "checks": [
+    {
+      "name": "First launch has 17 local papers and real empty history",
+      "details": ""
+    },
+    {
+      "name": "Daily goals survive a restart",
+      "details": ""
+    },
+    {
+      "name": "C20 T1 R1 original passage with no unrelated editor",
+      "details": ""
+    },
+    {
+      "name": "Thirteen scored questions in first section",
+      "details": ""
+    },
+    {
+      "name": "Single choice selected",
+      "details": ""
+    },
+    {
+      "name": "Single choice modified",
+      "details": ""
+    },
+    {
+      "name": "Selection positions agree exactly with rendered highlight",
+      "details": ""
+    },
+    {
+      "name": "Independent text and question anchors",
+      "details": ""
+    },
+    {
+      "name": "Question navigation leaves passage scroll independent",
+      "details": ""
+    },
+    {
+      "name": "Clear current answer and Enter-to-next work",
+      "details": ""
+    },
+    {
+      "name": "High contrast and font size apply in exam",
+      "details": ""
+    },
+    {
+      "name": "Fullscreen enters and exits",
+      "details": ""
+    },
+    {
+      "name": "Split separator resizes",
+      "details": "57"
+    },
+    {
+      "name": "Third passage and Yes/No/Not Given load",
+      "details": ""
+    },
+    {
+      "name": "Reload restores untouched input, choice, flag and deadline",
+      "details": ""
+    },
+    {
+      "name": "Persisted annotations re-anchor after passage switches and refresh",
+      "details": ""
+    },
+    {
+      "name": "Edit and delete note without losing the underlying highlight",
+      "details": ""
+    },
+    {
+      "name": "Remove one annotation while retaining another",
+      "details": ""
+    },
+    {
+      "name": "Back and early-submit confirmations can return to exam",
+      "details": ""
+    },
+    {
+      "name": "Early submit grades all 40 including exact raw answers",
+      "details": {
+        "correct": 1,
+        "blank": 37
+      }
+    },
+    {
+      "name": "Manual correction leaves raw and automatic score intact",
+      "details": ""
+    },
+    {
+      "name": "Mistake list contains wrong and unanswered questions only",
+      "details": ""
+    },
+    {
+      "name": "Targeted retry starts blank with exactly one question",
+      "details": ""
+    },
+    {
+      "name": "Correct retry earns one point",
+      "details": ""
+    },
+    {
+      "name": "Review log includes both attempts",
+      "details": ""
+    },
+    {
+      "name": "Manual mastery moves to learned filter",
+      "details": ""
+    },
+    {
+      "name": "7, 30, 90 day and all-time analytics use persisted marks",
+      "details": ""
+    },
+    {
+      "name": "Native drag places a heading in its original passage",
+      "details": ""
+    },
+    {
+      "name": "Swap two existing matches",
+      "details": ""
+    },
+    {
+      "name": "Keyboard places a selected option",
+      "details": ""
+    },
+    {
+      "name": "Jumping to a heading scrolls its matching passage",
+      "details": ""
+    },
+    {
+      "name": "One requested mark expands to both items of a shared question and preserves the selection limit",
+      "details": ""
+    },
+    {
+      "name": "Two correct choices in reverse order score 2/2",
+      "details": ""
+    },
+    {
+      "name": "Exam writing disables browser spelling and correction aids",
+      "details": [
+        false,
+        "off",
+        "off",
+        "off"
+      ]
+    },
+    {
+      "name": "Original task image enlarges",
+      "details": ""
+    },
+    {
+      "name": "Live word count matches ten typed English words",
+      "details": ""
+    },
+    {
+      "name": "Toolbar undo restores prior writing",
+      "details": ""
+    },
+    {
+      "name": "External keyboard redo",
+      "details": ""
+    },
+    {
+      "name": "Text selection, cut and paste retain content",
+      "details": ""
+    },
+    {
+      "name": "Independent task answers on switching",
+      "details": ""
+    },
+    {
+      "name": "Unexpected close followed by a new tab restores latest essay, task and shared deadline",
+      "details": ""
+    },
+    {
+      "name": "TXT and Markdown exports preserve prompt, response and embedded figure",
+      "details": ""
+    },
+    {
+      "name": "Writing Band Descriptors are loaded from personal source",
+      "details": ""
+    },
+    {
+      "name": "All four self-ratings saved with comments",
+      "details": ""
+    },
+    {
+      "name": "Rewrite and compare two dated attempts of the same task",
+      "details": ""
+    },
+    {
+      "name": "Writing archive lists both attempts",
+      "details": ""
+    },
+    {
+      "name": "Intensive 100%, 90%, 80%, 70% and custom 15 minute deadline",
+      "details": ""
+    },
+    {
+      "name": "Five minute warning after clock jump",
+      "details": ""
+    },
+    {
+      "name": "Timestamp calculation survives background-style time jump",
+      "details": ""
+    },
+    {
+      "name": "Auto-submit at exact cutoff and grade typed answer",
+      "details": ""
+    },
+    {
+      "name": "Timed writing expires while away and retains word count",
+      "details": ""
+    },
+    {
+      "name": "Volume is applied to media and saved",
+      "details": ""
+    },
+    {
+      "name": "Practice pause holds playback position",
+      "details": ""
+    },
+    {
+      "name": "Forward and backward 5s and 10s",
+      "details": ""
+    },
+    {
+      "name": "Practice speed 0.5×, 1.25× and 2×",
+      "details": ""
+    },
+    {
+      "name": "A–B returns to actual loop start multiple times",
+      "details": [
+        14.12,
+        14.3,
+        14.48,
+        14.67,
+        14.86,
+        15.05,
+        15.23,
+        14.06,
+        14.24,
+        14.42,
+        14.61,
+        14.79,
+        14.98,
+        15.16,
+        14.04,
+        14.23
+      ]
+    },
+    {
+      "name": "Repeat Part returns to the start of the selected recording",
+      "details": ""
+    },
+    {
+      "name": "Manual Part selection in training changes media source",
+      "details": ""
+    },
+    {
+      "name": "Post-submit transcript seeks and stays aligned with audio",
+      "details": ""
+    },
+    {
+      "name": "Dictation reveals transcript only on request",
+      "details": ""
+    },
+    {
+      "name": "Each sentence has an independent dictation field",
+      "details": ""
+    },
+    {
+      "name": "Dictation restores a previously typed sentence",
+      "details": ""
+    },
+    {
+      "name": "Dictation retained alongside source transcript",
+      "details": ""
+    },
+    {
+      "name": "Headphone confirmation starts locked",
+      "details": ""
+    },
+    {
+      "name": "Headphone confirmation required after playing tone",
+      "details": ""
+    },
+    {
+      "name": "Listening mock uses Play once and provides no pause, rate, progress or skip controls",
+      "details": ""
+    },
+    {
+      "name": "Navigating questions does not seek the recording",
+      "details": ""
+    },
+    {
+      "name": "OS-style interruption resumes without rewinding",
+      "details": ""
+    },
+    {
+      "name": "Simulated media device change triggers output recheck",
+      "details": ""
+    },
+    {
+      "name": "Strict reload keeps elapsed audio, answers and original deadline",
+      "details": ""
+    },
+    {
+      "name": "Finished listening exposes local transcript",
+      "details": ""
+    },
+    {
+      "name": "Missing official recording blocks listening mock",
+      "details": ""
+    },
+    {
+      "name": "Empty audio refused",
+      "details": ""
+    },
+    {
+      "name": "Duplicate waveforms rejected despite different filenames",
+      "details": ""
+    },
+    {
+      "name": "Batch audio matching sets book, test and correct part",
+      "details": ""
+    },
+    {
+      "name": "Four real media ended events lead to one final two-minute review",
+      "details": {
+        "duration": 119815,
+        "times": [
+          {
+            "n": 1,
+            "stamp": 1797541129598
+          },
+          {
+            "n": 2,
+            "stamp": 1797541131919
+          },
+          {
+            "n": 3,
+            "stamp": 1797541133731
+          },
+          {
+            "n": 4,
+            "stamp": 1797541135524
+          }
+        ]
+      }
+    },
+    {
+      "name": "Full mock auto-advances to Reading without showing Listening answers",
+      "details": ""
+    },
+    {
+      "name": "Full mock advances directly from Reading to Writing",
+      "details": ""
+    },
+    {
+      "name": "Shared series links all three sections and reveals all results at the end",
+      "details": ""
+    },
+    {
+      "name": "Linked reading result grades independently",
+      "details": ""
+    },
+    {
+      "name": "Localhost is a secure, controlled context with only application assets in Cache Storage",
+      "details": {
+        "secure": true,
+        "scope": "/",
+        "sw": "activated",
+        "controlled": true,
+        "cache": [
+          "ielts-shell-/-f815dc6e38153d50"
+        ],
+        "files": [
+          "/assets/index-B3vJ22UJ.js",
+          "/assets/index-CuMJzr13.css",
+          "/assets/libraries-D50ky0Eg.js",
+          "/assets/rolldown-runtime-Dl_DZoUm.js",
+          "/icon-192.png",
+          "/icon-512.png",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/maskable-512.png",
+          "/original.zip"
+        ]
+      }
+    },
+    {
+      "name": "Storage page distinguishes cached shell from installed papers and complete media",
+      "details": ""
+    },
+    {
+      "name": "Chrome accepts the standalone web app manifest and maskable icon",
+      "details": []
+    },
+    {
+      "name": "The only possible private-window install restriction is browsing mode",
+      "details": [
+        {
+          "errorId": "in-incognito",
+          "errorArguments": []
+        }
+      ]
+    },
+    {
+      "name": "Fresh backup has complete material and zero study data",
+      "details": {
+        "files": 4,
+        "sha256": "4052f8e28230ea35fb491c723cf4d7563e67c0b19fabefb60905f076af855173"
+      }
+    },
+    {
+      "name": "Independent deployment starts with one original set and no private data",
+      "details": ""
+    },
+    {
+      "name": "Invalid import rejected without partial writes",
+      "details": ""
+    },
+    {
+      "name": "Personal ZIP imports successfully without the Mac catalog endpoint",
+      "details": ""
+    },
+    {
+      "name": "Bank-only export has figures and audio but no activity",
+      "details": ""
+    },
+    {
+      "name": "Complete and records-only backups have consistent history and checksums",
+      "details": ""
+    },
+    {
+      "name": "Delivered zero-history backup restores to another clean origin",
+      "details": ""
+    },
+    {
+      "name": "Cross-origin restore retains flags, note, mistake, answer, essay and active state",
+      "details": ""
+    },
+    {
+      "name": "Restored unfinished exercise actually reopens",
+      "details": ""
+    },
+    {
+      "name": "Removing one volume preserves all attempt records",
+      "details": ""
+    },
+    {
+      "name": "Grades and raw answers viewable without installed material",
+      "details": ""
+    },
+    {
+      "name": "Local catalog lists removed and not yet downloaded resources",
+      "details": ""
+    },
+    {
+      "name": "One-click restoration of one paper and then a whole volume",
+      "details": ""
+    },
+    {
+      "name": "Normal Chrome profile reports no Page.getInstallabilityErrors blockers",
+      "details": []
+    },
+    {
+      "name": "Cold-start seed finished downloading both packages",
+      "details": ""
+    },
+    {
+      "name": "The dedicated installation server has been shut down",
+      "details": ""
+    },
+    {
+      "name": "New Chrome process boots offline, with server stopped and 17 papers available",
+      "details": [
+        false,
+        true,
+        "activated"
+      ]
+    },
+    {
+      "name": "Service worker handles byte ranges and suffix requests offline",
+      "details": {
+        "status": 206,
+        "range": "bytes 302-339/14092767"
+      }
+    },
+    {
+      "name": "Offline reading, grading and submission",
+      "details": ""
+    },
+    {
+      "name": "Offline IndexedDB playback and random seek after full restart",
+      "details": ""
+    },
+    {
+      "name": "Offline writing task figure decoded from local bank",
+      "details": ""
+    },
+    {
+      "name": "Second offline process restart retains all three submitted results",
+      "details": ""
+    },
+    {
+      "name": "Offline verification repairs a missing cached application file",
+      "details": ""
+    },
+    {
+      "name": "Updated worker waits in the background without interrupting an exam",
+      "details": [
+        "ielts-shell-/-f815dc6e38153d50",
+        "ielts-shell-/-f815dc6e38153d50-upgrade"
+      ]
+    },
+    {
+      "name": "Manual activation disabled while a draft is still running",
+      "details": ""
+    },
+    {
+      "name": "New cache replaces old once applied and original essay remains",
+      "details": [
+        "ielts-shell-/-f815dc6e38153d50-upgrade"
+      ]
+    },
+    {
+      "name": "Portrait rotation keeps typed answer and stacks reading panels",
+      "details": ""
+    },
+    {
+      "name": "Landscape rotation restores same selection and answer",
+      "details": ""
+    },
+    {
+      "name": "Reduced viewport for soft keyboard keeps long essay caret visible",
+      "details": {
+        "start": 64,
+        "bottom": 284,
+        "foot": 313,
+        "scrolled": 616,
+        "atEnd": true,
+        "tail": 0
+      }
+    },
+    {
+      "name": "Ten tablet viewports × dashboard and three exam sections without clipped navigation or timer overlap",
+      "details": []
+    },
+    {
+      "name": "Touch alternative selects a heading, then places it in the left-side gap",
+      "details": ""
+    },
+    {
+      "name": "Touch drag resizes the two panels",
+      "details": ""
+    },
+    {
+      "name": "Touch long press opens custom selection menu and applies exact highlight",
+      "details": "point"
+    },
+    {
+      "name": "Touch removes a highlight",
+      "details": ""
+    },
+    {
+      "name": "Touch scroll keeps other pane stationary",
+      "details": ""
+    },
+    {
+      "name": "Hardware keyboard shortcut changes and flags the active question",
+      "details": ""
+    }
+  ],
+  "metrics": {
+    "reading": {
+      "header": {
+        "box": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px 16px"
+      },
+      "footer": {
+        "box": [
+          0,
+          747,
+          1280,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px"
+      },
+      "guide": {
+        "box": [
+          16,
+          72,
+          1247,
+          72
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(241, 242, 236)",
+        "border": "1px solid rgb(213, 213, 213)",
+        "padding": "12px 16px"
+      },
+      "split": {
+        "box": [
+          640,
+          160,
+          2,
+          587
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(128, 128, 128)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "handle": {
+        "box": [
+          623,
+          437.5,
+          36,
+          36
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(83, 83, 83)",
+        "bg": "rgb(249, 249, 249)",
+        "border": "2px solid rgb(83, 83, 83)",
+        "padding": "0px"
+      },
+      "leftTitle": {
+        "box": [
+          16,
+          192,
+          608,
+          21.1
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "17.6px",
+          "21.12px",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "text": {
+        "box": [
+          16,
+          293.1,
+          608,
+          120
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "question": {
+        "box": [
+          659,
+          192,
+          565,
+          18
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "input": {
+        "box": [
+          703,
+          1812.7,
+          144,
+          22.4
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(83, 83, 83)",
+        "padding": "0px 8px"
+      },
+      "answer": {
+        "box": [
+          659,
+          389.8,
+          565,
+          43.2
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "9.6px 8px 9.6px 32px"
+      },
+      "box": {
+        "box": [
+          672,
+          404.4,
+          13,
+          13
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "next": {
+        "box": [
+          1192,
+          657,
+          56,
+          55
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(0, 0, 0)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "0px"
+      },
+      "check": {
+        "box": [
+          1203.2,
+          747,
+          76.8,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(83, 83, 83)",
+        "bg": "rgb(239, 239, 239)",
+        "border": "0px none rgb(83, 83, 83)",
+        "padding": "0px"
+      },
+      "tab": {
+        "box": [
+          1,
+          750,
+          100.5,
+          50
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "600"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px 20px"
+      },
+      "tab2": {
+        "box": [
+          417.7,
+          750,
+          391.3,
+          50
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px 20px"
+      },
+      "nav": {
+        "box": [
+          101.5,
+          761.6,
+          20.9,
+          26.8
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "18px",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "2px solid rgb(65, 142, 200)",
+        "padding": "2.4px 4px"
+      },
+      "editor": null,
+      "words": null,
+      "menu": {
+        "box": [
+          1155,
+          0,
+          53,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px"
+      }
+    },
+    "hover": {
+      "control": {
+        "box": [
+          659,
+          434,
+          565,
+          43.2
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(228, 228, 228)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "9.6px 8px 9.6px 32px"
+      }
+    },
+    "answered": {
+      "choice": {
+        "box": [
+          659,
+          389.8,
+          565,
+          43.2
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(187, 216, 240)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "9.6px 8px 9.6px 32px"
+      },
+      "flag": {
+        "box": [
+          101.5,
+          747,
+          20.9,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "3px 0px 0px"
+      },
+      "nav": {
+        "box": [
+          101.5,
+          747,
+          20.9,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "3px 0px 0px"
+      }
+    },
+    "selection": {
+      "menu": {
+        "box": [
+          232.3,
+          320.1,
+          118,
+          55
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(107, 107, 107)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(115, 115, 115)",
+        "padding": "0px"
+      },
+      "note": {
+        "box": [
+          233.3,
+          321.1,
+          46.6,
+          53
+        ],
+        "font": [
+          "sans-serif",
+          "12px",
+          "12px",
+          "400"
+        ],
+        "color": "rgb(115, 115, 115)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(115, 115, 115)",
+        "padding": "10px 10px 7px"
+      },
+      "highlight": {
+        "box": [
+          279.9,
+          321.1,
+          69.4,
+          53
+        ],
+        "font": [
+          "sans-serif",
+          "12px",
+          "12px",
+          "400"
+        ],
+        "color": "rgb(115, 115, 115)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(115, 115, 115)",
+        "padding": "10px 10px 7px"
+      }
+    },
+    "highlight": {
+      "mark": {
+        "box": [
+          56,
+          296.1,
+          255.3,
+          17
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(125, 74, 90)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "0px"
+      }
+    },
+    "notes": {
+      "drawer": {
+        "box": [
+          980,
+          0,
+          300,
+          800
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(239, 239, 239)",
+        "border": "",
+        "padding": "0px 0px 24px"
+      },
+      "header": {
+        "box": [
+          981,
+          0,
+          299,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "",
+        "padding": "0px 0px 0px 16px"
+      },
+      "active": {
+        "box": [
+          983,
+          196.5,
+          297,
+          164.5
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(32, 70, 185)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "16px"
+      },
+      "input": {
+        "box": [
+          999,
+          254.5,
+          265,
+          44
+        ],
+        "font": [
+          "Arial, sans-serif",
+          "16px",
+          "18px",
+          "400"
+        ],
+        "color": "rgb(17, 17, 17)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "2px solid rgb(65, 142, 200)",
+        "padding": "2px 7px"
+      }
+    },
+    "options": {
+      "heading": {
+        "box": [
+          593.1,
+          21,
+          93.8,
+          32
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "27.2px",
+          "32px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "first": {
+        "box": [
+          290,
+          80,
+          700,
+          77.8
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "17.6px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(227, 24, 55)",
+        "border": "1px solid rgb(227, 24, 55)",
+        "padding": "12px 32px 12px 38px"
+      },
+      "contrast": {
+        "box": [
+          291,
+          174.8,
+          698,
+          76
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "17.6px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "12px 32px 12px 38px"
+      },
+      "close": {
+        "box": [
+          1200.3,
+          0,
+          66.7,
+          66.7
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px 0px 3.3px"
+      }
+    },
+    "headings": {
+      "title": {
+        "box": [
+          33,
+          222.5,
+          535,
+          25
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "20.8px",
+          "24.96px",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "option": {
+        "box": [
+          662,
+          313,
+          247.9,
+          24
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "17.6px",
+          "22px",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(147, 147, 147)",
+        "padding": "0px 9px"
+      },
+      "slot": {
+        "box": [
+          34,
+          263.3,
+          533,
+          24
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "20px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px dashed rgb(65, 142, 200)",
+        "padding": "0px 6px"
+      },
+      "head": {
+        "box": [
+          659,
+          279,
+          565,
+          24
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      }
+    },
+    "writing": {
+      "header": {
+        "box": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px 16px"
+      },
+      "footer": {
+        "box": [
+          0,
+          747,
+          1280,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px"
+      },
+      "guide": {
+        "box": [
+          16,
+          72,
+          1247,
+          72
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(241, 242, 236)",
+        "border": "1px solid rgb(213, 213, 213)",
+        "padding": "12px 16px"
+      },
+      "split": {
+        "box": [
+          640,
+          160,
+          2,
+          587
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(128, 128, 128)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "handle": {
+        "box": [
+          623,
+          437.5,
+          36,
+          36
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(83, 83, 83)",
+        "bg": "rgb(249, 249, 249)",
+        "border": "2px solid rgb(83, 83, 83)",
+        "padding": "0px"
+      },
+      "leftTitle": {
+        "box": [
+          16,
+          312,
+          608,
+          21.1
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "17.6px",
+          "21.12px",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "text": {
+        "box": [
+          16,
+          192,
+          608,
+          24
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "question": null,
+      "input": null,
+      "answer": null,
+      "box": null,
+      "next": {
+        "box": [
+          1192,
+          657,
+          56,
+          55
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(0, 0, 0)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "0px"
+      },
+      "check": {
+        "box": [
+          1203.2,
+          747,
+          76.8,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(83, 83, 83)",
+        "bg": "rgb(239, 239, 239)",
+        "border": "0px none rgb(83, 83, 83)",
+        "padding": "0px"
+      },
+      "tab": {
+        "box": [
+          1,
+          750,
+          599.6,
+          50
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "600"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px 20px"
+      },
+      "tab2": {
+        "box": [
+          602.6,
+          750,
+          599.6,
+          50
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px 20px"
+      },
+      "nav": null,
+      "editor": {
+        "box": [
+          659,
+          216,
+          565,
+          188
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(89, 89, 89)",
+        "padding": "12px"
+      },
+      "words": {
+        "box": [
+          659,
+          404,
+          562,
+          30
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "6px 0px 0px"
+      },
+      "menu": {
+        "box": [
+          1155,
+          0,
+          53,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px"
+      }
+    },
+    "listening-gate": {
+      "panel": {
+        "box": [
+          0,
+          0,
+          1280,
+          800
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0.7)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "20px"
+      },
+      "icon": {
+        "box": [
+          589,
+          273.7,
+          102,
+          102
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "0px"
+      },
+      "play": {
+        "box": [
+          590.6,
+          479.7,
+          98.8,
+          46.7
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "13.33px",
+          "19.995px",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(0, 0, 0)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "10px 18px"
+      }
+    },
+    "listening": {
+      "header": {
+        "box": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px 16px"
+      },
+      "footer": {
+        "box": [
+          0,
+          747,
+          1280,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px"
+      },
+      "guide": {
+        "box": [
+          16,
+          88,
+          1247,
+          72
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "24px",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(241, 242, 236)",
+        "border": "1px solid rgb(213, 213, 213)",
+        "padding": "12px 16px"
+      },
+      "split": null,
+      "handle": null,
+      "leftTitle": null,
+      "text": null,
+      "question": {
+        "box": [
+          16,
+          176,
+          1152,
+          18
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "700"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(0, 0, 0)",
+        "padding": "0px"
+      },
+      "input": {
+        "box": [
+          456.1,
+          334.9,
+          104,
+          22.4
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(65, 142, 200)",
+        "padding": "0px 8px"
+      },
+      "answer": null,
+      "box": null,
+      "next": {
+        "box": [
+          1192,
+          601,
+          56,
+          55
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(0, 0, 0)",
+        "border": "0px none rgb(255, 255, 255)",
+        "padding": "0px"
+      },
+      "check": {
+        "box": [
+          1203.2,
+          747,
+          76.8,
+          53
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(83, 83, 83)",
+        "bg": "rgb(239, 239, 239)",
+        "border": "0px none rgb(83, 83, 83)",
+        "padding": "0px"
+      },
+      "tab": {
+        "box": [
+          1,
+          750,
+          100.5,
+          50
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "600"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px 20px"
+      },
+      "tab2": {
+        "box": [
+          329.5,
+          750,
+          289.6,
+          50
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px 20px"
+      },
+      "nav": {
+        "box": [
+          101.5,
+          761.6,
+          20.9,
+          26.8
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "18px",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgb(255, 255, 255)",
+        "border": "2px solid rgb(65, 142, 200)",
+        "padding": "2.4px 4px"
+      },
+      "editor": null,
+      "words": null,
+      "menu": {
+        "box": [
+          1155,
+          0,
+          53,
+          56
+        ],
+        "font": [
+          "Arial, Helvetica, sans-serif",
+          "16px",
+          "normal",
+          "400"
+        ],
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "0px none rgb(51, 51, 51)",
+        "padding": "0px"
+      }
+    },
+    "home-1024x600": {
+      "w": 1024,
+      "h": 600,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-1024x768": {
+      "w": 1024,
+      "h": 768,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-1180x820": {
+      "w": 1180,
+      "h": 820,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-1280x800": {
+      "w": 1280,
+      "h": 800,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-1366x768": {
+      "w": 1366,
+      "h": 768,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-1440x900": {
+      "w": 1440,
+      "h": 900,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-1920x1080": {
+      "w": 1920,
+      "h": 1080,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-820x1180": {
+      "w": 820,
+      "h": 1180,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-768x1024": {
+      "w": 768,
+      "h": 1024,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "home-600x1024": {
+      "w": 600,
+      "h": 1024,
+      "coarse": true,
+      "header": null,
+      "footer": null,
+      "timer": null,
+      "tools": null,
+      "canvas": null,
+      "right": null,
+      "left": null,
+      "divider": null,
+      "button": null,
+      "warnings": []
+    },
+    "tablet-R-1024x600": {
+      "w": 1024,
+      "h": 600,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 56,
+        "right": 1024,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 547,
+        "width": 1024,
+        "height": 53,
+        "right": 1024,
+        "bottom": 600
+      },
+      "timer": {
+        "x": 467.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 556.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 778,
+        "y": 0,
+        "width": 230,
+        "height": 56,
+        "right": 1008,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 140,
+        "width": 1024,
+        "height": 407,
+        "right": 1024,
+        "bottom": 547
+      },
+      "right": {
+        "x": 514,
+        "y": 140,
+        "width": 510,
+        "height": 407,
+        "right": 1024,
+        "bottom": 547
+      },
+      "left": {
+        "x": 0,
+        "y": 140,
+        "width": 512,
+        "height": 407,
+        "right": 512,
+        "bottom": 547
+      },
+      "divider": {
+        "x": 512,
+        "y": 140,
+        "width": 2,
+        "height": 407,
+        "right": 514,
+        "bottom": 547
+      },
+      "button": {
+        "x": 947.203125,
+        "y": 547,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1024,
+        "bottom": 600
+      },
+      "warnings": []
+    },
+    "tablet-R-1024x768": {
+      "w": 1024,
+      "h": 768,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 56,
+        "right": 1024,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 715,
+        "width": 1024,
+        "height": 53,
+        "right": 1024,
+        "bottom": 768
+      },
+      "timer": {
+        "x": 467.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 556.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 778,
+        "y": 0,
+        "width": 230,
+        "height": 56,
+        "right": 1008,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1024,
+        "height": 555,
+        "right": 1024,
+        "bottom": 715
+      },
+      "right": {
+        "x": 514,
+        "y": 160,
+        "width": 510,
+        "height": 555,
+        "right": 1024,
+        "bottom": 715
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 512,
+        "height": 555,
+        "right": 512,
+        "bottom": 715
+      },
+      "divider": {
+        "x": 512,
+        "y": 160,
+        "width": 2,
+        "height": 555,
+        "right": 514,
+        "bottom": 715
+      },
+      "button": {
+        "x": 947.203125,
+        "y": 715,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1024,
+        "bottom": 768
+      },
+      "warnings": []
+    },
+    "tablet-R-1180x820": {
+      "w": 1180,
+      "h": 820,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 56,
+        "right": 1180,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 767,
+        "width": 1180,
+        "height": 53,
+        "right": 1180,
+        "bottom": 820
+      },
+      "timer": {
+        "x": 545.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 634.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 904,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1164,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1180,
+        "height": 607,
+        "right": 1180,
+        "bottom": 767
+      },
+      "right": {
+        "x": 592,
+        "y": 160,
+        "width": 588,
+        "height": 607,
+        "right": 1180,
+        "bottom": 767
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 590,
+        "height": 607,
+        "right": 590,
+        "bottom": 767
+      },
+      "divider": {
+        "x": 590,
+        "y": 160,
+        "width": 2,
+        "height": 607,
+        "right": 592,
+        "bottom": 767
+      },
+      "button": {
+        "x": 1103.203125,
+        "y": 767,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1180,
+        "bottom": 820
+      },
+      "warnings": []
+    },
+    "tablet-R-1280x800": {
+      "w": 1280,
+      "h": 800,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 56,
+        "right": 1280,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 747,
+        "width": 1280,
+        "height": 53,
+        "right": 1280,
+        "bottom": 800
+      },
+      "timer": {
+        "x": 595.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 684.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1004,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1264,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1280,
+        "height": 587,
+        "right": 1280,
+        "bottom": 747
+      },
+      "right": {
+        "x": 642,
+        "y": 160,
+        "width": 638,
+        "height": 587,
+        "right": 1280,
+        "bottom": 747
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 640,
+        "height": 587,
+        "right": 640,
+        "bottom": 747
+      },
+      "divider": {
+        "x": 640,
+        "y": 160,
+        "width": 2,
+        "height": 587,
+        "right": 642,
+        "bottom": 747
+      },
+      "button": {
+        "x": 1203.203125,
+        "y": 747,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1280,
+        "bottom": 800
+      },
+      "warnings": []
+    },
+    "tablet-R-1366x768": {
+      "w": 1366,
+      "h": 768,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 56,
+        "right": 1366,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 715,
+        "width": 1366,
+        "height": 53,
+        "right": 1366,
+        "bottom": 768
+      },
+      "timer": {
+        "x": 638.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 727.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1090,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1350,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1366,
+        "height": 555,
+        "right": 1366,
+        "bottom": 715
+      },
+      "right": {
+        "x": 685,
+        "y": 160,
+        "width": 681,
+        "height": 555,
+        "right": 1366,
+        "bottom": 715
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 683,
+        "height": 555,
+        "right": 683,
+        "bottom": 715
+      },
+      "divider": {
+        "x": 683,
+        "y": 160,
+        "width": 2,
+        "height": 555,
+        "right": 685,
+        "bottom": 715
+      },
+      "button": {
+        "x": 1289.203125,
+        "y": 715,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1366,
+        "bottom": 768
+      },
+      "warnings": []
+    },
+    "tablet-R-1440x900": {
+      "w": 1440,
+      "h": 900,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 56,
+        "right": 1440,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 847,
+        "width": 1440,
+        "height": 53,
+        "right": 1440,
+        "bottom": 900
+      },
+      "timer": {
+        "x": 687.828125,
+        "y": 9,
+        "width": 64.34375,
+        "height": 38,
+        "right": 752.171875,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1164,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1424,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1440,
+        "height": 687,
+        "right": 1440,
+        "bottom": 847
+      },
+      "right": {
+        "x": 722,
+        "y": 160,
+        "width": 718,
+        "height": 687,
+        "right": 1440,
+        "bottom": 847
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 720,
+        "height": 687,
+        "right": 720,
+        "bottom": 847
+      },
+      "divider": {
+        "x": 720,
+        "y": 160,
+        "width": 2,
+        "height": 687,
+        "right": 722,
+        "bottom": 847
+      },
+      "button": {
+        "x": 1363.203125,
+        "y": 847,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1440,
+        "bottom": 900
+      },
+      "warnings": []
+    },
+    "tablet-R-1920x1080": {
+      "w": 1920,
+      "h": 1080,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 56,
+        "right": 1920,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 1027,
+        "width": 1920,
+        "height": 53,
+        "right": 1920,
+        "bottom": 1080
+      },
+      "timer": {
+        "x": 927.828125,
+        "y": 9,
+        "width": 64.34375,
+        "height": 38,
+        "right": 992.171875,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1644,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1904,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1920,
+        "height": 867,
+        "right": 1920,
+        "bottom": 1027
+      },
+      "right": {
+        "x": 962,
+        "y": 160,
+        "width": 958,
+        "height": 867,
+        "right": 1920,
+        "bottom": 1027
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 960,
+        "height": 867,
+        "right": 960,
+        "bottom": 1027
+      },
+      "divider": {
+        "x": 960,
+        "y": 160,
+        "width": 2,
+        "height": 867,
+        "right": 962,
+        "bottom": 1027
+      },
+      "button": {
+        "x": 1843.203125,
+        "y": 1027,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1920,
+        "bottom": 1080
+      },
+      "warnings": []
+    },
+    "tablet-R-820x1180": {
+      "w": 820,
+      "h": 1180,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 820,
+        "height": 56,
+        "right": 820,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 1127,
+        "width": 820,
+        "height": 53,
+        "right": 820,
+        "bottom": 1180
+      },
+      "timer": {
+        "x": 377.828125,
+        "y": 9,
+        "width": 64.34375,
+        "height": 38,
+        "right": 442.171875,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 643,
+        "y": 0,
+        "width": 168,
+        "height": 56,
+        "right": 811,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 820,
+        "height": 967,
+        "right": 820,
+        "bottom": 1127
+      },
+      "right": {
+        "x": 412,
+        "y": 160,
+        "width": 408,
+        "height": 967,
+        "right": 820,
+        "bottom": 1127
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 410,
+        "height": 967,
+        "right": 410,
+        "bottom": 1127
+      },
+      "divider": {
+        "x": 410,
+        "y": 160,
+        "width": 2,
+        "height": 967,
+        "right": 412,
+        "bottom": 1127
+      },
+      "button": {
+        "x": 764,
+        "y": 1127,
+        "width": 56,
+        "height": 53,
+        "right": 820,
+        "bottom": 1180
+      },
+      "warnings": []
+    },
+    "tablet-R-768x1024": {
+      "w": 768,
+      "h": 1024,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 56,
+        "right": 768,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 971,
+        "width": 768,
+        "height": 53,
+        "right": 768,
+        "bottom": 1024
+      },
+      "timer": {
+        "x": 354.4375,
+        "y": 10.5,
+        "width": 59.125,
+        "height": 35,
+        "right": 413.5625,
+        "bottom": 45.5
+      },
+      "tools": {
+        "x": 607,
+        "y": 0,
+        "width": 152,
+        "height": 56,
+        "right": 759,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 768,
+        "height": 811,
+        "right": 768,
+        "bottom": 971
+      },
+      "right": {
+        "x": 386,
+        "y": 160,
+        "width": 382,
+        "height": 811,
+        "right": 768,
+        "bottom": 971
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 384,
+        "height": 811,
+        "right": 384,
+        "bottom": 971
+      },
+      "divider": {
+        "x": 384,
+        "y": 160,
+        "width": 2,
+        "height": 811,
+        "right": 386,
+        "bottom": 971
+      },
+      "button": {
+        "x": 712,
+        "y": 971,
+        "width": 56,
+        "height": 53,
+        "right": 768,
+        "bottom": 1024
+      },
+      "warnings": []
+    },
+    "tablet-R-600x1024": {
+      "w": 600,
+      "h": 1024,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 48,
+        "right": 600,
+        "bottom": 48
+      },
+      "footer": {
+        "x": 0,
+        "y": 976,
+        "width": 600,
+        "height": 48,
+        "right": 600,
+        "bottom": 1024
+      },
+      "timer": {
+        "x": 247.4375,
+        "y": 10.5,
+        "width": 45.125,
+        "height": 27,
+        "right": 292.5625,
+        "bottom": 37.5
+      },
+      "tools": {
+        "x": 477,
+        "y": 0.5,
+        "width": 114,
+        "height": 47,
+        "right": 591,
+        "bottom": 47.5
+      },
+      "canvas": {
+        "x": 0,
+        "y": 128,
+        "width": 600,
+        "height": 848,
+        "right": 600,
+        "bottom": 976
+      },
+      "right": {
+        "x": 0,
+        "y": 554,
+        "width": 600,
+        "height": 422,
+        "right": 600,
+        "bottom": 976
+      },
+      "left": {
+        "x": 0,
+        "y": 128,
+        "width": 600,
+        "height": 424,
+        "right": 600,
+        "bottom": 552
+      },
+      "divider": {
+        "x": 0,
+        "y": 552,
+        "width": 600,
+        "height": 2,
+        "right": 600,
+        "bottom": 554
+      },
+      "button": {
+        "x": 554,
+        "y": 976,
+        "width": 46,
+        "height": 48,
+        "right": 600,
+        "bottom": 1024
+      },
+      "warnings": []
+    },
+    "tablet-W-1024x600": {
+      "w": 1024,
+      "h": 600,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 56,
+        "right": 1024,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 547,
+        "width": 1024,
+        "height": 53,
+        "right": 1024,
+        "bottom": 600
+      },
+      "timer": {
+        "x": 467.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 556.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 778,
+        "y": 0,
+        "width": 230,
+        "height": 56,
+        "right": 1008,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 140,
+        "width": 1024,
+        "height": 407,
+        "right": 1024,
+        "bottom": 547
+      },
+      "right": {
+        "x": 514,
+        "y": 140,
+        "width": 510,
+        "height": 407,
+        "right": 1024,
+        "bottom": 547
+      },
+      "left": {
+        "x": 0,
+        "y": 140,
+        "width": 512,
+        "height": 407,
+        "right": 512,
+        "bottom": 547
+      },
+      "divider": {
+        "x": 512,
+        "y": 140,
+        "width": 2,
+        "height": 407,
+        "right": 514,
+        "bottom": 547
+      },
+      "button": {
+        "x": 947.203125,
+        "y": 547,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1024,
+        "bottom": 600
+      },
+      "warnings": []
+    },
+    "tablet-W-1024x768": {
+      "w": 1024,
+      "h": 768,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 56,
+        "right": 1024,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 715,
+        "width": 1024,
+        "height": 53,
+        "right": 1024,
+        "bottom": 768
+      },
+      "timer": {
+        "x": 467.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 556.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 778,
+        "y": 0,
+        "width": 230,
+        "height": 56,
+        "right": 1008,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1024,
+        "height": 555,
+        "right": 1024,
+        "bottom": 715
+      },
+      "right": {
+        "x": 514,
+        "y": 160,
+        "width": 510,
+        "height": 555,
+        "right": 1024,
+        "bottom": 715
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 512,
+        "height": 555,
+        "right": 512,
+        "bottom": 715
+      },
+      "divider": {
+        "x": 512,
+        "y": 160,
+        "width": 2,
+        "height": 555,
+        "right": 514,
+        "bottom": 715
+      },
+      "button": {
+        "x": 947.203125,
+        "y": 715,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1024,
+        "bottom": 768
+      },
+      "warnings": []
+    },
+    "tablet-W-1180x820": {
+      "w": 1180,
+      "h": 820,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 56,
+        "right": 1180,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 767,
+        "width": 1180,
+        "height": 53,
+        "right": 1180,
+        "bottom": 820
+      },
+      "timer": {
+        "x": 545.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 634.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 904,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1164,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1180,
+        "height": 607,
+        "right": 1180,
+        "bottom": 767
+      },
+      "right": {
+        "x": 592,
+        "y": 160,
+        "width": 588,
+        "height": 607,
+        "right": 1180,
+        "bottom": 767
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 590,
+        "height": 607,
+        "right": 590,
+        "bottom": 767
+      },
+      "divider": {
+        "x": 590,
+        "y": 160,
+        "width": 2,
+        "height": 607,
+        "right": 592,
+        "bottom": 767
+      },
+      "button": {
+        "x": 1103.203125,
+        "y": 767,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1180,
+        "bottom": 820
+      },
+      "warnings": []
+    },
+    "tablet-W-1280x800": {
+      "w": 1280,
+      "h": 800,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 56,
+        "right": 1280,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 747,
+        "width": 1280,
+        "height": 53,
+        "right": 1280,
+        "bottom": 800
+      },
+      "timer": {
+        "x": 595.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 684.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1004,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1264,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1280,
+        "height": 587,
+        "right": 1280,
+        "bottom": 747
+      },
+      "right": {
+        "x": 642,
+        "y": 160,
+        "width": 638,
+        "height": 587,
+        "right": 1280,
+        "bottom": 747
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 640,
+        "height": 587,
+        "right": 640,
+        "bottom": 747
+      },
+      "divider": {
+        "x": 640,
+        "y": 160,
+        "width": 2,
+        "height": 587,
+        "right": 642,
+        "bottom": 747
+      },
+      "button": {
+        "x": 1203.203125,
+        "y": 747,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1280,
+        "bottom": 800
+      },
+      "warnings": []
+    },
+    "tablet-W-1366x768": {
+      "w": 1366,
+      "h": 768,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 56,
+        "right": 1366,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 715,
+        "width": 1366,
+        "height": 53,
+        "right": 1366,
+        "bottom": 768
+      },
+      "timer": {
+        "x": 638.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 727.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1090,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1350,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1366,
+        "height": 555,
+        "right": 1366,
+        "bottom": 715
+      },
+      "right": {
+        "x": 685,
+        "y": 160,
+        "width": 681,
+        "height": 555,
+        "right": 1366,
+        "bottom": 715
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 683,
+        "height": 555,
+        "right": 683,
+        "bottom": 715
+      },
+      "divider": {
+        "x": 683,
+        "y": 160,
+        "width": 2,
+        "height": 555,
+        "right": 685,
+        "bottom": 715
+      },
+      "button": {
+        "x": 1289.203125,
+        "y": 715,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1366,
+        "bottom": 768
+      },
+      "warnings": []
+    },
+    "tablet-W-1440x900": {
+      "w": 1440,
+      "h": 900,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 56,
+        "right": 1440,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 847,
+        "width": 1440,
+        "height": 53,
+        "right": 1440,
+        "bottom": 900
+      },
+      "timer": {
+        "x": 675.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 764.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1164,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1424,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1440,
+        "height": 687,
+        "right": 1440,
+        "bottom": 847
+      },
+      "right": {
+        "x": 722,
+        "y": 160,
+        "width": 718,
+        "height": 687,
+        "right": 1440,
+        "bottom": 847
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 720,
+        "height": 687,
+        "right": 720,
+        "bottom": 847
+      },
+      "divider": {
+        "x": 720,
+        "y": 160,
+        "width": 2,
+        "height": 687,
+        "right": 722,
+        "bottom": 847
+      },
+      "button": {
+        "x": 1363.203125,
+        "y": 847,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1440,
+        "bottom": 900
+      },
+      "warnings": []
+    },
+    "tablet-W-1920x1080": {
+      "w": 1920,
+      "h": 1080,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 56,
+        "right": 1920,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 1027,
+        "width": 1920,
+        "height": 53,
+        "right": 1920,
+        "bottom": 1080
+      },
+      "timer": {
+        "x": 915.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 1004.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 1644,
+        "y": 0,
+        "width": 260,
+        "height": 56,
+        "right": 1904,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 1920,
+        "height": 867,
+        "right": 1920,
+        "bottom": 1027
+      },
+      "right": {
+        "x": 962,
+        "y": 160,
+        "width": 958,
+        "height": 867,
+        "right": 1920,
+        "bottom": 1027
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 960,
+        "height": 867,
+        "right": 960,
+        "bottom": 1027
+      },
+      "divider": {
+        "x": 960,
+        "y": 160,
+        "width": 2,
+        "height": 867,
+        "right": 962,
+        "bottom": 1027
+      },
+      "button": {
+        "x": 1843.203125,
+        "y": 1027,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1920,
+        "bottom": 1080
+      },
+      "warnings": []
+    },
+    "tablet-W-820x1180": {
+      "w": 820,
+      "h": 1180,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 820,
+        "height": 56,
+        "right": 820,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 1127,
+        "width": 820,
+        "height": 53,
+        "right": 820,
+        "bottom": 1180
+      },
+      "timer": {
+        "x": 365.2890625,
+        "y": 9,
+        "width": 89.421875,
+        "height": 38,
+        "right": 454.7109375,
+        "bottom": 47
+      },
+      "tools": {
+        "x": 643,
+        "y": 0,
+        "width": 168,
+        "height": 56,
+        "right": 811,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 820,
+        "height": 967,
+        "right": 820,
+        "bottom": 1127
+      },
+      "right": {
+        "x": 412,
+        "y": 160,
+        "width": 408,
+        "height": 967,
+        "right": 820,
+        "bottom": 1127
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 410,
+        "height": 967,
+        "right": 410,
+        "bottom": 1127
+      },
+      "divider": {
+        "x": 410,
+        "y": 160,
+        "width": 2,
+        "height": 967,
+        "right": 412,
+        "bottom": 1127
+      },
+      "button": {
+        "x": 764,
+        "y": 1127,
+        "width": 56,
+        "height": 53,
+        "right": 820,
+        "bottom": 1180
+      },
+      "warnings": []
+    },
+    "tablet-W-768x1024": {
+      "w": 768,
+      "h": 1024,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 56,
+        "right": 768,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 971,
+        "width": 768,
+        "height": 53,
+        "right": 768,
+        "bottom": 1024
+      },
+      "timer": {
+        "x": 343.375,
+        "y": 10.5,
+        "width": 81.25,
+        "height": 35,
+        "right": 424.625,
+        "bottom": 45.5
+      },
+      "tools": {
+        "x": 607,
+        "y": 0,
+        "width": 152,
+        "height": 56,
+        "right": 759,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 160,
+        "width": 768,
+        "height": 811,
+        "right": 768,
+        "bottom": 971
+      },
+      "right": {
+        "x": 386,
+        "y": 160,
+        "width": 382,
+        "height": 811,
+        "right": 768,
+        "bottom": 971
+      },
+      "left": {
+        "x": 0,
+        "y": 160,
+        "width": 384,
+        "height": 811,
+        "right": 384,
+        "bottom": 971
+      },
+      "divider": {
+        "x": 384,
+        "y": 160,
+        "width": 2,
+        "height": 811,
+        "right": 386,
+        "bottom": 971
+      },
+      "button": {
+        "x": 712,
+        "y": 971,
+        "width": 56,
+        "height": 53,
+        "right": 768,
+        "bottom": 1024
+      },
+      "warnings": []
+    },
+    "tablet-W-600x1024": {
+      "w": 600,
+      "h": 1024,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 48,
+        "right": 600,
+        "bottom": 48
+      },
+      "footer": {
+        "x": 0,
+        "y": 976,
+        "width": 600,
+        "height": 48,
+        "right": 600,
+        "bottom": 1024
+      },
+      "timer": {
+        "x": 236.375,
+        "y": 10.5,
+        "width": 67.25,
+        "height": 27,
+        "right": 303.625,
+        "bottom": 37.5
+      },
+      "tools": {
+        "x": 477,
+        "y": 0.5,
+        "width": 114,
+        "height": 47,
+        "right": 591,
+        "bottom": 47.5
+      },
+      "canvas": {
+        "x": 0,
+        "y": 128,
+        "width": 600,
+        "height": 848,
+        "right": 600,
+        "bottom": 976
+      },
+      "right": {
+        "x": 0,
+        "y": 554,
+        "width": 600,
+        "height": 422,
+        "right": 600,
+        "bottom": 976
+      },
+      "left": {
+        "x": 0,
+        "y": 128,
+        "width": 600,
+        "height": 424,
+        "right": 600,
+        "bottom": 552
+      },
+      "divider": {
+        "x": 0,
+        "y": 552,
+        "width": 600,
+        "height": 2,
+        "right": 600,
+        "bottom": 554
+      },
+      "button": {
+        "x": 554,
+        "y": 976,
+        "width": 46,
+        "height": 48,
+        "right": 600,
+        "bottom": 1024
+      },
+      "warnings": []
+    },
+    "tablet-L-1024x600": {
+      "w": 1024,
+      "h": 600,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 56,
+        "right": 1024,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 547,
+        "width": 1024,
+        "height": 53,
+        "right": 1024,
+        "bottom": 600
+      },
+      "timer": {
+        "x": 481.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 542.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 676,
+        "y": 0,
+        "width": 332,
+        "height": 56,
+        "right": 1008,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1024,
+        "height": 442,
+        "right": 1024,
+        "bottom": 547
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1024,
+        "height": 442,
+        "right": 1024,
+        "bottom": 547
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 947.203125,
+        "y": 547,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1024,
+        "bottom": 600
+      },
+      "warnings": []
+    },
+    "tablet-L-1024x768": {
+      "w": 1024,
+      "h": 768,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 56,
+        "right": 1024,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 715,
+        "width": 1024,
+        "height": 53,
+        "right": 1024,
+        "bottom": 768
+      },
+      "timer": {
+        "x": 481.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 542.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 676,
+        "y": 0,
+        "width": 332,
+        "height": 56,
+        "right": 1008,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1024,
+        "height": 610,
+        "right": 1024,
+        "bottom": 715
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1024,
+        "height": 610,
+        "right": 1024,
+        "bottom": 715
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 947.203125,
+        "y": 715,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1024,
+        "bottom": 768
+      },
+      "warnings": []
+    },
+    "tablet-L-1180x820": {
+      "w": 1180,
+      "h": 820,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 56,
+        "right": 1180,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 767,
+        "width": 1180,
+        "height": 53,
+        "right": 1180,
+        "bottom": 820
+      },
+      "timer": {
+        "x": 559.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 620.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 786,
+        "y": 0,
+        "width": 378,
+        "height": 56,
+        "right": 1164,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1180,
+        "height": 662,
+        "right": 1180,
+        "bottom": 767
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1180,
+        "height": 662,
+        "right": 1180,
+        "bottom": 767
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 1103.203125,
+        "y": 767,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1180,
+        "bottom": 820
+      },
+      "warnings": []
+    },
+    "tablet-L-1280x800": {
+      "w": 1280,
+      "h": 800,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 56,
+        "right": 1280,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 747,
+        "width": 1280,
+        "height": 53,
+        "right": 1280,
+        "bottom": 800
+      },
+      "timer": {
+        "x": 609.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 670.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 886,
+        "y": 0,
+        "width": 378,
+        "height": 56,
+        "right": 1264,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1280,
+        "height": 642,
+        "right": 1280,
+        "bottom": 747
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1280,
+        "height": 642,
+        "right": 1280,
+        "bottom": 747
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 1203.203125,
+        "y": 747,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1280,
+        "bottom": 800
+      },
+      "warnings": []
+    },
+    "tablet-L-1366x768": {
+      "w": 1366,
+      "h": 768,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 56,
+        "right": 1366,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 715,
+        "width": 1366,
+        "height": 53,
+        "right": 1366,
+        "bottom": 768
+      },
+      "timer": {
+        "x": 652.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 713.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 972,
+        "y": 0,
+        "width": 378,
+        "height": 56,
+        "right": 1350,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1366,
+        "height": 610,
+        "right": 1366,
+        "bottom": 715
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1366,
+        "height": 610,
+        "right": 1366,
+        "bottom": 715
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 1289.203125,
+        "y": 715,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1366,
+        "bottom": 768
+      },
+      "warnings": []
+    },
+    "tablet-L-1440x900": {
+      "w": 1440,
+      "h": 900,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 56,
+        "right": 1440,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 847,
+        "width": 1440,
+        "height": 53,
+        "right": 1440,
+        "bottom": 900
+      },
+      "timer": {
+        "x": 689.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 750.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 1046,
+        "y": 0,
+        "width": 378,
+        "height": 56,
+        "right": 1424,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1440,
+        "height": 742,
+        "right": 1440,
+        "bottom": 847
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1440,
+        "height": 742,
+        "right": 1440,
+        "bottom": 847
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 1363.203125,
+        "y": 847,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1440,
+        "bottom": 900
+      },
+      "warnings": []
+    },
+    "tablet-L-1920x1080": {
+      "w": 1920,
+      "h": 1080,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 56,
+        "right": 1920,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 1027,
+        "width": 1920,
+        "height": 53,
+        "right": 1920,
+        "bottom": 1080
+      },
+      "timer": {
+        "x": 929.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 990.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 1526,
+        "y": 0,
+        "width": 378,
+        "height": 56,
+        "right": 1904,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 1920,
+        "height": 922,
+        "right": 1920,
+        "bottom": 1027
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 1920,
+        "height": 922,
+        "right": 1920,
+        "bottom": 1027
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 1843.203125,
+        "y": 1027,
+        "width": 76.796875,
+        "height": 53,
+        "right": 1920,
+        "bottom": 1080
+      },
+      "warnings": []
+    },
+    "tablet-L-820x1180": {
+      "w": 820,
+      "h": 1180,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 820,
+        "height": 56,
+        "right": 820,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 1127,
+        "width": 820,
+        "height": 53,
+        "right": 820,
+        "bottom": 1180
+      },
+      "timer": {
+        "x": 379.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 440.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 542,
+        "y": 0,
+        "width": 269,
+        "height": 56,
+        "right": 811,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 820,
+        "height": 1022,
+        "right": 820,
+        "bottom": 1127
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 820,
+        "height": 1022,
+        "right": 820,
+        "bottom": 1127
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 764,
+        "y": 1127,
+        "width": 56,
+        "height": 53,
+        "right": 820,
+        "bottom": 1180
+      },
+      "warnings": []
+    },
+    "tablet-L-768x1024": {
+      "w": 768,
+      "h": 1024,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 56,
+        "right": 768,
+        "bottom": 56
+      },
+      "footer": {
+        "x": 0,
+        "y": 971,
+        "width": 768,
+        "height": 53,
+        "right": 768,
+        "bottom": 1024
+      },
+      "timer": {
+        "x": 353.578125,
+        "y": 10,
+        "width": 60.84375,
+        "height": 36,
+        "right": 414.421875,
+        "bottom": 46
+      },
+      "tools": {
+        "x": 513,
+        "y": 0,
+        "width": 246,
+        "height": 56,
+        "right": 759,
+        "bottom": 56
+      },
+      "canvas": {
+        "x": 0,
+        "y": 105,
+        "width": 768,
+        "height": 866,
+        "right": 768,
+        "bottom": 971
+      },
+      "right": {
+        "x": 0,
+        "y": 105,
+        "width": 768,
+        "height": 866,
+        "right": 768,
+        "bottom": 971
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 712,
+        "y": 971,
+        "width": 56,
+        "height": 53,
+        "right": 768,
+        "bottom": 1024
+      },
+      "warnings": []
+    },
+    "tablet-L-600x1024": {
+      "w": 600,
+      "h": 1024,
+      "coarse": true,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 48,
+        "right": 600,
+        "bottom": 48
+      },
+      "footer": {
+        "x": 0,
+        "y": 976,
+        "width": 600,
+        "height": 48,
+        "right": 600,
+        "bottom": 1024
+      },
+      "timer": {
+        "x": 246.578125,
+        "y": 10,
+        "width": 46.84375,
+        "height": 28,
+        "right": 293.421875,
+        "bottom": 38
+      },
+      "tools": {
+        "x": 415,
+        "y": 0.5,
+        "width": 176,
+        "height": 47,
+        "right": 591,
+        "bottom": 47.5
+      },
+      "canvas": {
+        "x": 0,
+        "y": 97,
+        "width": 600,
+        "height": 879,
+        "right": 600,
+        "bottom": 976
+      },
+      "right": {
+        "x": 0,
+        "y": 97,
+        "width": 600,
+        "height": 879,
+        "right": 600,
+        "bottom": 976
+      },
+      "left": null,
+      "divider": null,
+      "button": {
+        "x": 554,
+        "y": 976,
+        "width": 46,
+        "height": 48,
+        "right": 600,
+        "bottom": 1024
+      },
+      "warnings": []
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "home.png",
+    "library.png",
+    "reading-setup.png",
+    "reading-instructions.png",
+    "reading-start.png",
+    "reading-answered.png",
+    "reading-selected.png",
+    "reading-highlight.png",
+    "reading-notes.png",
+    "reading-gap.png",
+    "reading-options.png",
+    "contrast.png",
+    "reading-review.png",
+    "reading-confirm.png",
+    "reading-result.png",
+    "mistakes.png",
+    "statistics.png",
+    "reading-headings.png",
+    "writing-start.png",
+    "writing-figure.png",
+    "writing-typing.png",
+    "writing-task2.png",
+    "writing-review.png",
+    "essay-compare.png",
+    "last-minute.png",
+    "listening-practice.png",
+    "listening-map.png",
+    "dictation.png",
+    "listening-instructions.png",
+    "listening-start.png",
+    "listening-playing.png",
+    "listening-interruption.png",
+    "settings.png",
+    "offline-home.png",
+    "offline-listening.png",
+    "offline-history.png",
+    "tablet-R-1024x600.png",
+    "tablet-R-1024x768.png",
+    "tablet-R-1180x820.png",
+    "tablet-R-1280x800.png",
+    "tablet-R-1366x768.png",
+    "tablet-R-1440x900.png",
+    "tablet-R-1920x1080.png",
+    "tablet-R-820x1180.png",
+    "tablet-R-768x1024.png",
+    "tablet-R-600x1024.png",
+    "tablet-W-1024x600.png",
+    "tablet-W-1280x800.png",
+    "tablet-W-1920x1080.png",
+    "tablet-W-600x1024.png",
+    "tablet-keyboard-resize.png",
+    "tablet-L-1024x600.png",
+    "tablet-L-1280x800.png",
+    "tablet-L-1920x1080.png",
+    "tablet-L-600x1024.png",
+    "tablet-longpress.png"
+  ],
+  "network": {
+    "requests": 192,
+    "offlineResponses": 79
+  },
+  "chrome": "159.0.8154.59",
+  "privateContextRestrictions": [
+    {
+      "errorId": "in-incognito",
+      "errorArguments": []
+    }
+  ],
+  "installability": [],
+  "finished": "2026-12-17T20:59:38.144Z"
+}

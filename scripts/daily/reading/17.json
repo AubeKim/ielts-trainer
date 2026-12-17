@@ -1,0 +1,92 @@
+{
+  "title": "The hidden journey of a bucket of water",
+  "format": "Academic Reading",
+  "intro": "A fictional sports centre investigates how a new pool cover affects the water recorded on its bills.",
+  "paragraphs": [
+    "The manager of Alder Baths can tell whether the swimming pool was covered overnight simply by reading a scale beside the deep end. On uncovered nights the water level falls by several millimetres. With a sheet of insulating material stretched across the surface, the change is barely visible. The centre bought the cover principally to reduce the amount of fresh water needed to maintain the pool at its usual level.",
+    "Three months after the purchase, the manager opened the latest water bill. Consumption across the entire building had increased slightly. The centre had attracted roughly the same number of swimmers as in the corresponding period a year earlier, and the opening hours had remained constant. An inspection of the pipes revealed no leaks.",
+    "The maintenance team began keeping a log of jobs that involved using water. An unexpected entry appeared every morning. Before storing the cover on a roller, an attendant washed its upper surface with a hose to remove dust that might otherwise enter the pool. The task usually continued for as long as it took a colleague to prepare the changing rooms.",
+    "The team measured the flow through the hose by timing how long it took to fill a bucket of known capacity. Combining this figure with the duration of a typical wash suggested that cleaning the cover could account for most of the water saved overnight. The estimate varied considerably depending on which attendant was on duty.",
+    "A trial of a different cleaning routine is now under way. Staff remove loose dust with a dry brush and use the hose only on visibly dirty patches. They record the water used for this purpose separately from the quantity added to the pool. At the end of the trial the manager will have two figures with which to explain any change in the building’s overall consumption."
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Staff can monitor small changes in the level of the pool by reading a ____.",
+      "answers": [
+        "scale"
+      ],
+      "proof": 0,
+      "why": "monitor small changes 指观察水位变化，深水端旁的 scale 是读数标尺。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The cover was cleaned before being put away on a ____.",
+      "answers": [
+        "roller"
+      ],
+      "proof": 2,
+      "why": "before storing 提供时间线索，roller 是收纳池盖的卷筒，清洗用具另有其物。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ of known volume was used to measure the rate at which water came out of the hose.",
+      "answers": [
+        "bucket"
+      ],
+      "proof": 3,
+      "why": "known volume 与 known capacity 同义。工作人员计时，看装满已知容量的水桶要多久。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The water bill showed a decrease in consumption for the building as a whole.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 1,
+      "why": "账单显示整栋楼用水量略有上升。泳池一夜间损失的水量和全楼用水量是两个指标。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The estimated volume used for washing was similar for all the attendants.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 3,
+      "why": "varied considerably 表示不同值班人员对应的估算用量相差很大。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "How has the monitoring of water use changed in the latest trial?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "新做法把清洗池盖的水量与补入泳池的水量分开记录，便于解释总量的变化。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Consumption is measured only on nights when the pool is covered."
+        },
+        {
+          "key": "B",
+          "text": "Staff compare their results with those of another sports centre."
+        },
+        {
+          "key": "C",
+          "text": "Visitors are asked to record how much water they use."
+        },
+        {
+          "key": "D",
+          "text": "Two activities are now assigned separate consumption figures."
+        }
+      ]
+    }
+  ]
+}

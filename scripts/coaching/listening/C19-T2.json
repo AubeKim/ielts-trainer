@@ -1,0 +1,307 @@
+[
+  {
+    "id": "C19-T2-L-S1-Q01",
+    "skill": "detail",
+    "quote": "He's called a 'coordinator' - his name's Gary Mathieson.",
+    "reason": "问句明确要求拼出姓氏。把九个字母按 MATH、IE、SON 三段听写，合起来是 Mathieson，名 Gary 已印好。",
+    "trap": "中间的 i 和 e 都要写，别凭听到的姓氏读音自行省掉其中一个元音。",
+    "second": "It's M-A-T-H-I-E-S-O-N."
+  },
+  {
+    "id": "C19-T2-L-S1-Q02",
+    "skill": "form",
+    "quote": "he said it was a class for beginners",
+    "reason": "协调人说课程面向初学者，Coleman 又用大家水平相当来安慰朋友。题目 Level 要用原话里的 beginners。",
+    "trap": "chords 只说明他过去会一点什么。拼写检查中间双 n 和末尾表示一群人的 s。",
+    "second": "we were all equally hopeless!"
+  },
+  {
+    "id": "C19-T2-L-S1-Q03",
+    "skill": "distractor",
+    "quote": "they were meeting in Gary's home",
+    "reason": "小组原来在 Gary 家上课，人多后改订城里学院的教室。表格记录的是现在的集合地，应填 college。",
+    "trap": "secondary school 交代另一人以前上舞蹈课时的年龄阶段，和现今场所无关。",
+    "second": "he decided to book a room at the college in town"
+  },
+  {
+    "id": "C19-T2-L-S1-Q04",
+    "skill": "distractor",
+    "quote": "I can't remember what road it's in ... is it Lock Street?",
+    "reason": "女士试探性地问是否在 Lock Street，回答说还要再往前，在 New Street 尽头。题面只缺街名第一部分。",
+    "trap": "beyond there 表示经过刚才那个地方，还未到目的地。不要用问句中的猜测填空。",
+    "second": "It's just beyond there at the bottom of New Street"
+  },
+  {
+    "id": "C19-T2-L-S1-Q05",
+    "skill": "detail",
+    "quote": "It used to be 10.30 and that suited me well, but now we meet at 11.",
+    "reason": "此前十点半开课，因为前一个班想再用半小时，现改到十一点。题面 Thursday morning 与现在的安排对应。",
+    "trap": "三十分钟是前班延长的时间，不能当成上课时刻的一部分。"
+  },
+  {
+    "id": "C19-T2-L-S1-Q06",
+    "skill": "locate",
+    "quote": "There's a website called 'The perfect instrument'",
+    "reason": "called 之后直接给出二手乐器网站名，The perfect 已有，补表示乐器的单数名词 instrument。",
+    "trap": "吉他、小提琴是后续列举的商品。网站名称在 that sells 前已经结束。",
+    "second": "sells all kinds of guitars, violins and so on"
+  },
+  {
+    "id": "C19-T2-L-S1-Q07",
+    "skill": "paraphrase",
+    "quote": "Some people have an app they use, but others do it by ear.",
+    "reason": "调音的两种方法用 but 联系起来，有人借助应用，也有人靠听觉。by ear 是凭耳朵听的固定表达。",
+    "trap": "题面已有 by，单独填 ear。表示这种方法时不加物主代词，也不用复数。"
+  },
+  {
+    "id": "C19-T2-L-S1-Q08",
+    "skill": "form",
+    "quote": "we're so bad at keeping time, so Gary starts clapping to help us",
+    "reason": "学员总把握不好节拍，Gary 便拍手帮助他们。原文 starts 后的 clapping 在题目中与 is 构成进行时。",
+    "trap": "学员用拇指扫弦，老师拍手稳节拍。先分清动作主体，再检查双 p。"
+  },
+  {
+    "id": "C19-T2-L-S1-Q09",
+    "skill": "locate",
+    "quote": "He often brings a recording of the song and plays it to us first.",
+    "reason": "学唱歌曲时，老师常先播放一份录音。表格用 listening to 对应老师播放的动作，a 和 of 之间填 recording。",
+    "trap": "分发歌曲材料、练新和弦都在听完之后。first 帮助锁定最初步骤。"
+  },
+  {
+    "id": "C19-T2-L-S1-Q10",
+    "skill": "paraphrase",
+    "quote": "he sometimes gets us to play one at a time - you know, alone",
+    "reason": "先一起弹奏，随后老师有时让大家一次一个人来。说话人又用 alone 解释 one at a time，恰好满足一词限制。",
+    "trap": "slowly 说的是上一环节合奏歌曲的速度。这一行问的是合奏后的演奏方式。"
+  },
+  {
+    "id": "C19-T2-L-S2-Q11",
+    "skill": "logic",
+    "quote": "although that was interesting, I didn't like city life",
+    "reason": "David 少年时喜欢船，觉得住到海边便可在空闲时进一步发展爱好，这是他搬家的积极动机，对应 A。",
+    "trap": "工作本身被评价为有趣。他说利用空闲时间，并未说想缩短工作时长。",
+    "second": "I might be able to pursue that interest a bit more in my free time."
+  },
+  {
+    "id": "C19-T2-L-S2-Q12",
+    "skill": "scope",
+    "quote": "funds provided by a generous member of the public who'd lived here all her life",
+    "reason": "捐款人是位一辈子都住在当地的热心公众人士。a member 加上居住经历说明是一名本地居民，选 B。",
+    "trap": "慈善机构是收款方。后面还特意对照政府拨款，不能因为公共服务性质就选议会。"
+  },
+  {
+    "id": "C19-T2-L-S2-Q13",
+    "skill": "distractor",
+    "quote": "I'd had laser eye surgery two years earlier so that was OK.",
+    "reason": "手术后的近视问题被说成已无碍，医生当时担心的是辨色能力，最终这项检查也正常。A 的 might 保留了当时的疑虑。",
+    "trap": "题目问评估中曾担心什么。最后排除疑虑，不能抹去先前检查时的怀疑。",
+    "second": "They gave me tests for colour blindness and they thought I might have a problem there"
+  },
+  {
+    "id": "C19-T2-L-S2-Q14",
+    "skill": "scope",
+    "quote": "Our target's to get there in five minutes",
+    "reason": "题干从抵达救生站之后才开始计时。another 引出下一段目标耗时，即再用六至八分钟让船出航，选 B。",
+    "trap": "五分钟用于赶到站里，八分半是全国平均。既不要相加，也不要用平均代替目标。",
+    "second": "get the boat off the dock and out to sea in another six to eight minutes"
+  },
+  {
+    "id": "C19-T2-L-S2-Q15",
+    "skill": "paraphrase",
+    "quote": "it's ultimately my decision whether it's safe to launch the boat",
+    "reason": "ultimately my decision 指出他拥有的最终决定权。whether 引出的内容是是否适合出航，正好对应 C。",
+    "trap": "核查器材状态并不等于选择要带哪些设备。留心 check 和 decide 的宾语。"
+  },
+  {
+    "id": "C19-T2-L-S2-Q16",
+    "skill": "locate",
+    "quote": "I speak to youth groups and sailing clubs in the area",
+    "reason": "除出海以外，David 还向青少年团体和帆船俱乐部讲解天气骤变时海上的潜在问题。A 概括了讲座的主题。",
+    "trap": "筹款工作由其他志愿者组织。听到 We also have a lot of volunteers 时主体已变。",
+    "second": "problems that sailors and swimmers can have if the weather suddenly gets bad"
+  },
+  {
+    "id": "C19-T2-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "it's given me the confidence to deal with extreme situations without panicking",
+    "reason": "David 说持续训练让他在极端情况下有信心应对、不至于惊慌。C 将这些心理变化概括为增强心理承受力。",
+    "trap": "绳结训练前用 a lot 强调练得多。住校课程由专家带领，未说培养他的领导能力。"
+  },
+  {
+    "id": "C19-T2-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "They had a wave-tank where they could create extreme weather conditions",
+    "reason": "造浪池能模拟极端海况，让学员体验意外翻船时如何应对。选项 E 将模拟情形归纳为练习生存技能。",
+    "trap": "讲者说以前的急救课对照护伤员帮助大，未表示那部分对自己尤其困难。",
+    "second": "get experience at what to do if the boat turned over"
+  },
+  {
+    "id": "C19-T2-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "I can use my expertise to help other volunteers.",
+    "reason": "他能用自己的专业知识帮助同伴，又觉得整个团队亲如一家。面对艰苦工作，这种团队归属感给他动力，对应 A。",
+    "trap": "学习相关技术和发明新设备是两件事。录音只讲到学技术、帮助队友。",
+    "second": "They're a great group - we're like a family really"
+  },
+  {
+    "id": "C19-T2-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "it's the colder months that can be the most rewarding time",
+    "reason": "寒冷月份的事故往往更严重，也更能感受到自己的工作会改变结果，所以他反而觉得冬季最有成就感，选 B。",
+    "trap": "寒夜起床虽然艰难，但 But actually 引出与表面印象相反的积极评价。",
+    "second": "you realise that you can make a huge difference to the outcome"
+  },
+  {
+    "id": "C19-T2-L-S3-Q21",
+    "skill": "scope",
+    "quote": "before I started reading it",
+    "reason": "Don 最初以为鞋子从回收箱到慈善店就讲完了，担心可说的内容太少。A 的范围有限正是这一顾虑。",
+    "trap": "although 已说明他觉得有趣。读完文章后想进一步研究是后来的态度。",
+    "second": "although it's quite interesting, perhaps there isn't enough to say about it"
+  },
+  {
+    "id": "C19-T2-L-S3-Q22",
+    "skill": "logic",
+    "quote": "don't they look a bit casual for school uniform?",
+    "reason": "Don 觉得运动鞋配校服太随便，Bella 却觉得有些穿在学生脚上很精神。分歧在于 B 所说的是否适合在校穿着。",
+    "trap": "前面谈年轻人多爱穿时，Don 回应 I know，那里是共识。注意 Actually 后的反驳。",
+    "second": "I think some of them look quite smart on pupils."
+  },
+  {
+    "id": "C19-T2-L-S3-Q23",
+    "skill": "distractor",
+    "quote": "haven't gone out of fashion and still fit",
+    "reason": "Bella 送去回收的鞋仍合脚、也没过时，真正原因是觉得自己穿着不再好看。B 表达的是个人喜好改变。",
+    "trap": "两处否定分别排除了脚码和流行趋势。听到 just because 再记直接原因。",
+    "second": "just because they don't look great on me any more"
+  },
+  {
+    "id": "C19-T2-L-S3-Q24",
+    "skill": "logic",
+    "quote": "the amount of recycled footwear has fallen",
+    "reason": "销量上升他们并不意外。让 Don 觉得说不通的是回收比例反而从过去的百分之十一降至现在的百分之六，对应 B。",
+    "trap": "数字先报现在再报过去。把 now 和 previous 标清楚，避免将下降读成增长。",
+    "second": "6 percent now compared to a previous level of 11 percent"
+  },
+  {
+    "id": "C19-T2-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "the heels were too stained with mud and grass to re-sell them",
+    "reason": "高跟鞋虽然可能只穿过一次，鞋跟却沾满泥和草渍，无法再次销售。too stained to 与 E 的太脏对应。",
+    "trap": "穿过次数少不等于因为全新被拒。材质和价格也只是背景描述。"
+  },
+  {
+    "id": "C19-T2-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "the heels were worn - but that wasn't the problem",
+    "reason": "短靴鞋跟磨损被明确排除。关键是一只晒过太阳，颜色明显浅于另一只，说明单只褪色，对应 B。",
+    "trap": "lighter 在 shade 前指颜色浅，和重量无关。比较对象是成对鞋的两只。",
+    "second": "One of the shoes was a much lighter shade than the other one"
+  },
+  {
+    "id": "C19-T2-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "we're told to tie shoes together",
+    "reason": "回收时鞋子常没绑在一起，这双婴儿鞋找不到另一只。the other 指配对的另一只鞋，因此选缺了一只的 A。",
+    "trap": "鞋子很新是让人觉得可惜的原因，并非拒收条件。",
+    "second": "You'd think it would have been easy to find the other, but it wasn't."
+  },
+  {
+    "id": "C19-T2-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "One of the soles was so worn under the foot that you could put your finger through it.",
+    "reason": "运动鞋的鞋底磨得手指都能穿过去。讲者没直接说 hole，但这一结果足以说明有洞，选择 C。",
+    "trap": "Bella 猜鞋裂开了，Don 用 Not exactly 纠正，不能转而猜缝线断了。"
+  },
+  {
+    "id": "C19-T2-L-S3-Q29",
+    "skill": "distractor",
+    "quote": "people didn't refuse them for that reason, did they?",
+    "reason": "Don 猜买家担心细菌，Bella 明确否定，解释真正原因是拼成一双的两只鞋并不完全一样，对应 C。",
+    "trap": "问题在成品左右不一致。旧鞋数量很多，并未说明可用零件不足。",
+    "second": "It was because the pairs of shoes weren't identical."
+  },
+  {
+    "id": "C19-T2-L-S3-Q30",
+    "skill": "paraphrase",
+    "quote": "without looking at the bigger picture",
+    "reason": "Don 发现自己原先只从个人回收习惯看问题，Bella 建议换一种方式展现后续复杂过程。different approach 对应 A 的新角度。",
+    "trap": "not as simple 明确提醒这个过程复杂。方法不同不等于讲法简单直接。",
+    "second": "we can show that by taking a very different approach to it"
+  },
+  {
+    "id": "C19-T2-L-S4-Q31",
+    "skill": "form",
+    "quote": "bear' because of the way they move",
+    "reason": "水熊这一名称拆成两部分解释。水表示适宜生存的地方，熊来自移动方式。how they 后面要填复数主语搭配的动词原形。",
+    "trap": "正面看起来的样子用于解释另一个昵称，别将 look 和 move 对调。"
+  },
+  {
+    "id": "C19-T2-L-S4-Q32",
+    "skill": "form",
+    "quote": "They have a body which is short, and also rounded",
+    "reason": "讲者说身体短且圆。题干把两个表语提前放到 body 前面，round 已表示圆，空格只需补另一个形容词 short。",
+    "trap": "barrel 是用来比喻外形的物体，不能放在这一对并列形容词的位置。"
+  },
+  {
+    "id": "C19-T2-L-S4-Q33",
+    "skill": "form",
+    "quote": "some species don't have any claws",
+    "reason": "有些种类没有爪，取而代之的是靠吸力附着的圆盘状结构。题干 or 把两种用于抓附的结构并列，后者用复数。",
+    "trap": "suction 解释如何起作用。空格与 claws 并列，要写身体结构本身。",
+    "second": "what they have are discs, and these work by means of suction"
+  },
+  {
+    "id": "C19-T2-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "oxygen and also blood are transported in a fluid that fills the cavity of the body",
+    "reason": "原句以氧气和血液作主语，说它们由体液运输。笔记改由液体作主语，both 和 and 之间填第一种被运送的物质。",
+    "trap": "没有呼吸器官是上一行信息。注意 Instead 引出了另一套句子结构。"
+  },
+  {
+    "id": "C19-T2-L-S4-Q35",
+    "skill": "paraphrase",
+    "quote": "The tardigrade's mouth is a kind of tube",
+    "reason": "讲者把口部描述为一种管状结构。题干将 a kind of 换成 shaped like a，要求用单数名词说明外形。",
+    "trap": "stylets 是后面牙齿状结构的名称。题目先问整个口部像什么。",
+    "second": "teeth-like structures known as 'stylets'"
+  },
+  {
+    "id": "C19-T2-L-S4-Q36",
+    "skill": "scope",
+    "quote": "able to withstand temperatures as cold as -200 degrees centigrade",
+    "reason": "一低一高两组数值后都跟摄氏度，说明 very low or high 修饰的是温度。录音这里使用复数 temperatures。",
+    "trap": "前面也说能承受高压，却只提了 high。要同时满足低、高两个方向。",
+    "second": "highs of more than 148 degrees centigrade"
+  },
+  {
+    "id": "C19-T2-L-S4-Q37",
+    "skill": "paraphrase",
+    "quote": "tardigrades produce a protein that protects their DNA",
+    "reason": "讲者说隐生状态下会产生保护遗传物质的蛋白质。题目把 protects 改写为确保不受损，作用相同。",
+    "trap": "a type of 后要求填物质名称。不要复用上行描述变化程度的 metabolism。"
+  },
+  {
+    "id": "C19-T2-L-S4-Q38",
+    "skill": "locate",
+    "quote": "There are currently several tests taking place in space",
+    "reason": "currently 对应研究正在进行，there 回指这批测试所在的太空。笔记保留时间研究目标，in 后需要补地点。",
+    "trap": "十天是目前的纪录，题目已经用 how many days 表示研究时长这个问题。",
+    "second": "to determine how long tardigrades might be able to survive there"
+  },
+  {
+    "id": "C19-T2-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "They suck the juices from moss, or extract fluid from seaweed",
+    "reason": "摄食一段把吸取苔藓汁液和从海藻中提取液体并列。题干只保留两种来源，moss 后面填 seaweed。",
+    "trap": "juices 与 fluid 都属于液体。空格要写提供液体的另一种来源。"
+  },
+  {
+    "id": "C19-T2-L-S4-Q40",
+    "skill": "form",
+    "quote": "are not on any endangered list",
+    "reason": "讲者说它们不在濒危名单上，题面换成不被认为处于某种状态。把修饰 list 的 endangered 改作 be 后的形容词。",
+    "trap": "题面已有 not，别再写否定词。thriving 是部分研究者的正面描述。",
+    "second": "Some researchers have described them as thriving."
+  }
+]

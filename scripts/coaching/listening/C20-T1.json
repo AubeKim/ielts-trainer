@@ -1,0 +1,303 @@
+[
+  {
+    "id": "C20-T1-L-S1-Q01",
+    "skill": "paraphrase",
+    "quote": "If you like fish, it's probably the best restaurant in town for that. It's always really fresh",
+    "reason": "题干的 keen on 对应对话里的 like。朋友夸这家店的鱼可能是全城做得最好的，又用 it 指代鱼，说它总是很新鲜。",
+    "trap": "先分清表格两列。离车站近是地点信息，推荐理由要听转折之后。"
+  },
+  {
+    "id": "C20-T1-L-S1-Q02",
+    "skill": "locate",
+    "quote": "before dinner, you can go up on the roof and have a drink",
+    "reason": "表格用 a good place for a drink 问地点。听到晚饭前可以走上屋顶喝一杯，介词 on 后面就是具体位置。",
+    "trap": "景色壮观只解释为何受欢迎，不能用 views 作地点。"
+  },
+  {
+    "id": "C20-T1-L-S1-Q03",
+    "skill": "pairs",
+    "quote": "is all the food they serve Spanish",
+    "reason": "第一人用问句提出菜系，第二人的肯定回应和适合分享的小菜同时对应题干。答案在提问者的话里。",
+    "trap": "别等第二个人重复国别。把 Yeah 与上一句的形容词连读。",
+    "second": "Yeah, you can get lots of small dishes to share"
+  },
+  {
+    "id": "C20-T1-L-S1-Q04",
+    "skill": "form",
+    "quote": "a good choice of vegetarian dishes",
+    "reason": "those 回指上一轮提到的素食菜肴。题干保留了 food，需要填修饰食物的形容词 vegetarian。",
+    "trap": "朋友不再吃肉解释了为何要问。表示吃素者的复数词尾不能带入空格。",
+    "second": "the selection of those would be quite limited"
+  },
+  {
+    "id": "C20-T1-L-S1-Q05",
+    "skill": "detail",
+    "quote": "Have you been to the Audley?",
+    "reason": "这是第三家餐馆的店名。对话随后逐个读出六个字母，按顺序合成 Audley，题面已经给出了 The。",
+    "trap": "把字母分为 AUD 和 LEY 两组核对，特别留意中间的 D。",
+    "second": "A U D L E Y."
+  },
+  {
+    "id": "C20-T1-L-S1-Q06",
+    "skill": "paraphrase",
+    "quote": "It's in that hotel near Baxter Bridge on the top floor.",
+    "reason": "top floor 与题干 at the top of 对应，空格要写餐馆所在的建筑类别。桥名只用来确定这栋酒店的位置。",
+    "trap": "听介词分层。in 引出所在建筑，near 引出附近地标。"
+  },
+  {
+    "id": "C20-T1-L-S1-Q07",
+    "skill": "form",
+    "quote": "it's had excellent reviews from all the newspapers",
+    "reason": "把报纸给出的 excellent reviews 改写成表格中的评论都很好。空格是 are 的主语，因此要保留复数。",
+    "trap": "报纸是发表评论的来源。把 newspapers 代入会变成夸报纸本身。"
+  },
+  {
+    "id": "C20-T1-L-S1-Q08",
+    "skill": "paraphrase",
+    "quote": "She only likes cooking with local products",
+    "reason": "products 换成了题干的 ingredients。下一轮说所有食材必须在很近的地方采购，证实此处强调本地产。",
+    "trap": "后面提到国外时有 absolutely nothing，别把被排除的来源写进表格。",
+    "second": "has to be sourced within a short distance"
+  },
+  {
+    "id": "C20-T1-L-S1-Q09",
+    "skill": "distractor",
+    "quote": "you could go for the set lunch",
+    "reason": "套餐午餐后的 a head 等于每人。随后 in the evening 已切换到晚餐估价，所以午市每人的金额是三十。",
+    "trap": "前一家店还有五十英镑订金。圈住当前店名和午餐两个条件再选数字。",
+    "second": "£30 a head. In the evening, I think it would be more like £50"
+  },
+  {
+    "id": "C20-T1-L-S1-Q10",
+    "skill": "distractor",
+    "quote": "It's not the kind of place you leave feeling hungry, though, is it? With tiny portions?",
+    "reason": "顾客担心份量太小，朋友先否定评论里出现过这种说法，再估计是普通份量。probably 对应 I imagine。",
+    "trap": "区分主动提出的担忧和回答者的判断。形容词之后已有 size。",
+    "second": "the reviews I've read didn't mention that. I imagine they'd be average"
+  },
+  {
+    "id": "C20-T1-L-S2-Q11",
+    "skill": "paraphrase",
+    "quote": "baskets and pictures don't survive in the earth in the same way that pots do",
+    "reason": "把陶器与篮子、图画作比较时，讲者强调后两者埋在地下保存不了那么久。比较点对应 A 的保存时间。",
+    "trap": "碎片仍能提供信息并不意味着容易修复，别由 small pieces 推到 C。"
+  },
+  {
+    "id": "C20-T1-L-S2-Q12",
+    "skill": "scope",
+    "quote": "storage or cooking by examining the impressions on the clay",
+    "reason": "题目限定的是器物用途。判断储藏还是烹饪靠观察陶土表面留下的印痕，impressions 在 B 中换成 marks。",
+    "trap": "材料还可以揭示产地。把“用来做什么”和“来自哪里”分别标在两句旁。",
+    "second": "the clay itself can reveal where the pots came from"
+  },
+  {
+    "id": "C20-T1-L-S2-Q13",
+    "skill": "paraphrase",
+    "quote": "they hope that something they create will also last longer than they do",
+    "reason": "学员希望自己做的东西比人活得更久。C 中 outlive 恰好用一个动词概括了这层时间上的比较。",
+    "trap": "提到祖先是为了类比创作心愿，没有说要把作品做旧。"
+  },
+  {
+    "id": "C20-T1-L-S2-Q14",
+    "skill": "logic",
+    "quote": "what I love most is the concentration",
+    "reason": "题干问讲者本人最看重的好处。她说专注制陶能让人暂时远离日常压力，因此选能使人平静的 A。",
+    "trap": "给老人锻炼手腕、让孩子玩得开心分别换了受益人，不能替代她本人的评价。",
+    "second": "That focus takes you away from the stresses of everyday life."
+  },
+  {
+    "id": "C20-T1-L-S2-Q15",
+    "skill": "scope",
+    "quote": "Like nearly everyone who comes here, I'm sure this is the first time you will have tried the art.",
+    "reason": "nearly everyone 与题目中的 most 范围相符，first time 表明几乎所有到访者此前都没试过制陶，对应 B。",
+    "trap": "送朋友礼物举的是作品用途，不能推出他们带朋友一起来上课。"
+  },
+  {
+    "id": "C20-T1-L-S2-Q16",
+    "skill": "distractor",
+    "quote": "please remove any watches, necklaces, etc., and put them somewhere safe",
+    "reason": "现在就要做的动作是摘掉手表、项链等物品并妥善保管，选项 C 把这类物品概括为首饰。",
+    "trap": "围裙要稍后才发，讲者希望大家已经穿着旧衣服，并没有要求现场更衣。",
+    "second": "We'll provide aprons later, but I trust your clothes are old"
+  },
+  {
+    "id": "C20-T1-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "a kiln removes the water from clay",
+    "reason": "讲者说窑能使陶土中的水分蒸发，从而让作品保持固定形状。这两句解释了窑有什么用，正是 A 的 function。",
+    "trap": "二十年说的是控温技术取得进展的时期。提及发明不等于给出发明时间。",
+    "second": "This allows anything you've made to set permanently in shape."
+  },
+  {
+    "id": "C20-T1-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "Some people fire pottery in a fire pit outside",
+    "reason": "有人改在室外的火坑烧制，这正是 E 所问的替代办法。注意题干问讲者实际解释了哪些内容。",
+    "trap": "提到需要了解安全规程，却没展开具体做法，不能仅凭 safety 选 C。",
+    "second": "You also need to know about safety procedures for kilns"
+  },
+  {
+    "id": "C20-T1-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "However, there are some basic tools that you will need to handle the clay on the wheel.",
+    "reason": "讲者先说徒手可以塑出很多形状，随后把条件收窄到在转盘上处理陶土，此时有些基本工具必不可少，对应 C。",
+    "trap": "handle 的宾语是 clay，表示处理陶土，不能据此理解成工具很难握住。"
+  },
+  {
+    "id": "C20-T1-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "We can provide these, and I wouldn't recommend spending money on them yet.",
+    "reason": "these 承接刚才介绍的工具。讲者说作坊可以提供给大家，还劝初学者暂时别花钱购买，所以选 E。",
+    "trap": "名称奇怪之后还有 hard to remember，和“名字好记”的说法方向相反。"
+  },
+  {
+    "id": "C20-T1-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "loneliness has a lot to do with the way cities are designed",
+    "reason": "女生把孤独感与城市布局联系起来，用高层住户很少和邻居交谈举例，男生表示同意。这组共同判断对应 C。",
+    "trap": "社交媒体虽先出现，两人谈到的却是它有助于缓解孤立感。",
+    "second": "I think you're right."
+  },
+  {
+    "id": "C20-T1-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "people are having to move around for work",
+    "reason": "因工作而迁移使人远离亲友，正是 E 所说的劳动力流动。对方用 Yeah, it's true 认可了这一解释。",
+    "trap": "家庭规模缩小发生得更早，男生质疑它解释不了近期变化，女生随后换了理由。",
+    "second": "Yeah, it's true."
+  },
+  {
+    "id": "C20-T1-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "there's no doubt that loneliness contributes to a weakened immune system",
+    "reason": "题目问两人认为哪些证据可靠。男生用毫无疑问评价免疫系统这一项，女生用 sound 肯定数据可信，对应 A。",
+    "trap": "按选项核对态度。心血管研究被认为口径不一，不能把后面的肯定倒推回去。",
+    "second": "Unquestionably, the data on that is sound."
+  },
+  {
+    "id": "C20-T1-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "loneliness increased the risk of cancer",
+    "reason": "女生说芬兰研究有关癌症的发现得到了其他研究支持，男生随即认可这一项。多项研究印证同一结果，故保留 C。",
+    "trap": "肥胖用来比较风险大小，痴呆研究结论互相冲突。别把所有疾病名都当成获认可的选项。",
+    "second": "those findings have been supported by other studies, too"
+  },
+  {
+    "id": "C20-T1-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "this theory is not really useful when it comes to solving the problem of loneliness today",
+    "reason": "题目问两人怎样评价进化理论。女生指出它对解决今天的孤独问题帮助有限，男生同意，对应 A 的实际用途有限。",
+    "trap": "前面称部分想法有说服力，不能据此推出他们主张广泛接受这个理论。"
+  },
+  {
+    "id": "C20-T1-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "I don't think there's enough evidence",
+    "reason": "女生质疑神经机制的证据是否充分，男生也说研究尚不足以下定论。两人共同的要求是进一步调查，选 B。",
+    "trap": "证据还不充分与理论具有误导性是不同判断，不要把保留意见加重为否定。",
+    "second": "not conclusively enough. More evidence is needed"
+  },
+  {
+    "id": "C20-T1-L-S3-Q27",
+    "skill": "logic",
+    "quote": "unlike depression, loneliness has no recognized clinical form",
+    "reason": "对比抑郁症时，发言重点落在缺乏公认诊断和有效治疗，接着又说这种情况不太可能改变，体现出 A 的怀疑态度。",
+    "trap": "先听清 unlike 后具体比较的方面。承认两者相关，并不表示认为这种联系被夸大。",
+    "second": "There's no available diagnosis or effective treatments, and that's not likely to change."
+  },
+  {
+    "id": "C20-T1-L-S3-Q28",
+    "skill": "paraphrase",
+    "quote": "how lonely I was when I started university",
+    "reason": "例子是初次离家上大学的孤独经历。选择它的理由在对方的回应里，即同学们都能感同身受，对应 B。",
+    "trap": "题干询问为何用这个例子开场，经历本身有多难受只说明故事的内容。",
+    "second": "Everyone will be able to relate to that."
+  },
+  {
+    "id": "C20-T1-L-S3-Q29",
+    "skill": "distractor",
+    "quote": "I don't know about that, but it must make people feel more connected with their community.",
+    "reason": "女生对变得更乐观的说法持保留态度，转而说会觉得与社区联系更紧密。男生同意的这一点就是 A 的归属感。",
+    "trap": "主动搭话可能需要一定性格条件，不能反推谈话会增强自信。",
+    "second": "True. Although, you need to be a certain kind of person"
+  },
+  {
+    "id": "C20-T1-L-S3-Q30",
+    "skill": "logic",
+    "quote": "some people can't stand being by themselves while others love it",
+    "reason": "两人理解研究所说的适量独处有益，却都说自己并不喜欢独处。他们难以理解的是 C 所说的能享受这种体验。",
+    "trap": "先分清 solitude 和 loneliness，再分开记录他们承认的益处与个人感受。",
+    "second": "being alone isn't something I actually like"
+  },
+  {
+    "id": "C20-T1-L-S4-Q31",
+    "skill": "locate",
+    "quote": "other types of pollution increased as factories were built beside the river",
+    "reason": "听到 In addition 后切换到第二类污染。beside the river 改写成 on the river bank，位于岸边的是排污的工厂。",
+    "trap": "前一行已经概括住宅污水。材料废物是排放物，空格要写污染来源。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q32",
+    "skill": "form",
+    "quote": "the River Thames was dead in biological terms",
+    "reason": "录音把判断词放在生物学限定语之前，题干却把限定语改成副词 biologically 放在空格前，因此填形容词 dead。",
+    "trap": "后面的 filthy 说明水质为何无法支持生命。题目要的是科学家当年宣布的结论。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q33",
+    "skill": "detail",
+    "quote": "you can see seals swimming in the water",
+    "reason": "先用海豹锁定水质改善后的例子，随后还讲到一头误入河里的鲸。题面 even a 提醒这里需要另一种动物的单数名词。",
+    "trap": "营救没有成功也说明曾经见到过它。别把救援的结果当成否定观测。",
+    "second": "people had to try to rescue a whale"
+  },
+  {
+    "id": "C20-T1-L-S4-Q34",
+    "skill": "form",
+    "quote": "being converted into expensive restaurants and also into apartments",
+    "reason": "改建仓库时，讲者先说餐馆，接着重复 into 引出第二种用途。空格与 restaurants 并列，保留公寓的复数词尾。",
+    "trap": "river views 是这类住宅的卖点，不能与餐馆并列作改建结果。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q35",
+    "skill": "locate",
+    "quote": "an architect has plans to revitalize the banks of the river and to make a park there",
+    "reason": "洛杉矶这一段先谈让河岸恢复活力，具体建设内容在 make a 后出现。供人运动和休息的场所是公园。",
+    "trap": "sports 说明建成后的用途。题面 a 已给出，只需写地点名词。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "displaying projects related to various kinds of art",
+    "reason": "原句先说展示项目，再用介词短语补充项目与各类艺术有关。题干把类别提前，形成 art projects 的组合。",
+    "trap": "local people 交代作品创作者。空格问项目类型，别把创作者所在地写进去。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q37",
+    "skill": "form",
+    "quote": "the banks are transformed into beaches",
+    "reason": "巴黎每年夏天把河岸变成沙滩。transformed into 后面给出改造结果，题面的 are 也要求这个名词用复数。",
+    "trap": "躺椅和盆栽棕榈树是沙滩上的设施，先听清改造成了什么。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "more than 2 billion passengers use the ferry to travel in cities",
+    "reason": "用二十亿乘客这一数字定位。原句 use the ferry to travel 在笔记中压缩为 travel by 加交通工具，写 ferry。",
+    "trap": "by 后不带原文中的定冠词。下文的货运驳船服务于另一类运输需求。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q39",
+    "skill": "form",
+    "quote": "to their final destination on cargo bikes, electric ones",
+    "reason": "货运驳船靠岸后还有最后几公里。electric ones 中的 ones 代替前面的复数 bikes，题干已经把 electric 提到空前。",
+    "trap": "题目限一词，提取中心名词即可。别照抄 cargo bikes 两个词。"
+  },
+  {
+    "id": "C20-T1-L-S4-Q40",
+    "skill": "scope",
+    "quote": "in future, the final stage could even be carried out by drone",
+    "reason": "in future 标出尚未获准的设想，即未来由无人机完成最后一程。原话使用 by 加单数交通方式，照此填入。",
+    "trap": "at present 限定的是当前许可情况，不能用现在禁止来排除未来方案。"
+  }
+]

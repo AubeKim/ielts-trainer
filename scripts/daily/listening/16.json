@@ -1,0 +1,139 @@
+{
+  "title": "Making a mistake twice",
+  "format": "Part 4 · Lecture",
+  "intro": "A lecturer uses a training exercise for event managers to illustrate how practical experience can lead to learning.",
+  "segments": [
+    {
+      "voice": "L",
+      "text": "In training, completing a practical task and learning from it are sometimes treated as the same thing."
+    },
+    {
+      "voice": "L",
+      "text": "I'd like to question that assumption by describing an exercise we designed for trainee event managers."
+    },
+    {
+      "voice": "L",
+      "text": "Teams had to organise a concert in a small theatre, using a model of the building."
+    },
+    {
+      "voice": "L",
+      "text": "They were given a budget and a list of staff whose services they could hire for the evening."
+    },
+    {
+      "voice": "L",
+      "text": "Halfway through the exercise, each team received a message announcing a delay to the main performer's train."
+    },
+    {
+      "voice": "L",
+      "text": "Most teams immediately changed the order of the programme and gave the opening act more time."
+    },
+    {
+      "voice": "L",
+      "text": "Hardly anyone remembered to let the audience know, although several teams informed the local newspaper."
+    },
+    {
+      "voice": "L",
+      "text": "Afterwards, we asked half the teams to discuss what had happened without any guidance."
+    },
+    {
+      "voice": "L",
+      "text": "Their conversations tended to concentrate on which individual had made a particular decision."
+    },
+    {
+      "voice": "L",
+      "text": "The remaining teams drew a timeline showing when each person had received information and what they did with it."
+    },
+    {
+      "voice": "L",
+      "text": "This made it possible to spot where a message had stopped travelling through the organisation."
+    },
+    {
+      "voice": "L",
+      "text": "A week later, we gave everyone a new task involving a conference at a hotel."
+    },
+    {
+      "voice": "L",
+      "text": "On this occasion, a meeting room became unavailable at short notice."
+    },
+    {
+      "voice": "L",
+      "text": "Teams that had drawn the timeline were more likely to warn the delegates before moving them elsewhere."
+    },
+    {
+      "voice": "L",
+      "text": "They appeared to have taken a principle from the concert exercise and applied it in a different setting."
+    },
+    {
+      "voice": "L",
+      "text": "The important question for a trainer, then, is what people do with an experience once the task is over."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "The trainees planned a concert with the aid of a ____ of the theatre.",
+      "answers": [
+        "model"
+      ],
+      "proof": 2,
+      "why": "活动场地是剧院，帮助学员进行规划的工具是剧院模型。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The main performer's ____ was delayed.",
+      "answers": [
+        "train"
+      ],
+      "proof": 4,
+      "why": "演出流程改变的起因是主表演者所乘的火车晚点。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Most teams forgot to inform the ____.",
+      "answers": [
+        "audience"
+      ],
+      "proof": 6,
+      "why": "有些小组甚至通知了报社，却几乎都忘了向现场观众说明变化。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "One set of teams represented the flow of information on a ____.",
+      "answers": [
+        "timeline"
+      ],
+      "proof": 9,
+      "why": "第二组按时间画出谁收到了信息及其后续行动，形成时间线。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "The second exercise involved planning a conference at a ____.",
+      "answers": [
+        "hotel"
+      ],
+      "proof": 11,
+      "why": "一周后的任务换成在酒店开会，前面的剧院只属于第一次任务。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Teams that had mapped the flow of information were more likely to give advance warning to the ____.",
+      "answers": [
+        "delegates"
+      ],
+      "proof": 13,
+      "why": "新任务中，画过时间线的小组更常提前通知参会代表，体现了经验迁移。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

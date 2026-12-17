@@ -1,0 +1,243 @@
+{
+  "title": "Joining the harbour rowing club",
+  "format": "Part 2 · Talk",
+  "intro": "A coach welcomes new members and outlines the club's arrangements for their first few weeks on the water.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Some of you have rowed at school, and others have never been inside a boat."
+    },
+    {
+      "voice": "R",
+      "text": "We used to separate beginners from experienced rowers as soon as they arrived."
+    },
+    {
+      "voice": "R",
+      "text": "These days we put one experienced member in each boat so that everyone has someone to copy."
+    },
+    {
+      "voice": "R",
+      "text": "We'll spend this morning getting used to moving together, even if we barely travel the length of the jetty."
+    },
+    {
+      "voice": "R",
+      "text": "The real test is whether all four blades go into the water at exactly the same moment."
+    },
+    {
+      "voice": "R",
+      "text": "Don't worry about how hard you pull. Speed can come later in the season."
+    },
+    {
+      "voice": "R",
+      "text": "Now, a few words about people you'll meet in the boathouse."
+    },
+    {
+      "voice": "R",
+      "text": "If you see Ella carrying a clipboard, she's probably sorting out the teams for next weekend."
+    },
+    {
+      "voice": "R",
+      "text": "Let her know if your partner's away and she'll find someone to take their place."
+    },
+    {
+      "voice": "R",
+      "text": "Tom used to do that job. These days he's responsible for looking after our equipment."
+    },
+    {
+      "voice": "R",
+      "text": "He'll show you how to spot tiny cracks in the blades before a boat leaves the shed."
+    },
+    {
+      "voice": "R",
+      "text": "Maya is often out on the river with a camera, sometimes before breakfast."
+    },
+    {
+      "voice": "R",
+      "text": "She'll sit down with you afterwards and go through pictures of your technique, frame by frame."
+    },
+    {
+      "voice": "R",
+      "text": "Finally, if conditions change overnight, look for a message from Lewis before you set off."
+    },
+    {
+      "voice": "R",
+      "text": "He decides whether it's too windy for a session and lets everyone know by seven."
+    },
+    {
+      "voice": "R",
+      "text": "If you've left your phone at home, there's a printed notice on the gate as well."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why are rowers with different levels of experience put together?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "每条船安排一位老队员，为新人提供能直接模仿的动作示范。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to fill the available places"
+        },
+        {
+          "key": "B",
+          "text": "to give beginners a model to follow"
+        },
+        {
+          "key": "C",
+          "text": "to identify the strongest newcomers"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What will the coach focus on this morning?",
+      "answers": [
+        "C"
+      ],
+      "proof": 4,
+      "why": "教练要看四片桨叶能否同时入水。速度和划行距离暂时都不重要。",
+      "options": [
+        {
+          "key": "A",
+          "text": "distance covered"
+        },
+        {
+          "key": "B",
+          "text": "power of each stroke"
+        },
+        {
+          "key": "C",
+          "text": "coordination within the boat"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can Ella help members with?",
+      "answers": [
+        "B"
+      ],
+      "proof": 8,
+      "why": "队友缺席时，埃拉会找人顶替。夹板上记的是队伍安排。",
+      "options": [
+        {
+          "key": "A",
+          "text": "checking for damage"
+        },
+        {
+          "key": "B",
+          "text": "arranging a substitute"
+        },
+        {
+          "key": "C",
+          "text": "reporting cancellations"
+        },
+        {
+          "key": "D",
+          "text": "analysing a recording"
+        },
+        {
+          "key": "E",
+          "text": "planning a race route"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can Tom help members with?",
+      "answers": [
+        "A"
+      ],
+      "proof": 10,
+      "why": "汤姆以前负责排队员，现在会教大家发现桨叶上的细小裂纹。",
+      "options": [
+        {
+          "key": "A",
+          "text": "checking for damage"
+        },
+        {
+          "key": "B",
+          "text": "arranging a substitute"
+        },
+        {
+          "key": "C",
+          "text": "reporting cancellations"
+        },
+        {
+          "key": "D",
+          "text": "analysing a recording"
+        },
+        {
+          "key": "E",
+          "text": "planning a race route"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can Maya help members with?",
+      "answers": [
+        "D"
+      ],
+      "proof": 12,
+      "why": "玛雅拍摄划船动作后会逐帧讲解，重点是一起回看动作。",
+      "options": [
+        {
+          "key": "A",
+          "text": "checking for damage"
+        },
+        {
+          "key": "B",
+          "text": "arranging a substitute"
+        },
+        {
+          "key": "C",
+          "text": "reporting cancellations"
+        },
+        {
+          "key": "D",
+          "text": "analysing a recording"
+        },
+        {
+          "key": "E",
+          "text": "planning a race route"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What is Lewis responsible for?",
+      "answers": [
+        "C"
+      ],
+      "proof": 14,
+      "why": "刘易斯判断风力是否适合训练，并在七点前告知大家是否取消。",
+      "options": [
+        {
+          "key": "A",
+          "text": "checking for damage"
+        },
+        {
+          "key": "B",
+          "text": "arranging a substitute"
+        },
+        {
+          "key": "C",
+          "text": "reporting cancellations"
+        },
+        {
+          "key": "D",
+          "text": "analysing a recording"
+        },
+        {
+          "key": "E",
+          "text": "planning a race route"
+        }
+      ]
+    }
+  ]
+}

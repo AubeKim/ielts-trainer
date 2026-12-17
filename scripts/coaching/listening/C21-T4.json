@@ -1,0 +1,311 @@
+[
+  {
+    "id": "C21-T4-L-S1-Q01",
+    "skill": "detail",
+    "quote": "is your family name spelt L-double-E?",
+    "reason": "调查员猜测姓氏是三个字母，受访者随即重新拼成 L、E、I、G、H。姓名栏已经有 Martyn，因此只补姓氏 Leigh。",
+    "trap": "开头提到 Y 是在核对名字 Martyn。姓氏最终拼法只有一个 e。",
+    "second": "It's L-E-I-G-H."
+  },
+  {
+    "id": "C21-T4-L-S1-Q02",
+    "skill": "distractor",
+    "quote": "normally I catch the bus, but I'm on my motorbike today",
+    "reason": "题面两次强调今天的行程。受访者平时搭巴士，今天晚些时候还要工作，于是改骑自己的摩托车。",
+    "trap": "把 normally 和 today 分别标在两个交通工具旁，只取与日期条件相符的一个。"
+  },
+  {
+    "id": "C21-T4-L-S1-Q03",
+    "skill": "scope",
+    "quote": "I've just been to the hairdresser.",
+    "reason": "has visited 对应刚去过的地方。男子为了几天后的面试先去理发，完成时和 just 说明这件事已经办好。",
+    "trap": "市政机构是未来面试地点，不能把 in a few days 的安排误当成今天已去的地方。",
+    "second": "I have a job interview at the council in a few days."
+  },
+  {
+    "id": "C21-T4-L-S1-Q04",
+    "skill": "locate",
+    "quote": "I'm on my way to buy a suit that I can wear to the interview.",
+    "reason": "理发后他正前往购买面试时穿的西装，on my way to buy 对应笔记中的 looking for。用冠词 a 确认单数。",
+    "trap": "下文说目前没有一套，one 回指这个物品。面试是购买用途。"
+  },
+  {
+    "id": "C21-T4-L-S1-Q05",
+    "skill": "paraphrase",
+    "quote": "I've got to go and pick up my laptop.",
+    "reason": "pick up 与 collecting 同义。笔记括号中的维修情况正好对应电脑曾送修、现在可以领取的说明。",
+    "trap": "零件由店家订购，顾客要取回的是自己的笔记本电脑。",
+    "second": "it's ready for collection now"
+  },
+  {
+    "id": "C21-T4-L-S1-Q06",
+    "skill": "distractor",
+    "quote": "it's Saturday today - is that when you like to do your shopping?",
+    "reason": "调查当天是周六，受访者却说有空时会选周一，因为商店没那么拥挤。题干问偏好的购物日，取主动选择的日子。",
+    "trap": "用 choose 和 prefer 识别偏好，别顺着提问者的假设作答。",
+    "second": "If I'm free on a Monday, that's when I choose to come into town."
+  },
+  {
+    "id": "C21-T4-L-S1-Q07",
+    "skill": "pairs",
+    "quote": "there are a lot of new coffee shops now",
+    "reason": "调查员先提到新开的咖啡店，受访者说这种店太多。题面把店铺名称改成 places selling 加所售产品，填 coffee。",
+    "trap": "them 回指上一轮问句里的商店。题面已有 places，别再抄 shops。",
+    "second": "No, there are too many of them."
+  },
+  {
+    "id": "C21-T4-L-S1-Q08",
+    "skill": "logic",
+    "quote": "there's only one place that sells books at the moment",
+    "reason": "现在只有一家店卖书，他希望有更多选择。由仅一家和想有选择可推出希望增加卖书的店，复数 books 保留。",
+    "trap": "服装店已够多，转折后才是他认为选择不足的商品。",
+    "second": "It'd be nice to have a choice"
+  },
+  {
+    "id": "C21-T4-L-S1-Q09",
+    "skill": "distractor",
+    "quote": "The glass roof is certainly impressive.",
+    "reason": "受访者先夸玻璃屋顶引人注目，接着用 favourite 点出最喜欢的是建筑周围的植物。题面 best 锁定后者。",
+    "trap": "前一段谈市中心服务，这一段已转到城外新商场。别在不同地点之间找同一个最高评价。",
+    "second": "my favourite thing is the plants they've put around the building"
+  },
+  {
+    "id": "C21-T4-L-S1-Q10",
+    "skill": "pairs",
+    "quote": "Have you used any of them yet? Like the new cinema?",
+    "reason": "调查员以新电影院举例，受访者认为市中心已有更大的那家，因此在这里再设一家没有好处。it 指电影院。",
+    "trap": "尚未使用只能说明经历，后一句的比较才支持题面 unnecessary 的评价。",
+    "second": "I can't see any advantage in having it there"
+  },
+  {
+    "id": "C21-T4-L-S2-Q11",
+    "skill": "pairs",
+    "quote": "We also used the Breakout area",
+    "reason": "休息体验区最初就让访客试用产品，因反响好，去年又用了同一区域，选 C。again 将较早的经历连接到题干指定年份。",
+    "trap": "Business Village 只交代第一年设展。别把同一段出现过的区域都算作去年。",
+    "second": "due to popular request we used that again last year"
+  },
+  {
+    "id": "C21-T4-L-S2-Q12",
+    "skill": "pairs",
+    "quote": "Last year we also sponsored the innovative Business Connections Zone",
+    "reason": "去年公司还赞助了商务联系区，对应 E。raised our corporate profile 说明赞助同样起到了推广作用。",
+    "trap": "数字营销区和公司专属区都只在未来计划里。听清 hoping 和 at some stage。",
+    "second": "that also effectively raised our corporate profile"
+  },
+  {
+    "id": "C21-T4-L-S2-Q13",
+    "skill": "pairs",
+    "quote": "The scheme is available to every member of your organisation",
+    "reason": "优惠方案适用于参展机构的每一位成员。every member 和选项 A 的 all members 只是单复数表达不同。",
+    "trap": "your organisation 限定范围，不能从 everyone 推出员工家属也能使用。"
+  },
+  {
+    "id": "C21-T4-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "including major high street fashion and jewellery outlets, as well as grocery chains",
+    "reason": "折扣涉及服装、珠宝和连锁食品杂货店。B 只取其中服装与食品两个已明确的类别，仍然完整成立。",
+    "trap": "四百多英镑是参展方平均省下的金额，没有说必须消费这么多。折扣比例也会变化。"
+  },
+  {
+    "id": "C21-T4-L-S2-Q15",
+    "skill": "pairs",
+    "quote": "Rather to his surprise this became a bit of a sensation",
+    "reason": "从小咖啡店到短期内开出七十六家餐厅，Jim 自己也感到惊讶。他会谈这怎样改变生活，符合 C 的意外快速扩张及影响。",
+    "trap": "worldwide 只交代门店分布，演讲并非比较不同国家的经营经验。",
+    "second": "in a remarkably short time he had opened an amazing 76 restaurants worldwide"
+  },
+  {
+    "id": "C21-T4-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "David's company has gone from strength to strength",
+    "reason": "公司不断壮大，David 同时定期捐款给帮助困难人群的组织。G 将经营成功和持续公益捐助两条线索合在一起。",
+    "trap": "年轻时开设银行账户体现早创业，并没有提到遭遇财务危机。",
+    "second": "he also makes regular donations to organisations helping those in need"
+  },
+  {
+    "id": "C21-T4-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "what he discovered during his travels around the world about business practices in different cultures",
+    "reason": "Oliver 先后在多个国家和地区经营不同业务，演讲重点是旅途中了解到的跨文化经商方式，符合 D。",
+    "trap": "一系列地名和行业是在为最后一句铺垫。不要只根据回来开餐馆联想到扩张速度。"
+  },
+  {
+    "id": "C21-T4-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "passionate about helping people gain employment",
+    "reason": "尽管主营科技业务，Francesca 的演讲要聚焦帮助人们就业和组织招聘会。this 就近回指求职支持，选 A。",
+    "trap": "她本人通过电视比赛获得职位属于履历。要抓住她现在帮助哪一群人。",
+    "second": "organises an annual jobs fair, so she'll be concentrating on this in her talk"
+  },
+  {
+    "id": "C21-T4-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "from a major publishing business to one of the UK's largest digital marketing service providers",
+    "reason": "Salman 将出版业务转型为数字营销服务，并会谈市场出现新方向时需要怎样灵活应对。F 概括了这家企业的调整。",
+    "trap": "提到规模名列前茅不代表扩张出人意料，重点看从哪个行业转向哪个行业。",
+    "second": "the need for flexibility to cope with new directions"
+  },
+  {
+    "id": "C21-T4-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "different obstacles in people's own lives, not just in business",
+    "reason": "Annie 会探讨人们自己生活中的障碍及其克服方法，范围超出工作事务。B 与个人问题和处理办法两点相合。",
+    "trap": "无论创业初期还是事业顶峰都能参加，不能将主题限缩为遭遇财务挫折。",
+    "second": "She also looks at how you can overcome them"
+  },
+  {
+    "id": "C21-T4-L-S3-Q21",
+    "skill": "logic",
+    "quote": "we've got to support our points by referring to specific cases",
+    "reason": "Leo 认为需要具体案例支撑观点，这部分工作量大，Mia 也认同。题目要找两人共同的担心，即 B 的寻找合适实例。",
+    "trap": "创意要求只由 Mia 提出，Leo 随即否定。六周期限也被认为无需赶工。",
+    "second": "So that'll need a lot of work."
+  },
+  {
+    "id": "C21-T4-L-S3-Q22",
+    "skill": "distractor",
+    "quote": "How about housing for different generations living together?",
+    "reason": "多代同住在结尾又被提起，let's go with that 确认采用最初的建议。A 的家庭群体最能概括不同代际共同居住。",
+    "trap": "已有同学研究单人住房。两人也同意老人住房日益重要，最终还是选了多代同住。",
+    "second": "your suggestion about intergenerational living might be more interesting - let's go with that"
+  },
+  {
+    "id": "C21-T4-L-S3-Q23",
+    "skill": "distractor",
+    "quote": "I think the solution is to design multi-storey apartment blocks.",
+    "reason": "Mia 把多层公寓明确称为解决办法，Leo 用向上建的说法表示赞成，说明双方最后肯定的是 B 的提高建筑层数。",
+    "trap": "改造商业建筑和优化小户型都是先列出的可能方案。等到对方回应确认共同选择。",
+    "second": "Building up rather than out, yes."
+  },
+  {
+    "id": "C21-T4-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "you can do it on a one-storey building in a suburb",
+    "reason": "屋顶花园在郊区也可设置，但对城市高楼住户，尤其没有阳台的人，改善感受更明显。重点在受益人，选 B。",
+    "trap": "能在哪里建设与谁尤其受益是两个问题，别只记下 suburb。",
+    "second": "it would greatly improve how you feel if you live in an urban high-rise"
+  },
+  {
+    "id": "C21-T4-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "That's often how new ideas get generated",
+    "reason": "共享办公场地让不同职业的人有机会碰面交流，而这种交流常促成新想法。生成新点子就是 E 所说的激发创造力。",
+    "trap": "免去通勤只是一个附带特点。听到 That's often how 后要继续找交流带来的结果。",
+    "second": "by chatting to someone from a different profession"
+  },
+  {
+    "id": "C21-T4-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "children leave school and start working but still continue to live with their parents",
+    "reason": "活动隔墙既能让长大后留在家里的孩子有独立空间，也适应年长亲属新搬入的需要。I 同时概括原住户和新成员。",
+    "trap": "子女开始工作是家庭需求改变的例子，不能据此认定设计给年轻人造成困难。",
+    "second": "when an elderly relative moves in with the family"
+  },
+  {
+    "id": "C21-T4-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "People might worry about conditions which aren't serious at all.",
+    "reason": "两人都对智能镜持保留态度，担心使用者为并不严重的状况忧虑。worry 加上程度轻微，对应 A 的不必要焦虑。",
+    "trap": "自动联系医生是功能说明，题目问的是学生对这种功能的评价。"
+  },
+  {
+    "id": "C21-T4-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "That would encourage more people to cycle, instead of using their car.",
+    "reason": "有充电点的车棚会鼓励更多人骑车、少开车。紧跟着对地球更好的评价明示环境效益，匹配 D。",
+    "trap": "存放方便和充电是设施功能。选项要求的是学生由此推断出的影响。",
+    "second": "Much better for the planet."
+  },
+  {
+    "id": "C21-T4-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "Great for families with children.",
+    "reason": "把汽车留在住宅区外，带孩子的家庭受益，行动不便或走不远的老人却会遇到困难。因此 H 的利弊分属不同人群。",
+    "trap": "Maybe 后面的 But 引出保留意见，不能只记第一位说话人的正面评价。",
+    "second": "what if you're disabled or elderly, and can't walk far?"
+  },
+  {
+    "id": "C21-T4-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "neighbours could decide what to grow together",
+    "reason": "邻居一起决定种什么，能让不再外出工作的老人借共同活动结识彼此。G 同时抓住退休群体和共同项目。",
+    "trap": "种菜可以让人联想到环境，但录音明确举的好处是共同参与和认识邻居。",
+    "second": "older people to get to know one another, especially if they're no longer going out to work"
+  },
+  {
+    "id": "C21-T4-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "negatively affected by having their routine disturbed",
+    "reason": "讲者用无法照常做事、频繁赴约举例，说明原有生活规律被打乱。routine disturbed 对应日常安排出现不受欢迎的变化。",
+    "trap": "身体不舒服已在题干前半句概括。or 后面要找另一类影响。",
+    "second": "can't do the things they normally do"
+  },
+  {
+    "id": "C21-T4-L-S4-Q32",
+    "skill": "detail",
+    "quote": "nearly a hundred trials involving a total of seven thousand patients",
+    "reason": "本次研究回顾了近一百项试验，这些试验共涉及七千名患者。题目数字约一百，故填与该数字直接相连的复数 trials。",
+    "trap": "在两个数字下分别标出统计对象，防止把研究项目数误记成人数。"
+  },
+  {
+    "id": "C21-T4-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "a common factor was that the chosen music had a calming quality",
+    "reason": "尽管音乐风格各异，录音说共同点在于都能使人平静。题面用 effect 替换 quality，保留其前面的修饰词 calming。",
+    "trap": "all 对应 common factor。后文说音量较轻只涉及部分使用耳机的患者。"
+  },
+  {
+    "id": "C21-T4-L-S4-Q34",
+    "skill": "scope",
+    "quote": "Some of the patients listened to music with headphones",
+    "reason": "题干 mostly 与 More often 对应，讲者在耳机之后才介绍更常用的音乐枕头。music 已给，只填复数 pillows。",
+    "trap": "Some 表示部分患者，不能用最先出现的播放设备直接作答。",
+    "second": "More often though, the mode of delivery was by what are known as music pillows."
+  },
+  {
+    "id": "C21-T4-L-S4-Q35",
+    "skill": "paraphrase",
+    "quote": "either they had no feelings of anxiety at any point",
+    "reason": "患者自述要么完全没有焦虑，要么只有轻微焦虑。题面 absence or low levels 把这两种体验并成一项。",
+    "trap": "后面的不满意来自没有听音乐的另一组。注意 on the other hand 切换了对象。",
+    "second": "or those feelings were only slight"
+  },
+  {
+    "id": "C21-T4-L-S4-Q36",
+    "skill": "scope",
+    "quote": "cross-checked against their medical notes",
+    "reason": "核对医护记录后，讲者说听音乐组为缓解疼痛所需的药物较少。didn't need as much 被题干压缩为 needed less。",
+    "trap": "pain 是用药目的，比较用量的直接对象是 medication。写原文的不可数名词。",
+    "second": "didn't need as much medication to ease their pain"
+  },
+  {
+    "id": "C21-T4-L-S4-Q37",
+    "skill": "distractor",
+    "quote": "even worked when patients were played music under general anaesthetic",
+    "reason": "录音说全麻时播放也有效果，although 后才指出更好的结果出现在清醒时。best 需要对准更强的那一项。",
+    "trap": "不要将也有效和效果最好混为一谈。were 后填患者状态的形容词。",
+    "second": "the positive effects were greater when patients were awake"
+  },
+  {
+    "id": "C21-T4-L-S4-Q38",
+    "skill": "logic",
+    "quote": "the researchers came to the conclusion that it worked on patients by distraction",
+    "reason": "题干明确问研究者的结论。原句 by distraction 解释作用方式，笔记把介词结构改成 served as a 加名词。",
+    "trap": "日常听音乐放松只是前面的类比，后面 I suppose 又是讲者自己的推测。"
+  },
+  {
+    "id": "C21-T4-L-S4-Q39",
+    "skill": "paraphrase",
+    "quote": "if they prefer, recordings taken from nature can be just as good as music",
+    "reason": "听者也可选择来自大自然的录音。题干把 recordings 改为 sounds，并用 either 和 or 并列两种选择，所以填 nature。",
+    "trap": "这里问声音的来源，前面的音乐类型和播放装置都不是来源。"
+  },
+  {
+    "id": "C21-T4-L-S4-Q40",
+    "skill": "scope",
+    "quote": "the team now plan to focus their next research on the most appropriate volume",
+    "reason": "next research 明确标出未来课题。研究团队准备探索最适合播放音乐的音量，most appropriate 对应题干 best。",
+    "trap": "手术前、手术中和手术后属于已考察的时机，下一步要研究的变量已经改变。"
+  }
+]

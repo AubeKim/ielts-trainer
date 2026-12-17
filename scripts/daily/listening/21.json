@@ -1,0 +1,142 @@
+{
+  "title": "A quieter place to work",
+  "format": "Part 1 · Conversation",
+  "intro": "A member of a shared office calls the manager to discuss a change of desk and the use of private rooms.",
+  "segments": [
+    {
+      "voice": "J",
+      "text": "Hello, I'm on the second floor in the big open office. I wondered if I could move downstairs."
+    },
+    {
+      "voice": "M",
+      "text": "Of course. Is the work on the roof still causing problems? They promised to finish by Friday."
+    },
+    {
+      "voice": "J",
+      "text": "That's stopped, thankfully. It's the printer beside my desk that makes it so hard to concentrate."
+    },
+    {
+      "voice": "M",
+      "text": "We have a quiet area on the ground floor. Can I check which desk you use at the moment?"
+    },
+    {
+      "voice": "J",
+      "text": "It was sixteen when I joined, but I've been at sixty since March."
+    },
+    {
+      "voice": "M",
+      "text": "Right, I've found you. Downstairs I can offer you a desk by a window or one near the stairs."
+    },
+    {
+      "voice": "J",
+      "text": "I'd go for the window. I've got used to working in daylight."
+    },
+    {
+      "voice": "M",
+      "text": "Fine. Now, there are a few rules downstairs. Please put your phone on silent."
+    },
+    {
+      "voice": "J",
+      "text": "And if I need to answer it, can I just step into the corridor?"
+    },
+    {
+      "voice": "M",
+      "text": "People can still hear you there, so please use the kitchen for calls."
+    },
+    {
+      "voice": "J",
+      "text": "What about online meetings? I wouldn't want to spend a whole hour in there."
+    },
+    {
+      "voice": "M",
+      "text": "We have private booths for those. Your membership covers five hours in a booth each month."
+    },
+    {
+      "voice": "J",
+      "text": "Suppose I go over that. How much would an extra hour cost?"
+    },
+    {
+      "voice": "M",
+      "text": "It's eight pounds for visitors, but as a member you'd pay six."
+    },
+    {
+      "voice": "J",
+      "text": "Good. Could I move my things this evening?"
+    },
+    {
+      "voice": "M",
+      "text": "The desk needs cleaning, so please wait until tomorrow morning. I'll leave a key at reception."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Equipment distracting the caller at present ____",
+      "answers": [
+        "printer"
+      ],
+      "proof": 2,
+      "why": "屋顶施工已经结束。现在影响专注的是桌旁的打印机。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Current desk number ____",
+      "answers": [
+        "60",
+        "sixty"
+      ],
+      "proof": 4,
+      "why": "十六号是入会时的座位。三月起他一直在六十号桌，留意词尾重音。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "Preferred location next to a ____",
+      "answers": [
+        "window"
+      ],
+      "proof": 6,
+      "why": "来电者希望继续用自然光办公，所以选靠窗的桌子。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Members should take phone calls in the ____.",
+      "answers": [
+        "kitchen"
+      ],
+      "proof": 9,
+      "why": "走廊里说话仍能被听见，经理请大家去厨房接电话。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Monthly allowance for private booths ____ hours",
+      "answers": [
+        "5",
+        "five"
+      ],
+      "proof": 11,
+      "why": "每月会费包含五小时的独立小间使用时间。前一句的一小时只是会议长度举例。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "Price for each extra hour for members £____",
+      "answers": [
+        "6",
+        "six"
+      ],
+      "proof": 13,
+      "why": "先报的八英镑适用于访客，会员单价为六英镑。",
+      "limit": 1,
+      "allowNumber": true
+    }
+  ]
+}

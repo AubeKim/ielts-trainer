@@ -1,0 +1,159 @@
+{
+  "title": "How far away is local?",
+  "format": "Part 4 · Lecture",
+  "intro": "A lecturer in consumer research reports on a study of customers buying produce at a weekend market.",
+  "segments": [
+    {
+      "voice": "N",
+      "text": "When a market stall displays a sign saying its produce is local, what do buyers imagine that means?"
+    },
+    {
+      "voice": "N",
+      "text": "Our team expected most shoppers to think in terms of distance, perhaps a certain number of kilometres."
+    },
+    {
+      "voice": "N",
+      "text": "Instead, the most common answer referred to a boundary, usually the edge of the county."
+    },
+    {
+      "voice": "N",
+      "text": "Several people even counted a distant farm within that boundary as more local than a nearby one just outside it."
+    },
+    {
+      "voice": "N",
+      "text": "We tested the strength of this preference with two baskets of pears from a single orchard."
+    },
+    {
+      "voice": "N",
+      "text": "We chose pears because the market had sold very few that season, so shoppers were unlikely to recognise the variety."
+    },
+    {
+      "voice": "N",
+      "text": "One basket carried the name of the county, while the other simply gave the name of the farm."
+    },
+    {
+      "voice": "N",
+      "text": "We exchanged the signs every twenty minutes to allow for the possibility that customers preferred the basket nearest the entrance."
+    },
+    {
+      "voice": "N",
+      "text": "The basket with the county sign attracted more customers, particularly among those shopping for a gift."
+    },
+    {
+      "voice": "N",
+      "text": "Yet when we weighed the fruit at closing time, the total sales by weight were almost identical."
+    },
+    {
+      "voice": "N",
+      "text": "Customers buying from the basket with the farm name had tended to take more pears per visit."
+    },
+    {
+      "voice": "N",
+      "text": "Interviews suggested that several of these larger purchases were intended for making jam."
+    },
+    {
+      "voice": "N",
+      "text": "We repeated the trial in a supermarket and found no clear preference for either sign."
+    },
+    {
+      "voice": "N",
+      "text": "One important difference was that supermarket customers had to read the labels through plastic packaging."
+    },
+    {
+      "voice": "N",
+      "text": "Our next experiment will test whether the visibility of the information accounts for that second result."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Shoppers often defined the local area by the border of the ____.",
+      "answers": [
+        "county"
+      ],
+      "proof": 2,
+      "why": "研究者预期大家按公里数判断，实际最常见的是按郡界划分。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "All the fruit used in the market experiment came from one ____.",
+      "answers": [
+        "orchard"
+      ],
+      "proof": 4,
+      "why": "两个篮子装的是同一果园的梨，以免产地不同影响比较。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why were the signs moved at regular intervals?",
+      "answers": [
+        "C"
+      ],
+      "proof": 7,
+      "why": "入口附近的篮子可能更吸引顾客，定时交换标牌能减小摆放位置的影响。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to prevent customers reading both signs"
+        },
+        {
+          "key": "B",
+          "text": "to give staff time to fill each basket"
+        },
+        {
+          "key": "C",
+          "text": "to control for differences in location"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The county label was especially attractive to shoppers choosing a ____.",
+      "answers": [
+        "gift"
+      ],
+      "proof": 8,
+      "why": "郡名标签对挑选礼物的顾客尤其有吸引力。注意题干中的单数冠词。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why were sales by weight similar for the two baskets?",
+      "answers": [
+        "B"
+      ],
+      "proof": 10,
+      "why": "写有农场名的篮子顾客较少，但每位顾客一次买得更多，抵消了人数差异。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The pears in one basket were larger."
+        },
+        {
+          "key": "B",
+          "text": "One group bought more fruit per person."
+        },
+        {
+          "key": "C",
+          "text": "The number of customers was the same."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "In the supermarket, customers viewed the labels through ____ packaging.",
+      "answers": [
+        "plastic"
+      ],
+      "proof": 13,
+      "why": "超市里的标签隔着塑料包装。这是研究人员下一步要检验的可见度差异。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

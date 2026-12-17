@@ -1,0 +1,231 @@
+{
+  "title": "Planning a day in the study centre",
+  "format": "Part 2 · Talk",
+  "intro": "A study adviser introduces a trial programme for students who are preparing for assessments in the campus study centre.",
+  "segments": [
+    {
+      "voice": "M",
+      "text": "During the last assessment period, we noticed something odd about the way students used this building."
+    },
+    {
+      "voice": "M",
+      "text": "Many stayed at the same desk for hours because they were afraid of losing their place if they went out."
+    },
+    {
+      "voice": "M",
+      "text": "So this term you can leave a little clock on your desk showing when you expect to return."
+    },
+    {
+      "voice": "M",
+      "text": "That reserves the space for up to twenty minutes, even at our busiest times."
+    },
+    {
+      "voice": "M",
+      "text": "Now, if you'd like to try a more structured day, take one of the folded cards by the entrance."
+    },
+    {
+      "voice": "M",
+      "text": "Inside, there's room to write down a specific result you hope to achieve before your first break."
+    },
+    {
+      "voice": "M",
+      "text": "One student wrote that she wanted to explain a diagram without looking at the labels."
+    },
+    {
+      "voice": "M",
+      "text": "She found that more useful than simply promising herself an hour with a textbook."
+    },
+    {
+      "voice": "M",
+      "text": "We've also opened three spaces where you can spend time between study sessions."
+    },
+    {
+      "voice": "M",
+      "text": "In the former equipment store, there's a long table with an unfinished jigsaw that anyone can add a piece to."
+    },
+    {
+      "voice": "M",
+      "text": "The courtyard is set aside for people who'd like to stretch their legs along a short circular route."
+    },
+    {
+      "voice": "M",
+      "text": "And in the upstairs lounge, volunteers are available to listen while you talk through something you've just learnt."
+    },
+    {
+      "voice": "M",
+      "text": "When you get back to your desk, turn the folded card over."
+    },
+    {
+      "voice": "M",
+      "text": "There's a box on the back where you can note the first thing you need to do when you next sit down to study."
+    },
+    {
+      "voice": "M",
+      "text": "Keep the card for yourself. The only thing we collect is the clock, which goes in the tray by the exit."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "Why were students reluctant to leave their desks last term?",
+      "answers": [
+        "A"
+      ],
+      "proof": 1,
+      "why": "许多人担心出去以后座位被占用，所以长时间留在原位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "They feared someone would take their seat."
+        },
+        {
+          "key": "B",
+          "text": "They wanted to finish a fixed number of hours."
+        },
+        {
+          "key": "C",
+          "text": "They had nowhere to store their books."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What should students put inside the folded card?",
+      "answers": [
+        "C"
+      ],
+      "proof": 5,
+      "why": "卡片内页要写休息前希望达到的具体结果。例子强调能做什么，单写学习时长不够。",
+      "options": [
+        {
+          "key": "A",
+          "text": "a list of materials to borrow"
+        },
+        {
+          "key": "B",
+          "text": "a timetable for the whole day"
+        },
+        {
+          "key": "C",
+          "text": "a clear target for the first session"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can students do in the former equipment store?",
+      "answers": [
+        "C"
+      ],
+      "proof": 9,
+      "why": "这里已改放长桌，任何人都可给未完成的拼图添上一块。",
+      "options": [
+        {
+          "key": "A",
+          "text": "take a short walk"
+        },
+        {
+          "key": "B",
+          "text": "explain an idea to another person"
+        },
+        {
+          "key": "C",
+          "text": "contribute to a shared puzzle"
+        },
+        {
+          "key": "D",
+          "text": "borrow learning materials"
+        },
+        {
+          "key": "E",
+          "text": "watch a recorded demonstration"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can students do in the courtyard?",
+      "answers": [
+        "A"
+      ],
+      "proof": 10,
+      "why": "庭院设有短环形路线，方便学生走动，stretch their legs 在此指散步活动一下。",
+      "options": [
+        {
+          "key": "A",
+          "text": "take a short walk"
+        },
+        {
+          "key": "B",
+          "text": "explain an idea to another person"
+        },
+        {
+          "key": "C",
+          "text": "contribute to a shared puzzle"
+        },
+        {
+          "key": "D",
+          "text": "borrow learning materials"
+        },
+        {
+          "key": "E",
+          "text": "watch a recorded demonstration"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "What can students do in the upstairs lounge?",
+      "answers": [
+        "B"
+      ],
+      "proof": 11,
+      "why": "志愿者负责倾听，学生把刚学过的内容讲给别人听。注意谁是讲述者。",
+      "options": [
+        {
+          "key": "A",
+          "text": "take a short walk"
+        },
+        {
+          "key": "B",
+          "text": "explain an idea to another person"
+        },
+        {
+          "key": "C",
+          "text": "contribute to a shared puzzle"
+        },
+        {
+          "key": "D",
+          "text": "borrow learning materials"
+        },
+        {
+          "key": "E",
+          "text": "watch a recorded demonstration"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What should students do with the folded card when leaving?",
+      "answers": [
+        "B"
+      ],
+      "proof": 14,
+      "why": "卡片由本人留存，出口托盘只回收用于占座的时钟。",
+      "options": [
+        {
+          "key": "A",
+          "text": "put it in the tray with the clock"
+        },
+        {
+          "key": "B",
+          "text": "take it away for future use"
+        },
+        {
+          "key": "C",
+          "text": "hand it to a volunteer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "id": "C21-T1-L-S1-Q01",
+    "skill": "scope",
+    "quote": "usually about eight people but no more than ten",
+    "reason": "max 要找人数上限。通常一个小组约八人，but 后的 no more than 才给出十人的硬上限。",
+    "trap": "开头的一百二十和一百一十是单人或双人报名时的价格，都不属于人数栏。"
+  },
+  {
+    "id": "C21-T1-L-S1-Q02",
+    "skill": "locate",
+    "quote": "you learn about things like the weather",
+    "reason": "基础理论有两个并列例子。讲者先说天气，中间插入一句重要性评价，然后才用 also 补充潮汐。",
+    "trap": "看到题面 and tides，听到 which 引导的插入语时先保留前面的名词。",
+    "second": "really important and also the tides"
+  },
+  {
+    "id": "C21-T1-L-S1-Q03",
+    "skill": "paraphrase",
+    "quote": "make sure you understand everything you need to know about safety",
+    "reason": "进入实际操作部分，教练会确保学员掌握所有安全方面的知识。题面把 know about 后的主题提前修饰 information。",
+    "trap": "港口和训练艇是练习场景。看到 information 应找知识类别，不能写工具。"
+  },
+  {
+    "id": "C21-T1-L-S1-Q04",
+    "skill": "paraphrase",
+    "quote": "it's a bit cheaper if you decide to join the club",
+    "reason": "加入俱乐部后课程便宜一些，紧接着用名词 discount 明确解释了这一会员权益。表格也要求填名词。",
+    "trap": "二百英镑是课程标价。讲者没有报出具体优惠比例，不要自行计算。",
+    "second": "There's a discount for members."
+  },
+  {
+    "id": "C21-T1-L-S1-Q05",
+    "skill": "locate",
+    "quote": "you also get a really good dictionary explaining all the sailing terminology",
+    "reason": "also get 对应费用栏中的 plus。额外提供的是一本解释航海术语的词典，后面提到的插图说明它为何有帮助。",
+    "trap": "术语是书里解释的内容。a useful 后要接可数单数的物品名。"
+  },
+  {
+    "id": "C21-T1-L-S1-Q06",
+    "skill": "paraphrase",
+    "quote": "on completion of the course you get a certificate",
+    "reason": "on completion 被改写为 at the end，时间锚点都在结课时。此时学员会获得一张证书，符合单数冠词。",
+    "trap": "Level 2 是结课后可继续上的课程，别把下一阶段当成本次发放的东西。"
+  },
+  {
+    "id": "C21-T1-L-S1-Q07",
+    "skill": "pairs",
+    "quote": "And a towel?",
+    "reason": "毛巾由来电者在短问句中补充，工作人员随即肯定，再加上洗漱用品。笔记空格恰好位于衣物和洗漱用品之间。",
+    "trap": "留意问题里的实词。听到 Yes definitely，就回看上一轮缺少的物品。",
+    "second": "Yes definitely. And you might want to bring your own toiletries"
+  },
+  {
+    "id": "C21-T1-L-S1-Q08",
+    "skill": "pairs",
+    "quote": "or is there a café at the club?",
+    "reason": "来电者询问俱乐部内是否有咖啡馆，对方肯定并列举可以买到的小吃。用 there 回指的场所补足空格。",
+    "trap": "三明治和蛋糕是出售的食物，题干 There is a 要填设施。cafe 也可接受。",
+    "second": "Yes, you can get sandwiches, cakes and snacks there."
+  },
+  {
+    "id": "C21-T1-L-S1-Q09",
+    "skill": "form",
+    "quote": "I recommend you watch some videos we use for training. They're available online.",
+    "reason": "对方推荐观看用于培训的视频，并补充可在线获取。笔记把 training 提前，主语仍是 videos，需与 are 一致。",
+    "trap": "link 只是发送给学员的访问途径。题目问被推荐观看的材料。"
+  },
+  {
+    "id": "C21-T1-L-S1-Q10",
+    "skill": "form",
+    "quote": "I'm just wondering if there are lockers for people to use?",
+    "reason": "来电者骑车来需要存贵重物品，问是否有储物柜。工作人员说更衣室里很多，plenty 和 are 都支持复数。",
+    "trap": "changing rooms 说明设备在哪里。不要把房间本身当成存放物品的设备。",
+    "second": "there are plenty in the changing rooms"
+  },
+  {
+    "id": "C21-T1-L-S2-Q11",
+    "skill": "scope",
+    "quote": "you'll be working for free",
+    "reason": "低预算短片工作可能没有工资，但说话人特别提醒确保交通费用有人承担。transport costs 对应 A 的差旅费。",
+    "trap": "餐食供应的可能性很低，要求自己带食物。区分报销开支和领取薪酬。",
+    "second": "Make sure your transport costs are covered"
+  },
+  {
+    "id": "C21-T1-L-S2-Q12",
+    "skill": "scope",
+    "quote": "makeup and hair styling are separate departments",
+    "reason": "大型制作中实习生有机会给不同年龄、族裔的人工作，选 B。发型另有部门负责，特效化妆又高度专业化。",
+    "trap": "听到 don't expect 时先给特效实操画叉，避免把提及过的任务都算作机会。",
+    "second": "work with a range of age groups, as well as different ethnicities"
+  },
+  {
+    "id": "C21-T1-L-S2-Q13",
+    "skill": "locate",
+    "quote": "work with directors who are impatient, or unhappy with the makeup artist's work",
+    "reason": "高压环境的具体例子，是化妆师要与不耐烦或不满意效果的导演合作。A 用 difficult 来归纳这两种表现。",
+    "trap": "主管在此是要学习的榜样。很少无事可做也和长时间空等相反。"
+  },
+  {
+    "id": "C21-T1-L-S2-Q14",
+    "skill": "paraphrase",
+    "quote": "At first, I found it overwhelming and could hardly speak",
+    "reason": "第一次见名演员时，讲者敬畏得几乎说不出话。根据这个外在反应可推断非常拘谨，最接近 A。",
+    "trap": "后来觉得演员卸妆后普通，是她现在的看法。注意 At first 的时间限定。"
+  },
+  {
+    "id": "C21-T1-L-S2-Q15",
+    "skill": "scope",
+    "quote": "expected to have with them at all times",
+    "reason": "化妆包要随时带在身边，但内容物只需基本用品。A 同时保留随身携带和基本配置两个条件。",
+    "trap": "讲者建议看看其他人的包，动作方向与请别人检查自己的包相反。",
+    "second": "Just the essentials will do"
+  },
+  {
+    "id": "C21-T1-L-S2-Q16",
+    "skill": "paraphrase",
+    "quote": "you'll need to get approval from the makeup designer in charge of the department",
+    "reason": "建作品集时需要向负责部门的化妆设计师取得批准。get approval 正是 C 中获得照片使用许可的意思。",
+    "trap": "作品集以数字形式发送，无需冲印。下一段打印照片用于工作档案，是另一任务。"
+  },
+  {
+    "id": "C21-T1-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "get this done without wasting any time",
+    "reason": "需要帮演员清洁和保湿时，不能浪费时间，否则下一位化妆师会赶不上进度。这里强调动作迅速，选 C。",
+    "trap": "有些演员已自行准备好，这只说明何时需要介入。重点听介入后如何完成。",
+    "second": "otherwise the makeup artist will get behind schedule"
+  },
+  {
+    "id": "C21-T1-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "log them digitally and print out a hard copy",
+    "reason": "连续性工作要求给照片作数字登记，并把纸质副本按演员归档，方便几个月后重现妆容。核心能力是 A 所说的有条理地管理。",
+    "trap": "months later 说明资料要保存多久。时间跨度大并不等于这项任务要求赶速度。",
+    "second": "This information needs to be kept in good order"
+  },
+  {
+    "id": "C21-T1-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "anything from getting the teas and coffees to putting on a wash",
+    "reason": "一般事务从准备饮料到洗衣都有，愿意应对分配来的各种工作体现灵活性，符合 B。",
+    "trap": "这里的 whatever 强调任务范围广。端茶本身是否迅速并非评价依据。",
+    "second": "being willing to do whatever is asked of you"
+  },
+  {
+    "id": "C21-T1-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "keep up a swift pace and not spend too long on each person",
+    "reason": "面对大量群众演员，需要保持快节奏并控制每人化妆时间。swift pace 正是 C 所说的快速工作。",
+    "trap": "本组允许同一能力匹配不同职责。别因第十七题已用过 C 就强行另选。"
+  },
+  {
+    "id": "C21-T1-L-S3-Q21",
+    "skill": "pairs",
+    "quote": "The examples she gave were at a more global level",
+    "reason": "举例覆盖全球，让学生意识到海洋生物多样性受到的威胁范围很广，另一人也认同。B 概括了例子的广度。",
+    "trap": "国家层面限定的是政策改变建议。先听清 examples 的主语再判断范围。",
+    "second": "how wide-ranging the threats to ocean biodiversity are"
+  },
+  {
+    "id": "C21-T1-L-S3-Q22",
+    "skill": "pairs",
+    "quote": "I especially liked the way her lecture focused on more long-term issues.",
+    "reason": "两人都肯定讲座着眼长期问题，尤其是当下关注度低、未来可能很重要的问题。D 指的是议题本身的类型。",
+    "trap": "有人还说许多问题难见现实解决方案，不能选讲座提供实用办法。",
+    "second": "likely to be important in the future. That impressed me too"
+  },
+  {
+    "id": "C21-T1-L-S3-Q23",
+    "skill": "pairs",
+    "quote": "improvements in systems used for tracking marine animals",
+    "reason": "一人对动物追踪系统改进和机器人感兴趣，另一人也肯定机器人用于调查威胁。两种实例归纳为新技术应用，选 C。",
+    "trap": "喜欢讲者没用数字轰炸听众，不代表对庞大统计证据印象最深。",
+    "second": "how robotics can be used to investigate threats to biodiversity"
+  },
+  {
+    "id": "C21-T1-L-S3-Q24",
+    "skill": "pairs",
+    "quote": "quite unusual to have so many experts working together",
+    "reason": "专家众多且来自不同专业背景，这种合作被两人视为少见又令人兴奋。E 同时体现人员数量和专业多样性。",
+    "trap": "成员遍布世界各地随后被说成如今很常见，而且成员来源不同于研究覆盖区域。",
+    "second": "and from such different backgrounds"
+  },
+  {
+    "id": "C21-T1-L-S3-Q25",
+    "skill": "pairs",
+    "quote": "which is probably true, but he didn't really provide much information to explain why",
+    "reason": "谈狮子鱼文章时，学生认为危险性可能属实，但作者几乎没提供解释危险原因的资料。因此问题在于 G 所说的论据不足。",
+    "trap": "认可结论可能成立与认可论证充分是两回事。but 后才是对文章的评价。"
+  },
+  {
+    "id": "C21-T1-L-S3-Q26",
+    "skill": "pairs",
+    "quote": "I found it was made ten years ago so I gave up.",
+    "reason": "纪录片拍于十年前，当时对微塑料知之甚少。即使看到结尾的学生也觉得内容显旧，指向 B 的过时。",
+    "trap": "showing its age 评价资料时效，不能理解成节目在介绍刚出现的新威胁。",
+    "second": "it was showing its age"
+  },
+  {
+    "id": "C21-T1-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "Most of it was stating the obvious.",
+    "reason": "关于海洋污染的播客反复说农药和塑料有害，学生觉得人人都知道，没从中得到新东西，最贴近 F。",
+    "trap": "重点是信息太可预料。不要和前一项有具体年份依据的过时混为一谈。",
+    "second": "but everybody knows that anyway"
+  },
+  {
+    "id": "C21-T1-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "I ended up with a much better understanding of the issues.",
+    "reason": "海岸生态系统的书起初难读，最终却让读者更好理解问题。另一人也认可总结和图解，符合 H 的解释清楚。",
+    "trap": "hard going at first 带有阶段限定，不能停在开头的阅读困难上。",
+    "second": "it was a well-written summary of those"
+  },
+  {
+    "id": "C21-T1-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "The article on metal toxicity was way above my head",
+    "reason": "文章的专业深度超出两名学生的理解能力，一个读完仍不明白，另一个读不下去。这两种反应指向 A 所说的专业读者群。",
+    "trap": "above my head 指难以理解，不能由此推出作者缺少支持主张的证据。",
+    "second": "I gave up reading after the first chapter"
+  },
+  {
+    "id": "C21-T1-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "it presented a rather one-sided picture",
+    "reason": "浮动海上城市播客只讲人类获益，忽略环境影响。one-sided 与 E 所说的未平衡呈现恰好对应。",
+    "trap": "开头说节目有趣，though 后才是限制性评价。听清保留了哪面、遗漏了哪面。",
+    "second": "focused on how this would benefit people and ignored the effects on the environment"
+  },
+  {
+    "id": "C21-T1-L-S4-Q31",
+    "skill": "locate",
+    "quote": "One of these is metal - without that we'd have no machines and no transportation.",
+    "reason": "讲者先说工业离不开三种自然资源，再用 One of these 给出第一类金属。后两项化石燃料和橡胶已在题面。",
+    "trap": "机器和交通运输是缺乏金属时会失去的东西，不属于资源清单。"
+  },
+  {
+    "id": "C21-T1-L-S4-Q32",
+    "skill": "form",
+    "quote": "eight to ten years for a tree to start producing rubber",
+    "reason": "橡胶树要八至十年才开始产胶，因此种植过程很慢。录音中修饰 process 的 slow 在题面改作 is 后的表语。",
+    "trap": "年份只是说明生长速度的证据。此处需要形容词，不能填数字或副词。",
+    "second": "cultivating them's a slow process"
+  },
+  {
+    "id": "C21-T1-L-S4-Q33",
+    "skill": "paraphrase",
+    "quote": "if they find the demand for that crop is rising or falling",
+    "reason": "一般农作物可随需求升降调整生产，橡胶树却要提前多年种下。rising or falling 在题面改为 increasing or decreasing。",
+    "trap": "production 是需要调整的一方，空格要写促使生产者调整的市场因素。",
+    "second": "plant eight or ten years ahead, that's much harder"
+  },
+  {
+    "id": "C21-T1-L-S4-Q34",
+    "skill": "locate",
+    "quote": "it can't be grown in the northern or southern parts of the globe, only around the equator",
+    "reason": "温度、降雨和海拔等条件限制了种植范围。only around 对应笔记中的 only grows near，空格是赤道这一地理界线。",
+    "trap": "北部和南部在前半句都被否定。别把具体种植地区东南亚误填成地理界线。"
+  },
+  {
+    "id": "C21-T1-L-S4-Q35",
+    "skill": "form",
+    "quote": "when we've finished using them we can recycle them",
+    "reason": "水和玻璃用后可回收，后面的 this 指同一做法。橡胶虽然也能这样处理，但很困难。to 后用原形 recycle。",
+    "trap": "这一条已转到生产后的环节。不要复用上一条从树中提取乳胶的动作。",
+    "second": "although this is also possible with rubber, it's very difficult"
+  },
+  {
+    "id": "C21-T1-L-S4-Q36",
+    "skill": "logic",
+    "quote": "very little genetic diversity among the trees",
+    "reason": "基因多样性低让树木容易生病，后面才点明最危险的威胁是一种真菌。题干 a 提示填写单数致病因素。",
+    "trap": "巴西带来的少量种子解释基因多样性低的由来，与引起疾病的直接因素不同。",
+    "second": "The most dangerous threat is a fungus"
+  },
+  {
+    "id": "C21-T1-L-S4-Q37",
+    "skill": "paraphrase",
+    "quote": "has been repeatedly hit by extreme types of weather",
+    "reason": "新威胁的最后一项是反复遭遇极端天气。题面将 extreme types of weather 重新组织为 extreme weather events。",
+    "trap": "油棕种植属于上一项。听到 finally 应切换到另一个威胁。"
+  },
+  {
+    "id": "C21-T1-L-S4-Q38",
+    "skill": "form",
+    "quote": "compared with natural rubber, it's not anything like as strong",
+    "reason": "录音否定同等强度，表示合成橡胶远没有天然橡胶结实。题面用 less 加形容词表达同一比较，填 strong。",
+    "trap": "less 已带出较弱的方向，再填 weak 会把两者的强弱关系颠倒。"
+  },
+  {
+    "id": "C21-T1-L-S4-Q39",
+    "skill": "form",
+    "quote": "when it's pulled up and its roots cut open",
+    "reason": "拔出野生植物并切开根部，里面才发现橡胶。后面的复数代词 they 指 roots，填入时保留复数。",
+    "trap": "黄色花朵是辨认植物的外观线索，题目问橡胶具体存在哪个部位。",
+    "second": "they're found to contain rubber"
+  },
+  {
+    "id": "C21-T1-L-S4-Q40",
+    "skill": "paraphrase",
+    "quote": "They'll grow in all sorts of places",
+    "reason": "蒲公英适应性强，既能在许多地方生长，也不需要肥沃土壤。题面 good 对应 rich，保留其修饰的名词。",
+    "trap": "产胶量小描述产量，空格所在行讨论生长条件，注意 but 后的话题变化。",
+    "second": "they don't need rich soil"
+  }
+]

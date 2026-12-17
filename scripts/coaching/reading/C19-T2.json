@@ -1,0 +1,292 @@
+[
+  {
+    "id": "C19-T2-R-P1-Q01",
+    "skill": "locate",
+    "quote": "the forward and backward strokes of the piston",
+    "second": "the gear mechanism it was connected to produced rotary motion",
+    "reason": "瓦特与博尔顿的蒸汽机里，前后冲程属于活塞，齿轮机构负责产生旋转运动。题干问哪个部件的运动与齿轮系统相连，填 piston。",
+    "trap": "strokes 已由 movement 概括，空格要写发生运动的部件名。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q02",
+    "skill": "paraphrase",
+    "quote": "The demand for coal, which was a relatively cheap energy source, grew rapidly",
+    "reason": "原文说煤的需求迅速增加，笔记从供应角度改写成需要更多某种能源。the demand for 后直接给出燃料名称 coal。",
+    "trap": "后文的工厂和运输是耗能用途，题干要填能源本身。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q03",
+    "skill": "form",
+    "quote": "with the work performed in small workshops or even homes",
+    "reason": "题干已经写出在家工作，余下的另一个地点是小作坊。受一词限制去掉 small，取 in 后的复数名词 workshops。",
+    "trap": "原文先说作坊后说家，笔记顺序相反，不要重复 homes。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q04",
+    "skill": "paraphrase",
+    "quote": "With these machines, relatively little labour was required to produce cloth",
+    "reason": "机器出现后生产布匹所需的劳动力减少。relatively little 对应题干 not as much，两者都修饰不可数名词 labour。",
+    "trap": "抄原文英式拼法即可，答案也接受美式 labor。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q05",
+    "skill": "form",
+    "quote": "This method was cheaper and produced metals that were of a higher quality",
+    "reason": "改用焦炭后金属质量更高，原文 higher 与题干 better 同为比较表达。空格需它们所修饰的名词 quality。",
+    "trap": "cheaper 评价工艺成本，题干这里限定产出材料的性质。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q06",
+    "skill": "paraphrase",
+    "quote": "in response to demand created by the Napoleonic Wars (1803-15)",
+    "second": "the expansion of the railways from the 1830s",
+    "reason": "战争和铁路扩张都刺激了钢铁需求，但题干的 growth 特指有扩张动作的后一项。expansion of 后取 railways，题库也接受单数。",
+    "trap": "别见到第一个需求来源就停下，and 之后还有第二项。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q07",
+    "skill": "paraphrase",
+    "quote": "overcrowded cities suffered from pollution and inadequate sanitation",
+    "reason": "笔记把拥挤和污染先概括成 crowded、dirty，再把 inadequate 换成 lacked sufficient。缺少的城市卫生设施对应 sanitation。",
+    "trap": "pollution 是城市已有的问题，放在缺少某物的位置会反转意思。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q08",
+    "skill": "absence",
+    "quote": "steam-powered boats and ships were widely used to carry goods along Britain’s canals",
+    "reason": "原文说运输货物的蒸汽船在运河上广泛使用，没交代运河网络本身是否快速扩张，也没说明扩建目的，选 NOT GIVEN。",
+    "trap": "widely 描述船的使用范围，不能改成河道建设速度。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q09",
+    "skill": "logic",
+    "quote": "the smelting of iron ore with coke",
+    "second": "This method was cheaper and produced metals that were of a higher quality",
+    "reason": "This method 回指用焦炭冶炼。作者明确说这种方式更便宜，和题干声称成本上升形成直接对立，选 FALSE。",
+    "trap": "higher 修饰产出质量，别把它误接到成本上。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q10",
+    "skill": "absence",
+    "quote": "Samuel Morse and other inventors worked on their own versions in the United States",
+    "second": "Cooke and Wheatstone’s system was soon used for railway signalling in the UK",
+    "reason": "两套系统的研发者和英国系统的应用场景均有介绍，但没有比较可靠性。题干的 more reliable 缺少直接或间接依据，选 NOT GIVEN。",
+    "trap": "投入铁路使用或取得专利都不能证明另一系统表现更差。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q11",
+    "skill": "scope",
+    "quote": "improved the standard of living for the middle and upper classes",
+    "second": "many poor people continued to struggle",
+    "reason": "工业化提高了中上层生活水平，许多穷人却仍艰难度日。分群对比说明收益并未普及所有社会阶层，支持 TRUE。",
+    "trap": "全国总产出上升谈总体经济，不等于每个群体都改善生活。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q12",
+    "skill": "paraphrase",
+    "quote": "Many had spent years learning their craft",
+    "second": "they feared that unskilled machine operators were robbing them of their livelihood",
+    "reason": "多年学艺说明织工有专业技能，担心非熟练操作工抢走生计即担忧工作不保。题干转述这些人的看法，故为 TRUE。",
+    "trap": "believed 要核实当事人的忧虑，无须寻找已经失业的统计。"
+  },
+  {
+    "id": "C19-T2-R-P1-Q13",
+    "skill": "absence",
+    "quote": "In the days that followed, other Luddites were arrested",
+    "reason": "末段记录袭击后有人被捕及其后续遭遇，却没写当地居民持何种态度。是否有人同情被捕者，原文无从判断，选 NOT GIVEN。",
+    "trap": "严厉处罚反映政府行动，不能替代当地民众的态度。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q14",
+    "skill": "locate",
+    "quote": "both affect the production of adrenaline and cortisol — also known as ‘stress hormones’",
+    "reason": "题干的两种化合物在 D 段被直接点名，随后分别讨论肾上腺素和皮质醇与运动表现的联系。and 并列的两个名称是定位关键。",
+    "trap": "别把 challenge 与 threat 误当成化合物，它们是两种压力反应。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q15",
+    "skill": "gist",
+    "quote": "Developing psychological skills, such as visualisation",
+    "second": "Recreating competitive pressure during training can also help athletes learn how to deal with stress",
+    "reason": "F 段从心理想象写到训练中模拟比赛压力，多个例子都服务于怎样减少压力的负面作用，符合题干复数 strategies。",
+    "trap": "E 段列举症状，找策略要看运动员可以主动做什么。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q16",
+    "skill": "distractor",
+    "quote": "Emma Raducanu wrote about on social media",
+    "second": "which she later attributed to ‘the accumulation of the excitement and the buzz’",
+    "reason": "题干强调运动员本人如何解释。A 段写 Raducanu 在社交平台谈自己的经历，并把反应归于兴奋与喧闹的累积，选 A。",
+    "trap": "C 段也提到她，但那是作者分析可能的压力来源。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q17",
+    "skill": "locate",
+    "quote": "Research shows that the challenge states lead to good performance, while threat states lead to poorer performance",
+    "reason": "C 段用 Research shows 明示研究发现，再通过 while 对比挑战和威胁两类反应对应的好坏表现。题干要的关联在同一句完整出现。",
+    "trap": "D 段偏重具体激素与项目，题干要两类压力反应的一般研究结论。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q18",
+    "skill": "paraphrase",
+    "quote": "Psychologists can also help athletes change how they see their physiological responses",
+    "reason": "影响运动员如何看待自身反应，对应 change how they see。F 段明确提到心理学家可以协助改变这种认识，故选 F。",
+    "trap": "观众可能加重比赛压力，但此处找帮助重新解释反应的人。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "any potential dangers such as injury",
+    "reason": "B 段列举参赛带来的要求，potential dangers 对应 possible risk。such as 后给出运动员可能面临的具体危险，填 injury。",
+    "trap": "对成功概率的担忧是另一个并列要求，和伤害风险分开。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q20",
+    "skill": "paraphrase",
+    "quote": "In tennis players, cortisol has been associated with more unsuccessful serves",
+    "reason": "原文写网球运动员有更多失败发球，题干换个角度说成功的发球更少。两个方向同时反转，名词仍用复数 serves。",
+    "trap": "fewer 后接可数名词复数，另一项 anxiety 不符合结构。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q21",
+    "skill": "distractor",
+    "quote": "helping them see a higher heart rate as excitement, rather than nerves",
+    "reason": "心理学家帮助运动员把心率上升理解为兴奋。题干明确要正面感受，取 rather than 之前的 excitement。",
+    "trap": "nerves 同样能形容这种身体感受，却是文中要替换掉的解释。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q22",
+    "skill": "form",
+    "quote": "Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat",
+    "reason": "题干问能减轻压力反应的心理技巧。F 段在 such as 后举出想象训练，直接提取名词 visualisation，放在句首即可。",
+    "trap": "题库也接受美式 visualization，别把后文描绘画面的整串动作抄入。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q23",
+    "skill": "pairs",
+    "quote": "she began having difficulty regulating her breathing and heart rate during a match",
+    "reason": "比赛中她难以调节呼吸和心率，两项都是具体的压力反应表现。B 把这些细节概括为症状，原文有直接支持。",
+    "trap": "A 问退赛轮次，during a match 只表明发生在比赛过程中。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q24",
+    "skill": "pairs",
+    "quote": "a much larger audience, higher expectations and facing a more skilful opponent",
+    "reason": "C 段列出更多观众、更高期望和更强对手，解释温网中哪些因素可能加大她的压力。D 对应这组比赛条件。",
+    "trap": "F 段的减压方法是一般建议，未说明她本人已尝试，排除 C。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q25",
+    "skill": "pairs",
+    "quote": "The intensity with which a person experiences anxiety depends on the demands and resources they have",
+    "reason": "E 段用 depends on 给出焦虑强度的决定因素，即所面临的要求和可用资源。intensity 对应 how severe，选 A。",
+    "trap": "列举很多症状没有按出现频率排序，不能支持 C。"
+  },
+  {
+    "id": "C19-T2-R-P2-Q26",
+    "skill": "pairs",
+    "quote": "repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression",
+    "reason": "E 段末写反复焦虑伴随负面反应时，身心健康风险可能上升。repeated episodes 对应 too often，潜在危害正是 E。",
+    "trap": "B 问多久后出现影响，重复发生的频率不能当作起效时间。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q27",
+    "skill": "paraphrase",
+    "quote": "She was the only woman to win the Fields Medal",
+    "reason": "摘要用她在文中所述时期是唯一获此奖的女性作为理由，因此 as 后应表达在数学界独一无二的地位，选 H 的 unique。",
+    "trap": "D 的 single 能形容单个事物，放在 regarded as 后不能传达此处的非凡性。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q28",
+    "skill": "paraphrase",
+    "quote": "maths wasn’t her interest — reading was",
+    "reason": "小时候吸引她的是阅读，数学引不起兴趣。题干将这层否定写成 held little appeal for her，表示对她没什么吸引力，选 A。",
+    "trap": "这里问个人兴趣，后面成绩较差是另外给出的事实。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q29",
+    "skill": "paraphrase",
+    "quote": "He shared a famous maths problem from a magazine that fascinated her",
+    "reason": "哥哥分享的数学难题激起她浓厚兴趣。原文主动的 fascinated her 被摘要改成 she was ... by 的被动结构，选 C 的 intrigued。",
+    "trap": "G 的 involved 不能自然表达被一道难题吸引而着迷。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q30",
+    "skill": "paraphrase",
+    "quote": "she was curious, excited by what she did and also resolute in the face of setbacks",
+    "reason": "when things did not go smoothly 对应面对挫折时。原文用 resolute 形容她仍然坚定，选 B 的 determined。",
+    "trap": "inquiring mind 已经转写了 curious，这一空要取后一个面对困难的品质。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q31",
+    "skill": "paraphrase",
+    "quote": "the most rewarding part is the “Aha” moment, the excitement of discovery",
+    "reason": "她将顿悟时刻说成最有回报的部分，随后谈发现时的兴奋与理解新事物的喜悦。题干问由此获得的感受，选 J 的满足感。",
+    "trap": "E 的 achievement 指成就，和这里强调的内心体验区分开。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q32",
+    "skill": "form",
+    "quote": "That trail took her to the heights of original research into mathematics",
+    "reason": "题干将 research 换成 studies，空格在程度副词和名词之间，要填描述研究特点的形容词。original 表示有创见，对应 I 的 innovative。",
+    "trap": "这里 original 说的是研究的原创性，不能按时间上的最初理解。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q33",
+    "skill": "scope",
+    "quote": "Most Nobel prize winners were unexceptional in childhood",
+    "reason": "诺奖得主中多数人在童年表现平常。most 支持语气较弱的 many，unexceptional 也符合一般水平，两处均支持题干，选 YES。",
+    "trap": "不要仅凭一位天才的故事判断群体，直接找作者给出的比例词。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q34",
+    "skill": "absence",
+    "quote": "He failed the general part of the entry test to Zurich Polytechnic",
+    "second": "He struggled at work initially, but he kept plugging away",
+    "reason": "文章写爱因斯坦入学考试部分失利，工作起初也不顺利，但没有归因于缺乏自信。题干新增心理原因，判 NOT GIVEN。",
+    "trap": "坚持努力是应对挫折的行为，不能用它确定此前的自信程度。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "the jury is out on giftedness being innate",
+    "reason": "the jury is out 表示争论尚无定论，being innate 指与生俱来。作者承认天赋是否天生仍难形成一致看法，故为 YES。",
+    "trap": "下一分句确定可教的是高表现相关行为，和天赋来源是两个议题。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q36",
+    "skill": "absence",
+    "quote": "Most people say it is the intellect which makes a great scientist",
+    "reason": "末段谈爱因斯坦不认同大众对伟大科学家成因的看法，却没写公众如何评价他一生成果，也没说他为此难过，选 NOT GIVEN。",
+    "trap": "不同意判断与情绪上感到受伤并非同一件事。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q37",
+    "skill": "logic",
+    "quote": "It’s not that I’m so smart, it’s just that I stay with problems longer",
+    "reason": "爱因斯坦用投入更长时间、持续钻研来解释成就。题干反而把成功归因于处理问题的速度，和他强调的持久力相反，选 NO。",
+    "trap": "留意比较级 longer 所指的时间长度，不要把坚持理解成更快解题。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q38",
+    "skill": "paraphrase",
+    "quote": "develop the attributes of high performers — curiosity, persistence and hard work",
+    "reason": "Eyre 把好奇心、坚持和努力列为可培养的优秀学习者特质。C 的 spirit of inquiry 把好奇心具体化为对学习的探究意识。",
+    "trap": "D 把坚持改成一定要超过所有人，原文没有竞争排名的要求。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q39",
+    "skill": "scope",
+    "quote": "he doesn’t think unique and innate talents are at the heart of performance",
+    "second": "It’s not a magic number",
+    "reason": "Ericsson 不认为独特的先天才能居于表现的核心，受过训练的普通学生还可能胜过天赋突出者。这直接支持 B 的结论。",
+    "trap": "D 把约一万小时变成成才保证，作者特意否认它是神奇门槛。"
+  },
+  {
+    "id": "C19-T2-R-P3-Q40",
+    "skill": "scope",
+    "quote": "an adult or adults in the child’s life who valued and supported education",
+    "reason": "访谈显示孩子身边有重视并支持教育的成年人，可能是亲属也可能来自社区。D 保留了关键作用，又没有限定具体身份和人数。",
+    "trap": "B 要求父母双方支持，文中明确说一位成年人也可能起作用。"
+  }
+]

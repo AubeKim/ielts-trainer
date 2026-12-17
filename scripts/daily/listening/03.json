@@ -1,0 +1,183 @@
+{
+  "title": "Learning to sew after work",
+  "format": "Part 3 · Discussion",
+  "intro": "Two education students discuss an evening sewing course they observed and plan the final section of their report.",
+  "segments": [
+    {
+      "voice": "H",
+      "text": "Have you had a chance to look at the interviews from the sewing class?"
+    },
+    {
+      "voice": "T",
+      "text": "Yes. I'd assumed saving money was the main attraction for the adults who signed up."
+    },
+    {
+      "voice": "H",
+      "text": "So had I. Yet even people who mentioned the price of clothes put something else first."
+    },
+    {
+      "voice": "T",
+      "text": "Being able to make things that actually fit them. That came up in almost every interview."
+    },
+    {
+      "voice": "H",
+      "text": "And what did you make of the tutor's decision to start with paper rather than fabric?"
+    },
+    {
+      "voice": "T",
+      "text": "I thought it was to protect the machines until everyone knew how to use them."
+    },
+    {
+      "voice": "H",
+      "text": "She told me it was about confidence. Nobody minded spoiling a sheet of paper."
+    },
+    {
+      "voice": "T",
+      "text": "That makes sense. What about the pair work? I thought the more experienced students took over."
+    },
+    {
+      "voice": "H",
+      "text": "In the first session, yes. Then the tutor made them swap responsibilities every ten minutes."
+    },
+    {
+      "voice": "T",
+      "text": "Oh, I missed that change. Did it make a difference?"
+    },
+    {
+      "voice": "H",
+      "text": "Definitely. Even the quietest beginners were showing their partners how to do things by the end."
+    },
+    {
+      "voice": "T",
+      "text": "We should put an example of that in the report. Shall we include those photographs?"
+    },
+    {
+      "voice": "H",
+      "text": "Only the ones showing hands. We didn't get permission to publish anyone's face."
+    },
+    {
+      "voice": "T",
+      "text": "Right. And we could compare the two groups using the attendance records."
+    },
+    {
+      "voice": "H",
+      "text": "The second group met on a different night, though. Several people regularly worked late that day."
+    },
+    {
+      "voice": "T",
+      "text": "Good point. Let's use the diaries instead. They tell us what learners tried at home."
+    },
+    {
+      "voice": "H",
+      "text": "Fine. Can you draw up a chart of the different projects? I'll select some quotations."
+    },
+    {
+      "voice": "T",
+      "text": "Sure. I'll bring it to our meeting on Thursday."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What was the main reason for joining the course?",
+      "answers": [
+        "C"
+      ],
+      "proof": 3,
+      "why": "省钱是两名学生起初的猜想。采访显示，学员最看重能做出合身的衣服。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to reduce spending on clothes"
+        },
+        {
+          "key": "B",
+          "text": "to produce gifts for friends"
+        },
+        {
+          "key": "C",
+          "text": "to make clothes of the right size"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Why did the tutor ask beginners to practise on paper?",
+      "answers": [
+        "B"
+      ],
+      "proof": 6,
+      "why": "老师解释说，弄坏一张纸也不会心疼，可以减轻初学者对犯错的顾虑。",
+      "options": [
+        {
+          "key": "A",
+          "text": "to prevent damage to the equipment"
+        },
+        {
+          "key": "B",
+          "text": "to make mistakes feel less serious"
+        },
+        {
+          "key": "C",
+          "text": "to demonstrate how to draw a pattern"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What happened after the tutor changed the pair work?",
+      "answers": [
+        "A"
+      ],
+      "proof": 10,
+      "why": "每十分钟轮换职责后，连沉默的初学者也开始指导同伴。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Less experienced learners contributed more."
+        },
+        {
+          "key": "B",
+          "text": "Students finished each task more quickly."
+        },
+        {
+          "key": "C",
+          "text": "The tutor had to demonstrate more techniques."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Published photographs will show only the learners' ____.",
+      "answers": [
+        "hands"
+      ],
+      "proof": 12,
+      "why": "没有取得露脸授权，报告里只能放手部照片。答案用复数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Evidence about practice outside class will come from the learners' ____.",
+      "answers": [
+        "diaries"
+      ],
+      "proof": 15,
+      "why": "两组上课时间不同，出勤记录难以比较。日记能反映学员在家尝试了什么。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Different projects will be presented in a ____.",
+      "answers": [
+        "chart"
+      ],
+      "proof": 16,
+      "why": "一人整理项目图表，另一人挑选引语。题目问的是项目的呈现形式。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

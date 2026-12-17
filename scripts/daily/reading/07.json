@@ -1,0 +1,169 @@
+{
+  "title": "The cost of getting inside",
+  "format": "Academic Reading",
+  "intro": "An imaginary consumer laboratory develops a way of comparing how easily everyday products can be repaired.",
+  "paragraphs": [
+    "Two identical-looking desk lamps stand on a workbench, each with a faulty switch. A technician replaces the switch on the first lamp in six minutes. The second takes nearly an hour. The switches themselves come from the same supplier and cost exactly the same amount.",
+    "A team at the West Yard consumer laboratory designed this demonstration to explain a problem with its annual product guide. The guide had long listed the prices of spare parts. A reader who relied on those prices alone would have little reason to choose one of the lamps over the other.",
+    "The difference lay in the base. On the first lamp a small removable panel gave access to the switch. On the second, the casing consisted of two sections bonded together around the entire edge. Opening it without leaving a visible mark occupied most of the technician’s time.",
+    "Timing the job seemed an obvious way to improve the guide, until a second technician completed the slower repair in half the time. She had worked on a similar model the week before. The team realised that the order in which the products were tested could influence their positions in the guide.",
+    "The laboratory now asks a fresh pair of technicians to examine each product. They record the number of separate actions required to reach a faulty part, including any actions needed to remove unrelated components. A diagram supplied to all testers shows what counts as a single action. Lifting a cover, for example, is recorded separately from releasing the clips that hold it.",
+    "The guide also carries a photograph of each product after reassembly. This addition came at the suggestion of a reader who had successfully repaired a radio only to discover that its case would no longer sit squarely on a shelf."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph gives an example of a repair that left a product with a new problem?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "收音机恢复了功能，外壳却无法在架子上放平。这是修理后实际出现的新问题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph explains why a previous source of consumer information offered little help in choosing between two products?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "旧指南仅列零件价格，两盏灯的开关价格又相同，因此难以帮助读者作选择。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph identifies a possible effect of the sequence in which products were examined?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "前一周修过类似型号会缩短本次用时，测试先后次序可能影响排名。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What made the second lamp particularly time-consuming to repair?",
+      "answers": [
+        "A"
+      ],
+      "proof": 2,
+      "why": "外壳边缘整圈黏合，打开时还要避免留痕。费时的是接近开关的过程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The way the two parts of its casing were joined"
+        },
+        {
+          "key": "B",
+          "text": "The need to obtain a switch from a different supplier"
+        },
+        {
+          "key": "C",
+          "text": "The number of marks already present on its surface"
+        },
+        {
+          "key": "D",
+          "text": "The difficulty of locating a removable access panel"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "The revised assessment involves counting the separate ____ needed to gain access to a part.",
+      "answers": [
+        "actions"
+      ],
+      "proof": 4,
+      "why": "gain access to 与 reach 对应。统计单位是操作步骤 actions，而非拆下的零件数。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "A ____ helps testers apply the same definition of a single operation.",
+      "answers": [
+        "diagram"
+      ],
+      "proof": 4,
+      "why": "发给所有测试人员的 diagram 说明怎样划分一次操作，目的是统一判断标准。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

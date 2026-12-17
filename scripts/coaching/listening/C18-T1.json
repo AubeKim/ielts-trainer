@@ -1,0 +1,313 @@
+[
+  {
+    "id": "C18-T1-L-S1-Q01",
+    "skill": "detail",
+    "quote": "So next your postcode, please.",
+    "reason": "调查员从出生年份换到邮编。前半段是两字母接三十，后半段是七接 Y、Z，按原分组记成 DW30 7YZ。",
+    "trap": "首组末尾是数字零。第二组只以一个数字开头，核对共七个字母或数字。",
+    "second": "It's DW30 7YZ."
+  },
+  {
+    "id": "C18-T1-L-S1-Q02",
+    "skill": "distractor",
+    "quote": "It's the 24th of April, isn't it?",
+    "reason": "调查员先说四月二十四日，Sadie 一度以为是二十五日，随后说对方才对，所以恢复最早的日期，写 24 April。",
+    "trap": "听到 No 时弄清她否定的是自己刚才的猜测。you're 指最初报日期的人。",
+    "second": "Isn't it the 25th? No, actually, you're right."
+  },
+  {
+    "id": "C18-T1-L-S1-Q03",
+    "skill": "scope",
+    "quote": "I did some shopping but the main reason I came here was to go to the dentist.",
+    "reason": "购物已在题干给出。but 后面说明来城里的主要目的是看牙医，go to 被题干改成 visit to，取 dentist。",
+    "trap": "check-up 说明去做什么检查，visit to the 后问去见哪类人。"
+  },
+  {
+    "id": "C18-T1-L-S1-Q04",
+    "skill": "logic",
+    "quote": "because parking was so difficult to find and it costs so much",
+    "reason": "她放弃开车进城有两个相关原因，车位难找、停车太贵。it 回指 parking，和笔记中 cost of 对应。",
+    "trap": "后面三十分钟说的是乘巴士的耗时，不能与高费用这一栏混记。"
+  },
+  {
+    "id": "C18-T1-L-S1-Q05",
+    "skill": "detail",
+    "quote": "At the bus stop on Claxby Street.",
+    "reason": "问行程起点后，Sadie 报出上车的街道，调查员又按六个字母复核，得到肯定。题面已有 Street，填 Claxby。",
+    "trap": "按 CLAX、BY 分组检查。中间的音用一个 x 表达，不要按读音多补字母。",
+    "second": "Is that C-L-A-X-B-Y?"
+  },
+  {
+    "id": "C18-T1-L-S1-Q06",
+    "skill": "distractor",
+    "quote": "very convenient and quick when it's on time",
+    "reason": "讲者先夸准点时巴士方便快捷，随后切到今天早晨实际迟到了。题面 today 将答案限定在转折后的经历。",
+    "trap": "十分钟说明迟到多久，空格在 was 后面，填描述状态的形容词。",
+    "second": "but this morning it was late"
+  },
+  {
+    "id": "C18-T1-L-S1-Q07",
+    "skill": "scope",
+    "quote": "I mainly use the bus during the day",
+    "reason": "她平时主要白天乘车，但抱怨的是晚上在城里吃饭或看电影之后等车很久。班次少发生在 evening。",
+    "trap": "把常用时段和班次不满意的时段分别标注。后面的 there aren't that many 解释了 frequency。",
+    "second": "any time I've been in town in the evening"
+  },
+  {
+    "id": "C18-T1-L-S1-Q08",
+    "skill": "scope",
+    "quote": "Mainly just to go to the supermarket.",
+    "reason": "汽车使用一栏记录 Sadie 本人。她主要开车去超市，周末去高尔夫俱乐部用车的是丈夫，不能换成配偶的目的地。",
+    "trap": "用 My husband 标记主语改变，尤其留意两个地点前都出现 go to。",
+    "second": "My husband uses it at the weekends to go to the golf club."
+  },
+  {
+    "id": "C18-T1-L-S1-Q09",
+    "skill": "logic",
+    "quote": "I'm not keen on cycling there because of all the pollution.",
+    "reason": "题面 dislikes 对应 not keen on，there 回指市中心。because of 后直接给出她不爱在此骑车的原因，即污染。",
+    "trap": "她其实愿意骑车上班。这里的否定只限定在市中心骑车，别提前填住房问题。"
+  },
+  {
+    "id": "C18-T1-L-S1-Q10",
+    "skill": "paraphrase",
+    "quote": "I live in a flat - on the second floor and it doesn't have any storage",
+    "reason": "家里没有储物空间，只能把车留在公寓外的走廊。doesn't have any 与题干 a lack of 表达同一缺失。",
+    "trap": "hall 是不得已停放的地方。要填缺少的条件，不能填仍然存在的空间。",
+    "second": "we'd have to leave it in the hall outside the flat"
+  },
+  {
+    "id": "C18-T1-L-S2-Q11",
+    "skill": "paraphrase",
+    "quote": "we have brought in extra seats so that no one has to stand",
+    "reason": "临时加座后已经没人需要站着，但后排的人可能挤在一起。squashed 描述座位间距过小，对应 C。",
+    "trap": "不要把拥挤直接理解成座椅尺寸小。讲者交代了加座对后排造成的影响。",
+    "second": "the people at the back of the room may be a bit squashed"
+  },
+  {
+    "id": "C18-T1-L-S2-Q12",
+    "skill": "scope",
+    "quote": "Other considerations, such as reliability, are crucial in voluntary work",
+    "reason": "讲者认为可靠等素质才关键，而且经验表明这些素质与年龄无关，因而年龄没有其他条件重要，选 A。",
+    "trap": "十六岁和六十多岁只是说明跨度大，不能推算多数人的年龄或按年龄比较可靠性。",
+    "second": "age isn't related to these, in our experience"
+  },
+  {
+    "id": "C18-T1-L-S2-Q13",
+    "skill": "paraphrase",
+    "quote": "training doesn't end when you start working for us",
+    "reason": "培训在开始服务前、服务期间以及结束后都有，说明它持续进行。选项 A 用 continuous 概括了三个时间阶段。",
+    "trap": "培训全部面对面，而且常由资深志愿者主持。别把 managers 误听成授课人。",
+    "second": "it takes place before, during and after periods of work"
+  },
+  {
+    "id": "C18-T1-L-S2-Q14",
+    "skill": "pairs",
+    "quote": "What we value is dedication.",
+    "reason": "机构看重 dedication，接着用低收入志愿者仍全力投入的例子说明。B 的 commitment 与这种投入程度同义。",
+    "trap": "收入虽然被提到，组织却明确表示不会过问。例子借收入作衬托，重心在投入。",
+    "second": "still give their full energy to the work they do with us"
+  },
+  {
+    "id": "C18-T1-L-S2-Q15",
+    "skill": "pairs",
+    "quote": "it is critical that you have enough hours in the day",
+    "reason": "申请前必须确认每天有足够时间承担双方商定的岗位。这里的 available 指能腾出时间，选 E。",
+    "trap": "想积累工作经验和实现心愿都是申请动机，负责人一开始就说不介意动机。",
+    "second": "for whatever role we agree is suitable for you"
+  },
+  {
+    "id": "C18-T1-L-S2-Q16",
+    "skill": "pairs",
+    "quote": "the creativity to come up with an imaginative or novel way of fundraising",
+    "reason": "筹款希望有人能想出富有创意的新办法。imaginative 和 novel 都指向 B 的新颖点子。",
+    "trap": "站在商店门口捧募捐箱被当作单调的旧方法，不能由 shops 推出需要零售经验。"
+  },
+  {
+    "id": "C18-T1-L-S2-Q17",
+    "skill": "pairs",
+    "quote": "it's useful if you can walk for long periods, sometimes uphill",
+    "reason": "清理垃圾时可能长时间步行，还要走上坡路。选项 G 把完成这些动作所需的体力概括为良好体能。",
+    "trap": "现有成员有些年纪大却依然活跃，讲者在强调体能而非年龄。"
+  },
+  {
+    "id": "C18-T1-L-S2-Q18",
+    "skill": "pairs",
+    "quote": "You don't need to have children yourself",
+    "reason": "帮助孩子了解健康生活的岗位看重营养方面的知识。nutrition 与 D 中的食物和饮食知识相符。",
+    "trap": "与孩子合作容易让人想到育儿经验，但讲者专门说自己不必有孩子。",
+    "second": "it's good if you know something about nutrition"
+  },
+  {
+    "id": "C18-T1-L-S2-Q19",
+    "skill": "pairs",
+    "quote": "especially if you have done some acting",
+    "reason": "故事俱乐部会根据读过的书组织演出，需要戏剧方面的协助。因此有过表演经历符合 A 的舞台经验。",
+    "trap": "读书只是剧目素材来源。要提取志愿者能为演出提供的能力。",
+    "second": "we're always looking for support with the theatrical side of this"
+  },
+  {
+    "id": "C18-T1-L-S2-Q20",
+    "skill": "pairs",
+    "quote": "your priority will be to take in a lot of information",
+    "reason": "这一岗位起初需要吸收大量信息，不能遗漏重要环节和细节。题目把这种要求概括成记忆力好，选择 F。",
+    "trap": "将来或许会教别人，但 Initially 把答案拉回初期最重要的能力。",
+    "second": "not forget any important steps or details"
+  },
+  {
+    "id": "C18-T1-L-S3-Q21",
+    "skill": "distractor",
+    "quote": "this guy sat right in front of me and he was so tall!",
+    "reason": "Chantal 特意早到，已有座位，后来正前方坐了一位很高的人，挡住视线。换座后才看得清，因此选 A。",
+    "trap": "旁人聊天是 Hugo 的猜测，Chantal 用 It wasn't that 明确否认。",
+    "second": "It's hard to see through people's heads, isn't it?"
+  },
+  {
+    "id": "C18-T1-L-S3-Q22",
+    "skill": "scope",
+    "quote": "areas of work that we hadn't even thought of",
+    "reason": "两人都没预料到时装行业有这么多职业方向，时装新闻只是其中一例。令他们意外的是选择多样，符合 B。",
+    "trap": "行业竞争激烈前有 we know 和 obvious，属于原先已知的信息。",
+    "second": "I wasn't expecting so many career options."
+  },
+  {
+    "id": "C18-T1-L-S3-Q23",
+    "skill": "logic",
+    "quote": "It was a bit harsh, though!",
+    "reason": "讲者似乎预设学生对行业认识狭窄，Chantal 觉得这话严苛，Hugo 也说他们才大一。两人都认为这种评价有时不够公平，选 A。",
+    "trap": "行业本身艰难是学生承认的事实。评价对象是讲者对学生的说法，而非对行业的批判。",
+    "second": "we're only first years, after all. We've got a lot to learn"
+  },
+  {
+    "id": "C18-T1-L-S3-Q24",
+    "skill": "scope",
+    "quote": "They could have asked more people like today's speaker",
+    "reason": "中学时职业讲座很多，时机也合适，但他们认为应请真正了解行业的专家来讲。两人批评的是建议提供者，选 C。",
+    "trap": "分别用 numerous 和 just when we needed 排除数量不足与时间不合适。",
+    "second": "just when we needed to be, but not by the experts who really know stuff"
+  },
+  {
+    "id": "C18-T1-L-S3-Q25",
+    "skill": "distractor",
+    "quote": "keep an open mind till the end",
+    "reason": "Chantal 想到课程结束前都保留选择，Hugo 则主张现在就确定方向。他们争论的是何时选择职业，选 B。",
+    "trap": "把 till the end 和 now 圈起来。两人并没有就某一个具体职业孰优进行比较。",
+    "second": "it's better to pick an area of the industry now"
+  },
+  {
+    "id": "C18-T1-L-S3-Q26",
+    "skill": "logic",
+    "quote": "I'm prepared for that, aren't you?",
+    "reason": "Hugo 说自己已做好无薪做助手的准备，并认为讲者和其他人都证实这一现实。因此选 A 的现实态度。",
+    "trap": "不愿接受这套说法的是 Chantal。题目单问 Hugo，不能拿另一人的反应替代。",
+    "second": "she knows it's the case - and everyone else says the same"
+  },
+  {
+    "id": "C18-T1-L-S3-Q27",
+    "skill": "pairs",
+    "quote": "she was more interested in her own appearance than his!",
+    "reason": "客户批评她更关注自己的外表，随后又说她承认客户说得对。B 是她本人事后认可的失误。",
+    "trap": "不是所有客户批评都等于本人承认。听见 realise he was right 才能确定。",
+    "second": "she did realise he was right about that"
+  },
+  {
+    "id": "C18-T1-L-S3-Q28",
+    "skill": "pairs",
+    "quote": "she should have hidden her negative feelings about him, but she didn't",
+    "reason": "should have hidden 表示本应把负面感受藏起来，but she didn't 说明实际没有做到。这正是 E 所说的把对客户的不满表现出来。",
+    "trap": "这里后悔的是情绪外露，不能把本来应该隐藏情绪误读成对雇主不诚实。"
+  },
+  {
+    "id": "C18-T1-L-S3-Q29",
+    "skill": "pairs",
+    "quote": "garments sold there were being returned because they... fell apart in the wash!",
+    "reason": "Hugo 以衣服洗后散架被退回为例，Chantal 也认可这类信息有用。A 把这个例子概括为顾客退货的原因。",
+    "trap": "例子只是一种质量原因。选项要概括共同认可的信息类别，而非商品价格或尺码。",
+    "second": "it would be good to know that kind of thing"
+  },
+  {
+    "id": "C18-T1-L-S3-Q30",
+    "skill": "pairs",
+    "quote": "it would be useful to know if there's a gap in the market",
+    "reason": "gap in the market 随即被解释为消费者到处寻找、商店却没有进货的款式。C 描述的正是这种未满足的需求。",
+    "trap": "平均顾客尺码被 Hugo 归为生产商的问题，不能视为两人都认可的设计信息。",
+    "second": "an item that no one's stocking but that consumers are looking for"
+  },
+  {
+    "id": "C18-T1-L-S4-Q31",
+    "skill": "paraphrase",
+    "quote": "Elephants were routinely knocking down fences around the park",
+    "reason": "大象因食物竞争而外出寻找食物，常撞倒公园周围的围栏。题干将 knocking down 造成的后果概括为 damage to。",
+    "trap": "hunger 已在上一行。这里要写需要花钱维修的实物，保留 fences 的复数。",
+    "second": "had to be repaired at a significant cost"
+  },
+  {
+    "id": "C18-T1-L-S4-Q32",
+    "skill": "paraphrase",
+    "quote": "Elephants were moved in groups of between eight and twenty, all belonging to one family.",
+    "reason": "录音先交代每组数量，再用 all belonging to one 说明亲属关系。笔记 from the same 正是对这个限定的改写。",
+    "trap": "eight 和 twenty 描述组的规模。题干问共同归属，应使用单数 family。"
+  },
+  {
+    "id": "C18-T1-L-S4-Q33",
+    "skill": "locate",
+    "quote": "A team of vets and park rangers flew over the park in helicopters",
+    "reason": "兽医和护林员是动作执行者，开阔平地是目的地。made use of 要填他们飞越园区时所乘的直升机，原文用复数。",
+    "trap": "将题干中的人员、工具、目的地各自对应，避免误把 rangers 当工具。",
+    "second": "directed to a designated open plain"
+  },
+  {
+    "id": "C18-T1-L-S4-Q34",
+    "skill": "paraphrase",
+    "quote": "as quickly as possible so as to minimise the stress caused",
+    "reason": "尽快完成这一步的目的在 so as to 后面，minimise 对应笔记中的 reduce。需要降低的是整个过程给动物造成的压力。",
+    "trap": "语速加快时先听清目的连接词。题目问为何要快，不是问完成时间。"
+  },
+  {
+    "id": "C18-T1-L-S4-Q35",
+    "skill": "distractor",
+    "quote": "none of the elephants were lying on their chests",
+    "reason": "第一种姿势由 none 否定，因为可能压迫肺部。So 后给出的实际体位是侧卧，原文 on their sides 保留复数。",
+    "trap": "用否定词给 chests 标记为排除项，别因听到相同的 on their 结构就抢填。",
+    "second": "all the elephants had to be placed on their sides"
+  },
+  {
+    "id": "C18-T1-L-S4-Q36",
+    "skill": "paraphrase",
+    "quote": "It was very important to keep an eye on their breathing",
+    "reason": "原文 keep an eye on 表示持续留意，题目用 monitored constantly 转述。被监测的生理活动是 breathing。",
+    "trap": "下一句的 breaths 是可数的一次次呼吸，空格要写监测项目，注意以 ing 结尾。"
+  },
+  {
+    "id": "C18-T1-L-S4-Q37",
+    "skill": "form",
+    "quote": "Measurements were taken of each elephant's tusks",
+    "reason": "测量象牙后插入了关于大象风险的说明，and also of 才回到并列测量项目。第二项是脚，复数用 feet。",
+    "trap": "中间插入语较长，先抓住 measurements of 的支配关系。不要照搬插入语中的名词。",
+    "second": "and also of their feet"
+  },
+  {
+    "id": "C18-T1-L-S4-Q38",
+    "skill": "paraphrase",
+    "quote": "Employment prospects have improved enormously",
+    "reason": "转入当地社区获益后，讲者说就业前景大为改善。题目把 prospects 换成 opportunities，保留名词 employment。",
+    "trap": "生活水平提高是带来的后果。先锁定能直接与 opportunities 组成词组的成分。",
+    "second": "contributing to rising living standards for the whole community"
+  },
+  {
+    "id": "C18-T1-L-S4-Q39",
+    "skill": "form",
+    "quote": "Poaching is no longer an issue",
+    "reason": "讲者说过去参与偷猎的人有了更可靠的收入来源，许多人还主动上交武器。笔记把人数和物品数量两方面都归入减少的项目。",
+    "trap": "them 回指前文的人。空格和 poachers 并列，保留 give up 后宾语的复数词尾。",
+    "second": "many of them volunteered to give up their weapons"
+  },
+  {
+    "id": "C18-T1-L-S4-Q40",
+    "skill": "locate",
+    "quote": "All this has been a big draw for tourism",
+    "reason": "项目提升了吸引游客的能力。随后用对国内生产总值的贡献作比较，which 回指前面的旅游业，填 tourism。",
+    "trap": "违法野生动物贸易只是比较基准。先找关系从句的先行词，再确定增加的是哪个行业。",
+    "second": "contributes five times more than the illegal wildlife trade to GDP"
+  }
+]

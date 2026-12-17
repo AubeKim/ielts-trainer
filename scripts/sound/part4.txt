@@ -1,0 +1,67 @@
+N|Part four.|0.6
+N|You will hear part of a geography lecture about tracing the route of a stream that has disappeared from view.
+N|First, you have some time to look at questions thirty-one to forty.|55
+N|Now listen and answer questions thirty-one to forty.|1.5
+L|Imagine walking through the middle of a town on a warm afternoon.
+L|You stop to tie your shoelace and, for the first time, you become aware of the sound of running water somewhere beneath your feet.
+L|There's nothing unusual about that, you might say.
+L|After all, there must be pipes under practically every street.
+L|But what if the water you're hearing once flowed through a meadow, and the street itself follows the line of a stream?
+L|How would you go about finding out?|0.55
+L|This afternoon I'd like to give you a practical problem in historical geography.
+L|We'll use a made-up town, which we'll call Millbrook, so that nobody has the advantage of knowing the area already.
+L|In your folders you'll find a selection of documents relating to the town at different stages in its development.
+L|By the end of the session, you should be able to suggest a fairly convincing route for the missing stream.|0.55
+L|Let's start with the written records.
+L|The name of the town rather gives away the fact that there was once a mill there.
+L|And certainly, at one stage, farmers from the surrounding villages brought their grain into town to be ground.
+L|But the oldest business in the records had quite a different use for the stream.
+L|It relied on enormous quantities of water in the production of leather, most of which went to a local firm that made riding boots.
+L|The business expanded rapidly, and for a time it occupied almost the entire eastern bank.|0.55
+L|Not surprisingly, this industry had an impact on the people living nearby.
+L|You might expect to find complaints about the noise of carts arriving before dawn, or the state of the road after heavy rain.
+L|In fact, what prompted a group of neighbours to write to the council was the smell coming from the stream.
+L|Their letter tells us something useful, because underneath each signature there's an address.
+L|If we plot those addresses, we can begin to narrow down the area we need to investigate.|0.6
+L|Maps would seem to offer a much quicker solution.
+L|Unfortunately, the earliest maps in your folders were drawn up to settle disputes about the ownership of land.
+L|Unless the water formed a boundary, the surveyor had little reason to put it in.
+L|The first really detailed plans were commissioned much later, by a group of insurance companies.
+L|They needed to know how easily a fire might spread from one building to the next, and where water could be obtained to put it out.|0.55
+L|Even on these plans, parts of the stream are missing.
+L|But notice the little pairs of parallel lines where the roads appear to become narrower for a few metres.
+L|Consult the key and you'll find that these symbols represent bridges.
+L|In isolation, each one tells you very little.
+L|Taken together, they give you a series of points through which the stream almost certainly passed.|0.55
+L|Then there are the photographs taken from the air just before the centre of town was redeveloped.
+L|On a first inspection, you might be tempted to trace every dark strip running between the buildings.
+L|Do look at the second set of images, taken later in the day.
+L|Several of those dark strips have changed position.
+L|They're simply shadows, and you can safely disregard them.
+L|The remaining ones deserve closer attention.|0.95
+L|So, how are you going to bring all this material together?
+L|I'll talk you through the procedure I'd like you to follow.
+L|Begin with the two large maps, which have already been reproduced at the same scale.
+L|To line them up, you need something you're certain hasn't moved.
+L|The market, despite having the same name on both maps, was relocated when the railway arrived.
+L|The church, on the other hand, is still on its original site.
+L|Use that as your fixed point, and make sure north is in the same direction on both sheets.|0.6
+L|Next, lay a sheet of tracing paper over the maps.
+L|Mark the places where you've got evidence of water and sketch in a route that connects them.
+L|At this stage, work in pencil.
+L|You'll probably want to rub out half of what you've drawn once you've considered the next piece of evidence.|0.6
+L|For a real town, this would be the moment to get outside and walk the route.
+L|For Millbrook, you'll have to make do with the three-dimensional model at the back of the room.
+L|What you're checking here is the direction of the slope.
+L|A line that looks perfectly reasonable on paper may involve water travelling uphill for a hundred metres or so.
+L|If that happens, go back and reconsider your interpretation of the documents.|0.6
+L|After that, there's a set of interviews to listen to.
+L|These are with residents who can remember the town before the last section of the stream was covered over.
+L|The recordings were made separately, so that one person's recollections wouldn't influence anyone else's.
+L|Listen for details that occur in more than one account, particularly where your documentary evidence is thin.|0.55
+L|Finally, produce a map that communicates how certain you are about each section of the route.
+L|Keep the width of your line constant, or people may think you're showing how broad the stream was.
+L|Instead, vary its colour, and provide a key so that the reader can tell at a glance which sections are still open to question.
+L|That's an important part of the exercise.
+L|An honest indication of what you don't know can be just as valuable as an accurate account of what you do.|1.5
+N|That is the end of part four.|0.5

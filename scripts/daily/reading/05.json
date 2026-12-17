@@ -1,0 +1,103 @@
+{
+  "title": "An office for unplanned conversations",
+  "format": "Academic Reading",
+  "intro": "The writer examines how a company might choose the right amount of shared workspace for a partly remote workforce.",
+  "paragraphs": [
+    "At noon on an ordinary Wednesday, a visitor to a design firm might count twenty people at a bank of sixty desks. A director looking for savings could reasonably ask why the firm was paying for so many empty seats. I would be reluctant to give up the space before finding out what those twenty people had come to do. A head count tells us very little about the value of an office visit.",
+    "Imagine that each employee is free to select two office days a week. On any given day the building may accommodate a pleasant mixture of people who would otherwise seldom meet. For a recently recruited designer hoping to watch an experienced colleague discuss a project with a client, however, this freedom presents a problem. The chances of the two designers and the client being present together may be quite small. A cheap solution would be to publish a calendar of client visits that junior staff could consult before choosing their days.",
+    "There are conversations which no calendar can predict. A designer carrying a sample of coloured glass to a meeting may be stopped by a colleague who recognises the material from a previous commission. An exchange lasting a minute could save hours of searching for a suitable supplier. This is a good reason to keep a generous area around shared equipment, where people from different teams have occasion to pause.",
+    "My preference would be to test a smaller allocation of desks for a month while preserving these informal meeting places. During the experiment I would ask staff to keep a brief record of the people they had hoped to see and the people they had actually encountered. The names appearing unexpectedly in the second column might provide the strongest case for retaining a shared office."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer regards a count of occupied desks as sufficient evidence for deciding how much space to give up.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 0,
+      "why": "作者在弄清到访目的前不愿放弃空间，单看已占用的座位不足以做决定。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks that freedom to choose office days can make it harder for new staff to learn from colleagues.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 1,
+      "why": "三方同时到场的机会可能很少，新员工也就难以旁听资深同事与客户的讨论。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that clients generally prefer visiting the office early in the week.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 1,
+      "why": "作者建议公布客户到访日历，但没有讨论客户偏好星期几。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer supports providing space for people to stop and talk near equipment used by several teams.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 2,
+      "why": "keep a generous area around shared equipment 表达了作者对保留交流空间的支持。"
+    },
+    {
+      "kind": "choice",
+      "prompt": "What is the point of the example involving coloured glass?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "同事恰好认出材料，短暂交流就可能省下寻找供应商的时间。例子说明偶遇的实际价值。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Some materials are easier to assess in natural light."
+        },
+        {
+          "key": "B",
+          "text": "An accidental meeting may solve a practical problem quickly."
+        },
+        {
+          "key": "C",
+          "text": "Clients often change their minds after seeing physical samples."
+        },
+        {
+          "key": "D",
+          "text": "Experienced employees can usually predict the needs of other teams."
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Which entries in the proposed records would most interest the writer?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "第二栏中意外出现的人名，是员工实际碰到却没预先打算见的人。",
+      "options": [
+        {
+          "key": "A",
+          "text": "The names of clients who cancelled a visit"
+        },
+        {
+          "key": "B",
+          "text": "The names of colleagues who were absent repeatedly"
+        },
+        {
+          "key": "C",
+          "text": "The names of people who booked desks well in advance"
+        },
+        {
+          "key": "D",
+          "text": "The names of people met without a prior intention to see them"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Trying out a new kettle",
+  "format": "Part 1 · Conversation",
+  "intro": "A participant in a product trial speaks to a designer about a kettle she has been using at home.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Hello, I'm calling with my comments on your kettle. I think you've got me down as tester number thirteen."
+    },
+    {
+      "voice": "L",
+      "text": "Let me check. Thirteen tested a toaster. You're thirty, according to my list."
+    },
+    {
+      "voice": "R",
+      "text": "Ah, right. Well, my first impression was that the kettle looked rather heavy."
+    },
+    {
+      "voice": "L",
+      "text": "A few people have said that. How did it feel when you picked it up?"
+    },
+    {
+      "voice": "R",
+      "text": "Surprisingly light, actually. The handle was a bit wide for me, though, especially when the kettle was full."
+    },
+    {
+      "voice": "L",
+      "text": "I'll make a note of that. Could you see the markings for the water level clearly?"
+    },
+    {
+      "voice": "R",
+      "text": "The numbers were large enough, but they were printed in grey. I'd have preferred black."
+    },
+    {
+      "voice": "L",
+      "text": "Thanks. We tried to make it easy to open the lid with just one hand. How did you get on?"
+    },
+    {
+      "voice": "R",
+      "text": "Once I found the button, it was fine. I'd expected it on the top, and it's underneath the handle."
+    },
+    {
+      "voice": "L",
+      "text": "That's useful. And was there a feature you'd particularly like us to keep?"
+    },
+    {
+      "voice": "R",
+      "text": "The whistle. My old kettle had a little light that went out, but I couldn't see it from the table."
+    },
+    {
+      "voice": "L",
+      "text": "Right. If we sent you a second model, could you test that one as well?"
+    },
+    {
+      "voice": "R",
+      "text": "Certainly, but I'm away until the end of April. Could you send it in May?"
+    },
+    {
+      "voice": "L",
+      "text": "Of course. Would you like us to collect the first one from your workplace again?"
+    },
+    {
+      "voice": "R",
+      "text": "I'll be at home on Wednesday, if someone could call there instead."
+    },
+    {
+      "voice": "L",
+      "text": "That's fine. We'll send a driver round in the afternoon."
+    }
+  ],
+  "items": [
+    {
+      "kind": "gap",
+      "prompt": "Participant number ____",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "proof": 1,
+      "why": "来电者把编号记成十三，设计师核对名册后说明十三号试用烤面包机，她是三十号。",
+      "limit": 1,
+      "allowNumber": true
+    },
+    {
+      "kind": "gap",
+      "prompt": "The handle felt too ____ when the kettle was full.",
+      "answers": [
+        "wide"
+      ],
+      "proof": 4,
+      "why": "起初只是看起来重，提起时其实很轻。真正不便的是把手太宽。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Preferred colour for the water level numbers ____",
+      "answers": [
+        "black"
+      ],
+      "proof": 6,
+      "why": "数字现为灰色，试用者希望改为黑色。题干问偏好的颜色。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Current location of the button for the lid, under the ____",
+      "answers": [
+        "handle"
+      ],
+      "proof": 8,
+      "why": "试用者以为按钮在顶部，实际在把手下方。听清预期与现状的区别。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Feature worth retaining, the ____",
+      "answers": [
+        "whistle"
+      ],
+      "proof": 10,
+      "why": "旧壶用灯提示，在桌边看不到。因此试用者希望保留新壶的鸣笛提示。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "gap",
+      "prompt": "Month requested for delivery of the next model ____",
+      "answers": [
+        "May"
+      ],
+      "proof": 12,
+      "why": "试用者四月底才回来，要求五月再寄第二款。这里的 May 是月份。",
+      "limit": 1,
+      "allowNumber": false
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "title": "A button with a memory",
+  "format": "Academic Reading",
+  "intro": "The writer examines how an everyday control can convey information about an action that has already taken place.",
+  "paragraphs": [
+    "A visitor to an unfamiliar building presses the button beside a lift. Nothing appears to happen. A moment later the doors open, revealing that the lift was already on its way. The visitor is left with a small but genuine uncertainty. Did pressing the button achieve anything?",
+    "For the person who designed the control, the answer may seem obvious. The button moved beneath the visitor’s finger and sprang back into place. That movement confirmed that the mechanism had operated. It gave the visitor no lasting indication of whether a request for the lift had been registered, particularly if someone else had made the same request a few seconds earlier.",
+    "A light that stays on until the lift arrives deals with much of this uncertainty. Its value becomes especially apparent when a second visitor approaches. Without having witnessed the original action, the newcomer can see that a request is outstanding. In effect, the control preserves a small piece of information on behalf of people who have never met.",
+    "A similar problem arises with a kettle in a shared kitchen. The switch returns to its original position as soon as the water boils. Someone arriving a minute later may switch it on again, unaware that a colleague has just done so. A temperature display could supply useful information here, even though it would tell the newcomer nothing about the identity of the previous user.",
+    "It would be a mistake to infer that every object should carry a detailed history of its use. A lift passenger generally has little interest in how long the previous hundred passengers waited. The design question is which trace of an earlier action might change the next person’s decision, and how long that trace should remain available.",
+    "I would judge the success of such a control partly by the number of unnecessary actions it prevents. A perfectly informative light might receive very little conscious attention. Its effect could be visible chiefly in the hand that remains in a pocket as the next passenger approaches."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph proposes assessing a design through behaviour that ceases to occur?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "以避免了多少多余动作来评估设计，例子是下一位乘客没有再伸手按按钮。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph explains why physical feedback from a mechanism may leave an important question unresolved?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "按钮回弹能证实机械动作发生过，却没有持续显示请求是否已登记，二者需区分。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph suggests that a reading of an object’s current condition could prevent someone repeating a colleague’s action?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "温度显示能让后来的人知道水仍很热，从而避免同事刚烧开水就再次启动水壶。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "An approaching visitor can tell that a request is still active by looking at a ____ that remains on.",
+      "answers": [
+        "light"
+      ],
+      "proof": 2,
+      "why": "still active 对应 outstanding。持续亮着的 light 把先前有人叫梯的信息保留下来。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer favours making a comprehensive record of previous use available on every object.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 4,
+      "why": "作者明确反对每件物品都显示完整历史，主张筛选会影响下一位使用者决策的信息。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer thinks that adding a waiting-time display would be prohibitively expensive.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 5,
+      "why": "作者只讨论指示灯能否避免多余动作，以及乘客需要哪些信息。安装等候时长显示器的成本没有提及。"
+    }
+  ]
+}

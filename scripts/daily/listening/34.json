@@ -1,0 +1,219 @@
+{
+  "title": "The summer streets walk",
+  "format": "Part 2 · Talk",
+  "intro": "An urban designer leads a tour of a district where the council has been testing different ways of providing relief from summer heat.",
+  "segments": [
+    {
+      "voice": "R",
+      "text": "Our walk starts at the old tram stop, where the council installed a digital thermometer three summers ago."
+    },
+    {
+      "voice": "R",
+      "text": "It attracted a lot of interest, but the figures on the screen told us very little about the experience of walking through town."
+    },
+    {
+      "voice": "R",
+      "text": "So last summer we lent portable sensors to pedestrians and asked them to follow their usual routes."
+    },
+    {
+      "voice": "R",
+      "text": "The hottest stretch on the way to school turned out to be outside the post office."
+    },
+    {
+      "voice": "R",
+      "text": "We'd hoped to plant trees there, but there's a network of pipes immediately below the pavement."
+    },
+    {
+      "voice": "R",
+      "text": "Instead, the post office agreed to extend its striped awning right across the footpath."
+    },
+    {
+      "voice": "R",
+      "text": "Look across the road at the cinema. The roof has been painted a much lighter colour to reflect more sunlight."
+    },
+    {
+      "voice": "R",
+      "text": "You can only see the change from the top deck of a passing bus."
+    },
+    {
+      "voice": "R",
+      "text": "Behind the cinema there's a small courtyard where we used to keep the rubbish bins."
+    },
+    {
+      "voice": "R",
+      "text": "A gate has been opened at either end so that a breeze can pass between the buildings."
+    },
+    {
+      "voice": "R",
+      "text": "Our final stop is the bus station, where passengers used to queue along a wall facing the afternoon sun."
+    },
+    {
+      "voice": "R",
+      "text": "The queue now forms on the opposite side, under a line of trees that were already there."
+    },
+    {
+      "voice": "R",
+      "text": "We'd like to repeat the survey this year, and there are places for volunteers on the evening shift."
+    },
+    {
+      "voice": "R",
+      "text": "We've got enough people for the morning and lunchtime walks, but very few for the journey home."
+    },
+    {
+      "voice": "R",
+      "text": "You can collect a sensor from me when the tour ends."
+    }
+  ],
+  "items": [
+    {
+      "kind": "choice",
+      "prompt": "What did the council change about its method of collecting temperature data?",
+      "answers": [
+        "B"
+      ],
+      "proof": 2,
+      "why": "最初只有固定站点的温度计，后来请行人携带传感器，沿平常路线测量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "It began taking readings every summer."
+        },
+        {
+          "key": "B",
+          "text": "It gathered readings on the move."
+        },
+        {
+          "key": "C",
+          "text": "It replaced electronic equipment with interviews."
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "prompt": "Trees could not be planted outside the post office because of underground ____.",
+      "answers": [
+        "pipes"
+      ],
+      "proof": 4,
+      "why": "人行道正下方铺有管网，所以改用遮阳篷。空格问的是地下障碍物。",
+      "limit": 1,
+      "allowNumber": false
+    },
+    {
+      "kind": "match",
+      "prompt": "Which measure was taken at the cinema itself?",
+      "answers": [
+        "C"
+      ],
+      "proof": 6,
+      "why": "电影院屋顶改刷浅色以反射更多阳光，遮阳篷安装在邮局。",
+      "options": [
+        {
+          "key": "A",
+          "text": "moving a waiting area"
+        },
+        {
+          "key": "B",
+          "text": "introducing water features"
+        },
+        {
+          "key": "C",
+          "text": "changing the colour of a surface"
+        },
+        {
+          "key": "D",
+          "text": "allowing air to circulate"
+        },
+        {
+          "key": "E",
+          "text": "installing a fabric shelter"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which measure was taken in the courtyard?",
+      "answers": [
+        "D"
+      ],
+      "proof": 9,
+      "why": "庭院两端都打开了门，让风能在楼间穿过。",
+      "options": [
+        {
+          "key": "A",
+          "text": "moving a waiting area"
+        },
+        {
+          "key": "B",
+          "text": "introducing water features"
+        },
+        {
+          "key": "C",
+          "text": "changing the colour of a surface"
+        },
+        {
+          "key": "D",
+          "text": "allowing air to circulate"
+        },
+        {
+          "key": "E",
+          "text": "installing a fabric shelter"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which measure was taken at the bus station?",
+      "answers": [
+        "A"
+      ],
+      "proof": 11,
+      "why": "车站把排队处移到对面原有树荫下。树木早已存在。",
+      "options": [
+        {
+          "key": "A",
+          "text": "moving a waiting area"
+        },
+        {
+          "key": "B",
+          "text": "introducing water features"
+        },
+        {
+          "key": "C",
+          "text": "changing the colour of a surface"
+        },
+        {
+          "key": "D",
+          "text": "allowing air to circulate"
+        },
+        {
+          "key": "E",
+          "text": "installing a fabric shelter"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "When are more survey volunteers needed?",
+      "answers": [
+        "C"
+      ],
+      "proof": 13,
+      "why": "早晨和午间人手足够，缺的是傍晚回家时段的志愿者。",
+      "options": [
+        {
+          "key": "A",
+          "text": "on the way to school"
+        },
+        {
+          "key": "B",
+          "text": "around midday"
+        },
+        {
+          "key": "C",
+          "text": "during the evening commute"
+        }
+      ]
+    }
+  ]
+}

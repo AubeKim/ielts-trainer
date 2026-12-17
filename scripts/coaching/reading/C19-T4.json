@@ -1,0 +1,296 @@
+[
+  {
+    "id": "C19-T4-R-P1-Q01",
+    "skill": "detail",
+    "quote": "populations of around two thirds of butterfly species have declined in Britain over the past 40 years",
+    "reason": "原文描述过去四十年英国约三分之二的蝴蝶物种数量下降，主要趋势是过去多、现在少。题干将时间比较写反，判 FALSE。",
+    "trap": "三分之二是呈下降趋势的物种比例，不能当作蝴蝶总数的跌幅。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q02",
+    "skill": "paraphrase",
+    "quote": "act as prey for birds as well as bats and other small mammals",
+    "reason": "毛毛虫充当鸟、蝙蝠等多种动物的猎物，改成被动表达就是被多种捕食者吃掉。题干概括了这串例子，选 TRUE。",
+    "trap": "先找 prey 指谁，前半句毛毛虫吃植物是另一层食物关系。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q03",
+    "skill": "detail",
+    "quote": "Scientists refer to the timing of such lifecycle events as ‘phenology’",
+    "reason": "作者给出的术语定义是生命周期事件发生的时间。题干却说它描述改变地点的能力，时间换成空间，和定义冲突，选 FALSE。",
+    "trap": "在术语附近框出 timing，北移距离是研究中的另一项指标。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q04",
+    "skill": "absence",
+    "quote": "species have advanced by between three days and a week on average",
+    "reason": "升温后许多蝴蝶的活动时间平均提前三天至一周，文中没有比较单只蝴蝶能活多久。寿命是否缩短缺少依据，判 NOT GIVEN。",
+    "trap": "日程提前一周和寿命减少一周是不同的时间量。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q05",
+    "skill": "logic",
+    "quote": "The answer is still unknown, but a new study is seeking to answer these questions",
+    "reason": "上文提出主动适应和被迫应对两种可能，紧接着明确说答案仍未知。题干声称已有清晰原因，与作者的判断相反，选 FALSE。",
+    "trap": "研究正在寻找答案并不表示原因已经得到确认。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q06",
+    "skill": "paraphrase",
+    "quote": "records that had been submitted by butterfly enthusiasts",
+    "second": "people who spend their free time observing the activities of different species",
+    "reason": "数据来自蝴蝶爱好者提交的观察记录，破折号后还解释他们利用业余时间观察。这正对应题干的非专业观察者，故为 TRUE。",
+    "trap": "研究人员汇总记录，提供原始观察数据的是另一群人。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q07",
+    "skill": "form",
+    "quote": "the dainty Small Blue, whose colonies are up to a hundred strong",
+    "reason": "whose 引出的从句说明小蓝蝶群落规模可达一百只。题干用 large 代替具体数量，空格抄表示群落的复数名词 colonies。",
+    "trap": "strong 和数字搭配说明群体有多少成员，与体力无关。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q08",
+    "skill": "paraphrase",
+    "quote": "some develop into butterflies early in spring",
+    "reason": "题干将 early in 换成 at the start of，所问季节在该短语后直接出现。小蓝蝶部分个体早春就发育为成蝶，填 spring。",
+    "trap": "夏季与秋季都出现在后文，属于下一轮繁殖的时间。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q09",
+    "skill": "form",
+    "quote": "often described as Britain’s most endangered butterfly",
+    "reason": "原文用最高级 most endangered 描写这种蝶在英国的处境，题干改成 more ... than other species，空格保留形容词 endangered。",
+    "trap": "most 已经变为 more，不要把两个程度词叠用。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q10",
+    "skill": "scope",
+    "quote": "specialise in very specific habitat types",
+    "second": "It is found only in coppiced woodland and limestone pavement habitats",
+    "reason": "specific 和 only 都提示可生活的环境有限。列出的林地和石灰岩地带属于栖息地，原文可取复数 habitats，也接受 habitat。",
+    "trap": "后文说食物偏好能限制环境，但 occupy 的宾语要表示场所。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q11",
+    "skill": "detail",
+    "quote": "in continental Europe, to add a second generation in years that are sufficiently warm",
+    "reason": "题目找已经能多繁殖一代的地区。原文先说欧洲大陆在暖年能出现第二代，再推测英国将来也可能如此，空格填 Europe。",
+    "trap": "看清 already 和 might 的差别，UK 仍是未来可能发生的地方。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q12",
+    "skill": "form",
+    "quote": "The White Admiral of southern England",
+    "reason": "原文直接给出英格兰南部，笔记把 southern England 展开成某方位的 areas of England。修饰地区仍用形容词 southern。",
+    "trap": "不要自行改成名词 south，本题要求沿用原文字形。"
+  },
+  {
+    "id": "C19-T4-R-P1-Q13",
+    "skill": "logic",
+    "quote": "the caterpillar exists solely on a diet of a plant called honeysuckle",
+    "second": "But it is also likely to be due to climate change",
+    "reason": "白蛱蝶幼虫只吃忍冬，作者把这种单一食性和气候变化都列为可能原因。题干要 the ... of the caterpillar，取概括其食性的 diet。",
+    "trap": "honeysuckle 是食物的具体名称，放进空格无法表达幼虫的食性。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q14",
+    "skill": "locate",
+    "quote": "demand for resources such as copper, aluminium, cobalt for electric car batteries",
+    "second": "and other metals to power technology and smartphones, is soaring",
+    "reason": "运输业的具体例子是电动汽车电池，相关原材料是钴。C 段长句末尾的 is soaring 回到主语 demand，表明需求激增。",
+    "trap": "先跳过并列金属清单找谓语，别把智能手机也归到运输领域。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q15",
+    "skill": "detail",
+    "quote": "The oceans occupy around 70% of the planet",
+    "reason": "题干的 rough estimate 对应 around 给出的近似数，F 段说海洋约覆盖地球七成面积。百分比与覆盖对象都明确。",
+    "trap": "原文还有多处米数和深度，题干要地球表面的面积占比。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q16",
+    "skill": "logic",
+    "quote": "hydrothermal vents, which are created when seawater meets volcanic magma",
+    "second": "The mineral-rich vents and their surrounds are also home to many well-known animals",
+    "reason": "E 段先用 which 从句解释海底热液喷口怎样形成，随后确认喷口富含矿物又有多种动物生活。形成过程与栖息地特征都吻合。",
+    "trap": "F 段同样谈喷口，但主要讨论是否允许在那里开采。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q17",
+    "skill": "paraphrase",
+    "quote": "the global regulatory framework is not yet drafted",
+    "reason": "D 段指出全球监管框架尚未起草。连草案都没有，正好对应世界各国还没就海底勘探规则达成协议的说法。",
+    "trap": "not yet 否定的是全球规则的完成状态，别误读成各国反对监管。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q18",
+    "skill": "logic",
+    "quote": "It makes sense to explore this untapped potential in an environmentally sustainable way",
+    "second": "instead of continually looking at the fast depleting land resources",
+    "reason": "Johnston 建议以可持续方式探索海洋潜力，减少对迅速枯竭的陆地资源的依赖。题干从放弃旧做法的角度转述这一建议，选 D。",
+    "trap": "先看 instead of 两边的取舍，别把批评深海采矿的专家选进来。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q19",
+    "skill": "paraphrase",
+    "quote": "a general disregard for environmental and social impacts",
+    "second": "the marginalisation of indigenous peoples and their rights",
+    "reason": "D 段三位论文作者指出环境与社会影响受忽视，原住民及其权利被边缘化。题干的 local areas 和 inhabitants 分别对应两方面，选 B。",
+    "trap": "从文中 a paper 的署名确认三人组合，别按某一位受访专家匹配。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q20",
+    "skill": "logic",
+    "quote": "to see if there are any more medicines or drugs down there",
+    "second": "this could be a better way of exploiting the economic potential of the deep sea",
+    "reason": "Upton 先提在深海寻找药物，随后认为从可持续角度这可能更能发挥经济潜力。this 回指药物研究，表明他看重矿产之外的价值，选 A。",
+    "trap": "先查清 better way 指向前面的哪项活动，再判断说话人。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q21",
+    "skill": "scope",
+    "quote": "Mining will be the greatest assault on deep-sea ecosystems ever inflicted by humans",
+    "reason": "Tunnicliffe 用 greatest 和 ever 把采矿称为人类对深海生态系统最大的打击。题干改用没有其他活动破坏更大的表达，选 E。",
+    "trap": "一般性担忧破坏不足以支持最高程度比较，必须看到最高级。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q22",
+    "skill": "detail",
+    "quote": "The surface of the Moon, Mars and even Venus have all been mapped and studied in much greater detail",
+    "reason": "题干把月球、火星和金星的例子概括为外太空。D 段三位作者说这些天体表面比深海研究得更细，故选 B。",
+    "trap": "找比较标志 greater detail，别只按开头海洋尚未充分探索的说法猜人名。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q23",
+    "skill": "distractor",
+    "quote": "On deep sea vents, scientists are clear",
+    "second": "we don’t want mining on them",
+    "reason": "Copley 明确说科学家在深海喷口问题上态度一致，不希望在那里采矿。题干的 experts agree 对应集体共识，选 C。",
+    "trap": "E 也反对在活跃喷口采矿，但那是个人主张，本题强调专家们的共同看法。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q24",
+    "skill": "scope",
+    "quote": "could yield far superior ore to land mining with little, if any, waste",
+    "reason": "采矿公司声称废料即使有也很少。摘要用 without producing much 复述 little, if any，much 后填不可数名词 waste。",
+    "trap": "这是企业的观点，后文批评者提到排放物并不改变此处取词。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q25",
+    "skill": "form",
+    "quote": "converted machinery previously used in terrestrial mining",
+    "reason": "converted 对应 adapting，terrestrial mining 即陆地开采。两个线索共同限定被改装且曾在陆上使用的设备，取集合名词 machinery。",
+    "trap": "按原文保留不可数形式，不要自行改成复数 machines。"
+  },
+  {
+    "id": "C19-T4-R-P2-Q26",
+    "skill": "logic",
+    "quote": "environmental and legal groups have urged caution",
+    "second": "there are potentially massive and unknown ramifications for the environment and for nearby communities",
+    "reason": "环保与法律团体担心后果重大又未知，因而呼吁谨慎。摘要把 urged 的宾语改为 is necessary 的主语，填名词 caution。",
+    "trap": "注意 However 标志立场从企业转向担忧者，答案已进入 D 段。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q27",
+    "skill": "gist",
+    "quote": "There has long been a general assumption that human beings are essentially selfish",
+    "reason": "作者先用 general assumption 引出普遍流传的人性本私观，再列举这种观点如何解释善行。首段在描述一种常见信念，选 C。",
+    "trap": "表面上用第一人称复数叙述，仍要辨清这里转述的是谁的观点。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q28",
+    "skill": "paraphrase",
+    "quote": "became popular because it fitted so well with",
+    "second": "the competitive and individualistic ethos that was so prevalent in late 20th-century societies",
+    "reason": "书受欢迎的原因由 because 引出，其观点恰好契合当时普遍的竞争与个人主义风气。C 的 in line with 精准转述这种契合。",
+    "trap": "A 的激进新颖与契合已有时代风气不同，别用书名的冲击力代替证据。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q29",
+    "skill": "logic",
+    "quote": "With such small population densities, it seems unlikely that prehistoric hunter-gatherer groups had to compete",
+    "reason": "人口密度很低，所以作者认为各群体不太需要争夺资源。由供需关系可推断相对于当时的人口，资源很可能较为充裕，选 B。",
+    "trap": "C 质疑人口估算的精度，作者反而借这些估算来支持推理。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q30",
+    "skill": "logic",
+    "quote": "contemporary hunter-gatherer groups, who live in the same way as prehistoric humans did",
+    "second": "Perhaps these negative traits should be seen as a later development",
+    "reason": "Knauft 观察到与史前生活相似的群体重视平等和分享。作者用它反驳自私从一开始就占主导的看法，支持自私较晚发展起来的 A。",
+    "trap": "这里问引证服务于什么论点，B 加入只有孤立社区才行的排他条件。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q31",
+    "skill": "form",
+    "quote": "hunter-gatherers are characterised by ‘extreme political and sexual egalitarianism’",
+    "reason": "题干将 extreme 换成 a high level of，空格要填这种社会的核心特性。原文政治和性别两个方面共同修饰平等主义，取名词 egalitarianism。",
+    "trap": "检查结尾的 ism，形容词 egalitarian 不能直接接在这里。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q32",
+    "skill": "paraphrase",
+    "quote": "preserving egalitarianism by ensuring that disparities of status don't arise",
+    "reason": "disparities 对应 differences，don’t arise 换写成 prevent ... occurring。社会要防止成员之间出现地位差异，填 status。",
+    "trap": "property 只在前句讲个人不积累财产，别混入控制地位差异的手段。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q33",
+    "skill": "locate",
+    "quote": "before going hunting and when an animal is killed, the acclaim does not go to the person",
+    "reason": "题干用 credit 代替 acclaim，问成员在哪项活动中取得成功却由别人获得称赞。原文通过一次集体狩猎说明这种习俗，填 hunting。",
+    "trap": "at 后接活动名称，不能填获得荣誉的成员或猎物名称。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q34",
+    "skill": "form",
+    "quote": "if a person becomes too domineering, the other members of the group ostracise them",
+    "reason": "被排斥对应 ostracise，沿条件句找导致这种后果的行为。domineering 表示专横，原来作表语，在摘要中改为修饰 manner 的形容词。",
+    "trap": "题目要求原词，别自行改写成名词 domination。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q35",
+    "skill": "paraphrase",
+    "quote": "Women in hunter-gatherer groups worldwide often benefit from a high level of autonomy",
+    "reason": "女性能自行选择伴侣和工作，这些实例体现自主权。题干把 a high level of 改成 a considerable amount of，后接原词 autonomy。",
+    "trap": "前面的平等是群体结构特点，这一空强调个人拥有选择权。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q36",
+    "skill": "absence",
+    "quote": "Many anthropologists believe that societies such as the !Kung were normal until a few thousand years ago",
+    "reason": "作者转述人类学家关于这种社会何时仍很普遍的看法，没有说其中有人把衰退起点判断错了。对该时间判断的批评未出现，选 NOT GIVEN。",
+    "trap": "a few thousand years 是大致时间，估计不精确不等于受到作者否定。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q37",
+    "skill": "logic",
+    "quote": "traits such as racism, warfare and male domination should have been selected by evolution",
+    "second": "they would have been of little benefit in the prehistoric era",
+    "reason": "作者明确认为好战等特征在史前时期几乎无益，因而质疑其受到进化选择。题干却说具备这类特性的人有优势，判 NO。",
+    "trap": "前文先介绍竞争求生的旧说，答题要跟进作者转折后的立场。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q38",
+    "skill": "paraphrase",
+    "quote": "cooperation, egalitarianism, altruism and peacefulness as innate characteristics of human beings",
+    "reason": "作者将合作与和平等列为人的先天特质。innate 对应题干 natural，两项行为都在同一清单内，故选 YES。",
+    "trap": "作者说这些特质出于天性，没有断言每个人时时刻刻都这样做。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q39",
+    "skill": "absence",
+    "quote": "why do modern humans behave so selfishly and ruthlessly?",
+    "reason": "作者提出当代人为什么会有自私无情行为，随后探讨成因，却没拿不同现代文化比较负面特质的明显程度，选 NOT GIVEN。",
+    "trap": "古今生活方式的比较不能回答当代文化之间的差异。"
+  },
+  {
+    "id": "C19-T4-R-P3-Q40",
+    "skill": "logic",
+    "quote": "when the natural habitats of primates such as apes and gorillas are disrupted",
+    "second": "they tend to become more violent and hierarchical",
+    "reason": "灵长类动物栖息地受扰时往往更具攻击性，研究已反复观察到环境变化与行为的联系。题干说未能发现联系，判 NO。",
+    "trap": "圈出 failed to，作者是否能外推到人类与动物研究有没有发现要分开。"
+  }
+]

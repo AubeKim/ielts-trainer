@@ -1,0 +1,147 @@
+{
+  "title": "Three ways of playing the same tune",
+  "format": "Academic Reading",
+  "intro": "The following fictional archive study explores the relationship between musical variation and the teaching of a local tradition.",
+  "paragraphs": [
+    "A collection of recordings deposited at a coastal music centre includes three performances of a dance tune by the same violinist. They were made within a fortnight, using a portable recorder borrowed from a neighbouring school. On the paper sleeve of each recording the collector wrote the same title, followed by a brief indication of the occasion.",
+    "The first performance was recorded at a wedding. A steady pulse is audible beneath a succession of small variations, some introduced just as the dancers turn. In the second, made during an afternoon lesson, these decorations disappear. The violinist plays slowly and leaves a distinct space between one musical phrase and the next.",
+    "The third recording, made at the collector’s request in an otherwise empty room, presents a puzzle. The violinist begins with the simple version heard in the lesson, then stops midway through a phrase and plays it again with several additional notes. A faint laugh is followed by a remark that the collector originally omitted from the written transcript.",
+    "The remark became audible when a technician transferred the recordings to a digital format. In the local dialect, the musician asks whether the collector wants the tune as she would give it to a child or as she would play it for someone who already knew where to put their feet.",
+    "An editor preparing a printed collection had previously selected the third performance as the most authoritative. In the absence of dancers and pupils, he reasoned, the violinist would have been free to present the tune as she understood it. The restored remark suggests that the absence of a familiar audience may itself have created uncertainty about what to play.",
+    "Students at the centre now begin by learning the melody from the lesson recording. They then listen to the wedding performance and mark the points at which the musician varies it. For their final assignment they must produce a fourth version for a gathering of dancers of mixed experience and explain the reasons for their choices."
+  ],
+  "items": [
+    {
+      "kind": "match",
+      "prompt": "Which paragraph challenges the assumption that removing an audience would reveal a musician’s preferred version?",
+      "answers": [
+        "E"
+      ],
+      "proof": 4,
+      "why": "编辑原以为没有熟悉听众就能听到权威版本，恢复的讲话却表明，这种环境本身可能让演奏者拿不准。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph links particular moments of musical embellishment to movements made by listeners?",
+      "answers": [
+        "B"
+      ],
+      "proof": 1,
+      "why": "舞者转身时，演奏者会加入一些变化。embellishment 对应原文的 variations 和 decorations。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph describes a task requiring learners to justify their own adaptation of a tune?",
+      "answers": [
+        "F"
+      ],
+      "proof": 5,
+      "why": "最后的作业要求学生为水平不同的舞者创作第四种版本，并说明自己的选择。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        }
+      ]
+    },
+    {
+      "kind": "tfng",
+      "prompt": "All three performances by the same musician were recorded within a period of two weeks.",
+      "answers": [
+        "TRUE"
+      ],
+      "proof": 0,
+      "why": "同一位小提琴手完成三次演奏，within a fortnight 表示在两周内。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The collector included everything said by the violinist in the original written transcript.",
+      "answers": [
+        "FALSE"
+      ],
+      "proof": 2,
+      "why": "一段讲话被 omitted，说明最初的文字记录存在遗漏，不能说所有话都记下了。"
+    },
+    {
+      "kind": "tfng",
+      "prompt": "The technician understood the local dialect without assistance.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 3,
+      "why": "本段说明技术人员在数字化时让讲话重新可听，也交代了讲话内容，但没说是谁理解或翻译了方言。"
+    }
+  ]
+}

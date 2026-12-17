@@ -1,0 +1,130 @@
+{
+  "title": "The quiet district in the newspaper",
+  "format": "Academic Reading",
+  "intro": "The writer discusses what can be inferred from a map of the places mentioned in a local newspaper.",
+  "paragraphs": [
+    "A newspaper editor shows me a map covered in dots, each representing the location of an event reported during the previous year. A dense cluster surrounds the town hall. In a residential district of comparable population across the river, the dots are scattered so thinly that the names of individual streets remain legible. The editor wonders whether a reporter should be assigned to the district. I would begin by asking how the dots acquired their positions.",
+    "Consider a council meeting at which a decision is made to close a swimming pool across the river. A reporter attends the meeting, interviews two councillors in the corridor and files a story from the town hall. Where should the dot go? If the editor’s interest lies in the places to which reporters travel, the town hall is a perfectly reasonable choice. If the concern is whose daily lives receive attention, the pool has a stronger claim.",
+    "Even relocating the dot to the pool leaves a difficulty. Many regular swimmers may live outside its immediate neighbourhood. A story about the loss of a popular facility can be highly relevant to people living several bus stops away. A map that requires every story to have a single geographical address will inevitably discard some of this information.",
+    "I would experiment with two maps, one showing where journalists gathered their material and another allowing several locations to be associated with the consequences of a reported event. Comparing them might reveal a district that receives frequent attention despite rarely being visited by a journalist.",
+    "Such a result would give me a rather specific reason for sending a reporter across the river. Residents whose circumstances are regularly discussed in official meetings may seldom be invited to describe those circumstances themselves. The first assignment I would propose is a series of conversations with former users of the pool. Their accounts might suggest an entirely different way of deciding which parts of town belong in the same story."
+  ],
+  "items": [
+    {
+      "kind": "ynng",
+      "prompt": "The writer would make an immediate staffing decision on the basis of the distribution of dots alone.",
+      "answers": [
+        "NO"
+      ],
+      "proof": 0,
+      "why": "作者首先想弄清落点规则，说明不会仅凭点的疏密立即决定人员安排。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer considers the town hall an appropriate location for the story if the map is intended to show reporters’ movements.",
+      "answers": [
+        "YES"
+      ],
+      "proof": 1,
+      "why": "作者明确认可在追踪记者去向这一前提下把点放在市政厅。条件决定了判断是否成立。"
+    },
+    {
+      "kind": "ynng",
+      "prompt": "The writer believes that most people who use a public swimming pool travel there by bus.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "proof": 2,
+      "why": "several bus stops away 描述距离，既未说明交通方式，也没有说大多数泳客乘公交。"
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph proposes a comparison that could expose a difference between the coverage of an area and journalists’ presence there?",
+      "answers": [
+        "D"
+      ],
+      "proof": 3,
+      "why": "一张图记采集地点，另一张图记受影响地点。对照后可能发现某区经常被报道却鲜有记者到访。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "prompt": "Which paragraph points to a loss of information caused by limiting an article to one location?",
+      "answers": [
+        "C"
+      ],
+      "proof": 2,
+      "why": "泳池关闭影响多个地区的居民，每篇文章只能标一个地址就会遗漏部分关联。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "What would be the main purpose of the reporter’s first assignment?",
+      "answers": [
+        "D"
+      ],
+      "proof": 4,
+      "why": "官方会议常谈论居民处境，居民自己却未必有表达机会。采访原泳客可以补上当事人的视角。",
+      "options": [
+        {
+          "key": "A",
+          "text": "To establish the date on which the council took its decision"
+        },
+        {
+          "key": "B",
+          "text": "To measure the distance between the town hall and the pool"
+        },
+        {
+          "key": "C",
+          "text": "To compare official attendance figures for different council meetings"
+        },
+        {
+          "key": "D",
+          "text": "To obtain the perspectives of people usually discussed by others"
+        }
+      ]
+    }
+  ]
+}
