@@ -8,7 +8,7 @@ export function createSession(paper:Paper,spec:SectionSpec,segments:Segment[]=[]
  if(!spec.ids.length)throw Error('请先选择练习内容')
  if(spec.silent&&(!listening||spec.full||!['practice','review'].includes(spec.mode)))throw Error('无音频自习仅限听力专项和错题复习')
  if(spec.mode==='probe'&&(!spec.narrated||!listening||spec.full))throw Error('首听测量需要精听朗读并单独进行')
- if(spec.narrated&&(spec.silent||!listening||spec.full||!['practice','dictation','probe'].includes(spec.mode)))throw Error('精听朗读仅用于听力专项和听写')
+ if(spec.narrated&&(spec.silent||!listening||spec.full||!['practice','dictation','probe','review'].includes(spec.mode)))throw Error('合成朗读可用于专项、听写、错题复习和单遍练习')
  if(listening&&!spec.silent&&segments.some(s=>/-N[1-4]$/.test(s.id)!==!!spec.narrated))throw Error('录音和训练类型不一致')
  if(listening&&!spec.silent&&!total)throw Error('当前选择缺少录音，请先导入对应音频')
  const ms=strict?(total+review)*1000:spec.minutes*60000

@@ -5,7 +5,7 @@ import type {Appraisal,Attempt,Mark,ReviewItem,ReviewState,Rubrics,Track} from '
 import {kinds,modes,sections,subjects} from '../core/types'
 import {db,updateResult} from '../core/db'
 import {blocksText,dateKey,distinct,duration,effective,errorText,fullDate,parts,pct,qNum,qPart,saveFile,shortDate,total,allIds,answeredCount,audioClock} from '../core/util'
-import {estimate,groupScores,reviewIds,scoreSummary,studyTime,wordCount} from '../core/scoring'
+import {estimate,groupScores,reviewIds,validNarratedMark,scoreSummary,studyTime,wordCount} from '../core/scoring'
 import {timeline,locate} from '../core/media'
 import {Icon} from '../ui/Icon'
 import {Btn,Empty,Loading,Modal,Progress,Tabs,Title,Tool,useStudy} from '../ui/common'
@@ -128,10 +128,14 @@ export function Result(){
   return <section className="panel"><Empty title={next?'请先完成剩余考试再查看结果':'请从训练记录中打开成绩'}>
     <Btn onClick={()=>go(next?{page:'exam',id:next.id}:{page:'history'})}>{next?'继续考试':'训练记录'}</Btn></Empty></section>
  }
- const summary=scoreSummary(a.marks),band=freshMock(a,records)?estimate(a.subject,a.marks):null
+ const scored=a.narrated?a.marks.filter(validNarratedMark):a.marks
+ const absent=a.narrated?a.marks.filter(m=>!validNarratedMark(m)):[]
+ const summary=scoreSummary(scored),band=freshMock(a,records)?estimate(a.subject,a.marks):null
  const series=a.full?history.filter(x=>x.series===a.series).sort((a,b)=>a.started-b.started):[a]
- const mistakes=a.marks.filter(m=>!effective(m))
- const display=a.marks.filter(m=>filter==='all'||filter==='wrong'&&!effective(m)||filter==='blank'&&!m.answer.trim()||filter==='flag'&&a.flags.includes(m.id))
+ const mistakes=scored.filter(m=>!effective(m))
+ const stopped=a.ids.length===40&&['mock','probe'].includes(a.mode)&&!credibleAttempt(a)
+ const retry=mistakes.filter(m=>!stopped||!!m.answer.trim()||m.manual!==undefined)
+ const display=a.marks.filter(m=>filter==='all'||filter==='flag'&&a.flags.includes(m.id)||!absent.includes(m)&&(filter==='wrong'&&!effective(m)||filter==='blank'&&!m.answer.trim()))
  async function reveal(m?:Mark){
   if(!a)return
   if(!m&&keys){show(false);return}
@@ -162,27 +166,28 @@ export function Result(){
      {band&&<div><small>参考分 · Estimated</small><strong>{band}</strong></div>}
     </div>
     <p className="hint">{scoreExplanation(a,records,band)} 未作答计入总题数。{a.marks.some(m=>m.manual!==undefined)&&' 本次含手动调整。'}</p>
-    <ScoreTable marks={a.marks}/>
+    {!!absent.length&&<p className="notice">第 {absent.map(m=>m.n).join('、')} 题缺少对应文字稿。保留作答供核对，合成朗读不计这些题的分数，也不加入错题复习。</p>}
+    <ScoreTable marks={scored}/>
    </section>
    {paper&&<CoachOverview a={a} open={open}/>}
    <section className="panel answers-panel">
     <div className="panel-top"><h2>逐题核对</h2><div className="actions">
      <Btn onClick={()=>void reveal()}>{keys?'隐藏全部答案':'展开全部答案'}</Btn>
      {paper&&distinct(a.ids.map(qPart)).map(n=><Btn key={n} onClick={()=>peek(n)}>Part {n} 原题</Btn>)}
-     {paper&&mistakes.length>0&&<Btn icon="refresh" styleType="primary" onClick={()=>go({page:'setup',mode:'review',id:a.paperId,subject:a.subject,ids:mistakes.map(m=>m.id)})}>重练错题</Btn>}
+     {paper&&retry.length>0&&<Btn icon="refresh" styleType="primary" onClick={()=>go({page:'setup',mode:'review',id:a.paperId,subject:a.subject,ids:retry.map(m=>m.id),narrated:a.narrated||undefined})}>重练错题</Btn>}
     </div></div>
     <p className="hint">先盲改再看答案。展开全部答案或打开某题的判分窗口后，已查看的题目不再计为盲改。</p>
     {a.paperId==='C20-T2'&&a.subject==='R'&&a.marks.some(m=>m.n===3)&&<p className="notice">第 3 题原文和答案页的单复数有差异。本次按答案页评分，可手动调整。</p>}
-    <div className="filters"><Tabs label="核对范围" items={[['all','全部 '+summary.count],['wrong','错题 '+mistakes.length],['blank','未答 '+summary.blank],['flag','已标记 '+a.flags.length]]} selected={filter} change={set}/></div>
+    <div className="filters"><Tabs label="核对范围" items={[['all','全部 '+a.marks.length],['wrong','错题 '+mistakes.length],['blank','未答 '+summary.blank],['flag','已标记 '+a.flags.length]]} selected={filter} change={set}/></div>
     <div className="table-scroll"><table className="records-table"><thead><tr><th>题号</th><th>题型与原题</th><th>我的答案</th><th>参考答案</th><th>停留时间</th><th>判分</th></tr></thead>
      <tbody>{display.map(m=><tr key={m.id}>
       <th>{a.flags.includes(m.id)&&<Icon name="flag" fill size={12}/>} {m.n}</th>
       <td><small>{kinds[m.kind]} · Part {m.part}{a.source==='cambridge'?' · PDF '+m.page+' / 答案 '+m.keyPage:''}</small><div className="question-excerpt">{m.prompt}</div></td>
-      <td className={'raw-answer '+(effective(m)?'success':'incorrect')}>{m.answer||'未作答'}</td>
+      <td className={'raw-answer '+(absent.includes(m)?'':effective(m)?'success':'incorrect')}>{m.answer||'未作答'}</td>
       <td>{(keys??!!reflectionFor(a,m,reflections)?.seen)&&<div>{m.expected.join(m.group?' + ':' / ')}{m.group&&<small>同组不分顺序</small>}</div>}
-       {paper&&<button className="link explain-key" aria-label={'第 '+m.n+' 题盲改与解析'} onClick={()=>open(m)}>{reflectionFor(a,m,reflections)?.cause?'已反思':reflectionFor(a,m,reflections)?.seen?'查看解析':'盲改与解析'}</button>}</td>
+       {paper&&!absent.includes(m)&&<button className="link explain-key" aria-label={'第 '+m.n+' 题盲改与解析'} onClick={()=>open(m)}>{reflectionFor(a,m,reflections)?.cause?'已反思':reflectionFor(a,m,reflections)?.seen?'查看解析':'盲改与解析'}</button>}</td>
       <td>{Math.round((a.times[m.id]||0)/1000)} 秒</td>
-      <td><button className={'mark-status '+(effective(m)?'success':'incorrect')} aria-label={'调整第 '+m.n+' 题判分'} onClick={()=>void reveal(m)}>{effective(m)?'正确':m.answer?'错误':'未答'}{m.manual!==undefined?' *':''} <Icon name="pen" size={13}/></button>{!effective(m)&&m.reason==='超出字数限制'&&<small>{m.reason}</small>}</td>
+      <td>{absent.includes(m)?<span>缺稿 · 不计分</span>:<button className={'mark-status '+(effective(m)?'success':'incorrect')} aria-label={'调整第 '+m.n+' 题判分'} onClick={()=>void reveal(m)}>{effective(m)?'正确':m.answer?'错误':'未答'}{m.manual!==undefined?' *':''} <Icon name="pen" size={13}/></button>}{!absent.includes(m)&&!effective(m)&&m.reason==='超出字数限制'&&<small>{m.reason}</small>}</td>
      </tr>)}</tbody></table></div>
     {!display.length&&<Empty icon="check" title="此分类没有题目"/>}
    </section></>}
@@ -304,7 +309,7 @@ function ReviewDetail({item,close}:{item:ReviewItem;close:()=>void}){
  return <>
   <Modal title={a.paperTitle+' · '+subjects[a.subject]+' '+m.n} close={close} wide actions={<>
     <Btn onClick={()=>apply(!item.mastered)}>{item.mastered?'移回待复习':'标记已掌握'}</Btn><Btn icon="save" onClick={()=>apply()}>保存备注</Btn>
-    <Btn styleType="primary" disabled={!paper} onClick={()=>go({page:'setup',subject:a.subject,mode:'review',id:a.paperId,ids:[m.id]})}>重新练习</Btn></>}>
+    <Btn styleType="primary" disabled={!paper} onClick={()=>go({page:'setup',subject:a.subject,mode:'review',id:a.paperId,ids:[m.id],narrated:a.narrated||undefined})}>重新练习</Btn></>}>
    <small>{kinds[m.kind]} · Part {m.part}　首次错误 {fullDate(item.first)}　累计 {item.incorrect} 次</small>
    <p className="review-question">{m.prompt}</p>
    <p>上次错误答案　<strong className="incorrect">{m.answer||'未作答'}</strong></p><button className="link" aria-expanded={revealed} onClick={async()=>{
@@ -328,10 +333,10 @@ export function Review(){
  const source=filter==='due'?due:filter==='open'?open:reviews.filter(r=>r.mastered)
  const list=source.filter(r=>(s==='all'||r.attempt.subject===s)&&(kind==='all'||r.mark.kind===kind)&&(book==='all'||r.attempt.book===book))
  const current=reviews.find(r=>r.id===id),first=list.find(r=>library.some(p=>p.id===r.attempt.paperId))
- const group=first?list.filter(r=>r.attempt.paperId===first.attempt.paperId&&r.attempt.subject===first.attempt.subject):[]
+ const group=first?list.filter(r=>r.attempt.paperId===first.attempt.paperId&&r.attempt.subject===first.attempt.subject&&!!r.attempt.narrated===!!first.attempt.narrated):[]
  function train(){
   if(!first)return
-  go({page:'setup',subject:first.attempt.subject,mode:'review',id:first.attempt.paperId,ids:group.map(r=>r.id)})
+  go({page:'setup',subject:first.attempt.subject,mode:'review',id:first.attempt.paperId,ids:group.map(r=>r.id),narrated:first.attempt.narrated||undefined})
  }
  return <>
   <Title subtitle={'按作答情况安排 1、3、7、14、30 天复习。答错回到第 1 天。'} actions={first&&<Btn icon="refresh" styleType="primary" onClick={train}>重练 {first.attempt.paperId} · {subjects[first.attempt.subject]} {group.length} 题</Btn>}>错题本</Title>

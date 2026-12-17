@@ -174,7 +174,7 @@ async function cold(p,ctx){
 async function update(p,ctx,{app}){
  // Only change the build identifier on an isolated local copy of the worker.
  // The test does not alter a production directory or user database.
- let next=false
+ let next=false,damage=false
  const host=createServer(async(req,res)=>{
   try{
    const url=new URL(req.url,app)
@@ -183,7 +183,8 @@ async function update(p,ctx,{app}){
    res.setHeader('content-type',r.headers.get('content-type')||'application/octet-stream')
    res.setHeader('cache-control','no-store')
    res.statusCode=r.status
-   res.end(next&&url.pathname==='/sw.js'?data.toString('utf8').replace(build,build+'-upgrade'):data)
+   if(damage&&url.pathname==='/icon-192.png')res.end('intentionally invalid icon')
+   else res.end(next&&url.pathname==='/sw.js'?data.toString('utf8').replace(build,build+(damage?'-bad':'-upgrade')):data)
   }catch{res.statusCode=500;res.end()}
  })
  host.listen(0,'127.0.0.1')
@@ -202,6 +203,18 @@ async function update(p,ctx,{app}){
   await openExam(p,{id:'ORIG-T1',s:'W',mode:'practice',part:1})
   await p.locator('.editor textarea').fill('Keep this text through an upgrade.')
   next=true
+  damage=true
+  await p.evaluate(async()=>{
+   window.installEvents=[]
+   navigator.serviceWorker.addEventListener('message',e=>{
+    if(e.data?.type==='TRAINER_CACHE')window.installEvents.push(e.data.status)
+   })
+   await (await navigator.serviceWorker.ready).update()
+  })
+  await p.waitForFunction(()=>window.installEvents.includes('failed'),undefined,{timeout:35000})
+  const intact=await p.evaluate(async()=>({keys:await caches.keys(),staged:!!(await navigator.serviceWorker.ready).waiting,progress:window.installEvents.includes('loading')}))
+  check(intact.progress&&!intact.staged&&String(intact.keys)===String(previous)&&(await p.locator('.editor textarea').inputValue()).startsWith('Keep this text'),'A damaged upgrade is discarded after all parallel cache writers settle, with the old exam intact')
+  damage=false
   await p.evaluate(async()=>{await (await navigator.serviceWorker.ready).update()})
   await p.waitForFunction(async()=>!!(await navigator.serviceWorker.ready).waiting,undefined,{timeout:35000})
   const keys=await p.evaluate(()=>caches.keys())

@@ -40,7 +40,7 @@ export function Setup(){
  const textOnly=silent&&s==='L'&&(mode==='practice'||review)
  const recorded=timeline(tracks,ids,mock)
  const spoken=timeline(tracks,ids,false,true)
- const canNarrate=s==='L'&&!textOnly&&(mode==='practice'||dict)&&!spoken.missing
+ const canNarrate=s==='L'&&!textOnly&&(mode==='practice'||dict||review)&&!spoken.missing
  const narrated=probe||canNarrate&&(chooseNarration??recorded.missing)
  const audio=probe?{...spoken,review:ids.length===40?120:60}:narrated?spoken:recorded
  const needAudio=s==='L'&&!textOnly,missing=needAudio&&audio.missing
@@ -124,7 +124,7 @@ export function Setup(){
     {!planned&&!exposed&&protectedPapers.includes(p.id)&&<p className="notice">这套卷已预留给每周测评。现在打开会消耗这部分的首答机会。</p>}
     {probe&&<p className="notice">本次单遍播放，不可暂停或回放。听完留 {audio.review} 秒检查。仅作为合成音源下的首答记录。</p>}
     {isComplete&&<p className="alert">当前题库未通过完整性检查，暂不能模拟。</p>}
-    {narrated&&<p className="notice">本机按教材文字稿合成，便于逐句听写。口音、停顿和语速与出版录音不同，原稿缺口保留。仅限练习，不计参考分和完整听力目标。</p>}
+    {narrated&&<p className="notice">依据教材文字稿合成，便于逐句听写。口音、停顿和语速与出版录音不同，原稿缺口保留。仅限练习，不计参考分和完整听力目标。</p>}
     {textOnly&&<div className="notice">不播放录音。提交后可看原文并核对题目，不计听力参考分和整套听力目标。<Btn onClick={()=>studyText(false)}>切换到有声训练</Btn></div>}
     {missing&&<div className="notice">这套试卷缺少对应录音，或尚未核对分段。阅读和写作可单独使用。<Btn icon="upload" onClick={()=>go({page:'audio',id:p.id})}>管理录音</Btn>
     {!spoken.missing&&!full&&!review&&!dict&&!probe&&<Btn icon="headset" onClick={()=>{switchMode('dictation');narrate(true)}}>用合成朗读精听</Btn>}

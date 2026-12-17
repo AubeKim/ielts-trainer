@@ -4,9 +4,9 @@ import {describe,it,expect,vi,beforeAll,afterAll,beforeEach} from 'vitest'
 import {strToU8,zipSync,unzipSync} from 'fflate'
 import {TrainerDB,db,currentSession,recover,flush,persist,commitSection,getPrefs,putTracks,removeBook,updatePrefs,updateResult} from '../src/core/db'
 import {defaultPlan,type FullBank} from '../src/core/types'
-import {exportData,install,readPackage} from '../src/core/portable'
+import {exportData,install,readPackage,recheck} from '../src/core/portable'
 import {audit} from '../src/core/audit'
-import {finish,tick,following} from '../src/core/session'
+import {createSession,finish,tick,following} from '../src/core/session'
 import {expirePending} from '../src/core/local'
 import {example,paper,id,t0,mockTracks} from './fixtures'
 const local={getItem:(key:string)=>(local as any)[key]??null,setItem:(key:string,value:string)=>{(local as any)[key]=value},removeItem:(key:string)=>{delete (local as any)[key]}}
@@ -83,6 +83,35 @@ describe('Transactional autosave and recovery',()=>{
   expect(await db.media.count()).toBe(0)
   expect(await db.tracks.count()).toBe(0)
   expect(await db.attempts.get(a.id)).toEqual(closed)
+ })
+ it('revokes an offline badge after corruption until a full recheck succeeds',async()=>{
+  await db.papers.update(id,{title:'damaged'})
+  await expect(recheck(id)).rejects.toThrow(/题库已损坏/)
+  expect((await db.library.get(id))?.resourceError).toContain('题库已损坏')
+  await db.papers.put(paper)
+  await recheck(id,[])
+  expect((await db.library.get(id))?.resourceError).toBeTruthy()
+  await recheck(id)
+  expect((await db.library.get(id))?.resourceError).toBeUndefined()
+  await putTracks(mockTracks)
+  await db.tracks.delete(mockTracks[0].id)
+  await expect(recheck(id)).rejects.toThrow(/音频缺失或损坏/)
+  expect((await db.library.get(id))?.resourceError).toBeTruthy()
+ })
+ it('restores a narrated retry yet refuses to use the same material for a mock or a publisher slot',async()=>{
+  const keys=example('L').ids.slice(0,1)
+  const spec={mode:'review' as const,paperId:id,subject:'L' as const,minutes:0,ids:keys,narrated:true}
+  const seg={id:id+'-N1',part:1,begin:0,end:64,from:0,to:64}
+  const a=createSession(paper,spec,[seg],0,t0)
+  expect(()=>createSession(paper,{...spec,mode:'mock'},[seg],0,t0)).toThrow()
+  expect(()=>createSession(paper,{...spec,narrated:false},[seg],0,t0)).toThrow()
+  expect(()=>createSession(paper,spec,[{...seg,id:id+'-A1'}],0,t0)).toThrow()
+  const b=finish(tick(a,{answers:{[keys[0]]:'retry'}},t0+1000),paper,'user',t0+3000)
+  await db.attempts.put(b)
+  const backup=await readPackage(await exportData('history',undefined,false))
+  await db.attempts.clear()
+  await install(backup,true)
+  expect(await db.attempts.get(b.id)).toMatchObject({mode:'review',narrated:true,audio:{trackIds:[id+'-N1']}})
  })
  it('refuses to swap the active paper out from under an exam',async()=>{
   const a=example();await db.attempts.put(a)

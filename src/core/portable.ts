@@ -170,7 +170,22 @@ export async function loadPack(url:string,filter?:string[],version?:string){
  if(version)await db.meta.put({id:'starter',value:version})
  return result
 }
+// Full verification can clear a warning. A successful reading-only check
+// cannot establish whether a previously broken listening file was repaired.
 export async function recheck(id:string,required?:string[]){
+ const previous=await db.library.get(id)
+ try{
+  const result=await verifyPaper(id,required)
+  if(!required&&previous?.resourceError)await db.library.where('id').equals(id)
+   .and(r=>r.hash===previous.hash&&r.resourceError===previous.resourceError).modify(r=>{delete r.resourceError})
+  return result
+ }catch(e){
+  if(previous)await db.library.where('id').equals(id).and(r=>r.hash===previous.hash)
+   .modify({resourceError:e instanceof Error?e.message:'资源校验失败'}).catch(()=>{})
+  throw e
+ }
+}
+async function verifyPaper(id:string,required?:string[]){
  const p=await db.papers.get(id)
  if(!p)throw Error('试卷未安装')
  const catalog=await db.library.get(id),row=audit(p)

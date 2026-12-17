@@ -28,7 +28,7 @@ def verify(folder,test,part,source):
     frames=subprocess.run([get_ffmpeg_exe(),'-nostdin','-v','error','-xerror','-i',str(f),'-ac','1','-ar',str(SR),'-f','s16le','pipe:1'],check=True,capture_output=True)
     samples=np.frombuffer(frames.stdout,dtype='<i2')
     length=len(samples)/SR
-    check(abs(length-meta['duration'])<.12 and length>45 and meta['duration']==meta['end'] and not meta['start'],slug+' length')
+    check(len(samples)==round(meta['duration']*SR) and length>45 and meta['duration']==meta['end'] and not meta['start'],slug+' length')
     cues=meta['cues']
     check(len(cues)==len(lines) and single_line(' '.join(t['text'] for t in cues))==single_line(source),slug+' text')
     prev=0

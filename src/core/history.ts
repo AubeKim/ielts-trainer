@@ -44,7 +44,7 @@ export function saneHistory(h:History){
   ensure(Array.isArray(a.marks)&&a.marks.every(m=>a.ids.includes(m.id)&&Object.hasOwn(kinds,m.kind)&&Array.isArray(m.expected)&&m.expected.length&&m.expected.every(isString)&&isString(m.prompt)&&isString(m.answer)&&isBool(m.auto)&&maybeBool(m.manual)&&[m.page,m.keyPage,m.n,m.part].every(natural))&&unique(a.marks.map(m=>m.id)),'作答结果异常')
   ensure(mapValues(a.self,x=>Array.isArray(x.scores)&&x.scores.length===4&&x.scores.every(isString)&&isString(x.comment))&&(!a.wordCounts||mapValues(a.wordCounts,natural))&&(!a.prompts||mapValues(a.prompts,isString)),'写作自评或题目无效')
   ensure([a.silent,a.full,a.paused].every(maybeBool)&&(!a.full||a.mode==='mock'&&safeId(a.series))&&(!a.silent||a.subject==='L'&&['practice','review'].includes(a.mode)),'练习模式无效')
-  ensure(maybeBool(a.narrated)&&(!a.narrated||!a.silent&&a.subject==='L'&&['practice','dictation','probe'].includes(a.mode)),'朗读训练类型不符')
+  ensure(maybeBool(a.narrated)&&(!a.narrated||!a.silent&&a.subject==='L'&&['practice','dictation','probe','review'].includes(a.mode)),'朗读训练类型不符')
   ensure(maybeBool(a.exposed)&&(!a.planDate||/^\d{4}-\d{2}-\d{2}$/.test(a.planDate)),'测评日期异常')
   ensure(a.mode!=='probe'||a.narrated&&a.subject==='L','首听记录不符')
   if(a.scope)ensure([a.scope.limit,a.scope.ratio,a.scope.part].every(natural)&&isBool(a.scope.custom)&&(!a.scope.kind||Object.hasOwn(kinds,a.scope.kind)),'练习范围异常')

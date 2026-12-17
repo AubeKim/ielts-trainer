@@ -33,5 +33,5 @@ export type Page='daily'|'training'|'materials'|'speaking'|'home'|'library'|'set
 export type Route={page:Page;id?:string;subject?:Subject;mode?:Mode;part?:number;kind?:Kind;ids?:string[];full?:boolean;silent?:boolean;book?:string;narrated?:boolean;repeatId?:string;limit?:number;ratio?:number;minutes?:number;unit?:number;planDate?:string;paperId?:string;target?:string}
 export type Go=(route:Route)=>void
 export type Notifier=(message:string)=>void
-export type CatalogPaper=Pick<Paper,'id'|'book'|'test'|'source'|'title'> & {counts:[number,number,number];canMock:boolean;warnings:string[];bytes:number;hash:string}
+export type CatalogPaper=Pick<Paper,'id'|'book'|'test'|'source'|'title'> & {counts:[number,number,number];canMock:boolean;warnings:string[];bytes:number;hash:string;resourceError?:string}
 export type FullBank={version:1;title:string;papers:Paper[];rubrics?:Rubrics}

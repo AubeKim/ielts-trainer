@@ -134,7 +134,7 @@
 .edit-tools{height:24px;display:flex;justify-content:flex-end;align-items:center;gap:2px}
 .edit-tools button{display:grid;place-items:center;width:32px;height:24px;color:var(--muted-ink)}
 .edit-tools button:disabled{visibility:hidden}
-.editor textarea{resize:vertical;min-height:140px;max-height:calc(var(--viewport,100dvh) - 320px);height:188px;border:1px solid #595959;border-radius:2px;background:var(--paper);color:var(--ink);font:inherit;line-height:normal;width:100%;padding:12px;scroll-padding:14px}
+.editor textarea{resize:none;min-height:140px;max-height:calc(var(--viewport,100dvh) - 320px);height:188px;border:1px solid #595959;border-radius:2px;background:var(--paper);color:var(--ink);font:inherit;line-height:normal;width:100%;padding:12px;scroll-padding:14px}
 .editor textarea:focus{outline:1px solid #007af5;outline-offset:0;border-color:#007af5}
 @supports(field-sizing:content){
  .editor textarea{field-sizing:content;height:auto;min-height:188px}
@@ -160,7 +160,7 @@
 .part-tab{position:relative;flex:1;display:flex;gap:16px;justify-content:center;align-items:center;margin-top:3px;padding:0 20px;white-space:nowrap;line-height:1}
 .part-tab>span+span{color:var(--muted-ink);opacity:.82}
 .nav-part.active .part-tab{font-weight:600;justify-content:flex-start;min-width:100.5px;flex:none}
-.nav-part.writing-part.active .part-tab{flex:1}
+.nav-part.writing-part .part-tab{flex:1;justify-content:flex-start}
 .nav-part.active .part-tab:before,.part-tab.complete:before,.qnums>button:before{content:'';position:absolute;left:1px;top:0;right:1px;height:3px;background:var(--edge)}
 .nav-part .part-tab:before{top:-3px}
 .nav-part .part-tab.complete:before,.qnums>button.answered:before{background:var(--ok)}

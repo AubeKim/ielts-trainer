@@ -152,6 +152,14 @@ def render(engine,out,test,part,source,lines,key,clips):
         blocks.extend([samples,b'\x00'*(padding*2)])
         at=stop+padding
         if (index+1)%25==0:print(test,part,index+1,len(lines),flush=True)
+    # MPEG-2 Layer III uses 576 samples per frame at 24 kHz. A final
+    # remainder of 1..46 can leave surplus samples after FFmpeg trimming.
+    # Extend only the last silent gap; cue positions stay sample-identical.
+    remainder=at%576
+    if 0<remainder<47:
+        pad=288-remainder
+        blocks.append(bytes(2*pad))
+        at+=pad
     args=[get_ffmpeg_exe(),'-nostdin','-v','error','-y','-f','s16le','-ar',str(SR),'-ac','1','-i','pipe:0',
           '-c:a','libmp3lame','-b:a','56k','-map_metadata','-1','-metadata','title=Synthesized study narration - '+test+' Part '+str(part),
           '-metadata','artist=IELTS TRAINER - Synthetic speech','-write_xing','1','-id3v2_version','3',str(file)]

@@ -18,9 +18,27 @@ async function verified(url){
 }
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const store=await caches.open(name)
- try{
-  for(const url of Object.keys(hashes))await store.put(url,await verified(url))
- }catch(e){await caches.delete(name);throw e}
+ const urls=Object.keys(hashes)
+ const clients=await self.clients.matchAll({includeUncontrolled:true,type:'window'})
+ let done=0,next=0,failed
+ function progress(status){
+  for(const client of clients)if(client.url.startsWith(root.href)){
+   try{client.postMessage({type:'TRAINER_CACHE',status,done,total:urls.length})}catch{}
+  }
+ }
+ // Keep the connection busy without buffering a whole month of audio.
+ // Wait for all writes to settle before discarding a failed build.
+ async function worker(){
+  while(!failed&&next<urls.length){
+   const url=urls[next++]
+   try{await store.put(url,await verified(url));done++;progress('loading')}
+   catch(e){failed=e}
+  }
+ }
+ progress('loading')
+ await Promise.all([worker(),worker(),worker()])
+ if(failed){await caches.delete(name);progress('failed');throw failed}
+ progress('complete')
  // A running exam keeps its current version until the user applies the update.
 })()))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

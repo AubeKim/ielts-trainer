@@ -55,7 +55,7 @@ export function Study(){
     <button className="home-link" aria-label="IELTS TRAINER 首页" onClick={()=>go({page:'home'})}><Brand/></button>
     <nav aria-label="主导航">{tabs.map(([page,name])=><button key={page} className={selected===page?'selected':''} aria-current={selected===page?'page':undefined} onClick={()=>go({page})}>{name}</button>)}</nav>
     <button className={'settings-link'+(route.page==='settings'?' selected':'')} onClick={()=>go({page:'settings'})} aria-label="设置与备份">
-     <span className={'net '+(pwa.cached?'cached':'')}><i/>{pwa.cached?online?'离线就绪':'离线使用中':pwa.secure?'本机存储':'局域网体验'}</span><Icon name="settings" size={20}/>
+     <span className={'net '+(pwa.cached?'cached':'')}><i/>{pwa.cached?online?'离线就绪':'离线使用中':pwa.progress!==undefined?'缓存 '+pwa.progress+'%':pwa.error?'缓存待查':pwa.secure?'本机存储':'局域网体验'}</span><Icon name="settings" size={20}/>
     </button>
    </div></header>
    <main className="study-body" key={JSON.stringify(route)}>

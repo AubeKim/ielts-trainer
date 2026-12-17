@@ -120,9 +120,9 @@ export function Library(){
    const info=allocation(p,media)
    const complete=distinct(history.filter(h=>h.paperId===p.id&&credibleAttempt(h)&&!h.narrated&&h.mode!=='review'&&(h.marks.length===40||h.subject==='W'&&h.ids.length===2)).map(h=>h.subject))
    const unfinished=active.find(h=>h.paperId===p.id)
-   const offline=info.full&&pwa.cached&&p.canMock
+   const offline=info.full&&pwa.cached&&p.canMock&&!p.resourceError
    return <article className="panel paper-card" key={p.id}>
-    <div className="panel-top"><h2>{p.title}</h2><span className={'status '+(offline?'green':'')}>{offline?'可离线使用':!p.canMock?'待核验':pwa.cached?'读写已缓存':'题库已保存'}</span></div>
+    <div className="panel-top"><h2>{p.title}</h2><span className={'status '+(offline?'green':'')}>{offline?'可离线使用':p.resourceError?'需修复':!p.canMock?'待核验':pwa.cached?'读写已缓存':'题库已保存'}</span></div>
     <div className="paper-meta"><span>{p.counts[1]} 道阅读</span><span>{p.counts[0]} 道听力</span><span>{p.counts[2]} 道写作</span><span>{bytes(info.bytes)}</span></div>
     <p className={'audio-status'+(info.full?' ok':'')}><Icon name="headset" size={16}/>{info.full?p.source==='original'?'合成练习录音已就绪':'录音已核对':info.count?'部分录音缺失或待核对':'配套录音缺失'}<button className="link" onClick={()=>go({page:'audio',id:p.id})}>{info.count?'管理录音':'导入录音'}</button></p>
     {!!info.narrations&&<div className="narration-status"><span>合成朗读 · {info.narrations}/4 段</span><button className="link" onClick={()=>go({page:'setup',mode:'dictation',subject:'L',id:p.id,narrated:true})}>逐句精听</button></div>}
@@ -134,6 +134,7 @@ export function Library(){
      {info.full&&<Btn styleType="quiet" onClick={()=>go({page:'setup',mode:'mock',subject:'L',full:true,id:p.id})}>三科连考</Btn>}
      <Btn styleType="quiet" disabled={!!busy} onClick={()=>check(p.id)}>{busy===p.id?'校验中':'校验'}</Btn><Exporter id={p.id}/>
     </div>
+    {p.resourceError&&<p className="alert">{p.resourceError}　补齐资源后请点「校验」。</p>}
     {p.warnings.length>0&&<p className="alert">{p.warnings.join(' ')}</p>}
    </article>
   })}
@@ -181,10 +182,12 @@ export function Settings(){
       ['安全上下文',pwa.secure?'已启用':'普通 HTTP 体验',pwa.secure],
       ['安装状态',pwa.standalone?'已安装 / 独立窗口':pwa.install?'可安装':'浏览器窗口 · 安装状态未知',pwa.standalone],
       ['应用外壳',pwa.cached?'已缓存并校验':'尚未确认已缓存',pwa.cached],
-      ['试卷资源',library.length+' 套已保存，'+library.filter(r=>allocation(r,media).full&&r.canMock).length+' 套含完整录音',library.length>0],
+      ['试卷资源',library.length+' 套已保存，'+library.filter(r=>allocation(r,media).full&&r.canMock&&!r.resourceError).length+' 套含完整录音',library.length>0&&!library.some(p=>p.resourceError)],
       ...(media.some(t=>t.narrated)?[['合成朗读',media.filter(t=>t.narrated).length+' 段 · 仅供精听与专项',true]]:[]),
+      ...(library.some(p=>p.resourceError)?[['待修复',library.filter(p=>p.resourceError).map(p=>p.id).join('、'),false]]:[]),
       ['持久存储',durable?'已获授权':'浏览器自动管理',durable]
      ].map(([label,value,ok])=><div key={String(label)}><span>{label}</span><b className={ok?'success':''}>{value}</b></div>)}</div>
+     {pwa.progress!==undefined&&<div role="status">{pwa.cached?'正在下载更新':'正在准备离线资源'} · 已核验 {pwa.progress}% 的文件<Progress value={pwa.progress} max={100}/></div>}
      {pwa.error&&<p className="alert">{pwa.error}</p>}
      {!pwa.secure?<p className="notice">请通过 USB 将平板连接到 Mac，完成端口转发后，在平板 Chrome 打开 http://localhost:4173/ 安装。先备份本地址的学习记录。</p>:
      <div className="actions">

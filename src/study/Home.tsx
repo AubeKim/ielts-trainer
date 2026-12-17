@@ -6,7 +6,7 @@ import {useEffect,useState} from 'react'
 import {type Attempt,type DailyPlan,defaultPlan,goalNames,modes,subjects,type Route} from '../core/types'
 import {answeredCount,clock,duration,effective,pct,shortDate,distinct,qPart} from '../core/util'
 import {activity,completion,currentBand,planPercent,measurableMarks,inputPractice} from '../core/stats'
-import {estimate,scoreSummary,studyTime} from '../core/scoring'
+import {estimate,scoreSummary,studyTime,validNarratedMark} from '../core/scoring'
 import {remaining} from '../core/session'
 import {Icon,type Glyph} from '../ui/Icon'
 import {Btn,Empty,Modal,Progress,Title,useStudy} from '../ui/common'
@@ -27,7 +27,7 @@ export function PlanEditor({close}:{close:()=>void}){
 }
 export function RecentRow({a}:{a:Attempt}){
  const {go,records}=useStudy()
- const summary=scoreSummary(a.marks),band=freshMock(a,records)?estimate(a.subject,a.marks):null
+ const summary=scoreSummary(a.narrated?a.marks.filter(validNarratedMark):a.marks),band=freshMock(a,records)?estimate(a.subject,a.marks):null
  return <button className="record-row" onClick={()=>go({page:a.finished?'result':'exam',id:a.id})}>
   <span className={'skill-ico '+a.subject}><Icon name={subjectIcon[a.subject]} size={20}/></span>
   <span className="record-name"><b>{a.paperTitle}</b><small>{subjects[a.subject]} · {a.narrated?'合成朗读 · '+modes[a.mode]:a.silent?'无音频自习':a.full?'三科连考':modes[a.mode]} · {shortDate(a.finished||a.started)}</small></span>
