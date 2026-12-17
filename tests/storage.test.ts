@@ -121,6 +121,17 @@ describe('Portable backups',()=>{
   await install(old,true)
   expect((await db.attempts.get(a.id))?.marks.every(m=>m.manual)).toBe(true)
  })
+ it('merges sprint evidence by date and keeps the newest work even across older schema backups',async()=>{
+  const note=(at:number)=>({at,notes:{L:'听力原句',R:'原文',S:'录音',W:'草稿 '+at}})
+  const legacy=await readPackage(await exportData('history',undefined,false))
+  await updatePrefs({sprintReviews:{'2026-12-18':note(1),'2026-12-19':note(5)},lastBackup:1})
+  const incoming=await readPackage(await exportData('history',undefined,false))
+  await updatePrefs({sprintReviews:{'2026-12-18':note(2),'2026-12-20':note(3)},lastBackup:6})
+  await install(incoming,true)
+  await install(legacy,true)
+  expect((await getPrefs()).sprintReviews).toEqual({'2026-12-18':note(2),'2026-12-19':note(5),'2026-12-20':note(3)})
+  expect((await getPrefs()).lastBackup).toBe(6)
+ })
  it('rolls back the entire import if an unfinished attempt lacks required resources',async()=>{
   const draft=example()
   await db.attempts.put(draft)

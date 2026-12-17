@@ -1,4 +1,4 @@
-import {browserOptions} from './engine.mjs'
+import {browserOptions,disableDailyGate} from './engine.mjs'
 import {chromium} from 'playwright'
 import {spawn} from 'node:child_process'
 import {existsSync,readFileSync,mkdirSync,writeFileSync,mkdtempSync,rmSync} from 'node:fs'
@@ -11,7 +11,7 @@ import assert from 'node:assert/strict'
 import {createServer} from 'node:net'
 export {assert,delay}
 export const project=fileURLToPath(new URL('../',import.meta.url))
-const output=resolve(project,'screenshots')
+const output=resolve(process.env.TRAINER_SHOT_DIR||join(project,'screenshots'))
 export const privateFile=resolve(project,'../题库/剑桥雅思18-21-个人题库.zip')
 export const originalFile=resolve(project,'public/original.zip')
 export const work=process.env.TRAINER_TEST_DIR||mkdtempSync(join(tmpdir(),'ielts-e2e-'))
@@ -112,7 +112,7 @@ export async function openExam(p,{id='C20-T1',s='R',mode='mock',all=false,part=0
  await p.locator('.quick select').waitFor()
  if((mode!=='mock'||silent)&&(await stored(p,'prefs'))[0]?.dailyFirst!==false){
   await click(p,'设置与备份')
-  await p.getByLabel('专项前先完成每日四练').uncheck()
+  await disableDailyGate(p)
   await home(p)
  }
  await p.locator('.quick select').selectOption(id)
@@ -200,7 +200,7 @@ export async function suite(browser,name,task,config){
 }
 export function saveReport(selected){
  report.finished=new Date().toISOString()
- writeFileSync(selected?join(work,'browser-selected.json'):join(project,'docs/browser-results.json'),JSON.stringify(report,null,2))
+ writeFileSync(selected?join(work,'browser-selected.json'):join(process.env.TRAINER_REPORT_DIR||join(project,'docs'),'browser-results.json'),JSON.stringify(report,null,2))
  if(report.errors.length){process.exitCode=1;console.error('Unexpected browser events:',report.errors.length,JSON.stringify(report.errors.slice(0,5)))}
  console.log('Passed checks',report.checks.length,'Suites',report.suites.filter(s=>s.pass).length,'/',report.suites.length)
 }

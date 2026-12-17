@@ -1,12 +1,13 @@
 import {useEffect,useState} from 'react'
 import {Btn,Empty,Modal,Progress,Tabs,Title,useStudy,type StudyContext} from '../ui/common'
 import {Icon,type Glyph} from '../ui/Icon'
-import {db} from '../core/db'
+import {db,getPrefs} from '../core/db'
+import {reflectionFor} from '../core/coaching'
 import type {Route} from '../core/types'
 import {dateKey,dayStart,distinct,effective,errorText,pad,qPart,pct} from '../core/util'
 import {scoreSummary} from '../core/scoring'
 import {kinds} from '../core/types'
-import {month,localStart,distribution,actionProgress,protectedPapers,isCheckpoint,assessmentItems,type Assignment,type DayPlan} from './sprint'
+import {month,localStart,transferDrill,transferProgress,distribution,actionProgress,protectedPapers,isCheckpoint,assessmentItems,type Assignment,type DayPlan} from './sprint'
 import {steps,skillLabels,type Budget,type Skill} from './types'
 import {method,progressChecks,skillTitle,methods} from './agenda'
 import {beginDay,ready,DailyGate} from './journal'
@@ -34,7 +35,7 @@ export function MonthCalendar({now=Date.now()}:{now?:number}){
  const marked=entries.map(d=>{
   const checkpoint=isCheckpoint(d)
   const actual=checkpoint?assessmentItems(d,library,records,media,talks):[]
-  const complete=done.has(d.date)||actual.length===4&&actual.every(a=>a.done)
+  const complete=checkpoint?actual.length===4&&actual.every(a=>a.done):d.type!=='rest'&&done.has(d.date)
   return {...d,checkpoint,complete}
  })
  return <div className="month-chart">
@@ -58,10 +59,10 @@ function PlanDetail({close}:{close:()=>void}){
   <div className="plan-list">{entries.map(d=><div key={d.day} className={d.type==='rest'?'break':''}><b>{d.date.slice(5)}</b><span>{d.title}</span><small>{d.type==='rest'?'休息':d.minutes+(d.coreMin>=60?(info.prefs.dailyMinutes??75)-60:0)+' 分'}</small><p>{d.exit}</p></div>)}</div>
  </Modal>
 }
-function routeFor(info:StudyContext,entry:DayPlan,a:Assignment):{route:Route;done:boolean;label:string}{
+export function routeFor(info:StudyContext,entry:DayPlan,a:Assignment):{route:Route;done:boolean;label:string}{
  const {library,records,history,media,talks,reflections}=info
  const basics=actionProgress(entry,a,history,talks)
- const label=a.label,defaultRoute:Route={page:'training'}
+ const label=a.label
  if(a.mode==='repair'){
   const last=month(info.prefs).entries.slice(0,entry.day-1).findLast(isCheckpoint)
   const exam=last&&assessmentItems(last,library,records,media,talks).find(t=>t.skill===a.skill)
@@ -69,14 +70,17 @@ function routeFor(info:StudyContext,entry:DayPlan,a:Assignment):{route:Route;don
   const talk=a.skill==='S'?talks.find(t=>t.id===tried):undefined
   const test=history.find(t=>t.id===tried)
   const done=!!(talk?.reviewed&&dateKey(talk.reviewed)===entry.date||test&&(
-   test.subject==='W'?Object.values(test.self).some(r=>r.revised&&r.changed&&dateKey(r.changed)===entry.date):
+   test.subject==='W'?Object.values(test.self).some(r=>r.revised?.trim()&&r.changed&&dateKey(r.changed)===entry.date):
    !test.marks.some(m=>!effective(m))||reflections.some(r=>r.attemptId===test.id&&r.cause&&r.action&&dateKey(r.updated)===entry.date)||
    info.days.some(d=>d.recalls?.some(r=>r.attempt===test.id&&r.at&&dateKey(r.at)===entry.date))))
   return {route:tried?exam!.route:{page:'history'},done,label:tried?label+' · '+exam!.paper:label+' · 查看已有记录'}
  }
  if(a.skill==='X'){
-  const focus=a.mode==='transfer'
-  return {label,done:focus&&info.days.some(d=>d.finished&&dateKey(d.finished)===entry.date&&d.recalls?.some(r=>r.transferOK!==undefined)),route:focus?{page:'training',target:'transfer'}:{page:'statistics'}}
+  if(a.mode==='transfer'){
+   const t=transferProgress(entry,history,info.days)
+   return {label:label+' · 专项 '+t.drills+' 组，微练同目标 '+t.exact+' 次，其中两题都对 '+t.passed+' 次',done:t.done,route:{page:'training',target:'transfer'}}
+  }
+  return {label,done:!!info.prefs.sprintReviews?.[entry.date],route:{page:'statistics'}}
  }
  if(a.skill==='S'){
   const prev=talks.find(t=>t.part===a.part&&dateKey(t.started)===entry.date)
@@ -89,10 +93,50 @@ function routeFor(info:StudyContext,entry:DayPlan,a:Assignment):{route:Route;don
  const route:Route=prev?{page:prev.finished?'result':'exam',id:prev.id}:{page:'setup',id:a.paper,subject:a.skill as 'L'|'W'|'R',part:a.part??0,mode:probe?'probe':'practice',narrated:narrated||undefined,planDate:entry.date}
  return {label:label+(probe?' · 合成首听':''),done:basics,route}
 }
+type Check=ReturnType<typeof assessmentItems>[number]
+function checkLabel(t:Check){
+ if(t.partial)return '进行中'
+ if(t.aborted)return t.retry?'补测 · '+t.retry:'样本不足 · 再练'
+ if(t.fallback&&t.seen)return t.done?'复练已交 · 回看':'原创流程复练'
+ if(t.seen&&t.skill==='S')return t.done?'已交 · 回看':'教材已见 · 换原创'
+ if(t.seen)return t.done?'复练已交 · 回看':'已见复练 · '+t.paper
+ if(t.spoken)return t.done?'朗读已交 · 回看':'原文合成单遍'
+ if(t.fallback)return t.done?'流程已交 · 回看':'原创合成首测'
+ if(t.done)return '已交 · 回看'
+ return t.paper==='ORIG-T1'?'原创练习':t.paper
+}
+function ReviewForm({entry,close}:{entry:DayPlan;close:()=>void}){
+ const {prefs}=useStudy()
+ const [notes,edit]=useState(prefs.sprintReviews?.[entry.date]?.notes??{L:'',R:'',W:'',S:''})
+ const [error,fail]=useState(''),[busy,wait]=useState(false)
+ const ready=steps.every(s=>notes[s].trim())
+ async function save(){
+  if(!ready||busy)return
+  wait(true)
+  try{
+   await db.transaction('rw',db.prefs,async()=>{
+    const current=await getPrefs()
+    const sprintReviews={...current.sprintReviews,[entry.date]:{at:Date.now(),notes}}
+    await db.prefs.put({...current,sprintReviews})
+   })
+   close()
+  }catch(e){fail(errorText(e));wait(false)}
+ }
+ return <Modal title={entry.date+' · 四科复盘'} close={close} actions={<>
+  <Btn onClick={close}>取消</Btn><Btn styleType="primary" onClick={()=>void save()} disabled={!ready||busy}>{busy?'正在保存':'保存四科复盘'}</Btn>
+ </>}>
+  <p>每科留一条首答证据和下次动作。若还没有样本，写下缺口与补测方法。复盘只记录学习过程，不会补记测评成绩。</p>
+  {steps.map(s=><label key={s} className="field-label">{skillTitle[s]}证据和下一步
+   <textarea aria-label={skillTitle[s]+"证据和下一步"} rows={2} maxLength={1200} value={notes[s]} onChange={e=>edit({...notes,[s]:e.target.value})}/>
+  </label>)}
+  {error&&<p className="alert">{error}</p>}
+ </Modal>
+}
 function DayTasks({entry}:{entry:DayPlan}){
  const info=useStudy()
  const {go}=info
  const {assessment}=ready(info)
+ const [review,edit]=useState(false)
  const tasks=entry.actions.map(a=>{
   const check=assessment.find(t=>t.skill===a.skill)
   const action=check?{route:check.route,label:a.label,done:check.done}:routeFor(info,entry,a)
@@ -102,10 +146,12 @@ function DayTasks({entry}:{entry:DayPlan}){
   {tasks.map(({a,route,label,done,check},i)=><div className="task-link" key={i}>
     <span className={'skill-ico '+a.skill}><Icon name={done?'check':symbols[a.skill as Skill]??'target'} size={18}/></span>
     <div><h3>{label}　<small>{a.minutes} 分钟</small></h3><p>{a.goal}</p>
-    {check&&<small>{check.paper} · {check.spoken?'原稿合成，成绩单列':check.fallback?'原创合成，练流程与节奏':check.skill==='S'?'自行作答与回听':'按正式时限'}</small>}</div>
-    <Btn onClick={()=>{if(route.target==='transfer')document.getElementById('transfer')?.scrollIntoView();else go(route)}}>{done?'回看':check?.partial?'继续':'进入'}</Btn>
+    {check&&<small>{checkLabel(check)} · {check.spoken?'朗读成绩单列':check.fallback?'只练流程与节奏':check.skill==='S'?'自行作答与回听':'按正式时限'}</small>}</div>
+    {a.skill==='X'&&a.mode==='review'?<Btn onClick={()=>edit(true)}>{done?'查看复盘':'写复盘'}</Btn>:
+     <Btn onClick={()=>{if(route.target==='transfer')document.getElementById('transfer')?.scrollIntoView();else go(route)}}>{done?'回看':check?.partial?'继续':'进入'}</Btn>}
   </div>)}
   <p className="hint">{entry.exit}</p>
+  {review&&<ReviewForm entry={entry} close={()=>edit(false)}/>}
  </section>
 }
 export function SprintPanel({now}:{now:number}){
@@ -117,10 +163,11 @@ export function SprintPanel({now}:{now:number}){
  const target=(prefs.target??7).toFixed(1)
  const d=status.done??status.open
  const budget=d?.budget??(entry?.type==='taper'&&prefs.dailyMinutes===75?45:prefs.dailyMinutes??75)
- const {focus}=distribution(info,budget,now)
- const next=assessment.find(t=>!t.done)
+ const {focus,minutes:allocation}=distribution(info,budget,now)
+ const listen=assessment.find(t=>t.skill==='L')
+ const next=assessment.find(t=>t.partial)??assessment.find(t=>!t.done&&!(t.fallback&&t.seen)&&!(t.nativeMissing.length&&!t.fallback))??assessment.find(t=>!t.done)
  const before=early||rest||finished
- const done=!!status.done||passed
+ const done=plan.assessment?passed:!!status.done
  const minutes=entry?entry.minutes+(!plan.assessment&&!rest?budget-entry.coreMin:0):budget
  const due=cards.filter(c=>c.next<=now).length
  const planTitle=early?'开练前准备':finished?'本轮冲刺总结':rest?'今天休息':entry?.title??'今日四练'
@@ -128,17 +175,27 @@ export function SprintPanel({now}:{now:number}){
   <div className="today-core">
    <div className="eyebrow"><span>{early?'START　'+plan.entries[0].date:finished?'SUMMARY':'DAY '+pad(plan.number)+' / 31'}</span><i/>目标总分 {target}　听读写说各 {target}</div>
    <h2>{planTitle}{entry&&!rest&&<small>约 {minutes} 分钟 · 含复盘</small>}</h2>
-   <p>{early?'先导入个人题库和录音，检查离线状态。明天再开首测卷，保留真实起点。':finished?'比较不同日期的首答、换题和写说修改记录。没有新证据的科目继续标为待测。':rest?'今天不推新任务。到期复习顺延，明天仍按原上限安排。':plan.assessment?entry?.carry:focus?'今天多留时间给'+skillTitle[focus.skill]+'。'+focus.why.slice(0,2).join('，')+'。':entry?.carry}</p>
+   <p>{early?'先导入个人题库和录音，检查离线状态。开练当天再打开首测卷，保留真实起点。':finished?'比较不同日期的首答、换题和写说修改记录。没有新证据的科目继续标为待测。':rest?'今天不推新任务。到期复习顺延，明天仍按原上限安排。':plan.assessment?entry?.carry:focus?'今天多留时间给'+skillTitle[focus.skill]+'。'+focus.why.slice(0,2).join('，')+'。':entry?.carry}</p>
    {!library.some(p=>p.source==='cambridge')&&!rest&&<p className="notice">当前仅有本机可用材料。先导入个人题库，保留教材首测机会。<button className="link" onClick={()=>go({page:'library'})}>导入题库</button></p>}
-   {assessment.length>0?<div className="today-steps tests">{assessment.map(t=><button key={t.skill} className={t.done?'done':''} onClick={()=>go(t.route)}><b><Icon name={t.done?'check':symbols[t.skill]} size={16}/> {skillTitle[t.skill]} · {t.action.minutes}′</b><span>{t.partial?'进行中':t.done?'已交 · 回看':t.aborted?'样本不足 · 再练':t.spoken?'原文合成单遍':t.fallback?'原创合成首测':t.paper==='ORIG-T1'?'原创练习':t.paper}</span></button>)}</div>
-    :!before&&<div className="today-steps">{steps.map(s=><div key={s} className={d?.complete.includes(s)?'done':''}><b><Icon name={d?.complete.includes(s)?'check':symbols[s]} size={16}/> {skillTitle[s]}</b><span>{(d?.allocation??distribution(info,budget,now).minutes)[s]} 分钟</span></div>)}</div>}
+   {assessment.length>0?<div className="today-steps tests">{assessment.map(t=><button key={t.skill} className={t.done?'done':''} onClick={()=>go(t.route)}><b><Icon name={t.done?'check':symbols[t.skill]} size={16}/> {skillTitle[t.skill]} · {t.action.minutes}′</b><span>{checkLabel(t)}</span></button>)}</div>
+    :!before&&<div className="today-steps">{steps.map(s=><div key={s} className={d?.complete.includes(s)?'done':''}><b><Icon name={d?.complete.includes(s)?'check':symbols[s]} size={16}/> {skillTitle[s]}</b><span>{(d?.allocation??allocation)[s]} 分钟</span></div>)}</div>}
+   {status.done&&status.done.lessonDate&&status.done.lessonDate!==dateKey(now)&&<p className="hint">{status.done.lessonDate} 开始的四练已按完成日打卡，时长分日记录。</p>}
+   {plan.assessment&&status.done&&!passed&&<p className="hint">四练已记入今天，可进入专项。今日测评仍有 {assessment.filter(t=>!t.done).length} 科待完成。</p>}
+   {listen?.exhausted&&<p className="hint">本次可用的预留卷与备用卷均有接触记录。已见科目只算复练，未见科目可独立测评。</p>}
+   {listen&&listen.nativeMissing.length>0&&(listen.fallback||!listen.done)&&<p className="hint">
+    {listen.assigned} 未核实原声第 {listen.nativeMissing.join('、')} 段。{entry?.day!==1&&listen.missing.length>0?'合成朗读缺第 '+listen.missing.join('、')+' 段。':''}
+    {!listen.fallback?'听力待补，可先做其他三科。':listen.seen?'原创流程复练不计新样本，可先做其他三科。':'原创合成仅用于熟悉流程。'}
+    <button className="link" onClick={()=>go({page:'audio',id:listen.assigned})}>补装录音</button>
+    {entry?.day!==1&&<button className="link" onClick={()=>go({page:'library'})}>导入朗读包</button>}
+   </p>}
+   {listen?.makeup&&<p className="hint">原创训练记录已保留。<button className="link" onClick={()=>go(listen.makeup!)}>补做 {listen.assigned} {listen.makeup.narrated?'合成朗读':'听力测评'}</button></p>}
    {rest&&<div className="off-day"><Icon name="calendar"/>下一次 · {plan.entries[plan.number]?.title}　{plan.entries[plan.number]?.date}</div>}
-   {assessment.some(t=>t.aborted)&&<p className="hint">过早结束的记录保存在历史里。未形成完整样本，今天也可改做原创四练。<button className="link" onClick={()=>go({page:'materials'})}>看口语记录</button></p>}
+   {assessment.some(t=>t.aborted)&&<p className="hint">已交记录保留，作答不足的科目尚未完成测评。可补测，也可改做原创四练。<button className="link" onClick={()=>go({page:'materials'})}>看口语记录</button></p>}
    <div className="actions">
     {early?<Btn styleType="primary" icon="shield" onClick={()=>go({page:'settings'})}>检查离线准备</Btn>
     :finished?<Btn styleType="primary" icon="chart" onClick={()=>go({page:'statistics'})}>查看总结</Btn>
     :rest?<Btn onClick={()=>go({page:'materials'})}>自选回顾</Btn>
-    :next&&!done?<Btn styleType="primary" icon="play" onClick={()=>go(next.route)}>{next.partial?'继续':'开始'}{skillTitle[next.skill]}{entry?.day===1?'首测':'复测'}</Btn>
+    :next&&!done?<Btn styleType="primary" icon="play" onClick={()=>go(next.route)}>{next.partial?'继续':'开始'}{skillTitle[next.skill]}{next.aborted?'补测':next.fallback&&next.seen?'流程复练':next.fallback?'流程练习':next.seen?'复练':entry?.day===1?'首测':'复测'}</Btn>
     :done?<Btn icon="right" styleType="primary" onClick={()=>go({page:'training'})}>{plan.assessment?'逐科复盘':'进入今日专项'}</Btn>
     :<Btn styleType="primary" icon="play" onClick={()=>void beginDay(info)}>{d?'继续今日四练':'开始今日四练'} · {budget} 分钟</Btn>}
     {(!entry||plan.assessment||done)&&!rest&&<Btn onClick={()=>void beginDay(info)}>{status.done?'回看今日四练':status.open?'继续今日四练':'原创四练'}</Btn>}
@@ -162,12 +219,11 @@ function FreshExercise(){
    const priority=new Map<string,number>(),seen=new Set(records.flatMap(a=>a.ids))
    for(const review of due){
     const key=review.attempt.subject+review.mark.kind
-    priority.set(key,(priority.get(key)??0)+(review.next<=Date.now()?3:1)+(review.incorrect>1?2:0)+(reflections.find(r=>r.attemptId===review.attempt.id&&r.questionId===review.id)?.blindOK===false?2:0))
+    priority.set(key,(priority.get(key)??0)+(review.next<=Date.now()?3:1)+(review.incorrect>1?2:0)+(reflectionFor(review.attempt,review.mark,reflections)?.blindOK===false?2:0))
    }
    for(const day of days.slice(0,7)){
-    for(const r of day.recalls??[])if(r.transferOK===false||!r.next||!r.ok){
-     const key=r.skill+({gap:'note',match:r.skill==='R'?'information':'matching'} as Record<string,string>)[r.kind]
-     const index=key.endsWith('undefined')?r.skill+r.kind:key
+    for(const r of day.recalls??[])if(!r.skip&&r.at&&(r.transferOK===false||!r.next?.exact||r.ok===false)){
+     const index=r.skill+(r.kind==='gap'?'note':r.kind==='match'?r.skill==='R'?'information':'matching':r.kind)
      priority.set(index,(priority.get(index)??0)+6)
     }
    }
@@ -180,8 +236,10 @@ function FreshExercise(){
      if(section.some(id=>seen.has(id)))continue
      const audio=media.filter(m=>m.paperId===p.id&&(m.part===part.n||!m.part&&m.breaks.length===3))
      if(subject==='L'&&!audio.length)continue
+     const narrated=subject==='L'&&audio.every(t=>t.narrated)
      for(const kind of distinct(part.groups.map(g=>g.kind))){
       const ids=part.groups.filter(g=>g.kind===kind).flatMap(g=>g.questions.map(q=>q.id))
+      if(narrated&&p.guides?.listening?.some(g=>ids.includes(g.id)&&g.missing))continue
       const weight=priority.get(subject+kind)??0
       const hits=due.filter(t=>t.mark.kind===kind&&t.attempt.subject===subject)
       const count=hits.length
@@ -193,16 +251,16 @@ function FreshExercise(){
   })().catch(e=>{if(live)message(errorText(e))})
   return ()=>{live=false}
  },[records,days,library,media,reflections])
- const checks=progressChecks(days)
+ const checks=progressChecks(days.map(d=>({...d,recalls:d.recalls?.filter(r=>r.at&&r.at>=dayStart(r.from,1))})))
  const top=targets?.filter((t,i,rows)=>rows.findIndex(r=>r.kind===t.kind&&r.subject===t.subject)===i).slice(0,2)
- const completed=history.filter(a=>a.transfer&&a.marks.length>0)
+ const completed=history.filter(transferDrill)
  return <section className="panel" id="transfer"><div className="panel-top"><h2>换一道新题验证</h2><Icon name="target" size={20}/></div>
   <p className="hint">四练已复查 {checks.rows.length} 道旧题，做过 {checks.trials.length} 次换题。其中 {checks.correct.length} 次两题都对，{checks.misses.length} 次只改对原题。</p>
   {msg&&<p className="alert">{msg}</p>}
   {top?.length?top.map(t=><div key={t.ids[0]} className="task-link"><div>
    <h3>{skillTitle[t.subject]} · {kinds[t.kind]}</h3><p>{t.competency}。{t.paper} · Part {t.part} · {t.count} 题 · {t.source}</p></div>
    <Btn onClick={()=>go({page:'setup',id:t.paper,subject:t.subject,mode:'practice',part:t.part,kind:t.kind,target:'transfer'})}>去验证</Btn></div>):<p className="hint">{targets?'暂未找到可用的未见同型题。保留周测卷，先做当日原创练习。':'正在核对新题…'}</p>}
-  {!!completed.length&&<p className="hint">最近的专项换题　{completed[0].paperId}　{scoreSummary(completed[0].marks).correct} / {completed[0].marks.length}。首答与旧题复做分别保留。</p>}
+  {!!completed.length&&<p className="hint">最近的同题型专项（同一目标仍需核查）　{completed[0].paperId}　{scoreSummary(completed[0].marks).correct} / {completed[0].marks.length}。首答与旧题复做分别保留。</p>}
  </section>
 }
 export function Training(){
@@ -237,7 +295,7 @@ export function Training(){
     {entry&&!plan.rest&&<DayTasks entry={entry}/>}
    </div>
    <div className="stack">
-    <section className="panel sprint-aside"><div className="panel-top"><h2>{plan.rest?'休息日':passed||status.done?'四科已完成':'今日四练'}</h2><Icon name="calendar"/></div>
+    <section className="panel sprint-aside"><div className="panel-top"><h2>{plan.rest?'休息日':plan.assessment?(passed?'四科测评已完成':'四科测评待完成'):status.done?'四科已完成':'今日四练'}</h2><Icon name="calendar"/></div>
      <p>{entry?.carry??'保留一份独立作答，再和范例比较。'}</p>
      {focus&&<p>本轮优先练{skillTitle[focus.skill]}，依据是{focus.why.join('，')}。</p>}
      {plan.assessment&&!passed&&<Btn styleType="primary" icon="left" onClick={()=>go({page:'home'})}>回到四科测评</Btn>}

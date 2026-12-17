@@ -143,7 +143,7 @@ async function begin() {
         read(event.type, event.target)
       }
     }
-    for (const name of ['playing','pause','ended','seeking','ratechange','error','stalled']) {
+    for (const name of ['playing','pause','ended','waiting','seeking','ratechange','error','stalled']) {
       document.addEventListener(name, note, { capture: true, passive: true })
     }
     let review = false
@@ -159,6 +159,16 @@ async function begin() {
     })
     changes.observe(document.body, { childList: true, characterData: true, subtree: true })
   }, prefix)
+  // Inspect the output path without injecting a Web Audio graph into the
+  // page or changing the media clock. Chromium derives the real buffer size.
+  const inspector = await context.newCDPSession(page)
+  const sink = report.playback.output = { contexts: [], nodes: [] }
+  inspector.on('WebAudio.contextCreated', ({ context }) => {
+    const { callbackBufferSize, sampleRate, contextState } = context
+    sink.contexts.push({ callbackBufferSize, sampleRate, contextState })
+  })
+  inspector.on('WebAudio.audioNodeCreated', ({ node }) => sink.nodes.push(node.nodeType))
+  await inspector.send('WebAudio.enable').catch(() => { sink.inspectionUnavailable = true })
   await context.setOffline(true)
   await page.waitForFunction(() => !navigator.onLine)
   log('preflight', gate)
@@ -235,9 +245,17 @@ async function results() {
   const score = events.find(row => row.event === 'score-visible')
   const delta = (a, b) => a && b ? rounded((b.elapsedMS - a.elapsedMS) / 1000) : null
   const durations = ended.map(row => row.duration)
+  // Multiple 'playing' events within a track indicate a real interruption.
+  // Keep the strict sequence check below, but never confuse a recovery with
+  // a new track in the per-part duration and handover diagnostics.
+  const starts = ended.map((e, i) => {
+    const after = i ? events.indexOf(ended[i - 1]) + 1 : 0
+    return events.slice(after, events.indexOf(e)).filter(row => row.event === 'playing')
+  })
   report.playback.tracks = durations.map((duration, i) => ({
-    part: i + 1, duration, observedSeconds: delta(playing[i], ended[i]),
-    endPosition: ended[i].time, nextStartDelay: delta(ended[i], playing[i + 1]),
+    part: i + 1, duration, observedSeconds: delta(starts[i][0], ended[i]),
+    endPosition: ended[i].time, nextStartDelay: delta(ended[i], starts[i+1]?.[0]),
+    extraPlayingEvents: starts[i].slice(1).map(row => row.time),
   }))
   report.playback.totalMediaSeconds = rounded(durations.reduce((sum, n) => sum + n, 0))
   report.playback.totalObservedSeconds = delta(playing[0], ended.at(-1))
@@ -248,6 +266,9 @@ async function results() {
   const active = samples.filter(row => row.status === 'Audio is Playing' && !row.paused)
   check('Four complete sequential play/ended pairs', events.filter(row => ['playing','ended'].includes(row.event))
     .map(row => row.event).join(' ') === 'playing ended '.repeat(4).trim())
+  check('Each automatic handover started within one second', report.playback.tracks.length === 4 &&
+    report.playback.tracks.slice(0, 3).every(t => Number.isFinite(t.nextStartDelay) &&
+      t.nextStartDelay >= 0 && t.nextStartDelay < 1))
   check('Part tab followed all four tracks automatically', [1,2,3,4].every(n => {
     const rows = active.filter(row => row.part === n)
     return rows.length >= 5 && rows.every((r, i) => r.duration === durations[n-1] &&

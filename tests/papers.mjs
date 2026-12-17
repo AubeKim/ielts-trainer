@@ -6,7 +6,7 @@
  * PAPERS_REPORT or PAPERS_CHANNEL when testing a different local installation.
  * The only source of expected answers is the corresponding local ZIP file.
  */
-import {browserOptions} from './engine.mjs'
+import {browserOptions,disableDailyGate} from './engine.mjs'
 import {chromium} from 'playwright'
 import {unzipSync} from 'fflate'
 import {createHash} from 'node:crypto'
@@ -89,7 +89,7 @@ const nav=async()=>{
 async function prepare(){
  await page.goto(origin+'/',{waitUntil:'domcontentloaded'})
  await step('设置与备份')
- await page.getByLabel('专项前先完成每日四练').uncheck()
+ await disableDailyGate(page)
  await nav()
  report.script=await page.locator('script[src]').first().getAttribute('src')
  const imported=page.getByText(/已保存 16 套真题和 1 套原创模拟/)

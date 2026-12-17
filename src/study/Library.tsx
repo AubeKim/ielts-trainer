@@ -3,6 +3,7 @@ import {useEffect,useRef,useState} from 'react'
 import {useLiveQuery} from 'dexie-react-hooks'
 import {type Paper,type Subject} from '../bank'
 import {cacheReady} from '../pwa'
+import {credibleAttempt} from '../core/scoring'
 import {db,putTracks,removeBook} from '../core/db'
 import type {CatalogPaper,FullBank,Track,TrackInfo} from '../core/types'
 import {subjects} from '../core/types'
@@ -17,11 +18,12 @@ import {PlanEditor,bookLabel,subjectIcon} from './Home'
 function Importer({restore=false}:{restore?:boolean}){
  const {notify,go,library}=useStudy()
  const input=useRef<HTMLInputElement>(null)
+ const [status,progress]=useState('')
  const [busy,work]=useState(false),[parsed,read]=useState<Awaited<ReturnType<typeof readPackage>>>(),[error,fail]=useState('')
  async function select(file:File){
-  work(true);fail('')
+  work(true);fail('');progress('正在读取…')
   try{
-   const pkg=await readPackage(file)
+   const pkg=await readPackage(file,progress)
    if(restore&&!pkg.history)throw Error('这是题库包，请在「题库训练」中导入')
    if(!restore&&pkg.history)throw Error('这是个人备份，请到「设置与备份」恢复')
    read(pkg)
@@ -30,7 +32,7 @@ function Importer({restore=false}:{restore?:boolean}){
  }
  async function apply(){
   if(!parsed)return
-  work(true);fail('')
+  work(true);fail('');progress('正在保存…')
   try{
    const r=await install(parsed,restore)
    notify(restore?'已合并 '+r.attempts+' 条训练记录，原有较新记录已保留。':'已导入 '+r.count+' 套试卷、'+r.tracks+' 段录音。')
@@ -42,8 +44,8 @@ function Importer({restore=false}:{restore?:boolean}){
  const overlaps=parsed?.bank?.papers.filter(p=>library.some(r=>r.id===p.id)).length||0
  return <>
   <input hidden ref={input} type="file" aria-label={restore?'选择训练备份':'选择题库文件'} accept=".zip,.json,application/zip,application/json" onChange={e=>{const f=e.target.files?.[0];e.target.value='';if(f)void select(f)}}/>
-  <Btn icon="upload" disabled={busy} styleType={restore?'normal':'primary'} onClick={()=>input.current?.click()}>{busy?'正在校验…':restore?'恢复备份':'导入题库'}</Btn>
-  {parsed&&<Modal title={restore?'恢复本地备份':'导入本地题库'} close={()=>read(undefined)} actions={<><Btn disabled={busy} onClick={()=>read(undefined)}>取消</Btn><Btn disabled={busy} styleType="primary" onClick={apply}>{restore?'合并并恢复':'确认导入'}</Btn></>}>
+  <Btn icon="upload" disabled={busy} styleType={restore?'normal':'primary'} onClick={()=>input.current?.click()}>{busy?<span role="status">{status}</span>:restore?'恢复备份':'导入题库'}</Btn>
+  {parsed&&<Modal title={restore?'恢复本地备份':'导入本地题库'} close={()=>{if(!busy)read(undefined)}} actions={<><Btn disabled={busy} onClick={()=>read(undefined)}>取消</Btn><Btn disabled={busy} styleType="primary" onClick={apply}>{busy?status:restore?'合并并恢复':'确认导入'}</Btn></>}>
    <p>{parsed.bank?.title||(parsed.history?'学习记录':'精听专用 · 根据教材文字稿合成朗读')} · {parsed.bank?.papers.length??0} 套试卷 · {parsed.tracks.length} 个音频文件</p>
    {parsed.tracks.some(t=>t.narrated)&&<p>合成朗读与配套原声分别保存。朗读可用于精听和专项练习，不计模拟考试分数，也不会替换你导入的配套原声。</p>}
    {parsed.history&&<p>备份日期为 {fullDate(parsed.history.created)}，含 {parsed.history.attempts.length} 次训练。按编号合并，已交卷和更新时间更晚的记录将保留。每日目标和界面设置将使用备份中的值。</p>}
@@ -69,6 +71,7 @@ const allocation=(p:CatalogPaper,media:TrackInfo[])=>{
 export function Library(){
  const {go,route,media,library,history,notify,pwa,active}=useStudy()
  const [remote,setRemote]=useState<LocalPack>(),[picked,choose]=useState(route.book||'C20'),[del,remove]=useState(''),[busy,wait]=useState('')
+ const [status,progress]=useState('')
  useEffect(()=>{void localCatalog().then(setRemote)},[])
  const books=distinct([...library.map(p=>p.book),...remote?.papers.map(p=>p.book)??[],'ORIG']).sort()
  const book=books.includes(picked)?picked:books[0]
@@ -82,12 +85,13 @@ export function Library(){
   }catch(e){notify(errorText(e))}finally{wait('')}
  }
  async function getNarration(){
-  wait('narration')
+  wait('narration');progress('正在下载朗读包…')
   try{
    const response=await fetch('./local-narration.zip',{cache:'no-store',credentials:'same-origin'})
    if(!response.ok)throw Error('请连接本机服务或直接导入精听朗读 ZIP。')
-   const pkg=await readPackage(await response.blob())
+   const pkg=await readPackage(await response.blob(),progress)
    if(pkg.bank||pkg.history||!pkg.tracks.length||!pkg.tracks.every(t=>t.narrated))throw Error('精听包格式不符')
+   progress('正在保存朗读包…')
    const r=await install(pkg)
    notify('已校验并保存 '+r.tracks+' 段合成朗读，可进入精听听写。')
   }catch(e){notify(errorText(e))}
@@ -109,12 +113,12 @@ export function Library(){
   {!pwa.cached&&<p className="notice section-space">{pwa.secure?'应用外壳尚未确认已缓存，暂时无法保证离线启动。':'当前为普通局域网体验，需保持 Mac 和网络连接。请用安装指南中的 localhost 地址正式安装。'}</p>}
   {book!=='ORIG'&&!!remote?.narrationBytes&&library.filter(r=>r.source==='cambridge').length===16&&media.filter(t=>t.narrated).length<64&&<div className="narration-intro">
    <div><b>可选精听包</b>　根据随书文字稿离线合成。配套原声另行导入，朗读仅用于精听和专项练习。</div>
-   <Btn icon="download" disabled={!!busy} onClick={getNarration}>{busy==='narration'?'正在核验朗读与文字稿…':'下载 64 段朗读 · '+bytes(remote.narrationBytes)}</Btn>
+   <Btn icon="download" disabled={!!busy} onClick={getNarration}>{busy==='narration'?<span role="status">{status}</span>:'下载 64 段朗读 · '+bytes(remote.narrationBytes)}</Btn>
   </div>}
   <div className="library-grid">
   {data.map(p=>{
    const info=allocation(p,media)
-   const complete=distinct(history.filter(h=>h.paperId===p.id&&!h.silent&&!h.narrated&&h.mode!=='review'&&(h.marks.length===40||h.subject==='W'&&h.ids.length===2)).map(h=>h.subject))
+   const complete=distinct(history.filter(h=>h.paperId===p.id&&credibleAttempt(h)&&!h.narrated&&h.mode!=='review'&&(h.marks.length===40||h.subject==='W'&&h.ids.length===2)).map(h=>h.subject))
    const unfinished=active.find(h=>h.paperId===p.id)
    const offline=info.full&&pwa.cached&&p.canMock
    return <article className="panel paper-card" key={p.id}>

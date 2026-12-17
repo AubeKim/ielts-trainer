@@ -1,5 +1,5 @@
-import type {Clip,ClipInfo} from '../daily/types.ts'
-import {unpack,pack,jsonBlob,readJson,jsonLen,type Bundle} from './archive.ts'
+import type {Clip} from '../daily/types.ts'
+import {unpack,pack,jsonBlob,readJson,jsonLen,type Bundle,type OnVerify} from './archive.ts'
 import {saneHistory,type History} from './history.ts'
 import type {Paper} from '../bank.ts'
 import type {FullBank,Rubrics,Track,TrackInfo} from './types.ts'
@@ -10,11 +10,11 @@ import {asInfo,checkNarration,audioTypes,checkDuplicates,checkTrack,makeTrack,in
 import {dateKey,saveFile,allIds} from './util.ts'
 
 type Incoming={bank?:FullBank;tracks:Track[];history?:History;clips?:Clip[]}
-export async function readPackage(blob:Blob):Promise<Incoming>{
+export async function readPackage(blob:Blob,progress?:OnVerify):Promise<Incoming>{
  if(!blob.size)throw Error('文件为空')
  let files:Bundle
  const head=new Uint8Array(await blob.slice(0,4).arrayBuffer())
- if(head[0]===80&&head[1]===75)files=await unpack(blob)
+ if(head[0]===80&&head[1]===75)files=await unpack(blob,progress)
  else{
   if(blob.size>jsonLen)throw Error('JSON 文件过大，请按册导入')
   const obj=await readJson(blob)
@@ -23,7 +23,7 @@ export async function readPackage(blob:Blob):Promise<Incoming>{
  const bank:FullBank|undefined=files['bank.json']&&await readJson(files['bank.json'])
  const history:History|undefined=files['history.json']&&await readJson(files['history.json'])
  if(history)saneHistory(history)
- if(bank){validateBank(bank);await decodeImages(bank.papers)}
+ if(bank){progress?.('核验试卷和题图…');validateBank(bank);await decodeImages(bank.papers)}
  const media:TrackInfo[]=files['media.json']?await readJson(files['media.json']):[]
  if(!Array.isArray(media)||new Set(media.map(i=>i.id)).size!==media.length)throw Error('音频清单无效或含重复项')
  const supplement=!bank&&!history&&!!media.length&&media.every(m=>m.narrated)&&!!files['checksums.json']
@@ -31,6 +31,7 @@ export async function readPackage(blob:Blob):Promise<Incoming>{
  for(const item of media)checkTrack(item)
  const localPapers=supplement?await db.papers.toArray():[]
  const tracks:Track[]=[]
+ const count=Object.keys(files).filter(name=>name.startsWith('audio/')).length
  for(const [path,bytes] of Object.entries(files)){
   const m=path.match(/^audio\/([A-Za-z0-9_-]+)\/([pn])([0-4])\.([a-z0-9]+)$/i)
   if(!m)continue
@@ -42,6 +43,7 @@ export async function readPackage(blob:Blob):Promise<Incoming>{
   if(info?.narrated)checkNarration(info,paper.listening.find(s=>s.n===+part)?.transcript)
   const type=audioTypes[ext]||info?.type
   if(typeof type!=='string'||!type.startsWith('audio/'))throw Error('不支持的音频格式 · '+ext)
+  progress?.('核验音频 '+(tracks.length+1)+' / '+count)
   const t=await makeTrack(bytes.slice(0,bytes.size,type),info?.name||path,paperId,+part,paper.source==='original'&&paperId==='ORIG-T1')
   if(info){
    if(t.hash!==info.hash||t.blob.size!==info.bytes||Math.abs(info.duration-t.duration)>2||info.paperId!==t.paperId||info.part!==t.part)throw Error('音频内容或时长不匹配 · '+path)
@@ -60,6 +62,7 @@ export async function readPackage(blob:Blob):Promise<Incoming>{
  checkDuplicates(tracks)
  const clips:Clip[]=[]
  for(const info of history?.extension?.clips??[]){
+  progress?.('检查录音 '+(clips.length+1)+' / '+history?.extension?.clips?.length)
   const part=files['recordings/'+info.id+'.bin']
   if(!part||part.size!==info.bytes||await hashBlob(part)!==info.hash)throw Error('口语录音不完整 · '+info.id)
   clips.push({id:info.id,updated:info.updated,duration:info.duration,bytes:info.bytes,type:info.type,blob:part.slice(0,part.size,info.type)})
@@ -142,7 +145,14 @@ export async function install({bank,tracks,history,clips=[]}:Incoming,restore=fa
      if(!old||old.updated<clip.updated)await db.clips.put(clip)
     }
    }
-   await db.prefs.put({...defaults,...history.prefs})
+   // Reflections are dated work, even though legacy exports store them with preferences.
+   const local=await getPrefs()
+   const sprintReviews={...local.sprintReviews}
+   for(const [date,review] of Object.entries(history.prefs.sprintReviews??{})){
+    if(!sprintReviews[date]||sprintReviews[date].at<review.at)sprintReviews[date]=review
+   }
+   const lastBackup=Math.max(local.lastBackup??0,history.prefs.lastBackup??0)||undefined
+   await db.prefs.put({...defaults,...history.prefs,sprintReviews,lastBackup})
   }
   return {count:rows.length,tracks:tracks.length,attempts:history?.attempts.length??0}
  })
@@ -181,31 +191,36 @@ export async function recheck(id:string,required?:string[]){
 }
 export async function exportData(which:'all'|'bank'|'history',ids?:string[],download=true){
  await flush()
- const files:Bundle={}
- if(which!=='history'){
-  const papers:Paper[]=ids?(await db.papers.bulkGet(ids)).filter((p):p is Paper=>!!p):await db.papers.toArray()
-  if(!papers.length)throw Error('当前没有可导出的题库')
-  const rubrics=(await db.meta.get('rubrics'))?.value as Rubrics|undefined
-  files['bank.json']=jsonBlob({version:1,title:'IELTS TRAINER 本地资源包',papers,rubrics})
-  const tracks=await db.tracks.where('paperId').anyOf(papers.map(p=>p.id)).toArray()
-  files['media.json']=jsonBlob(tracks.map(asInfo))
-  for(const t of tracks){
-   const ext=Object.keys(audioTypes).find(e=>audioTypes[e]===t.type)??'bin'
-   files['audio/'+t.paperId+(t.narrated?'/n':'/p')+t.part+'.'+ext]=t.blob
+ // Take one consistent IndexedDB snapshot. Blob hashing is deliberately outside
+ // the transaction, so the browser cannot close it during a long media read.
+ const snapshot=await db.transaction('r',db.tables,async()=>{
+  const files:Bundle={}
+  if(which!=='history'){
+   const papers:Paper[]=ids?(await db.papers.bulkGet(ids)).filter((p):p is Paper=>!!p):await db.papers.toArray()
+   if(!papers.length)throw Error('当前没有可导出的题库')
+   const rubrics=(await db.meta.get('rubrics'))?.value as Rubrics|undefined
+   files['bank.json']=jsonBlob({version:1,title:'IELTS TRAINER 本地资源包',papers,rubrics})
+   const tracks=await db.tracks.where('paperId').anyOf(papers.map(p=>p.id)).toArray()
+   files['media.json']=jsonBlob(tracks.map(asInfo))
+   for(const t of tracks){
+    const ext=Object.keys(audioTypes).find(e=>audioTypes[e]===t.type)??'bin'
+    files['audio/'+t.paperId+(t.narrated?'/n':'/p')+t.part+'.'+ext]=t.blob
+   }
   }
- }
- if(which!=='bank'){
-  const h:History={version:2,created:Date.now(),prefs:await getPrefs(),reviews:await db.reviews.toArray(),attempts:await db.attempts.toArray()}
-  const clips:ClipInfo[]=[]
-  for(const clip of await db.clips.toArray()){
-   const {blob,...info}=clip
-   files['recordings/'+clip.id+'.bin']=blob
-   clips.push({...info,hash:await hashBlob(blob)})
+  if(which==='bank')return {files}
+  const history:History={version:2,created:Date.now(),prefs:await getPrefs(),reviews:await db.reviews.toArray(),attempts:await db.attempts.toArray(),
+   extension:{days:await db.days.toArray(),cards:await db.cards.toArray(),talks:await db.talks.toArray(),clips:[]},
+   reflections:await db.reflections.toArray()}
+  return {files,history,clips:await db.clips.toArray()}
+ })
+ const {files,history,clips}=snapshot
+ if(history&&clips){
+  for(const {blob,...info} of clips){
+   files['recordings/'+info.id+'.bin']=blob
+   history.extension!.clips.push({...info,hash:await hashBlob(blob)})
   }
-  h.extension={days:await db.days.toArray(),cards:await db.cards.toArray(),talks:await db.talks.toArray(),clips}
-  h.reflections=await db.reflections.toArray()
-  saneHistory(h)
-  files['history.json']=jsonBlob(h)
+  saneHistory(history)
+  files['history.json']=jsonBlob(history)
  }
  const blob=await pack(files)
  if(download){

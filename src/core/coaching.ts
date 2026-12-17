@@ -1,7 +1,7 @@
 import type {Attempt,Mark} from './types.ts'
 import type {Lesson,Paper,ReviewSkill,Subject} from '../bank.ts'
 import {control,effective,parts,qPart,total} from './util.ts'
-import {checkAnswer,norm,reviewIds,variants} from './scoring.ts'
+import {checkAnswer,norm,grade,variants} from './scoring.ts'
 export const approaches:Record<ReviewSkill,[string,string]>={
  locate:['题干定位','先圈题干中不易被替换的专名或数字，找到对应句后再看前后各一句。'],
  paraphrase:['同义转述','写出题干和原文中意思相同的一对短语。把选项代回原句，核对主语和动作。'],
@@ -32,13 +32,28 @@ export function questionFor(paper:Paper,s:Subject,id:string){
  const q=g?.questions.find(q=>q.id===id)
  return {part,g,q}
 }
+export function groupMarks(a:Attempt,m:Mark){
+ return m.group?a.marks.filter(t=>t.group===m.group):[m]
+}
+// Reuse the same reflection from either score slot. Older exports may contain
+// separate reflections for each slot, so keep a direct match if present.
+export function reflectionFor(a:Attempt,m:Mark,reflections:Reflection[]){
+ const find=(id:string)=>reflections.find(r=>r.attemptId===a.id&&r.questionId===id)
+ return find(m.id)??(m.group?groupMarks(a,m).map(t=>find(t.id)).find(Boolean):undefined)
+}
+export function blindReady(m:Mark,value:string){
+ if(!m.group)return !!value.trim()
+ const chosen=value.split(',').map(norm)
+ return chosen.every(Boolean)&&chosen.length===m.expected.length&&new Set(chosen).size===chosen.length
+}
 export function isBlindCorrect(p:Paper,a:Attempt,m:Mark,v:string){
  const {g,q}=questionFor(p,a.subject,m.id)
  if(!g||!q)return false
  if(control(g)==='multiple'){
-  const accepted=m.expected.flatMap(k=>k.split(' / ')).map(norm)
-  const keep=a.marks.filter(x=>x.id!==m.id&&x.group===m.group&&effective(x)).map(x=>norm(x.answer))
-  return accepted.includes(norm(v))&&!keep.includes(norm(v))
+  if(!blindReady(m,v))return false
+  const chosen=v.split(',')
+  const ids=g.questions.map(t=>t.id)
+  return chosen.length===ids.length&&grade(p,a.subject,ids,Object.fromEntries(ids.map((id,i)=>[id,chosen[i]]))).every(t=>t.auto)
  }
  return checkAnswer(v,q,g).auto
 }
@@ -77,13 +92,25 @@ export function inference(a:Attempt,m:Mark,guide?:Lesson){
  if(ms>20000&&ms>mean*1.7)evidence.push('停留 '+Math.round(ms/1000)+' 秒，约为本次每题平均的 '+(ms/mean).toFixed(1)+' 倍。停留时长也可能包含阅读原文。')
  return {evidence,cause}
 }
+function missedDecisions(a:Attempt){
+ const keys=new Set<string>()
+ return a.marks.filter(m=>{
+  if(effective(m))return false
+  const id=m.group??m.id
+  if(keys.has(id))return false
+  keys.add(id)
+  return true
+ })
+}
 export function blindSummary(a:Attempt,reflections:Reflection[]){
- const missed=a.marks.filter(m=>!effective(m))
- const inbound=reflections.filter(r=>r.attemptId===a.id&&missed.some(m=>m.id===r.questionId))
- return {wrong:missed.length,done:inbound.filter(r=>r.blind!==undefined).length,self:inbound.filter(r=>r.blindOK).length,opened:inbound.filter(r=>r.seen).length,reasoned:inbound.filter(r=>r.cause).length,uncorrected:inbound.filter(r=>r.blindOK===false).length}
+ const missed=missedDecisions(a)
+ const inbound=missed.map(m=>reflectionFor(a,m,reflections)).filter((r):r is Reflection=>!!r)
+ return {wrong:missed.length,done:inbound.filter(r=>r.blind!==undefined).length,self:inbound.filter(r=>r.blindOK).length,opened:inbound.filter(r=>r.seen).length,reasoned:inbound.filter(r=>r.cause&&r.action?.trim()).length,uncorrected:inbound.filter(r=>r.blindOK===false).length}
 }
 export function needReason(a:Attempt,reflections:Reflection[]){
- const known=new Set(reflections.filter(r=>r.attemptId===a.id&&r.cause&&r.action?.trim()).map(r=>r.questionId))
- return a.marks.filter(m=>!effective(m)&&!known.has(m.id))
+ return missedDecisions(a).filter(m=>{
+  const r=reflectionFor(a,m,reflections)
+  return !r?.cause||!r.action?.trim()
+ })
 }
 export function evidenceText(value:string){return norm(value).replace(/[“”]/g,'"').replace(/…/g,'...').replace(/\s+/g,' ')}

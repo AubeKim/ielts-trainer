@@ -26,6 +26,10 @@ export function saneHistory(h:History){
  ensure(h?.version===2&&natural(h.created)&&Array.isArray(h.attempts)&&Array.isArray(h.reviews)&&p?.id==='prefs'&&p.plan,'版本或结构不正确')
  ensure((p.dailyMinutes===undefined||[30,45,60,75,90].includes(p.dailyMinutes))&&maybeBool(p.dailyFirst)&&(p.target===undefined||p.target>=4&&p.target<=9&&Number.isFinite(p.target)),'冲刺目标无效')
  ensure((p.sprintStart===undefined||/^\d{4}-\d{2}-\d{2}$/.test(p.sprintStart)&&Number.isFinite(Date.parse(p.sprintStart)))&&(p.restIndex===undefined||Number.isInteger(p.restIndex)&&p.restIndex>=1&&p.restIndex<=7),'冲刺日期无效')
+ if(p.sprintReviews!==undefined){
+  ensure(mapValues(p.sprintReviews,r=>r&&natural(r.at)&&mapValues(r.notes,v=>typeof v==='string'&&v.trim().length>0&&v.length<=1200)&&Object.keys(r.notes).sort().join('')==='LRSW'),'四科复盘记录无效')
+  ensure(Object.keys(p.sprintReviews).every(k=>/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number.isFinite(Date.parse(k))),'四科复盘日期无效')
+ }
  ensure([16,18,20].includes(p.size)&&['light','dark','yellow','paper'].includes(p.contrast)&&natural(p.volume)&&p.volume<=1&&isBool(p.wake),'显示或声音设置无效')
  ensure(Object.keys(p.plan).length===Object.keys(defaultPlan).length&&Object.entries(p.plan).every(([k,n])=>Object.hasOwn(defaultPlan,k)&&Number.isInteger(n)&&n>=0&&n<=1440),'每日计划无效')
  ensure((p.name===undefined||isString(p.name))&&(p.preferred===undefined||safeId(p.preferred))&&(p.lastBackup===undefined||natural(p.lastBackup)),'偏好设置无效')

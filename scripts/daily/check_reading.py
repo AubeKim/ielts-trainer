@@ -142,6 +142,9 @@ def verify(source=None, modules=None):
             if item["kind"] == "choice":
                 options[item["answers"][0]] += 1
         if modules:
+            labels = read(ROOT / "competencies.json")[key]["R"]
+            for item, goals in zip(data["items"], labels, strict=True):
+                item["goals"] = goals
             check(bundled[i]["n"] == i + 1 and bundled[i]["reading"] == data, key, "stale bundle")
     return {
         "counts": counts,

@@ -11,13 +11,17 @@ export async function readJson(file:Blob){return JSON.parse(await file.text())}
 function sizeCheck(name:string,size:number,count:number,total:number){
  if(!Number.isSafeInteger(size)||size<=0||count>2500||total>maxTotal||name.endsWith('.json')&&size>jsonLen)throw Error(tooLarge)
 }
-export async function unpack(file:Blob):Promise<Bundle>{
+export type OnVerify=(message:string)=>void
+export async function unpack(file:Blob,progress?:OnVerify):Promise<Bundle>{
  if(file.size>maxTotal+2*1024**2)throw Error(tooLarge)
  const reader=new ZipReader(new BlobReader(file),{useWebWorkers:false,checkSignature:true,checkOverlappingEntry:true})
  const parts:Bundle=Object.create(null)
  try{
   let total=0,count=0
-  for(const entry of await reader.getEntries()){
+  const entries=await reader.getEntries()
+  let index=0
+  for(const entry of entries){
+   progress?.('解压中 '+(++index)+' / '+entries.length)
    const name=entry.filename
    if(name.includes('..')||name.startsWith('/')||name.includes('\\'))throw Error('资源路径无效')
    if(entry.directory||!/^(?:(?:checksums|bank|media|history)\.json|recordings\/[a-zA-Z0-9_-]+\.bin|audio\/[A-Za-z0-9_-]+\/[pn][0-4]\.[a-zA-Z0-9]+)$/.test(name))continue
@@ -31,7 +35,12 @@ export async function unpack(file:Blob):Promise<Bundle>{
  if(parts['checksums.json']){
   const sums=await readJson(parts['checksums.json'])
   if(!sums||typeof sums!=='object'||Array.isArray(sums))throw Error('完整性清单格式错误')
-  for(const [name,sha] of Object.entries(sums))if(!parts[name]||await hashBlob(parts[name])!==sha)throw Error('完整性检查失败 · '+name)
+  const expected=Object.entries(sums)
+  let index=0
+  for(const [name,sha] of expected){
+   progress?.('校验文件 '+(++index)+' / '+expected.length)
+   if(!parts[name]||await hashBlob(parts[name])!==sha)throw Error('完整性检查失败 · '+name)
+  }
   for(const name of Object.keys(parts))if(name!=='checksums.json'&&!Object.hasOwn(sums,name))throw Error('包内存在未校验资源 · '+name)
  }
  return parts

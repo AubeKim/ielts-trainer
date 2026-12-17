@@ -1,7 +1,7 @@
 import type {DayLog} from '../daily/types.ts'
 import type {Group,Paper,Question,Subject} from '../bank.ts'
 import type {AnswerMap,Attempt,Mark,ReviewItem,ReviewState} from './types.ts'
-import {dateKey,dayStart,control,effective,getPrompt,isMulti,parts,total} from './util.ts'
+import {qPart,dayStart,control,effective,getPrompt,isMulti,parts,total} from './util.ts'
 
 export function norm(t:string){
  return t.normalize('NFKC').trim().replace(/[‘’]/g,"'").replace(/[‐‑‒–]/g,'-').replace(/\s+/gu,' ').toLocaleLowerCase('en')
@@ -77,8 +77,9 @@ export function grade(p:Paper,s:Subject,ids:string[],answers:AnswerMap):Mark[]{
      seen.add(key)
     }
     const prompt=getPrompt(g,q)
+    const guide=lessons?.find(l=>l.id===q.id)
     rows.push({id:q.id,part:part.n,n:q.n,answer,prompt,kind:g.kind,page:q.page,keyPage:q.keyPage,
-      skill:lessons?.find(l=>l.id===q.id)?.skill,expected:shared?pool.map(a=>a.join(' / ')):q.answers,group:shared?g.questions[0].id:undefined,...result})
+      skill:guide?.skill,...(guide?.missing?{missing:true}:{}),expected:shared?pool.map(a=>a.join(' / ')):q.answers,group:shared?g.questions[0].id:undefined,...result})
    }
   }
  }
@@ -101,53 +102,76 @@ export function groupScores(marks:Mark[],by:(m:Mark)=>string){
  for(const m of marks){const name=by(m);if(!groups.has(name))groups.set(name,[]);groups.get(name)!.push(m)}
  return Array.from(groups,([name,list])=>({name,...scoreSummary(list)}))
 }
+// Earlier exports do not include guide.missing for this known gap.
+export function validNarratedMark(m:Mark){
+ return !m.missing&&!/^C20-T2-L-S3-Q2[123]$/.test(m.id)
+}
+
+export function credibleAttempt(a:Attempt){
+ if(!a.finished||a.silent||a.mode==='dictation'||!a.ids.length)return false
+ const duration=a.subject==='L'?(a.audio?.total??1800)*1000:a.minutes*60000
+ const timed=duration>0&&studyTime(a)>=duration*.8
+ if(a.subject==='W'){
+  return a.ids.every(id=>wordCount(a.answers[id]??'')>=(timed?2:qPart(id)===1?60:100))
+ }
+ const answered=a.ids.filter(k=>a.answers[k]?.trim()).length
+ return answered>=a.ids.length*.75||timed&&answered>=Math.min(5,a.ids.length)
+}
+
 export const intervals=[1,3,7,14,30]
+export type ScheduleState={stage:number;next:number}
+// All dates are local calendar days. Positive practice before the appointment
+// stays in history but cannot move the appointment. A fresh miss resets it.
+export function reviewStep(state:ScheduleState,at:number,result:boolean|undefined):ScheduleState{
+ if(result===undefined||result&&at<state.next)return state
+ const stage=result?Math.min(state.stage+1,intervals.length):0
+ return {stage,next:dayStart(at,intervals[Math.min(stage,intervals.length-1)])}
+}
 export function buildReviews(attempts:Attempt[],states:ReviewState[],days:DayLog[]=[]){
  const data=new Map<string,ReviewItem>(),notes=new Map(states.map(r=>[r.id,r]))
  const history=new Map<string,ReviewItem['history']>()
- for(const attempt of attempts.filter(a=>a.finished).sort((a,b)=>a.finished-b.finished)){
+ for(const attempt of attempts.filter(a=>a.finished&&!a.silent&&a.mode!=='dictation').sort((a,b)=>a.finished-b.finished)){
   if(attempt.marks.length>1&&!attempt.marks.some(m=>m.answer.trim()||effective(m)))continue
+  const stopped=attempt.ids.length===40&&['mock','probe'].includes(attempt.mode)&&!credibleAttempt(attempt)
   for(const mark of attempt.marks){
+   if(attempt.narrated&&!validNarratedMark(mark))continue
    const {id,answer}=mark,ok=effective(mark),at=attempt.finished
+   if(stopped&&!answer.trim()&&mark.manual===undefined)continue
    if(!history.has(id))history.set(id,[])
    const events=history.get(id)!
    events.push({at,ok,answer,attemptId:attempt.id,ms:attempt.times[id]||0})
-   if(ok&&!data.has(id))continue
+   if(ok)continue
    const state:ReviewState=notes.get(id)??{id,note:''}
    const item:ReviewItem=data.get(id)??{id,attempt,mark,incorrect:0,first:at,latest:at,next:at,stage:0,history:events,state,mastered:false}
-   const sameDay=dateKey(item.latest)===dateKey(at)
-   item.stage=ok?sameDay?item.stage:Math.min(item.stage+1,intervals.length):0
-   if(!ok){item.incorrect++;item.attempt=attempt;item.mark=mark}
-   item.latest=at;item.next=dayStart(at,intervals[Math.min(item.stage,intervals.length-1)])
-   item.mastered=state.mastered!==undefined&&(state.changed??0)>=at?state.mastered:item.stage>=intervals.length
+   item.attempt=attempt
+   item.mark=mark
    data.set(id,item)
   }
  }
- // Re-fold only questions with daily retrievals. These are separate events,
- // never modifications to the original score, flags or reading time.
- const changed=new Set<ReviewItem>()
  for(const day of days){
   for(const r of day.recalls??[]){
-   const item=data.get(r.id)
-   if(!item||r.ok===undefined||!r.at||!r.attempt)continue
-   const valid=r.ok&&(!r.next||r.next.exact&&r.transferOK===true)
-   item.history.push({at:r.tested??r.at,ok:r.ok,answer:r.response??'',attemptId:day.id,ms:0,daily:true,progress:valid,transfer:r.transferOK,comparable:r.next?.exact})
-   changed.add(item)
+   if(r.ok===undefined||!r.at||!r.attempt)continue
+   const progress=r.ok&&(!r.next?.exact||r.transferOK===true)
+   for(const id of r.groupIds??[r.id]){
+    const item=data.get(id)
+    if(!item||r.at<item.first)continue
+    item.history.push({at:r.tested??r.at,ok:r.ok,answer:r.response??'',attemptId:day.id,ms:0,daily:true,progress,transfer:r.transferOK,comparable:r.next?.exact})
+   }
   }
  }
- for(const item of changed){
-  let stage=0,last=0
+ for(const item of data.values()){
+  let schedule={stage:0,next:dayStart(item.first,1)}
   item.history.sort((a,b)=>a.at-b.at)
   for(const event of item.history){
-   if(event.daily&&event.ok&&!event.progress&&(!event.comparable||event.transfer===undefined)){last=event.at;continue}
-   if(event.progress??event.ok){if(last&&dateKey(last)!==dateKey(event.at))stage=Math.min(stage+1,intervals.length)}
-   else stage=0
-   last=event.at
+   if(event.at<item.first)continue
+   if(event.daily&&event.ok&&event.comparable&&event.transfer===undefined)continue
+   schedule=reviewStep(schedule,event.at,event.progress??event.ok)
   }
   item.incorrect=item.history.filter(e=>!e.ok).length
-  const latest=item.history.at(-1)!
-  item.latest=last;item.next=dayStart(last,latest.daily&&latest.ok&&!latest.progress?1:intervals[Math.min(stage,intervals.length-1)])
-  item.stage=stage;item.mastered=item.state.mastered!==undefined&&(item.state.changed??0)>=last?item.state.mastered:stage>=intervals.length
+  item.latest=item.history.at(-1)!.at
+  item.next=schedule.next
+  item.stage=schedule.stage
+  item.mastered=item.state.mastered!==undefined&&(item.state.changed??0)>=item.latest?item.state.mastered:item.stage>=intervals.length
  }
  return [...data.values()].sort((a,b)=>Number(a.mastered)-Number(b.mastered)||a.next-b.next)
 }

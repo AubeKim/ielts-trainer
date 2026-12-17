@@ -208,7 +208,7 @@ To what extent should people be expected to look after neighbours they hardly kn
 
 ## 14
 A research centre prepares public summaries in five stages. A scientist selects a finding, an editor drafts a short account, and a volunteer reads it. If the volunteer is confused, the editor revises the draft and the volunteer reads it again. Once it is clear, the scientist checks the facts and the centre publishes the summary. Describe the process.
-用虚拟 Task 1 流程练习总览。先指出起点、终点和可能重复的环节，再写清谁决定退回、谁负责核实事实。
+用虚拟 Task 1 流程练习总览。先指出起点、终点和可能重复的环节，再写清什么情况下退回、谁负责修改和核实事实。
 a draft summary|一份摘要初稿|An editor prepares a draft summary of the finding.
 undergo revision|接受修改|The text may undergo revision more than once.
 check for accuracy|核实准确性|The scientist checks the final text for accuracy.
@@ -436,7 +436,7 @@ A market tracked the origin of its produce by weight. In 2018, 25% came from nea
 by weight|按重量计算|Local produce represented two fifths of the total by weight in 2025.
 the domestic share|国内供应所占的比例|The domestic share remained at 70%.
 the largest source|最大的供应来源|Nearby farms became the largest source of produce.
-Within the … category, … overtook …|在总量稳定的一类中比较内部变化|Within the domestic category, nearby farms overtook suppliers from further afield.
+Within the … category, … overtook …|在合计占比稳定的一类中比较内部变化|Within the domestic category, nearby farms overtook suppliers from further afield.
 Domestic suppliers provided 70% of the produce by weight in both years. Nearby farms overtook other domestic suppliers as their share of all produce rose from 25% to 40%. The share from elsewhere in the country fell from 45% to 30%. Imports continued to account for the remaining 30%.
 重新核对分母。40% 指全部农产品中的本地份额，若只看国内供应就应重新计算。把这条检查方法迁移到其他构成题，先写清百分比属于哪一组。
 Do you usually check where your food comes from?

@@ -25,8 +25,11 @@ export type StudyPeriod={started:number;finished:number;times:Record<string,numb
 export type DayLog=Stamp & StudyPeriod & {
  ordinal:number;unit:number;budget:Budget;step:Skill;complete:Skill[]
  answers:Record<string,string>;marks:Record<string,boolean>;revised:Record<string,boolean>
+ listeningDeferred?:boolean;listeningStage?:string
  listenAt:number;heard:boolean;dictation:string;evidence:string;writing:string;speaking:string
  rehearsed:boolean;applied:string[];checked:string[];intention:string;next?:Route
+ firstWrittenAt?:number;firstSpokenAt?:number;firstOralQuote?:string
+ followConfirmed?:boolean;followQuote?:string;firstFollow?:string;firstFollowAt?:number
  firstWriting?:string;firstSpeaking?:string;rewrite?:string;lessonDate?:string;reviewed?:string[]
  allocation?:Record<Skill,number>;recalls?:Recall[];targets?:Partial<Record<"W"|"S",Carry>>;stage?:string;listened?:number;stepTime?:Partial<Record<Skill,number>>;spokenSeconds?:number;speechRounds?:number;reviewedAt?:number
  secondTry?:Record<string,string>;studyNote?:string;heardMS?:number;notes?:Record<string,string>
@@ -36,6 +39,7 @@ export type Card=Stamp & Expression & {
 }
 export type Talk=Stamp & StudyPeriod & {
  unit:number;part:0|1|2|3;planDate?:string;paperId?:string;topic:string;prompt:string;notes:string;rehearsed:boolean
+ followShown?:boolean;followConfirmed?:boolean;firstHeard?:boolean;listenerFeedback?:string
  feedback:string;ratings:string[];seconds:number;phase?:number;question?:number;elapsed?:number;ended?:number;topicId?:string;goal?:string;met?:boolean;answerNote?:string;reviewed?:number;set?:{first:string[];prompt:string;cues:string[];last:string[];wrap?:string};attempted?:number[];exposed?:boolean
 }
 export type Clip=Stamp & {blob:Blob;type:string;duration:number;bytes:number}
@@ -46,10 +50,10 @@ export type InputSkill='L'|'R'
 export type Probe={unit:number;index:number;linked?:boolean;exact:boolean}
 export type Recall={
  id:string;skill:InputSkill;kind:string;from:number;reason:string;goal:string;failures:number
- attempt?:string;unit?:number;index?:number;level:number;next?:Probe
+ groupIds?:string[];attempt?:string;unit?:number;index?:number;level:number;next?:Probe
  revealed?:boolean;testedReveal?:boolean;response?:string;ok?:boolean;at?:number;skip?:string
  transfer?:string;transferOK?:boolean;tested?:number
 }
 export type Carry={
- goal:string;from:number;hint?:string;passed:number;failures:number;met?:boolean;example?:string
+ goal:string;from:number;hint?:string;firstHeard?:boolean;listenerFeedback?:string;passed:number;failures:number;met?:boolean;example?:string
 }

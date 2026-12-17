@@ -155,6 +155,28 @@ async function media(p,ctx,{main}){
  await p.locator('.tracks>div').nth(3).waitFor()
  await home(p)
  await openExam(p,{s:'L',all:true,id:'C20-T1'})
+ // Observe real playback. The upcoming player is not in the document until
+ // the previous recording ends. It should already have data at that instant.
+ await p.evaluate(()=>{
+  const media=window.partMedia={events:[],swaps:[]}
+  const host=document.querySelector('.exam audio').parentElement
+  for(const name of ['playing','ended','stalled','error']){
+   document.addEventListener(name,e=>{
+    if(host.contains(e.target))media.events.push({
+     name,ms:performance.now(),duration:e.target.duration,rate:e.target.playbackRate
+    })
+   },true)
+  }
+  new MutationObserver(list=>{
+   for(const m of list)for(const next of m.addedNodes)if(next instanceof HTMLAudioElement){
+    const previous=m.removedNodes[0]
+    media.swaps.push({
+     state:next.readyState,active:host.querySelectorAll('audio').length,
+     released:previous instanceof HTMLAudioElement && previous.paused && !previous.hasAttribute('src')
+    })
+   }
+  }).observe(host,{childList:true})
+ })
  await click(p,'Play')
  const times=[]
  for(let n=1;n<=4;n++){
@@ -163,6 +185,11 @@ async function media(p,ctx,{main}){
   if(n===1)await field(p,1).fill('example')
  }
  await p.locator('.timer span').waitFor()
+ const {events,swaps}=await p.evaluate(()=>window.partMedia)
+ check(events.map(e=>e.name).join(' ')==='playing ended '.repeat(4).trim()&&events.every(e=>e.rate===1&&Math.abs(e.duration-1.9)<.01),'Native media events stay sequential across all four tracks',events)
+ check(swaps.length===3&&swaps.every(s=>s.state>=2&&s.active===1&&s.released),'All three handovers consume preloaded data and release the old decoder',swaps)
+ const delays=[2,4,6].map(i=>Math.round(events[i].ms-events[i-1].ms))
+ check(delays.every(ms=>ms>=0&&ms<1000),'No one-second gap between the short local test tracks',delays)
  const a=(await stored(p))[0]
  const duration=a.deadline-a.audio.ended
  check(duration>116000&&duration<=120000&&a.audio.review===120&&a.audio.ended>0,'Four real media ended events lead to one final two-minute review',{duration,times})

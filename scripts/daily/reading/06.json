@@ -1,5 +1,5 @@
 {
-  "title": "The street behind the postcard",
+  "title": "Tracing the colour of Bell Lane",
   "format": "Academic Reading",
   "intro": "An invented conservation project explores the history of a much photographed shopping street.",
   "paragraphs": [
@@ -28,7 +28,7 @@
         "order form"
       ],
       "proof": 1,
-      "why": "specified the shade of blue 与题干同义。印刷商指定色调的文件是 order form。",
+      "why": "specified the shade of blue 与题干同义。出版商指定色调的文件是 order form。",
       "limit": 2,
       "allowNumber": false
     },

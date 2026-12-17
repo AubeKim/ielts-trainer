@@ -5,7 +5,7 @@ import {Icon} from '../ui/Icon'
 import {dateKey,clock,fullDate,errorText,saveFile,uid} from '../core/util'
 import {db} from '../core/db'
 import {Mic} from './Mic'
-import {method,methods} from './agenda'
+import {method,methods,talkEvidence,soundEvidence} from './agenda'
 import {DailyGate,ready,useJournal,flushMini} from './journal'
 import {makeTalk,speechAspects,talkPosition,talkTime,talkSequence} from './talking'
 import {protectedPapers} from './sprint'
@@ -17,7 +17,7 @@ export function Speaking(){
  const t=talks.find(t=>t.id===route.id)
  const [gate,show]=useState(false),[busy,lock]=useState(false)
  const paper=useLiveQuery(()=>route.paperId?db.papers.get(route.paperId):undefined,[route.paperId])
- if(t)return t.finished?<TalkReview t={t}/>:<SpeakNow initial={t}/>
+ if(t)return t.finished?<TalkReview key={t.id} t={t}/>:<SpeakNow key={t.id} initial={t}/>
  if(route.id)return <Empty icon="mic" title="正在查找本机口语记录"><Btn onClick={()=>go({page:'training'})}>返回专项</Btn></Empty>
  if(route.paperId&&!paper&&library.some(c=>c.id===route.paperId))return <Loading/>
  const part=([1,2,3].includes(route.part??0)?route.part:0) as Talk['part']
@@ -69,7 +69,7 @@ function SpeakNow({initial}:{initial:Talk}){
  },[])
  useEffect(()=>{
   if(stage.end&&!ref.current.ended)patch({ended:t.started+stage.duration*1000,seconds:stage.duration})
-  else if(!over&&stage.index!==t.phase)patch({phase:stage.index,question:0})
+  else if(!over&&(stage.index!==t.phase||stage.n===3&&!t.followShown))patch({phase:stage.index,question:0,...(stage.n===3?{followShown:true}:{})})
  },[stage.index,stage.end])
  const {go}=useStudy()
  async function finish(){
@@ -84,7 +84,8 @@ function SpeakNow({initial}:{initial:Talk}){
    <section className="panel stack speak-stage">
     {over?<><h2>{stage.end?'本轮时间到':'本轮已结束'} · {clock(elapsed)}</h2>
       <label className="switch"><input type="checkbox" checked={t.rehearsed} onChange={e=>patch({rehearsed:e.target.checked})}/>我已实际开口作答</label>
-      <label className="field-label">记下一句说得不够顺畅的话<textarea rows={3} value={t.answerNote??''} onChange={e=>patch({answerNote:e.target.value})} placeholder="记录原话或当时想表达的意思"/></label>
+      {t.followShown&&<label className="switch"><input type="checkbox" checked={!!t.followConfirmed} onChange={e=>patch({followConfirmed:e.target.checked})}/>我已独立作答 Part 3 追问</label>}
+      <label className="field-label">首答原话 · 评追问时记下 Part 3 的一句解释<textarea rows={3} value={t.answerNote??''} onChange={e=>patch({answerNote:e.target.value})} placeholder="摘录实际说过的一句话，可另附录音时间。"/></label>
       <p className="hint">未开口也可保存记录，四科测评会保留待完成状态。时长不用于评分。</p>
       <Btn styleType="primary" icon="right" onClick={finish} disabled={recording}>保存并复盘</Btn></>:
      <><div className="panel-top"><h2>{stage.label}</h2><strong className="speech-clock">{clock(stage.remaining*1000)}</strong></div>
@@ -113,25 +114,29 @@ function TalkReview({t}:{t:Talk}){
  const focus=method(draft.goal||'S-flow')
  async function save(){
   try{
-   await db.talks.update(t.id,{ratings:draft.ratings,feedback:draft.feedback,goal:draft.goal,met:draft.met,answerNote:draft.answerNote,reviewed:Date.now(),updated:Date.now(),revision:t.revision+1})
+   await db.talks.update(t.id,{ratings:draft.ratings,feedback:draft.feedback,goal:draft.goal,met:draft.met,firstHeard:draft.firstHeard,listenerFeedback:draft.listenerFeedback,answerNote:draft.answerNote,reviewed:Date.now(),updated:Date.now(),revision:t.revision+1})
    show(true)
   }catch(e){notify(errorText(e))}
  }
  return <><Title subtitle={t.topic+' · '+fullDate(t.finished)+' · 实际计时 '+clock(t.seconds*1000)+(t.rehearsed?'':' · 未确认开口')} actions={<><Btn icon="home" onClick={()=>go({page:'home'})}>继续今日安排</Btn><Btn onClick={()=>go({page:'speaking',part:t.part,paperId:t.paperId})}>再练一次</Btn></>}>口语复盘</Title>
   <div className="two-col">
    <section className="panel stack"><h2>回听首答，定位一个问题</h2>
-    <Mic readonly id={t.id} label="首轮录音"/>
+    <Mic readonly id={t.id} label="首轮录音" onHear={draft.firstHeard?undefined:()=>edit({firstHeard:true})}/>
     <details><summary>本轮题目和准备便签</summary><div className="speaking-card" lang="en">
      {t.part<=1&&t.set?.first.map(q=><p key={q}>{q}</p>)}
      {(!t.part||t.part===2)&&<><h3>{t.set?.prompt}</h3><ul>{t.set?.cues.map(c=><li key={c}>{c}</li>)}</ul></>}
      {(!t.part||t.part===3)&&t.set?.last.map(q=><p key={q}>{q}</p>)}
      {t.notes&&<p>{t.notes}</p>}</div></details>
-    <label className="field-label">我想修改的原话<textarea rows={3} value={draft.answerNote??''} onChange={e=>edit({answerNote:e.target.value})}/></label>
-    <label className="field-label">下一轮只改一件事<select value={draft.goal??''} onChange={e=>edit({goal:e.target.value,met:undefined})}><option value="">选一个方向</option>{methods.filter(a=>a.skill==='S'&&(!t.part||a.tag.includes('S'+t.part))).map(a=><option key={a.id} value={a.id}>{a.label}</option>)}</select></label>
+    <label className="field-label">首答原话 · 英文短句（至少三个词）<textarea rows={3} value={draft.answerNote??''} onChange={e=>edit({answerNote:e.target.value})}/></label>
+    <label className="field-label">下一轮只改一件事<select value={draft.goal??''} onChange={e=>edit({goal:e.target.value,met:undefined})}><option value="">选一个方向</option>{methods.filter(a=>a.skill==='S'&&(!t.part||a.tag.includes('S'+t.part))&&(a.id!=='S-extend'||t.part===3||t.followShown&&t.followConfirmed)).map(a=><option key={a.id} value={a.id}>{a.label}</option>)}</select></label>
     {draft.goal&&<div className="teach-tip"><strong>{focus.lead}</strong><p>{focus.evidence}</p></div>}
+    {!t.part&&!(t.followShown&&t.followConfirmed)&&<p className="hint">未确认独立回答 Part 3，本次不能验证抽象追问。</p>}
+    {draft.goal==='S-extend'&&<p className="hint">请在首答原话中记录你回答的追问及本人的解释。</p>}
+    {draft.goal==='S-sound'&&<label className="field-label">录下他人对首答发音的具体反馈（已回听可略过）<textarea rows={2} value={draft.listenerFeedback??''} onChange={e=>edit({listenerFeedback:e.target.value})}/></label>}
     <Mic id={t.id+'-again'} label="不限时重说 · 第二次录音"/>
     <label className="field-label">第二次是怎么改的<textarea rows={3} value={draft.feedback} onChange={e=>edit({feedback:e.target.value})} placeholder="写出改过的短句，或记下录音中的时间位置。"/></label>
     {draft.goal&&<div className="mini-options"><button aria-pressed={draft.met===true} onClick={()=>edit({met:true})}>首答已有证据</button><button aria-pressed={draft.met===false} onClick={()=>edit({met:false})}>新题还要练</button></div>}
+    {draft.met!==undefined&&<p className="hint">{!draft.rehearsed?'未确认开口，保留反思，待新题验证。':draft.exposed?'已见题卡，仅作复练。':draft.goal==='S-sound'&&!soundEvidence(draft)?'待证。请回听首轮录音或记录他人对发音的反馈。':!talkEvidence(draft)?'待证。请补记首答英文原话，第二次的说法另存。':'已留首答依据，下一训练日按新话题核对。'}</p>}
     <div className="actions"><Btn icon="save" styleType="primary" onClick={save}>保存口语反思</Btn>{saved&&<span className="success">已保存</span>}</div>
    </section>
    <section className="panel stack"><h2>四项自评</h2><p className="hint">按首轮表现选择。下列观察点供自己回听时参考，应用不推断口语分数。</p>

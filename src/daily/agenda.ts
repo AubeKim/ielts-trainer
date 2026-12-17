@@ -1,10 +1,10 @@
 import strategies from './actions.json'
 import type {Attempt,ReviewItem} from '../core/types.ts'
-import type {Reflection} from '../core/coaching.ts'
+import {reflectionFor,type Reflection} from '../core/coaching.ts'
 import type {DayLog,Talk,TaskItem,Probe,DailyUnit,Recall,Carry,InputSkill} from './types.ts'
 import {dateKey,dayStart,effective,distinct,total,qPart} from '../core/util.ts'
 import {itemKey,planItems} from './core.ts'
-import {intervals} from '../core/scoring.ts'
+import {intervals,validNarratedMark,reviewStep,norm,tokens} from '../core/scoring.ts'
 export const methods=strategies
 export const method=(id:string)=>methods.find(a=>a.id===id)??methods[0]
 export const skillTitle={R:'阅读',L:'听力',W:'写作',S:'口语'}
@@ -57,34 +57,31 @@ export function dueProfiles(info:StudyInfo,list:DailyUnit[],now=Date.now()){
  }
  for(const t of reviews){
   const a=t.attempt,m=t.mark
-  if(a.subject==='W'||t.mastered||t.next>now)continue
-  const ref=reflections.find(r=>r.attemptId===a.id&&r.questionId===t.id)
+  if(a.subject==='W'||a.silent||a.mode==='dictation'||a.narrated&&!validNarratedMark(m)||t.mastered||t.next>now)continue
+  const ref=reflectionFor(a,m,reflections)
   const failures=t.history.filter(e=>!e.ok||e.comparable&&e.transfer===false).length
   const goal=selectGoal(a.subject,m.kind,m.skill,ref?.cause)
   const last=t.history.at(-1)
   const reason=last?.daily&&last.ok&&!last.progress?last.comparable?last.transfer===false?'原题已改对，换题仍错':'等待换题验证':'还缺同一目标的换题证据':ref?.blindOK===false?'当天盲改仍错':ref?.blindOK?'当天已改对，隔日验证':t.stage?'间隔复查':failures>1?'这道题再次失分':'上次未得分'
   pending({id:m.id,attempt:a.id,skill:a.subject,kind:m.kind,from:a.finished,reason,goal,failures,level:t.stage},t.next,ref?.blindOK===false?19:last?.transfer===false?23:a.flags.includes(m.id)?17:13)
  }
- const events=days.flatMap(d=>d.recalls??[]).filter(r=>!!r.at).sort((a,b)=>a.at!-b.at!)
+ const events=days.flatMap(d=>d.recalls??[]).filter(r=>!!r.at&&r.ok!==undefined).sort((a,b)=>a.at!-b.at!)
  const seen=new Set<string>()
  const add=(base:Recall,weight:number)=>{
-  let last=base.from,stage=0,failures=base.failures,deferred=false
+  let schedule={stage:0,next:dayStart(base.from,1)},failures=base.failures
   let reason=base.reason
-  for(const r of events.filter(t=>t.id===base.id&&t.at!>base.from)){
-   deferred=!!r.ok&&!!r.next&&(!r.next.exact||r.transferOK===undefined)
-   if(deferred){
-    reason='还缺换题验证'
-   }else if(r.ok&&(!r.next||r.next.exact&&r.transferOK)){
-    if(dateKey(last)!==dateKey(r.at!))stage++
-    reason='间隔复查'
-   }else{
+  for(const r of events.filter(t=>(t.id===base.id||t.groupIds?.includes(base.id))&&t.at!>base.from)){
+   const pendingProbe=r.ok&&r.next?.exact&&r.transferOK===undefined
+   if(pendingProbe){reason='还缺换题验证';continue}
+   const ok=!!r.ok&&(!r.next?.exact||r.transferOK===true)
+   schedule=reviewStep(schedule,r.tested??r.at!,ok)
+   if(ok)reason=r.next?.exact?'间隔复查':'原题已改对，迁移仍待验证'
+   else{
     failures++
-    stage=0
-    reason=r.ok?r.next?.exact?'原题已改对，换题仍错':'还缺同题型的换题证据':'隔日再做仍错'
+    reason=r.ok?'原题已改对，换题仍错':'隔日再做仍错'
    }
-   last=r.tested??r.at!
   }
-  if(stage<intervals.length)pending({...base,reason,failures,level:stage},dayStart(last,deferred?1:intervals[stage]),weight)
+  if(schedule.stage<intervals.length)pending({...base,reason,failures,level:schedule.stage},schedule.next,weight)
  }
  for(const d of [...days].sort((a,b)=>b.updated-a.updated)){
   if(!d.finished||d.finished>=before)continue
@@ -104,15 +101,33 @@ export function dueProfiles(info:StudyInfo,list:DailyUnit[],now=Date.now()){
   if(q)add({id,unit,index,skill:r.skill,kind:q.kind,from:r.tested,reason:'上次换题失分',goal:miniGoal(r.skill,q),failures:1,level:0},15)
  }
  for(const a of history){
-  if(a.subject==='W'||a.finished>=before)continue
+  if(a.subject==='W'||a.silent||a.mode==='dictation'||a.finished>=before)continue
   const mean=total(Object.values(a.times))/Math.max(1,a.ids.length)
   for(const m of a.marks){
+   if(a.narrated&&!validNarratedMark(m))continue
    const marked=a.flags.includes(m.id),slow=(a.times[m.id]??0)>Math.max(40000,mean*1.9)
    if(!effective(m)||known.has(m.id)||seen.has(m.id)||(!marked&&!slow))continue
    seen.add(m.id)
    if(events.some(r=>r.id===m.id&&r.ok&&r.transferOK))continue
    add({id:m.id,skill:a.subject,attempt:a.id,kind:m.kind,from:a.finished,reason:marked?'答对但曾标记':'答对但耗时偏长',goal:selectGoal(a.subject,m.kind,m.skill),failures:0,level:0},marked?8:4)
   }
+ }
+ // A two-answer question has two marks but one independent retrieval.
+ const byId=new Map(history.map(a=>[a.id,a]))
+ const groups=new Map<string,InputProfile[]>()
+ for(const t of pool.values()){
+  const a=t.attempt&&byId.get(t.attempt)
+  if(!a)continue
+  const group=a.marks.find(m=>m.id===t.id)?.group
+  if(!group)continue
+  const rows=groups.get(group)??[]
+  rows.push(t)
+  groups.set(group,rows)
+ }
+ for(const rows of groups.values()){
+  const [first,...rest]=rows.sort((a,b)=>b.priority-a.priority||a.id.localeCompare(b.id))
+  first.groupIds=rows.map(t=>t.id)
+  for(const row of rest)pool.delete(row.id)
  }
  const listDue=[...pool.values()]
  for(const t of listDue){
@@ -130,10 +145,11 @@ function newItem(s:InputSkill,profile:InputProfile,day:DayLog,list:DailyUnit[],d
   if(!linked&&(unit.n<28||used.has(unit.n)||!extra))continue
   material(unit,s).items.forEach((q,i)=>{
    if(linked&&!planItems(day).includes(i)||taken.has(miniId(s,unit.n,i)))return
-   if(q.kind!==target)return
+   if(q.kind!==target||profile.kind==='multiple')return
    const tag=miniGoal(s,q)
    const exact=q.goals?.includes(profile.goal)??tag===profile.goal
-   const score=Number(exact)*20+Number(linked)*8+Number(tag===profile.goal)*4+Number(profile.kind===q.kind)
+   if(!exact)return
+   const score=Number(linked)*8+Number(tag===profile.goal)*4+Number(profile.kind===q.kind)
    candidates.push({probe:{unit:unit.n,index:i,linked,exact},score})
   })
  }
@@ -161,32 +177,76 @@ export function planRecalls(day:DayLog,info:StudyInfo,list:DailyUnit[],now=Date.
  }
  return recalls
 }
-export function recommendedOutput(s:'W'|'S',info:StudyInfo,unit:number,list:DailyUnit[],now=Date.now()):Carry{
- const history:{at:number;key:string;goal:string;met:boolean;hint?:string}[]=[]
- const entry=list.find(a=>a.n===unit)
- const isChart=/Task 1|数据|图示|图表|地图|流程图/.test(entry?.output.focus??'')
- const suitable=methods.filter(a=>a.skill===s&&(s==='S'||a.tag.includes(isChart?'W1':'W2')))
- for(const day of info.days){
-  const t=day.targets?.[s]
-  if(day.finished&&t&&t.met!==undefined&&t.example?.trim()&&(s==='W'?day.firstWriting?.trim():day.rehearsed&&day.checked.includes('spoken'))){
-   history.push({at:day.finished,key:'daily-'+day.unit,goal:t.goal,met:t.met,hint:t.example})
-  }
+// Text matching checks the provenance of an excerpt, never the quality of an answer.
+const words=(s:string)=>tokens(norm(s)).filter(t=>/^[a-z0-9]/.test(t))
+export function firstExcerpt(answer:string,note:string){
+ const src=' '+words(answer).join(' ')+' ',quote=words(note)
+ return quote.some((_,i)=>{
+  if(i<2)return false
+  const phrase=quote.slice(i-2,i+1).join(' ')
+  return /[a-z]/.test(phrase)&&src.includes(' '+phrase+' ')
+ })
+}
+export function soundEvidence(x:Pick<Talk,'firstHeard'|'listenerFeedback'>){
+ return !!x.firstHeard||!!x.listenerFeedback?.trim()
+}
+export const spokenExcerpt=(note?:string)=>!!note&&words(note).filter(t=>/[a-z]/.test(t)).length>=3
+export function writingChart(focus:string){return /Task 1|数据|图示|图表|地图|流程图/.test(focus)}
+type Sample={at:number;key:string;goal:string;met:boolean;hint:string;source:'daily'|'exam'}
+export function dailyEvidence(s:'W'|'S',day:DayLog){
+ const t=day.targets?.[s]
+ if(!t?.goal||typeof t.met!=='boolean'||!t.example?.trim())return false
+ if(s==='W')return !!day.firstWriting?.trim()&&(!t.met||firstExcerpt(day.firstWriting,t.example))
+ if(!day.rehearsed||day.firstSpeaking===undefined)return false
+ if(t.goal==='S-extend')return !!day.followConfirmed&&!!day.firstFollowAt&&spokenExcerpt(day.firstFollow)
+ if(t.goal==='S-sound'&&!soundEvidence(t))return false
+ return !t.met||spokenExcerpt(day.firstOralQuote)
+}
+export function talkEvidence(t:Talk){
+ if(!t.goal||typeof t.met!=='boolean'||!t.rehearsed)return false
+ if(t.part&&!method(t.goal).tag.includes('S'+t.part))return false
+ if(t.goal==='S-extend'&&(t.followConfirmed===false||!t.part&&!(t.followShown&&t.followConfirmed)))return false
+ if(t.goal==='S-sound'&&!soundEvidence(t))return false
+ return spokenExcerpt(t.answerNote)
+}
+/** Only the first encounter with a prompt can supply independent evidence.
+ * Review timestamps, revision text and second recordings never substitute for it. */
+export function outputSamples(s:'W'|'S',info:Pick<StudyInfo,'history'|'talks'|'days'>):Sample[]{
+ const history:Sample[]=[]
+ const used=new Set<string>()
+ for(const day of [...info.days].sort((a,b)=>a.started-b.started)){
+  const key='daily-'+day.unit,t=day.targets?.[s]
+  if(used.has(key))continue
+  if(s==='W'?day.firstWriting!==undefined:day.firstSpeaking!==undefined)used.add(key)
+  if(!day.finished||!t||!dailyEvidence(s,day))continue
+  const at=s==='W'?day.firstWrittenAt:t.goal==='S-extend'?day.firstFollowAt:day.firstSpokenAt
+  history.push({at:at??day.finished,key,goal:t.goal,met:!!t.met,hint:t.example!,source:'daily'})
  }
  if(s==='W')for(const a of info.history.filter(a=>a.subject==='W')){
   for(const [id,x] of Object.entries(a.self)){
-   if(x.met===undefined||!a.answers[id]?.trim()||!(x.comment?.trim()||x.revised?.trim()))continue
+   if(!a.finished||typeof x.met!=='boolean'||!a.answers[id]?.trim()||!x.comment?.trim())continue
+   if(x.met&&!firstExcerpt(a.answers[id],x.comment))continue
    if(a.exposed||info.history.some(b=>b.id!==a.id&&b.started<a.started&&b.ids.includes(id)))continue
    const lowest=x.scores.map((t,i)=>({n:Number(t),i})).filter(t=>t.n>0).sort((a,b)=>a.n-b.n)[0]
    const goal=x.goal??['W-'+(qPart(id)===1?'overview':'support'),'W-sequence','W-lexis','W-grammar'][lowest?.i??0]
-   history.push({at:a.finished,key:id,goal,met:!!x.met,hint:x.comment||x.revised})
+   if(!method(goal).tag.includes('W'+qPart(id)))continue
+   history.push({at:a.finished,key:id,goal,met:x.met,hint:x.comment,source:'exam'})
   }
  }
- if(s==='S')for(const talk of info.talks){
-  if(!talk.finished||!talk.goal||talk.met===undefined||!talk.rehearsed||talk.exposed||!talk.feedback.trim())continue
-  if(talk.part&&!method(talk.goal).tag.includes('S'+talk.part))continue
-  history.push({at:talk.finished,key:talk.topicId??talk.prompt,goal:talk.goal,met:talk.met,hint:talk.feedback})
+ if(s==='S')for(const t of [...info.talks].sort((a,b)=>a.started-b.started)){
+  const key=t.topicId||norm(t.set?.prompt||t.prompt)
+  if(!key||used.has(key))continue
+  used.add(key)
+  if(!t.finished||t.exposed||!talkEvidence(t))continue
+  history.push({at:t.finished,key,goal:t.goal!,met:!!t.met,hint:[t.answerNote,t.feedback].filter(Boolean).join(' · '),source:'exam'})
  }
- const events=history.filter(e=>e.at<dayStart(now)).sort((a,b)=>a.at-b.at).filter((e,i,rows)=>rows.findIndex(t=>t.key===e.key)===i).reverse()
+ return history.sort((a,b)=>a.at-b.at).filter((e,i,rows)=>rows.findIndex(t=>t.key===e.key)===i)
+}
+export function recommendedOutput(s:'W'|'S',info:StudyInfo,unit:number,list:DailyUnit[],now=Date.now()):Carry{
+ const entry=list.find(a=>a.n===unit)
+ const isChart=writingChart(entry?.output.focus??'')
+ const suitable=methods.filter(a=>a.skill===s&&(s==='S'||a.tag.includes(isChart?'W1':'W2')))
+ const events=outputSamples(s,info).filter(e=>e.at<dayStart(now)).reverse()
  const options:Carry[]=[]
  for(const goal of distinct(events.map(e=>e.goal))){
   if(!suitable.some(a=>a.id===goal))continue
@@ -197,10 +257,12 @@ export function recommendedOutput(s:'W'|'S',info:StudyInfo,unit:number,list:Dail
    const date=dateKey(e.at)
    if(observed.has(date))continue
    observed.add(date)
-   if(e.met){if(failures)break;passed++}
-   else{failures++;if(passed)break}
+   if(e.met!==samples[0].met)break
+   if(e.met)passed++
+   else failures++
   }
-  if(passed<2)options.push({goal,from:samples[0].at,hint:samples[0].hint?.slice(0,360),passed,failures})
+  const problem=samples.find(e=>!e.met)
+  if(passed<2)options.push({goal,from:samples[0].at,hint:problem?dateKey(problem.at)+' 未过 · '+problem.hint.slice(0,320):samples[0].hint.slice(0,360),passed,failures})
  }
  return options.sort((a,b)=>Math.min(2,b.failures)-Math.min(2,a.failures)||b.from-a.from)[0]??{goal:suitable.find(a=>!events.some(e=>e.goal===a.id))?.id??suitable[unit%suitable.length].id,from:0,passed:0,failures:0}
 }
@@ -209,8 +271,50 @@ export function populate(day:DayLog,info:StudyInfo,list:DailyUnit[],now=Date.now
   targets:{W:recommendedOutput('W',info,day.unit,list,now),S:recommendedOutput('S',info,day.unit,list,now)}}
 }
 export function progressChecks(days:DayLog[]){
- const rows=days.flatMap(d=>d.recalls??[]).filter(r=>!!r.at)
- const trials=rows.filter(r=>r.next?.exact&&r.transferOK!==undefined)
+ const rows=days.flatMap(d=>d.recalls??[]).filter(r=>!!r.at&&r.ok!==undefined)
+ const trials=rows.filter(r=>!r.skip&&r.next?.exact&&r.tested&&r.transferOK!==undefined)
  const misses=trials.filter(r=>r.ok&&!r.transferOK)
  return {rows,trials,misses,correct:trials.filter(r=>r.ok&&r.transferOK),old:rows.filter(r=>r.ok)}
+}
+
+// A skipped blind rewrite can still have typed text. Keep it as a draft.
+export function blindResult(d:DayLog,key:string){
+ const submitted=Object.hasOwn(d.revised,key)
+ return {
+  second:submitted?d.secondTry?.[key]:undefined,
+  skipped:!submitted&&d.marks[key]===false,
+  draft:!submitted?d.secondTry?.[key]:undefined
+ }
+}
+export function recallSummary(r:Recall){
+ const original=r.ok===undefined?'原题未核对':r.ok?'原题正确':'原题仍错'
+ const transfer=!r.next?'暂无同目标新题，迁移待证':r.transferOK===undefined?'换题待验证':
+  (r.next.exact?'同目标':'同题型')+(r.transferOK?'新题正确':'新题仍错')
+ return [method(r.goal).label,original,transfer,r.skip].filter(Boolean).join(' · ')
+}
+export function recallLines(r:Recall,units:DailyUnit[],history:Attempt[]){
+ const a=history.find(t=>t.id===r.attempt),m=a?.marks.find(x=>x.id===r.id)
+ function details(unit:number|undefined,index:number|undefined,answer:string|undefined,at:number|undefined){
+  const u=units.find(t=>t.n===unit)
+  const q=unitItem(units,r.skill,unit,index)
+  const code=unit&&index!==undefined?'U'+String(unit).padStart(2,'0')+'-'+itemKey(r.skill,index):r.id
+  const lines=[code+' · '+(at?dateKey(at):'待复查')+' · '+(at?'本人作答':'草稿')+'　'+(answer||'未答')]
+  // Never surface a solution for a pending or skipped check.
+  if(!at)return lines
+  if(u&&q){
+   const proof=u.listening.segments[q.proof]
+   const evidence=r.skill==='R'?'段落 '+String.fromCharCode(65+q.proof)+'　'+u.reading.paragraphs[q.proof]:
+    proof?'录音 '+proof.start.toFixed(1)+' 秒　'+proof.text:'时间点待核'
+   const option=q.options?.find(t=>q.answers.includes(t.key))
+   lines.push(q.prompt,'参考　'+q.answers.join(' / ')+(option?'　'+option.text:''),evidence,q.why)
+  }else if(m){
+   lines.push(m.prompt,'参考　'+m.expected.join(m.group?' + ':' / '))
+  }
+  return lines
+ }
+ const action=method(r.goal)
+ return [r.reason+' · 来自 '+dateKey(r.from),
+  ...details(r.unit,r.index,r.response,r.at),
+  ...(r.next?details(r.next.unit,r.next.index,r.transfer,r.tested):[]),
+  '下次　'+action.transfer]
 }

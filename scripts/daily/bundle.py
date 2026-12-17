@@ -19,6 +19,18 @@ def output():
         result[n]=dict(task=rows[0],focus=rows[1],words=[word(v) for v in rows[2:5]],frame=word(rows[5]),model=rows[6],reason=rows[7],speak=dict(warmup=rows[8],prompt=rows[9],clues=split(rows[10],3),phrase=word(rows[11]),model=rows[12],follow=rows[13]))
     return result
 def load(path):return json.loads(path.read_text(encoding='utf-8'))
+def review_listening(key,lesson):
+    # Apply editorial corrections after audio verification. Never alter the
+    # recording, its transcript, cue boundaries or archived source digests.
+    for day,number,field,before,after in load(HERE/'listening-edits.json'):
+        if day!=key:continue
+        if not (number==0 and field=='title' or 1<=number<=6 and field in ('proof','prompt','answers')):
+            raise ValueError(f'Unsupported change in {day} Q{number}')
+        target=lesson['items'][number-1] if number else lesson
+        if target[field]!=before:raise ValueError(f'Stale correction in {day} Q{number}')
+        target[field]=after
+    return lesson
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--audio',type=Path,required=True)
@@ -40,6 +52,7 @@ def main():
         assert t['items']==source['items'] and [x['text'] for x in t['segments']]==[x['text'] for x in source['segments']],key
         assert len(t['items'])==len(r['items'])==6
         t.update({field:source[field] for field in ('title','format','intro')})
+        review_listening(key,t)
         for skill,mat in [('L',t),('R',r)]:
             tags=labels[key][skill]
             assert len(tags)==6 and all(tags)

@@ -9,3 +9,12 @@ export function browserOptions(channel=process.env.TRAINER_CHROME){
  if(!channel && process.platform==='linux' && existsSync('/usr/bin/chromium'))return {executablePath:'/usr/bin/chromium'}
  return {channel:channel||'chrome'}
 }
+
+// This controlled setting is committed by Dexie and reflected by a live query.
+// Playwright's uncheck() can sample React's previous value before that commit.
+export async function disableDailyGate(page){
+ const name='专项前先完成每日四练'
+ const toggle=page.getByRole('checkbox',{name,exact:true})
+ if(await toggle.isChecked())await toggle.click()
+ await page.getByRole('checkbox',{name,exact:true,checked:false}).waitFor()
+}

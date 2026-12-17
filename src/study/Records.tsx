@@ -12,9 +12,10 @@ import {Btn,Empty,Loading,Modal,Progress,Tabs,Title,Tool,useStudy} from '../ui/c
 import {Line,NotePreview} from '../exam/Annotations'
 import {Blocks} from '../exam/Blocks'
 import {Questions} from '../exam/Questions'
+import {groupMarks,reflectionFor,reflectionId,type Reflection} from '../core/coaching'
 import {Coach,CoachOverview} from './Coach'
-import {method,methods} from '../daily/agenda'
-import {freshMock} from '../daily/sprint'
+import {method,methods,firstExcerpt} from '../daily/agenda'
+import {credibleAttempt,freshMock} from '../daily/sprint'
 import {RecentRow,bookLabel} from './Home'
 
 export function History(){
@@ -37,6 +38,22 @@ function ScoreTable({marks}:{marks:Mark[]}){
   <h3>{String(label)}</h3>
   {(list as typeof rows).map(r=><div className="bar-row" key={r.name}><span>{r.name}</span><Progress value={r.correct} max={r.count}/><b>{r.correct} / {r.count}</b><small>{pct(r.correct,r.count)}</small></div>)}
  </div>)}</div>
+}
+// Persist intentional key exposure before showing it. Original answers and any
+// earlier independent correction remain intact across refreshes and exports.
+async function recordExposure(a:Attempt,marks:Mark[]){
+ await db.transaction('rw',db.reflections,async()=>{
+  const existing=await db.reflections.where('attemptId').equals(a.id).toArray()
+  const at=Date.now(),rows=new Map<string,Reflection>()
+  for(const m of marks){
+   const old=reflectionFor(a,m,existing)
+   if(old?.seen)continue
+   const questionId=old?.questionId??groupMarks(a,m).find(t=>!effective(t))?.id??m.group??m.id
+   const id=reflectionId(a.id,questionId)
+   rows.set(id,{...old,id,questionId,attemptId:a.id,seen:at,updated:at})
+  }
+  if(rows.size)await db.reflections.bulkPut([...rows.values()])
+ })
 }
 function AudioScript({a,paper}:{a:Attempt;paper:Paper}){
  const tracks=useLiveQuery(async()=>(await db.tracks.bulkGet(a.audio?.trackIds??[])).filter((t):t is Track=>!!t),[a.id],[])
@@ -89,9 +106,20 @@ function Original({a,paper,part,close}:{a:Attempt;paper:Paper;part:number;close:
   </NotePreview></div>
  </Modal>
 }
+function scoreExplanation(a:Attempt,records:Attempt[],band:string|null){
+ if(band)return '本次为首见教材整卷模拟。参考分按 IDP 公布的平均换算表估算，不同试卷分界可能变化。'
+ if(a.narrated)return '使用原文合成朗读，结果仅作题目核对，不计听力参考分及整套听力目标。'
+ if(a.silent)return '无音频自习仅作题目核对，不计听力参考分及整套听力目标。'
+ if(!a.marks.some(m=>m.answer.trim()))return '本次为空交，仅保留记录，不估分。'
+ if(a.source==='original')return '原创模拟用于熟悉流程，不换算参考分。'
+ if(a.mode==='review')return '错题重练不计参考分。'
+ if(a.exposed||records.some(r=>r.paperId===a.paperId&&r.subject===a.subject&&r.started<a.started))return '同卷本科目已接触过，复练不计参考分。'
+ if(a.marks.length===40&&a.mode==='mock'&&!credibleAttempt(a))return '有效作答不足，保留首答供复盘，不换算参考分。'
+ return '仅首见教材的有效 40 题标准模拟显示参考分。'
+}
 export function Result(){
  const {route,records,history,active,paper,go,notify,reflections}=useStudy()
- const [coach,open]=useState<Mark>(),[keys,show]=useState(false)
+ const [coach,open]=useState<Mark>(),[keys,show]=useState<boolean>()
  const a=history.find(s=>s.id===route.id)
  const [filter,set]=useState('all'),[preview,peek]=useState(0),[adjust,change]=useState<Mark>()
  if(!a){
@@ -100,10 +128,19 @@ export function Result(){
   return <section className="panel"><Empty title={next?'请先完成剩余考试再查看结果':'请从训练记录中打开成绩'}>
     <Btn onClick={()=>go(next?{page:'exam',id:next.id}:{page:'history'})}>{next?'继续考试':'训练记录'}</Btn></Empty></section>
  }
- const summary=scoreSummary(a.marks),band=!a.silent&&!a.narrated&&a.mode!=='review'?estimate(a.subject,a.marks):null
+ const summary=scoreSummary(a.marks),band=freshMock(a,records)?estimate(a.subject,a.marks):null
  const series=a.full?history.filter(x=>x.series===a.series).sort((a,b)=>a.started-b.started):[a]
  const mistakes=a.marks.filter(m=>!effective(m))
  const display=a.marks.filter(m=>filter==='all'||filter==='wrong'&&!effective(m)||filter==='blank'&&!m.answer.trim()||filter==='flag'&&a.flags.includes(m.id))
+ async function reveal(m?:Mark){
+  if(!a)return
+  if(!m&&keys){show(false);return}
+  try{
+   await recordExposure(a,m?[m]:a.marks)
+   if(m)change(m)
+   else {set('all');show(true)}
+  }catch(e){notify('无法保存查看状态，请重试。'+errorText(e))}
+ }
  async function override(value?:boolean){
   if(!adjust||!a)return
   try{await updateResult(a.id,{marks:a.marks.map(m=>m.id===adjust.id?{...m,manual:value}:m)});notify('已重新计算本次成绩与错题记录。');change(undefined)}catch(e){notify(errorText(e))}
@@ -124,28 +161,28 @@ export function Result(){
      <div><small>总耗时</small><strong className="smaller">{duration(studyTime(a))}</strong></div>
      {band&&<div><small>参考分 · Estimated</small><strong>{band}</strong></div>}
     </div>
-    <p className="hint">{a.narrated?'使用原文合成朗读，结果仅作题目核对，不计听力参考分及整套听力目标。':a.silent?'无音频自习仅作题目核对，不计听力参考分及整套听力目标。':a.mode==='review'?'错题重练不计参考分。':band?'分数按 IDP 公布的平均换算表估算，不同试卷分界可能变化。':'仅完整 40 题显示参考分。'} 未作答计入总题数。{a.marks.some(m=>m.manual!==undefined)&&' 本次含手动调整。'}</p>
-    {band&&!freshMock(a,records)&&<p className="hint">这次是{a.source==='original'?'原创材料的练习':a.transfer?'换题训练':a.exposed?'已见题复练':'非首次标准测量'}，换算仅作对照，不进入首测趋势。</p>}
+    <p className="hint">{scoreExplanation(a,records,band)} 未作答计入总题数。{a.marks.some(m=>m.manual!==undefined)&&' 本次含手动调整。'}</p>
     <ScoreTable marks={a.marks}/>
    </section>
    {paper&&<CoachOverview a={a} open={open}/>}
    <section className="panel answers-panel">
     <div className="panel-top"><h2>逐题核对</h2><div className="actions">
-     <Btn onClick={()=>show(!keys)}>{keys?'隐藏全部答案':'展开全部答案'}</Btn>
+     <Btn onClick={()=>void reveal()}>{keys?'隐藏全部答案':'展开全部答案'}</Btn>
      {paper&&distinct(a.ids.map(qPart)).map(n=><Btn key={n} onClick={()=>peek(n)}>Part {n} 原题</Btn>)}
      {paper&&mistakes.length>0&&<Btn icon="refresh" styleType="primary" onClick={()=>go({page:'setup',mode:'review',id:a.paperId,subject:a.subject,ids:mistakes.map(m=>m.id)})}>重练错题</Btn>}
     </div></div>
-    {a.paperId==='C20-T2'&&a.subject==='R'&&a.marks.some(m=>m.n===3)&&<p className="notice">第 3 题原文为 hairs，答案页为 hair。本次按答案页评分，可手动调整。</p>}
+    <p className="hint">先盲改再看答案。展开全部答案或打开某题的判分窗口后，已查看的题目不再计为盲改。</p>
+    {a.paperId==='C20-T2'&&a.subject==='R'&&a.marks.some(m=>m.n===3)&&<p className="notice">第 3 题原文和答案页的单复数有差异。本次按答案页评分，可手动调整。</p>}
     <div className="filters"><Tabs label="核对范围" items={[['all','全部 '+summary.count],['wrong','错题 '+mistakes.length],['blank','未答 '+summary.blank],['flag','已标记 '+a.flags.length]]} selected={filter} change={set}/></div>
     <div className="table-scroll"><table className="records-table"><thead><tr><th>题号</th><th>题型与原题</th><th>我的答案</th><th>参考答案</th><th>停留时间</th><th>判分</th></tr></thead>
      <tbody>{display.map(m=><tr key={m.id}>
       <th>{a.flags.includes(m.id)&&<Icon name="flag" fill size={12}/>} {m.n}</th>
       <td><small>{kinds[m.kind]} · Part {m.part}{a.source==='cambridge'?' · PDF '+m.page+' / 答案 '+m.keyPage:''}</small><div className="question-excerpt">{m.prompt}</div></td>
       <td className={'raw-answer '+(effective(m)?'success':'incorrect')}>{m.answer||'未作答'}</td>
-      <td>{(keys||reflections.some(r=>r.attemptId===a.id&&r.questionId===m.id&&r.seen))&&<div>{m.expected.join(m.group?' + ':' / ')}{m.group&&<small>同组不分顺序</small>}</div>}
-       {paper&&<button className="link explain-key" aria-label={'第 '+m.n+' 题盲改与解析'} onClick={()=>open(m)}>{reflections.some(r=>r.attemptId===a.id&&r.questionId===m.id&&r.cause)?'已反思':'盲改与解析'}</button>}</td>
+      <td>{(keys??!!reflectionFor(a,m,reflections)?.seen)&&<div>{m.expected.join(m.group?' + ':' / ')}{m.group&&<small>同组不分顺序</small>}</div>}
+       {paper&&<button className="link explain-key" aria-label={'第 '+m.n+' 题盲改与解析'} onClick={()=>open(m)}>{reflectionFor(a,m,reflections)?.cause?'已反思':reflectionFor(a,m,reflections)?.seen?'查看解析':'盲改与解析'}</button>}</td>
       <td>{Math.round((a.times[m.id]||0)/1000)} 秒</td>
-      <td><button className={'mark-status '+(effective(m)?'success':'incorrect')} aria-label={'调整第 '+m.n+' 题判分'} onClick={()=>change(m)}>{effective(m)?'正确':m.answer?'错误':'未答'}{m.manual!==undefined?' *':''} <Icon name="pen" size={13}/></button>{!effective(m)&&m.reason==='超出字数限制'&&<small>{m.reason}</small>}</td>
+      <td><button className={'mark-status '+(effective(m)?'success':'incorrect')} aria-label={'调整第 '+m.n+' 题判分'} onClick={()=>void reveal(m)}>{effective(m)?'正确':m.answer?'错误':'未答'}{m.manual!==undefined?' *':''} <Icon name="pen" size={13}/></button>{!effective(m)&&m.reason==='超出字数限制'&&<small>{m.reason}</small>}</td>
      </tr>)}</tbody></table></div>
     {!display.length&&<Empty icon="check" title="此分类没有题目"/>}
    </section></>}
@@ -187,8 +224,9 @@ function WritingAssessment({a,id}:{a:Attempt;id:string}){
     <details><summary>核对关键信息与示例片段</summary><ul>{guide.evidence.map(t=><li key={t}>{t}</li>)}</ul><blockquote lang="en">{guide.model}</blockquote><p className="hint">独立编写的局部示例，只展示一种写法。</p></details>
     <p><b>易偏题处　</b>{guide.trap}</p><p><b>二稿任务　</b>{guide.revise}</p></>}
    <label className="field-label">只改写最需要提高的一段<textarea rows={5} aria-label="写作二稿" lang="en" value={assessment.revised??''} onChange={e=>update({revised:e.target.value})} placeholder="Revise one paragraph. Your original stays unchanged."/></label>
-   <label className="field-label">下次换题要复查的动作<select value={assessment.goal??''} onChange={e=>update({goal:e.target.value,met:false})}><option value="">选一个具体问题</option>{methods.filter(t=>t.skill==='W'&&t.tag.includes('W'+n)).map(t=><option key={t.id} value={t.id}>{t.criteria} · {t.label}</option>)}</select></label>
-   {assessment.goal&&<><p>{method(assessment.goal).evidence}</p><label className="switch"><input type="checkbox" checked={!!assessment.met} onChange={e=>update({met:e.target.checked})}/>本次首稿中已经能找到以上证据</label></>}
+   <label className="field-label">下次换题要复查的动作<select value={assessment.goal??''} onChange={e=>update({goal:e.target.value,met:undefined})}><option value="">选一个具体问题</option>{methods.filter(t=>t.skill==='W'&&t.tag.includes('W'+n)).map(t=><option key={t.id} value={t.id}>{t.criteria} · {t.label}</option>)}</select></label>
+   {assessment.goal&&<><p>{method(assessment.goal).evidence}</p><label className="switch"><input type="checkbox" checked={assessment.met===true} onChange={e=>update({met:e.target.checked?true:undefined})}/>本次首稿中已经能找到以上证据</label>
+    <label className="switch"><input type="checkbox" checked={assessment.met===false} onChange={e=>update({met:e.target.checked?false:undefined})}/>本次首稿还没做到</label></>}
   </div>
   {criteria(n).map((label,i)=><div className="criterion" key={i}>
     <div><h3>{label}</h3><p>{criterionHints(n)[i]}</p>
@@ -197,7 +235,8 @@ function WritingAssessment({a,id}:{a:Attempt;id:string}){
      <option value="">未自评</option>{Array.from({length:10},(_,j)=><option key={j} value={j}>{j} 分</option>)}
     </select>
    </div>)}
-   <label className="field-label">自评笔记<textarea rows={4} aria-label="自评笔记" placeholder="论点、语言问题和下一次重写的目标" value={assessment.comment} onChange={e=>{set({...assessment,comment:e.target.value});say(false)}}/></label>
+   <label className="field-label">自评笔记<textarea rows={4} aria-label="自评笔记" placeholder="引用至少三个连续的首稿英文词，并写出判断依据或下次动作。" value={assessment.comment} onChange={e=>{set({...assessment,comment:e.target.value});say(false)}}/></label>
+   {assessment.met!==undefined&&<p className="hint">{a.exposed?'已见题目，仅作复练。':!count?'未作答，留待新的首稿验证。':!assessment.comment.trim()?'待证。请在自评笔记留下首稿依据或具体问题。':assessment.met&&!firstExcerpt(a.answers[id],assessment.comment)?'待证。请在笔记中摘录首稿连续三个英文词以上，二稿另存。':'已留首稿依据，下一训练日按新题核对。'}</p>}
    <div className="actions"><Btn icon="save" styleType="primary" onClick={save}>保存自评</Btn>{saved&&<span className="success">已保存</span>}</div>
  </section>
 }
@@ -250,8 +289,9 @@ export function Essays(){
  </>
 }
 function ReviewDetail({item,close}:{item:ReviewItem;close:()=>void}){
- const {go,library,notify}=useStudy()
+ const {go,library,notify,reflections}=useStudy()
  const a=item.attempt,m=item.mark
+ const [revealed,reveal]=useState(false)
  const [note,set]=useState(item.state.note),[preview,peek]=useState(false),[coach,open]=useState(false)
  const paper=useLiveQuery(()=>db.papers.get(a.paperId),[a.paperId])
  async function apply(mastered?:boolean){
@@ -267,8 +307,12 @@ function ReviewDetail({item,close}:{item:ReviewItem;close:()=>void}){
     <Btn styleType="primary" disabled={!paper} onClick={()=>go({page:'setup',subject:a.subject,mode:'review',id:a.paperId,ids:[m.id]})}>重新练习</Btn></>}>
    <small>{kinds[m.kind]} · Part {m.part}　首次错误 {fullDate(item.first)}　累计 {item.incorrect} 次</small>
    <p className="review-question">{m.prompt}</p>
-   <p>上次错误答案　<strong className="incorrect">{m.answer||'未作答'}</strong></p><details><summary>展开参考答案</summary><strong className="success">{m.expected.join(m.group?' + ':' / ')}</strong></details>
-   {paper&&<Btn icon="target" onClick={()=>open(true)}>盲改与逐题解析</Btn>}
+   <p>上次错误答案　<strong className="incorrect">{m.answer||'未作答'}</strong></p><button className="link" aria-expanded={revealed} onClick={async()=>{
+    if(revealed){reveal(false);return}
+    try{await recordExposure(a,[m]);reveal(true)}catch(e){notify(errorText(e))}
+   }}>{revealed?'收起参考答案':'展开参考答案'}</button>
+   {revealed&&<strong className="success">{m.expected.join(m.group?' + ':' / ')}</strong>}
+   {paper&&<Btn icon="target" onClick={()=>open(true)}>{reflectionFor(a,m,reflections)?.seen?'查看逐题解析':'盲改与逐题解析'}</Btn>}
    {paper?<Btn styleType="quiet" icon="read" onClick={()=>peek(true)}>查看完整原题与标注</Btn>:<p>恢复这本教材后可查看完整原题。</p>}
    <div className="attempt-log">{item.history.map(h=><div key={h.attemptId}><span>{fullDate(h.at)}</span><b className={h.ok?'success':'incorrect'}>{h.ok?'正确':'错误'}</b><span>{h.answer||'未作答'}</span><small>{h.daily?h.transfer===undefined?'隔日再答':h.transfer?'换题正确':'换题仍错':duration(h.ms)}</small></div>)}</div>
    <label>个人备注<textarea aria-label="个人备注" value={note} rows={3} onChange={e=>set(e.target.value)}/></label>

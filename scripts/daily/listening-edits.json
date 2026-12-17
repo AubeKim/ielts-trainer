@@ -1,0 +1,10 @@
+[
+  ["07", 4, "proof", 9, 8],
+  ["09", 3, "answers", ["11", "eleven"], ["11", "eleven", "11:00", "11.00"]],
+  ["14", 1, "proof", 2, 1],
+  ["27", 5, "prompt", "What do the engineers' reports fail to indicate?", "What was missing from the weekly report one student read?"],
+  ["28", 4, "prompt", "The county label was especially attractive to shoppers choosing a ____.", "The label naming the wider area was especially attractive to shoppers choosing a ____."],
+  ["33", 0, "title", "A week of phone diaries", "Keeping a phone diary"],
+  ["37", 2, "prompt", "Meal included every morning ____", "Meal covered by the standard price ____"],
+  ["41", 2, "prompt", "The handle felt too ____ when the kettle was full.", "The tester found the grip too ____ when the kettle was full."]
+]

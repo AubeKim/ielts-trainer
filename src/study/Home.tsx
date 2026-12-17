@@ -1,11 +1,11 @@
 import {SprintPanel} from '../daily/MonthView'
-import {studyStreak} from '../daily/sprint'
+import {studyStreak,freshMock} from '../daily/sprint'
 import {miniTime} from '../daily/core'
 import {dateKey} from '../core/util'
 import {useEffect,useState} from 'react'
 import {type Attempt,type DailyPlan,defaultPlan,goalNames,modes,subjects,type Route} from '../core/types'
 import {answeredCount,clock,duration,effective,pct,shortDate,distinct,qPart} from '../core/util'
-import {activity,completion,currentBand,planPercent,streak} from '../core/stats'
+import {activity,completion,currentBand,planPercent,measurableMarks,inputPractice} from '../core/stats'
 import {estimate,scoreSummary,studyTime} from '../core/scoring'
 import {remaining} from '../core/session'
 import {Icon,type Glyph} from '../ui/Icon'
@@ -26,8 +26,8 @@ export function PlanEditor({close}:{close:()=>void}){
  </Modal>
 }
 export function RecentRow({a}:{a:Attempt}){
- const {go}=useStudy()
- const summary=scoreSummary(a.marks),band=!a.silent&&!a.narrated&&a.mode!=='review'?estimate(a.subject,a.marks):null
+ const {go,records}=useStudy()
+ const summary=scoreSummary(a.marks),band=freshMock(a,records)?estimate(a.subject,a.marks):null
  return <button className="record-row" onClick={()=>go({page:a.finished?'result':'exam',id:a.id})}>
   <span className={'skill-ico '+a.subject}><Icon name={subjectIcon[a.subject]} size={20}/></span>
   <span className="record-name"><b>{a.paperTitle}</b><small>{subjects[a.subject]} · {a.narrated?'合成朗读 · '+modes[a.mode]:a.silent?'无音频自习':a.full?'三科连考':modes[a.mode]} · {shortDate(a.finished||a.started)}</small></span>
@@ -62,12 +62,14 @@ export function Home(){
  }
  const learnMinutes=Math.floor((today.time+miniTime([...days,...talks],now))/60000)
  const mini=days.filter(d=>d.finished&&dateKey(d.finished)===dateKey(now)).flatMap(d=>Object.values(d.marks))
- const results=[{name:'今日学习',v:learnMinutes,unit:'分钟',ico:'clock'},{name:'已完成题目',v:today.count+mini.length,unit:'题',ico:'check'},{name:'今日正确率',v:pct(today.correct+mini.filter(Boolean).length,today.count+mini.length),unit:'',ico:'target'},{name:'连续学习',v:studyStreak([...history,...active],days,talks,prefs,now),unit:'天',ico:'calendar'}] as const
+ const practice=scoreSummary(history.filter(a=>dateKey(a.finished)===dateKey(now)&&inputPractice(a)).flatMap(measurableMarks))
+ const results=[{name:'今日学习',v:learnMinutes,unit:'分钟',ico:'clock'},{name:'听读练习题量',v:practice.count+mini.length,unit:'题',ico:'check'},{name:'听读练习正确率',v:pct(practice.correct+mini.filter(Boolean).length,practice.count+mini.length),unit:'',ico:'target'},{name:'连续学习',v:studyStreak([...history,...active],days,talks,prefs,now),unit:'天',ico:'calendar'}] as const
  return <>
   <Title actions={<div className="date-text"><Icon name="calendar" size={17}/>{date.getFullYear()} 年 {date.getMonth()+1} 月 {date.getDate()} 日　{date.toLocaleDateString('zh-CN',{weekday:'long'})}</div>}>今日训练</Title>
   <SprintPanel now={now}/>
   <div className="kpi-row">{results.map(r=><div key={r.name}><div><Icon name={r.ico} size={16}/>{r.name}</div>
     <strong>{r.v}</strong> {r.unit&&<small>{r.unit}</small>}</div>)}</div>
+  <p className="hint" style={{marginBottom:16}}>听读含已完成微练习与试卷作答。合成朗读、无音频自习和错题复练请在学习统计中分开查看。</p>
   <div className="home-cols">
    <div className="stack">
     {recent&&<section className="panel resume">

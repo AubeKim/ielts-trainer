@@ -141,13 +141,15 @@ describe('Mistakes and spaced repetitions',()=>{
  })
  it('schedules 1, 3, 7, 14 and 30 days, then mastery and reset on error',()=>{
   const history=[attempt(0,false)]
-  for(const [i,days] of [1,3,7,14,30].entries()){
+  let elapsed=0
+  for(const days of [1,3,7,14,30]){
    const r=buildReviews(history,[])[0]
-   expect(r.mastered).toBe(false);expect(r.next).toBe(new Date(2026,1,1+i+days).getTime())
-   history.push(attempt(i+1,true))
+   expect(r.mastered).toBe(false);expect(r.next).toBe(new Date(2026,1,1+elapsed+days).getTime())
+   elapsed+=days
+   history.push(attempt(elapsed,true))
   }
   expect(buildReviews(history,[])[0].mastered).toBe(true)
-  const r=buildReviews([...history,attempt(10,false)],[])[0]
+  const r=buildReviews([...history,attempt(elapsed+1,false)],[])[0]
   expect(r).toMatchObject({stage:0,mastered:false,incorrect:2})
  })
  it('keeps manual notes, honors overrides and recomputes after corrections',()=>{

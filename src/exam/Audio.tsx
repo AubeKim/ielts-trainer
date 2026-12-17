@@ -11,11 +11,28 @@ export function Volume(){
  const {prefs,settings}=useApp()
  return <label className="volume"><Icon name="sound" size={18}/><input aria-label="Volume" type="range" min="0" max="1" step=".01" value={prefs.volume} onChange={e=>settings({volume:+e.target.value})}/></label>
 }
+function newPlayer(){
+ const player=new Audio()
+ player.preload='auto'
+ player.disableRemotePlayback=true
+ player.setAttribute('controlslist','nodownload nofullscreen noremoteplayback')
+ return player
+}
+function release(player:HTMLAudioElement){
+ const url=player.getAttribute('src')
+ player.pause()
+ player.removeAttribute('src')
+ player.load()
+ if(url)URL.revokeObjectURL(url)
+}
 export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingChange,gatedChange}:Props){
  const {prefs}=useApp()
  const audio=a.audio!,strict=a.mode==='mock'||a.mode==='probe',dict=a.mode==='dictation'
  const {segments,duration}=timeline(tracks,a.ids,a.mode==='mock',a.narrated)
- const el=useRef<HTMLAudioElement>(null),segRef=useRef<Segment|null>(null),url=useRef(''),want=useRef(false),switching=useRef(false),alive=useRef(true)
+ const host=useRef<HTMLSpanElement>(null),prepared=useRef<{id:string;player:HTMLAudioElement}|null>(null)
+ const output=useRef<AudioContext|null>(null),source=useRef<MediaElementAudioSourceNode|null>(null)
+ const generation=useRef(0)
+ const el=useRef<HTMLAudioElement>(null),segRef=useRef<Segment|null>(null),want=useRef(false),switching=useRef(false),alive=useRef(true)
  const [position,setPosition]=useState(audio.at),[playing,playState]=useState(false),[rate,speed]=useState(1)
  const [fault,setFault]=useState(''),[repeat,loop]=useState(false),[left,setLeft]=useState<number>(),[right,setRight]=useState<number>()
  const [revealed,reveal]=useState(false),[activeCue,showCue]=useState<number>()
@@ -42,32 +59,106 @@ export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingCha
   if(!alive.current||!want.current)return
   want.current=false;playState(false);el.current?.pause();setFault(msg)
  },[])
+ // Long-form speech can tolerate a small output buffer. This keeps short
+ // CPU scheduling delays from starving Chromium's default audio sink.
+ // Open the context only inside Play/Resume. A device that cannot start a
+ // Web Audio graph retains the media element's native output.
+ function openOutput(){
+  if(!strict||!window.AudioContext)return
+  if(output.current){
+   const ctx=output.current
+   if(ctx.state!=='running')void ctx.resume().catch(()=>{
+    if(ctx===output.current)interrupted('Check your audio output, then resume the recording.')
+   })
+   return
+  }
+  try{
+   const ctx=new AudioContext({latencyHint:0.1})
+   if(ctx.state!=='running'){void ctx.close().catch(()=>{});return}
+   output.current=ctx
+   ctx.onstatechange=()=>{
+    if(ctx===output.current&&ctx.state!=='running'&&source.current){
+     interrupted('Your audio output was interrupted. Check your headphones, then resume.')
+    }
+   }
+  }catch{/* Web Audio unavailable; native playback is still usable. */}
+ }
+ function closeOutput(){
+  const ctx=output.current
+  if(!ctx)return
+  output.current=null
+  ctx.onstatechange=null
+  source.current?.disconnect()
+  source.current=null
+  void ctx.close().catch(()=>{})
+ }
+ function connectOutput(player:HTMLAudioElement){
+  const ctx=output.current
+  if(!ctx||source.current?.mediaElement===player)return
+  source.current?.disconnect()
+  try{
+   const node=ctx.createMediaElementSource(player)
+   node.connect(ctx.destination)
+   source.current=node
+  }catch{closeOutput()}
+ }
+ // Warm just the following local recording. No audio plays or time is
+ // charged while this detached element is preparing. An unsplit recording
+ // shares the same decoder across parts and needs no spare element.
+ function prepareAfter(current:Segment){
+  if(!strict)return
+  const i=segments.findIndex(s=>s.id===current.id&&s.part===current.part)
+  const next=segments[i+1]
+  if(prepared.current&&prepared.current.id!==next?.id){
+   release(prepared.current.player);prepared.current=null
+  }
+  if(!next||next.id===current.id||prepared.current)return
+  const track=tracks.find(t=>t.id===next.id)
+  if(!track)return
+  const player=newPlayer()
+  prepared.current={id:next.id,player}
+  player.src=URL.createObjectURL(track.blob)
+ }
  function start(at:number,auto=true,sync=true){
   if(!segments.length||!el.current||!alive.current)return
-  const player=el.current
+  let player=el.current
+  const request=++generation.current
   const {segment:next,position:local}=locate(segments,clamp(at,0,duration-.001))
   const track=tracks.find(t=>t.id===next.id)
   if(!track){setFault('The recording is missing. Return to the library to restore it.');return}
   switching.current=true
   setFault('');want.current=auto
   if(segRef.current?.id!==next.id||player.error||!player.src){
-   const prev=url.current;url.current=URL.createObjectURL(track.blob)
-   player.src=url.current
-   if(prev)URL.revokeObjectURL(prev)
+   const ready=prepared.current
+   if(ready&&ready.id===next.id&&!ready.player.error){
+    const previous=player
+    player=el.current=ready.player
+    prepared.current=null
+    host.current!.replaceChildren(player)
+    release(previous)
+   }else{
+    const previous=player.getAttribute('src')
+    player.src=URL.createObjectURL(track.blob)
+    if(previous)URL.revokeObjectURL(previous)
+   }
   }
   segRef.current=next
   player.playbackRate=strict?1:state.current.rate;player.volume=prefs.volume
+  connectOutput(player)
   if(Math.abs(player.currentTime-local)>.04)player.currentTime=local
   if(sync&&next.part&&next.part!==lastJump.current){lastJump.current=next.part;moveRef.current(next.part)}
   setPosition(at);state.current.position=at
   const started=()=>{switching.current=false;if(alive.current)playState(!player.paused)}
   if(auto){
    player.play().then(()=>{
+    if(!alive.current||request!==generation.current)return
     started()
-    if(!alive.current)return
+    if(!want.current)return
+    prepareAfter(next)
     const a=state.current.a
     if(!a.audio?.begun)action.current(beginPlayback(a))
    }).catch((e:Error)=>{
+    if(request!==generation.current)return
     switching.current=false
     if(e.name!=='AbortError'&&alive.current)interrupted('Playback was interrupted. Check your headphones, then resume.')
    })
@@ -114,10 +205,12 @@ export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingCha
  const latest=useRef({start,seek,pause,advance,tick})
  latest.current={start,seek,pause,advance,tick}
  useEffect(()=>{
-  const audioEl=el.current!;audioEl.disableRemotePlayback=true
+  const container=host.current!
+  el.current=newPlayer()
+  container.replaceChildren(el.current)
   alive.current=true
-  const device=()=>{if(!audioEl.paused&&want.current)interrupted('Your audio device changed. Check the output before resuming.')}
-  const page=()=>{if(want.current&&segRef.current)save(segRef.current.from+audioEl.currentTime-segRef.current.begin,true)}
+  const device=()=>{if(!el.current?.paused&&want.current)interrupted('Your audio device changed. Check the output before resuming.')}
+  const page=()=>{if(want.current&&segRef.current&&el.current)save(segRef.current.from+el.current.currentTime-segRef.current.begin,true)}
   const pick=(e:Event)=>{
    if(strict)return
    const part=(e as CustomEvent<number>).detail
@@ -125,19 +218,28 @@ export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingCha
    if(s){latest.current.seek(s.from);showCue(undefined);setLeft(undefined);setRight(undefined)}
   }
   function handlePause(){
-   if(audioEl.ended||switching.current||!want.current)return
+   const audioEl=el.current
+   if(!audioEl||audioEl.ended||switching.current||!want.current)return
    if(!strict){if(audioEl.paused){want.current=false;playState(false);page()}return}
-   window.setTimeout(()=>{if(audioEl.paused&&!audioEl.ended&&!switching.current&&alive.current)interrupted('Audio paused outside the test. Check the device, then resume.')},250)
+   window.setTimeout(()=>{if(audioEl===el.current&&audioEl.paused&&!audioEl.ended&&!switching.current&&alive.current)interrupted('Audio paused outside the test. Check the device, then resume.')},250)
   }
   const visibility=()=>{
    if(document.hidden){page();return}
-   if(!strict||!want.current)return
+   const audioEl=el.current
+   if(!strict||!want.current||!audioEl)return
    if(audioEl.paused){handlePause();return}
    const position=expectedPosition(state.current.a),current=segRef.current
    if(position>=duration){beginReview(false);return}
    if(current&&position>current.from+audioEl.currentTime-current.begin+1.25)latest.current.start(position)
   }
-  audioEl.addEventListener('pause',handlePause)
+  // Media events do not bubble. Capture on the stable host so that a
+  // detached, discarded recording cannot pause or advance the active one.
+  const events:Record<string,()=>void>={
+   pause:handlePause,timeupdate:()=>latest.current.tick(),ended:()=>latest.current.advance(),
+   playing:()=>{if(want.current){playState(true);setFault('')}},
+   error:()=>interrupted('The recording could not be played. Check your local file before resuming.')
+  }
+  for(const [type,fn] of Object.entries(events))container.addEventListener(type,fn,true)
   navigator.mediaDevices?.addEventListener('devicechange',device)
   window.addEventListener('pagehide',page);document.addEventListener('visibilitychange',visibility)
   window.addEventListener('trainer:audio-part',pick)
@@ -146,9 +248,13 @@ export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingCha
    for(const name of ['pause','play','seekto','seekbackward','seekforward','previoustrack','nexttrack','stop'] as MediaSessionAction[])try{navigator.mediaSession.setActionHandler(name,()=>{})}catch{/* unsupported */}
   }
   return ()=>{
-   alive.current=false;want.current=false;audioEl.pause();audioEl.removeAttribute('src');audioEl.load()
-   if(url.current)URL.revokeObjectURL(url.current)
-   audioEl.removeEventListener('pause',handlePause);navigator.mediaDevices?.removeEventListener('devicechange',device)
+   alive.current=false;want.current=false;generation.current++
+   for(const [type,fn] of Object.entries(events))container.removeEventListener(type,fn,true)
+   closeOutput()
+   if(el.current)release(el.current)
+   if(prepared.current)release(prepared.current.player)
+   el.current=null;prepared.current=null;container.replaceChildren()
+   navigator.mediaDevices?.removeEventListener('devicechange',device)
    window.removeEventListener('pagehide',page);document.removeEventListener('visibilitychange',visibility)
    window.removeEventListener('trainer:audio-part',pick)
    if(strict&&navigator.mediaSession)for(const name of ['pause','play','seekto','seekbackward','seekforward','previoustrack','nexttrack','stop'] as MediaSessionAction[])try{navigator.mediaSession.setActionHandler(name,null)}catch{/* unsupported */}
@@ -161,6 +267,7 @@ export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingCha
    at=expectedPosition(a)
    if(at>=duration){beginReview(false);return}
   }
+  openOutput()
   start(at)
  }
  function repeatCue(i:number){
@@ -174,9 +281,7 @@ export function Player({attempt:a,tracks,paper,update,jumpPart,finish,playingCha
  useEffect(()=>playingChange(playing),[playing])
  useEffect(()=>gatedChange(gate||!!fault),[gate,fault])
  return <>
-  <audio ref={el} preload="auto" controlsList="nodownload nofullscreen noremoteplayback"
-    onTimeUpdate={tick} onEnded={advance} onPlaying={()=>{playState(true);setFault('')}}
-    onError={()=>interrupted('The recording could not be played. Check your local file before resuming.')}/>
+  <span hidden ref={host}/>
   {(gate||fault)&&<div className="audio-gate" role="dialog" aria-modal="true" aria-label="Listen to the recording">
    <Icon name="headset" size={102} weight={2.5}/>
    <p>{fault||(audio.begun?'Your test is still timed. Resume the recording at the current test position.':'You will hear the recording once. You cannot pause, rewind or skip the recording during this test.')}</p>
