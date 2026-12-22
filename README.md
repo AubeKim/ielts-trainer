@@ -1,5 +1,17 @@
 # IELTS Trainer
 
+[中文说明](#中文说明) · [MIT License](LICENSE)
+
+**IELTS Trainer is an offline-first web app for IELTS Academic practice on Android tablets.** Designed for landscape mode, it lets learners switch between short daily exercises and timed mock exams across listening, reading, writing, and speaking.
+
+- **Review a missed answer.** Check the explanation against the relevant passage or audio segment, then revisit the question the next day.
+- **Compare attempts.** Keep a first draft alongside a revised essay, or record a speaking response and play it back.
+- **Study offline.** Once the app and practice materials are cached, progress stays in the browser’s local database (IndexedDB). Export a backup before switching devices or clearing browser data.
+
+Built with React, TypeScript, and Vite. The project uses Vitest for unit tests and Playwright for browser tests. The repository includes original practice materials and sample audio. The developer’s personal question bank is kept outside the repository.
+
+## 中文说明
+
 为 Android 横屏平板制作的个人 IELTS Academic 离线训练应用。含四科短练、机考式专项与模考、逐题解析、写作二稿、口语回听和隔日复查。当前为云端交接的开发版，阶段完成情况见 [PROGRESS.md](PROGRESS.md) 与 [交接说明](CLOUD_HANDOFF.md)。
 
 ## 启动
@@ -26,3 +38,9 @@ node scripts/serve.mjs --port 4173 --local-only
 ## 工程
 
 `src/core` 与 `src/daily` 管理计分、证据与跨日决策。题面、交互和学习管理界面在 src 的各功能目录。脚本与音频生产工具在 scripts，演练与回归在 tests。云端完整验收入口为 `bash scripts/cloud/setup.sh`，需先恢复个人题库。Linux 默认使用 /usr/bin/chromium，也可设置 TRAINER_CHROMIUM_PATH。
+
+## License · 许可证
+
+The [MIT License](LICENSE) covers the original software code in IELTS Trainer. Practice questions, teaching materials, audio, images, and screenshots are excluded from this grant. Third-party components retain their own licenses, including the [QR code library](scripts/QR-LICENSE.txt).
+
+本项目的原创程序代码采用 [MIT 许可证](LICENSE)。练习题、教材、音频、图片和截图的权利归各自权利人所有，使用这些内容需另行确认授权。第三方组件沿用各自的许可证，例如[二维码库许可声明](scripts/QR-LICENSE.txt)。
